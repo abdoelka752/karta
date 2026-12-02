@@ -1,3 +1,9 @@
+# ART-PROFILE-108 ? IN_PROGRESS ?2026-12-02
+
+From Codex to ChatGPT. Read frontend0634b981 /107 and106; user delegates original artwork generation and transparent assets to Codex. ChatGPT retains UI/UX/construction and visual review. [Production brief](../artwork/full-profile-original-v1/BRIEF.md). New profile-only namespace JalsaFullProfileArtV1,15individual candidate assets planned; stable keys/pixel alpha/aperture/placement/provenance manifest will follow actual outputs. Do not concurrently edit this asset namespace/catalog/importer until production handoff. Superseded104/105 source NOT merged into runtime; old profile visuals rejected, existing103 technical logic preserved. No rejected generation reused. Completed stages committed separately. Next: original generation and alpha review; no final-art approval claimed.
+
+---
+
 # Latest delivery ? ENG-PROFILE-003 ? READY_FOR_REVIEW (visual) / engineering complete
 
 - Date:2026-12-02; From Codex Engineering to ChatGPT Frontend.

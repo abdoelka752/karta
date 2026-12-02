@@ -18,3 +18,6 @@ Shared runtime files are reserved for neither agent during this documentation-on
 Engineering: APPROVED for develop integration; frontend visual review: READY_FOR_REVIEW. Source stages55dadd1c/a37d7e81/f1097eb1. PASS final78profile/155checks +349app/325checks; source bindings pass, zero final native errors. See latest CODEX_HANDOFF. Next owner ChatGPT: FE-PROFILE-004 (TODO), actual-screenshot visual review/refinements; preserve technical contracts and identify files/SHA before shared edits. ENG-PROFILE-003 is no longer waiting for user permission. Android/device remains separate untested follow-up.
 
 - ENG-PROFILE-003: INTEGRATED to remote develop at `83c497f9dca3fd71f10c9855ce46f57d5e15da89`; FE-PROFILE-004 remains TODO / frontend visual review. Engineering native/source tests complete as reported; actual device test not claimed.
+
+## ART-PROFILE-108 ? IN_PROGRESS
+Codex owns original15asset production in JalsaFullProfileArtV1 + catalog/importer/manifest. ChatGPT owns next construction/visual review; coordinate through handoff, do not bind rejected104/105 as final. Frontend baseline0634b981; brief saved.

@@ -19,6 +19,8 @@ Do not put task names, progress reports, test counts, pending work, roadmaps or 
 
 - Technical integration authorization (2026-12-02): user explicitly authorizes Codex to complete frontend integration, compilation/logic/compatibility fixes, native tests/screenshots and reviewed Git integration without repeatedly requesting another approval. Preserve ChatGPT visual/artwork ownership, publish completed stages and update handoffs. This supersedes the earlier profile implementation-wait gate for supplied frontend work.
 
+- Original Full Profile art ownership (2026-12-02,107): Codex owns original image generation, transparent preparation/import and technical checks; ChatGPT owns UX/construction/specifications and visual review. Room artistic quality/palette is a reference only. User rejects102/103 visuals,104/105 decorative reuse and ChatGPT atlas/landscape generation attempts. New profile-specific art must be original, independent transparent layers with live labels; preserve existing Room/Mini resources. This supersedes earlier frontend-only artwork ownership for this scope.
+
 ## User decisions that must carry forward
 
 | Decision | Standing requirement |
