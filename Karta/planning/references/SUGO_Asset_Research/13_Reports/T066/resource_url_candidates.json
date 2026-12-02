@@ -1,0 +1,2375 @@
+{
+  "target": "SVIP7 hero",
+  "target_actual_identifier": null,
+  "candidates": [
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/0169caaf.png",
+      "resource_sha256": "feb3d6d9e06b83cf1b09960be3666a2943503e5b1d7e56c7b919d566dac02ea2",
+      "format": "PNG",
+      "dimensions": [
+        72,
+        72
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/04127fc7.png",
+      "resource_sha256": "eb73c3a2736efea697f76a4155801c120dc4f5957f3497889714b970c1c4e23b",
+      "format": "PNG",
+      "dimensions": [
+        654,
+        288
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/05c48025.webp",
+      "resource_sha256": "2fd83e51f717676366c7cf3f829298cae5c53b5753c992f2064cdd7a5fd56e05",
+      "format": "WEBP",
+      "dimensions": [
+        750,
+        500
+      ],
+      "animation_metadata": {
+        "animated": true,
+        "frame_count": 48,
+        "duration_ms": 2976,
+        "fps": 16.129032258064516
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/07b427b6.png",
+      "resource_sha256": "e24b4385d98330afe7fbd014635fc2584e0acd25da9ea311896b6f08a4d2dff2",
+      "format": "PNG",
+      "dimensions": [
+        1125,
+        1182
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/0a2a15ea.png",
+      "resource_sha256": "8e6ccc831feeb38949f299b36092ffe8046de7641943a7686ddf6cec3e39d46b",
+      "format": "PNG",
+      "dimensions": [
+        120,
+        120
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/0c3b0dd4.png",
+      "resource_sha256": "bd6f2c8440440370ce71557859629162c71e376c95199f810f68211f16b44947",
+      "format": "PNG",
+      "dimensions": [
+        327,
+        162
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/0d7a548f.png",
+      "resource_sha256": "b20d4f68174f8c30608a5192463854c04dc2ce49364e57330d897552e12f8a03",
+      "format": "PNG",
+      "dimensions": [
+        60,
+        60
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/11041f9b.png",
+      "resource_sha256": "6f5f309759e4bf546830c9c1c7ef877dc210427f6394a4bdb5141d83f3282720",
+      "format": "PNG",
+      "dimensions": [
+        750,
+        520
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/11548b36.png",
+      "resource_sha256": "dc6145b30f467f3340489f43752157c60a56c8fdf56211cdbcbc47f32c5d2b5b",
+      "format": "PNG",
+      "dimensions": [
+        1029,
+        3
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/13a27580.png",
+      "resource_sha256": "7ab6416cc55feb31a335bbbe9948ea33a716afb1fbd6781e5cd6f4efd5bd8883",
+      "format": "PNG",
+      "dimensions": [
+        120,
+        120
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/1a562e17.png",
+      "resource_sha256": "040e79dad5cfbc9e4ffae8dbcca0c0b59f3f8dc471e12f0706b58fd7128a8f79",
+      "format": "PNG",
+      "dimensions": [
+        1029,
+        168
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/1a93a571.png",
+      "resource_sha256": "122b49aefc28c814ccff14d31e58ac646d7698936c85d484c5832cf2c79d5029",
+      "format": "PNG",
+      "dimensions": [
+        144,
+        144
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/1b3597d3.png",
+      "resource_sha256": "62e9c4850db11f72cd03af2b0eb1d50f7f7667a09ad5db24a6e1dfb2b4a0c1ae",
+      "format": "PNG",
+      "dimensions": [
+        300,
+        300
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/207961c9.png",
+      "resource_sha256": "33e6154f11692d4a2eadc92b9b529210c87902095ce8f4ba2d9a3e3a75cf37de",
+      "format": "PNG",
+      "dimensions": [
+        300,
+        300
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/22169d50.png",
+      "resource_sha256": "51b4d62094e281ae52a915db01745f7646f1d7efa30bb4d4b166ce8c6a4ec005",
+      "format": "PNG",
+      "dimensions": [
+        124,
+        125
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/24398057.png",
+      "resource_sha256": "c91aa3e660d439e74f6a92e5b8d8f77f454fec90f760a4adb9721a273a776c5b",
+      "format": "PNG",
+      "dimensions": [
+        264,
+        264
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/27405047.png",
+      "resource_sha256": "cde78fabecd5ca5b0122667bc9f85fe336711225758f3cb87f000a719c7a5d68",
+      "format": "PNG",
+      "dimensions": [
+        789,
+        144
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/2912bc6e.png",
+      "resource_sha256": "485d0591b67ee8d34796ed8a75402a02adfcc6651ed520143055110c81dabfed",
+      "format": "PNG",
+      "dimensions": [
+        602,
+        602
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/2ca12356.png",
+      "resource_sha256": "aa1695db2f1dcb7323bb830cc965ebaa523ac9acc7ba3df07da750a4362ff341",
+      "format": "PNG",
+      "dimensions": [
+        750,
+        520
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/2e582dd1.png",
+      "resource_sha256": "4dc6c7125bfaa6a1c82b6c263c17f087f4e8d7710615565577352dea8eacb37c",
+      "format": "PNG",
+      "dimensions": [
+        1125,
+        1182
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/2ff993d2.png",
+      "resource_sha256": "b4fbe35edcd8990bc24451cafd6734dd5695edac97d14ab7a1432255d8c9da70",
+      "format": "PNG",
+      "dimensions": [
+        318,
+        477
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/30e13db6.png",
+      "resource_sha256": "2071ee5a846cf4c148f1cc3a7bcde523bfc3955527116f8b328d6d45af291ee9",
+      "format": "PNG",
+      "dimensions": [
+        264,
+        264
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3132ab97.png",
+      "resource_sha256": "bfafe74a0436b1858854e11a85e89118f58d3b010ad6f3e2a064e564a6d187d3",
+      "format": "PNG",
+      "dimensions": [
+        168,
+        168
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/39653ae5.svg",
+      "resource_sha256": "a6bf76fdef01d6a3aeb9bf6c14279340c6c034a6c1359c6d54f23a3a174e0df4",
+      "format": "SVG",
+      "dimensions": [
+        20.0,
+        14.0
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": null,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "authorized-selected-use"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/39b8c753.png",
+      "resource_sha256": "c26e1f02297fa002418fbfbd9901e3f275461fe88a166235a378b8be8e0f808f",
+      "format": "PNG",
+      "dimensions": [
+        327,
+        162
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3c7bdf73.png",
+      "resource_sha256": "c805cb415b7abf6bed3710b76c2e8b5ee3f96de673afa1dc89b0fece0dd533c7",
+      "format": "PNG",
+      "dimensions": [
+        96,
+        57
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "authorized-selected-use"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3d3475dc.png",
+      "resource_sha256": "3a000beb241a8fd8eb07549f7919503184fe1e47beaf26d62638c604b355b25e",
+      "format": "PNG",
+      "dimensions": [
+        48,
+        48
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3dc56dfd.png",
+      "resource_sha256": "4edbd5af054bb83426133590263cc009e17408edf0f1453cae01df767d18b8d9",
+      "format": "PNG",
+      "dimensions": [
+        1053,
+        450
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3e6b37c9.png",
+      "resource_sha256": "8e7dfd69e28e1d6a0003c2e1158d007c28f9eb41dfb6368ce2365cf5c58fa994",
+      "format": "PNG",
+      "dimensions": [
+        1125,
+        276
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3f7324e2.png",
+      "resource_sha256": "b34d7398d179d2b46c0feae2429835b212d5b3a348195dede99735cb8db77d38",
+      "format": "PNG",
+      "dimensions": [
+        48,
+        36
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/419f94e2.png",
+      "resource_sha256": "7580d607fde48bac62c0384c71c61bd47e178787f39d4550a19e732224c8f8b8",
+      "format": "PNG",
+      "dimensions": [
+        750,
+        1136
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/42385163.webp",
+      "resource_sha256": "b7973751372e42748bf4ca3e1f809678329f05af84225ee98a4195aab76b0158",
+      "format": "WEBP",
+      "dimensions": [
+        300,
+        192
+      ],
+      "animation_metadata": {
+        "animated": true,
+        "frame_count": 150,
+        "duration_ms": 4950,
+        "fps": 30.303030303030305
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/43c75483.png",
+      "resource_sha256": "5340f8dded5396ffc53804a9ef17c1f6a72aa1519643d448a52a077e794e7687",
+      "format": "PNG",
+      "dimensions": [
+        60,
+        60
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/47c20463.png",
+      "resource_sha256": "3fb136e728a352ef7323c1d3779074ddefe3b19f9e80dae24716da5dbefee066",
+      "format": "PNG",
+      "dimensions": [
+        64,
+        64
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/4969791c.png",
+      "resource_sha256": "b07900540d0659efb2660a819492db776f1c27ceb57eba04e63d6a7d161b8737",
+      "format": "PNG",
+      "dimensions": [
+        1125,
+        690
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/4bfe088f.png",
+      "resource_sha256": "d2821d36e55134cd90b64b124b8f79e442dc650027bd1b7b36dc905f274321ee",
+      "format": "PNG",
+      "dimensions": [
+        180,
+        180
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/4c672706.webp",
+      "resource_sha256": "dcfc6eaaab0e6f13ac12e832451671725edc151ad98b85411031fa1e9b286e02",
+      "format": "WEBP",
+      "dimensions": [
+        750,
+        500
+      ],
+      "animation_metadata": {
+        "animated": true,
+        "frame_count": 48,
+        "duration_ms": 2976,
+        "fps": 16.129032258064516
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/4c8ba578.png",
+      "resource_sha256": "2c3393161355cad639d64c9e94042b62ddbacfbad8ed7d7ff8c18d31b1f67fbe",
+      "format": "PNG",
+      "dimensions": [
+        492,
+        540
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "authorized-selected-use"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/562132ae.png",
+      "resource_sha256": "e1e7cc3c55373c94470629dd4afe873dd01a0f650887feed3046ca43b4ee168f",
+      "format": "PNG",
+      "dimensions": [
+        288,
+        288
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/5b585996.png",
+      "resource_sha256": "7a63a4ab63f7d2c2aaeebaf434a0d525775af63ed1656842b7e019f5ba5b7940",
+      "format": "PNG",
+      "dimensions": [
+        210,
+        66
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "authorized-selected-use"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/5bf98b61.png",
+      "resource_sha256": "731ffe1c04ab58297f8cdf4805aa1afed91c56b4745cef962e1dbd9207346952",
+      "format": "PNG",
+      "dimensions": [
+        124,
+        125
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/5c05b95d.png",
+      "resource_sha256": "3fb19c5561bdb1e013f4eef61a67a4ee8d4ec0ea00b5cb40e67a5511204058e9",
+      "format": "PNG",
+      "dimensions": [
+        80,
+        80
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/623c7432.png",
+      "resource_sha256": "71aa44b9bb76fe12426570f366007602d516f44e6ea287ffbdcb6cc7640b9ae2",
+      "format": "PNG",
+      "dimensions": [
+        168,
+        168
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/637be20f.png",
+      "resource_sha256": "0e508596717ad9330a5b1f517297be9ffa84cb80ab45018df22981ff117a1a1a",
+      "format": "PNG",
+      "dimensions": [
+        360,
+        210
+      ],
+      "animation_metadata": {
+        "animated": true,
+        "frame_count": 150,
+        "duration_ms": 6000.0,
+        "fps": 25.0
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/66287cc0.png",
+      "resource_sha256": "a77e284efa3622e13675ebc0c85cb4c771e408fa48e6201546e58cd574665e25",
+      "format": "PNG",
+      "dimensions": [
+        300,
+        300
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/69719db7.png",
+      "resource_sha256": "12ec23f3c0a14ce4c5d451319d63279f7ae93ed792d217bd015b99804dba4415",
+      "format": "PNG",
+      "dimensions": [
+        96,
+        57
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "authorized-selected-use"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/69e2ff4f.webp",
+      "resource_sha256": "62c08b6914c2aa3608a275836ca9b15791e5d40d00fd0485b6c696cf78d7dc7f",
+      "format": "WEBP",
+      "dimensions": [
+        750,
+        500
+      ],
+      "animation_metadata": {
+        "animated": true,
+        "frame_count": 48,
+        "duration_ms": 2976,
+        "fps": 16.129032258064516
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/6c4161aa.png",
+      "resource_sha256": "90ccb1ec11ef2f4a3c36c9337be0d71ecc27020488dadef516a9fe3711ee73a2",
+      "format": "PNG",
+      "dimensions": [
+        750,
+        376
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/6dd270af.png",
+      "resource_sha256": "fefd15f3e709de92911100c5b9e6bc517a59cb7553ee743623c670baae2ba242",
+      "format": "PNG",
+      "dimensions": [
+        1125,
+        276
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/6ef2e6e9.png",
+      "resource_sha256": "28c8cc8bbeb50900c71dc5e822387677224981a0f14bb8c7423aad9368e2a771",
+      "format": "PNG",
+      "dimensions": [
+        120,
+        120
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/6f0200b9.png",
+      "resource_sha256": "ff586eb5f1fcedc7c4fff917aec26b9e68bdad7f474726a35f2d2eeb22665b32",
+      "format": "PNG",
+      "dimensions": [
+        301,
+        300
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/78aecb1d.png",
+      "resource_sha256": "8ebf43a4c0bce0d3b83e3da543e0fedcb0606960bbfefb0d7d1d770ca91b60a3",
+      "format": "PNG",
+      "dimensions": [
+        328,
+        360
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/7bfce3d6.png",
+      "resource_sha256": "7d685edc148191a7a12afc78944a90c881321fa95a67d6dca256848855073cd5",
+      "format": "PNG",
+      "dimensions": [
+        264,
+        96
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "authorized-selected-use"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/7cc3a777.png",
+      "resource_sha256": "d5762931520577c70ff5a088b58bd59ce950d5c2392bf5c8f9351c19cb061c73",
+      "format": "PNG",
+      "dimensions": [
+        300,
+        300
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/88920865.png",
+      "resource_sha256": "83006b2411c74d35b10c57751a9ce4f199e1ff600339ee4086894e0d93c58e80",
+      "format": "PNG",
+      "dimensions": [
+        1125,
+        750
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/892efdc8.png",
+      "resource_sha256": "93e0c279a379d4afc8e1d9a944d8b1a47be33b0c76f10abac284a48b72f7ee79",
+      "format": "PNG",
+      "dimensions": [
+        32,
+        32
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "authorized-selected-use"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/8c5a6c96.png",
+      "resource_sha256": "8327059b0076ea48980027d7301be63c66e66ba179ebde528019f963b14458dc",
+      "format": "PNG",
+      "dimensions": [
+        48,
+        48
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/905e9fea.png",
+      "resource_sha256": "0f7d80ce60b24cc5382b0e8684c53d3d4161554b5778ee8abb53139e9ad81651",
+      "format": "PNG",
+      "dimensions": [
+        60,
+        60
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/952d3d2e.png",
+      "resource_sha256": "aeb16b27177eae9779ccca90e34553153629202b313968f53c97986270ba689b",
+      "format": "PNG",
+      "dimensions": [
+        132,
+        96
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/956fb163.png",
+      "resource_sha256": "b45a7d9722b837dd3554eb8a57b43181563017c33dde785ce73fa117cd74555f",
+      "format": "PNG",
+      "dimensions": [
+        1125,
+        780
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/95992df7.png",
+      "resource_sha256": "bf00d422ed9b0b2d3fc6225235ce1029e5ddcbfe785c2245d223e2f152047b45",
+      "format": "PNG",
+      "dimensions": [
+        129,
+        96
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/9d459b3e.png",
+      "resource_sha256": "b13b849ea48ece21ae33ad5367aa434d03a390be7feb2837523550adb43c60ac",
+      "format": "PNG",
+      "dimensions": [
+        654,
+        292
+      ],
+      "animation_metadata": {
+        "animated": true,
+        "frame_count": 96,
+        "duration_ms": 4000.0,
+        "fps": 24.0
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/9f5f836d.png",
+      "resource_sha256": "40482d926fd49bca836258103a7ae561f98f7a8d0d4de5a1e0d816d15e03618c",
+      "format": "PNG",
+      "dimensions": [
+        180,
+        180
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/9f859d97.png",
+      "resource_sha256": "e63606fd4e569b730060c12081e18a6ca6da0e82bb031bf44db2ac911cf4be08",
+      "format": "PNG",
+      "dimensions": [
+        750,
+        520
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/a41e8e81.png",
+      "resource_sha256": "1f841833849b3082d4fab0f34a609e4ef5f746f0ac00899def4d28976a6b43bf",
+      "format": "PNG",
+      "dimensions": [
+        64,
+        38
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/a4472b13.png",
+      "resource_sha256": "0f9446405cc3a60aa6f185f11451a623f5afc7d4a503e4678ba1a0c910081ab2",
+      "format": "PNG",
+      "dimensions": [
+        1029,
+        312
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/a9642c80.png",
+      "resource_sha256": "f795ec705a460951f9a8275e980351e6e397388aa28550d4ed5a2d2d09f1efa6",
+      "format": "PNG",
+      "dimensions": [
+        210,
+        66
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "authorized-selected-use"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/aa57888c.png",
+      "resource_sha256": "2da97b0da5053867832af7dfae3d2c3bf4af3979d8a63e4db80fad044e291b16",
+      "format": "PNG",
+      "dimensions": [
+        492,
+        540
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "authorized-selected-use"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/aaa521d7.png",
+      "resource_sha256": "a91e0d023fb9cbe3a371bb64dc0025d9e5d6ea3f050f524b036580546ffb7d19",
+      "format": "PNG",
+      "dimensions": [
+        180,
+        180
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/aaaabc33.png",
+      "resource_sha256": "a4044b58dad3d88bee1a7113572207a90aefddc6d51307260d4aa75b1d8bbef5",
+      "format": "PNG",
+      "dimensions": [
+        261,
+        96
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/b112f296.webp",
+      "resource_sha256": "8084e6482faa86dba1e940275f526a00f7f59d7856558275d65b8e0c20d441e2",
+      "format": "WEBP",
+      "dimensions": [
+        132,
+        36
+      ],
+      "animation_metadata": {
+        "animated": true,
+        "frame_count": 61,
+        "duration_ms": 976,
+        "fps": 62.5
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/b696840a.png",
+      "resource_sha256": "2ec44f2c1bbecd0296eecfd99b889cd9ab8e33514431ff84d42bb721308acff1",
+      "format": "PNG",
+      "dimensions": [
+        328,
+        360
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/bae6c646.png",
+      "resource_sha256": "7ad9b2dc67289d3895e1de8192609f95c3395bda8fe827adf6b68f083e6ee7dc",
+      "format": "PNG",
+      "dimensions": [
+        114,
+        114
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/bb1f1ef3.png",
+      "resource_sha256": "1ed3b06def7d102c6deb0eb6f6fd627c7c8b6cb315f12ae42ec103d6b4900754",
+      "format": "PNG",
+      "dimensions": [
+        72,
+        72
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/c95950a9.png",
+      "resource_sha256": "bb4ed400e20ed17679d60586a074721d400ecdf2ad8d3c03d27dcf2e0666f0e7",
+      "format": "PNG",
+      "dimensions": [
+        873,
+        912
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/c9c68cb3.png",
+      "resource_sha256": "2e090e0529ca0c6d9bf4d6ed750d22826153f68947a5e394d54c904c949b0b85",
+      "format": "PNG",
+      "dimensions": [
+        72,
+        72
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/ca46bdf4.png",
+      "resource_sha256": "fa6c901eae6db0c6d8a9a32c7a146251f43d68b9bc3c8a16504fd873a46abfe1",
+      "format": "PNG",
+      "dimensions": [
+        300,
+        300
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://oss-image.voicemaker.media/vip_config/card_lock.png",
+      "resource_sha256": "703356bcef2ae54bfcc6c60b0cd00e6d16e4f4cd9f372c6b400301b8185250fd",
+      "format": "PNG",
+      "dimensions": [
+        321,
+        396
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/cdb3791f.png",
+      "resource_sha256": "4b27ef440924f6aac111556b821055d55ead5b49cb6c7684b596cdae6f77f467",
+      "format": "PNG",
+      "dimensions": [
+        1125,
+        780
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/cdde86b2.svg",
+      "resource_sha256": "1743f7ede694d7e657b2b528e6ebd867b95be15747aa9c01fde5cc60aaf2081c",
+      "format": "SVG",
+      "dimensions": [
+        168.0,
+        7.0
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": null,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/ce541c4e.png",
+      "resource_sha256": "cda9b96a961447c8fc6b4e5384ca867a580e7ff30dc1435b88475e8720a13530",
+      "format": "PNG",
+      "dimensions": [
+        933,
+        1023
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/d0cd2a09.webp",
+      "resource_sha256": "6ab12273bf2fffc4fe84493b63774bfc7fdcb48fb3cbecbaebaf34e0df214e8b",
+      "format": "WEBP",
+      "dimensions": [
+        152,
+        44
+      ],
+      "animation_metadata": {
+        "animated": true,
+        "frame_count": 20,
+        "duration_ms": 1000,
+        "fps": 20.0
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/d426b2d6.png",
+      "resource_sha256": "c1e3c3bf6179baa028e9b7d3c21a84fc818d0e11cb4501e571b5181762bad193",
+      "format": "PNG",
+      "dimensions": [
+        300,
+        300
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/da793b6f.png",
+      "resource_sha256": "8d464a90d211ac84a4b2badca2152b9a88b776817fd9077b985d235918ee8635",
+      "format": "PNG",
+      "dimensions": [
+        128,
+        128
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/da8c13ae.png",
+      "resource_sha256": "577552e0c0d47759fe6a9dd791069782114eb8aa8fadbb0c9520ae6bb8520053",
+      "format": "PNG",
+      "dimensions": [
+        132,
+        96
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/dbe43cdb.png",
+      "resource_sha256": "73a4e63be6791f3f064ccecb170004bca45f51266811653eddc4d45a6ef04bab",
+      "format": "PNG",
+      "dimensions": [
+        64,
+        38
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/dd52be21.png",
+      "resource_sha256": "415ee71c82c081da4854a4ea2a0402dda324ce40bb87feb60b5cc2f501ec4772",
+      "format": "PNG",
+      "dimensions": [
+        173,
+        195
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/dd79b158.png",
+      "resource_sha256": "bb13751ad26836cf9b1da4cb6ec7f5ef2e83ac3820c1b613dec30b680d7c5396",
+      "format": "PNG",
+      "dimensions": [
+        66,
+        76
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/dea3af1d.png",
+      "resource_sha256": "7b13000ed543a0fdd2ee6390b43e13c5859e8c91f64474f56fcf3b4f5ddc8456",
+      "format": "PNG",
+      "dimensions": [
+        60,
+        60
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/e6eff1a6.png",
+      "resource_sha256": "59f47d859d19304f79f3b156083fe0d21bb5e80201122f735bdedbc8f66632a5",
+      "format": "PNG",
+      "dimensions": [
+        873,
+        318
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/e6f2b3ce.png",
+      "resource_sha256": "126536bea07a916a07e151851b4b5d6220a5e4e665ac43cb82320911b392af12",
+      "format": "PNG",
+      "dimensions": [
+        48,
+        48
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/e8949b42.svg",
+      "resource_sha256": "54f864986a9a86b1d329590c649e1e56f696ac1f391f5ed0b4b4f31f914e0dfa",
+      "format": "SVG",
+      "dimensions": [
+        167.0,
+        7.0
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": null,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/eb6e799e.png",
+      "resource_sha256": "cb535b3707837dbf2b10d1aefe23afc87cbbe5973daa45d149639e271be41c08",
+      "format": "PNG",
+      "dimensions": [
+        1029,
+        312
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/ed423b93.png",
+      "resource_sha256": "edccc82ed90cc6993a4b911a9b68ceaaa203cc7c600f255cf8ce0b0dfe3e8951",
+      "format": "PNG",
+      "dimensions": [
+        248,
+        248
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/efbcf8c6.png",
+      "resource_sha256": "f80051cc5989636740453d97d84835061abe240298153f9759023ff165d8ba24",
+      "format": "PNG",
+      "dimensions": [
+        72,
+        72
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/f3edcbc7.png",
+      "resource_sha256": "891d291bd7601e4521c9a428662c245940aa39f65f42016c69125c5ed34628cb",
+      "format": "PNG",
+      "dimensions": [
+        327,
+        162
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/f4edd7ff.png",
+      "resource_sha256": "f63ba57a2d0297efb5737490a9cd41ffbaa58f493ec2efe61a4fba5b9f3233eb",
+      "format": "PNG",
+      "dimensions": [
+        76,
+        76
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/f7735142.png",
+      "resource_sha256": "0551b5ceb52ea33531c9c8321874699b704552d1a6e10cf5ef086d8df14f2329",
+      "format": "PNG",
+      "dimensions": [
+        301,
+        300
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/fa0c71bb.png",
+      "resource_sha256": "082a769cec81d3e7204dd42b2e46c5e9646f95b9b64e70d29fedfa137b27b271",
+      "format": "PNG",
+      "dimensions": [
+        750,
+        600
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/fb526b9b.png",
+      "resource_sha256": "8a82891c8148be2f0d92c7410157dcb3f7a82f6084a6b76327748d1851689f35",
+      "format": "PNG",
+      "dimensions": [
+        300,
+        300
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/fd13aece.png",
+      "resource_sha256": "2a502baa39a366f59755b165d9458ca7843005b0f460b5d6a7255eabf57b9e10",
+      "format": "PNG",
+      "dimensions": [
+        336,
+        305
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/fd414d60.png",
+      "resource_sha256": "d32b654b18b2b1a9c0a3e8901a4c664f81a5b4c7b22b51c9e0694a294250ae4d",
+      "format": "PNG",
+      "dimensions": [
+        180,
+        180
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/fdac5e2f.png",
+      "resource_sha256": "86f9ef1814dea198b60192fd86ae08b5239fa2648c8a67c4bde049523fe51630",
+      "format": "PNG",
+      "dimensions": [
+        610,
+        64
+      ],
+      "animation_metadata": {
+        "animated": false,
+        "frame_count": 1,
+        "duration_ms": null,
+        "fps": null
+      },
+      "source_channel": "Public membership source, exact runtime channel not inferred",
+      "target_component": "Not established for SVIP7 hero",
+      "confidence": "Confirmed preserved resource, unconfirmed hero association",
+      "evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "license_status": "unverified",
+      "permission_status": "unreviewed"
+    }
+  ]
+}

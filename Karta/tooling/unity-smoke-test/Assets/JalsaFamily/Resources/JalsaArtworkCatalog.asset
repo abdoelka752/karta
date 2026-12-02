@@ -1,0 +1,1335 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcf8b9bc84220dc4c88e2120ba45bdf9, type: 3}
+  m_Name: JalsaArtworkCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Jalsa.Family.UI.UiArtworkCatalog
+  Entries:
+  - Key: JalsaCards/RedrawnV1/00_coins_01
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/00_coins_01.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/01_coins_02
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/01_coins_02.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/02_coins_03
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/02_coins_03.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/03_coins_04
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/03_coins_04.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/04_coins_05
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/04_coins_05.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/05_coins_06
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/05_coins_06.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/06_coins_07
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/06_coins_07.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/07_coins_10
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/07_coins_10.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/08_coins_11
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/08_coins_11.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/09_coins_12
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/09_coins_12.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/10_cups_01
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/10_cups_01.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/11_cups_02
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/11_cups_02.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/12_cups_03
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/12_cups_03.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/13_cups_04
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/13_cups_04.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/14_cups_05
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/14_cups_05.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/15_cups_06
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/15_cups_06.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/16_cups_07
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/16_cups_07.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/17_cups_10
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/17_cups_10.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/18_cups_11
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/18_cups_11.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/19_cups_12
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/19_cups_12.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/20_swords_01
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/20_swords_01.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/21_swords_02
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/21_swords_02.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/22_swords_03
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/22_swords_03.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/23_swords_04
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/23_swords_04.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/24_swords_05
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/24_swords_05.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/25_swords_06
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/25_swords_06.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/26_swords_07
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/26_swords_07.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/27_swords_10
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/27_swords_10.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/28_swords_11
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/28_swords_11.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/29_swords_12
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/29_swords_12.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/30_clubs_01
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/30_clubs_01.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/31_clubs_02
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/31_clubs_02.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/32_clubs_03
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/32_clubs_03.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/33_clubs_04
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/33_clubs_04.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/34_clubs_05
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/34_clubs_05.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/35_clubs_06
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/35_clubs_06.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/36_clubs_07
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/36_clubs_07.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/37_clubs_10
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/37_clubs_10.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/38_clubs_11
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/38_clubs_11.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaCards/RedrawnV1/39_clubs_12
+    AssetPath: Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/39_clubs_12.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV1/background
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV1/background.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV1/chess
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV1/chess.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV1/draughts
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV1/draughts.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV1/event
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV1/event.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV1/hez2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV1/hez2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV1/logo
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV1/logo.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV1/parchisi
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV1/parchisi.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV1/quinza
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV1/quinza.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV1/ronda
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV1/ronda.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV1/touti
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV1/touti.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/ad-icon
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/ad-icon.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/background
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/background.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/chess
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/chess.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/draughts
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/draughts.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/event-cards
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/event-cards.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/event-friends
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/event-friends.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/event-parchisi
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/event-parchisi.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/hez2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/hez2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/parchisi
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/parchisi.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/quinza
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/quinza.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/ronda
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/ronda.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaHomeV2/touti
+    AssetPath: Assets/JalsaFamily/Resources/JalsaHomeV2/touti.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/arrow-down
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/arrow-down.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/at-sign
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/at-sign.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/ban
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/ban.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/calendar
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/calendar.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/check
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/check.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/chevron-left
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/chevron-left.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/chevron-right
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/chevron-right.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/clock
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/clock.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/copy
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/copy.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/ellipsis
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/ellipsis.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/heart
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/heart.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/image
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/image.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/layout-grid
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/layout-grid.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/lock
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/lock.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/lock-open
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/lock-open.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/log-out
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/log-out.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/message-circle
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/message-circle.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/mic
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/mic.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/mic-off
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/mic-off.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/minimize-2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/minimize-2.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/music
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/music.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/pencil
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/pencil.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/plus
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/plus.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/power
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/power.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/send
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/send.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/settings
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/settings.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/share-2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/share-2.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/shield
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/shield.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/user-round
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/user-round.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/users
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/users.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/volume-2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/volume-2.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/volume-x
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/volume-x.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaLucide/x
+    AssetPath: Assets/JalsaFamily/Resources/JalsaLucide/x.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/avatar-ring
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/avatar-ring.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/crest
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/crest.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/eye
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/eye.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/handle
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/handle.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/invite-button
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/invite-button.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/level-gold
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/level-gold.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/level-lilac
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/level-lilac.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/mic-plus
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/mic-plus.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/ribbon-center
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/ribbon-center.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/ribbon-left
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/ribbon-left.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/ribbon-right
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/ribbon-right.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/row-surface
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/row-surface.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/social-card-achievements
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/social-card-achievements.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/social-card-gifts
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/social-card-gifts.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/social-card-relationships
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/social-card-relationships.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/social-chip-achievements
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/social-chip-achievements.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/social-chip-gifts
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/social-chip-gifts.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/social-chip-level
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/social-chip-level.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/social-chip-relationships
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/social-chip-relationships.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/social-chip-vip
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/social-chip-vip.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/switch-off
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/switch-off.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/switch-on
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/switch-on.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/wave-left
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/wave-left.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaMicArt/wave-right
+    AssetPath: Assets/JalsaFamily/Resources/JalsaMicArt/wave-right.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Buttons/AcceptGreen
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Buttons/AcceptGreen.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Buttons/DeclineCoral
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Buttons/DeclineCoral.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Buttons/DisabledGray
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Buttons/DisabledGray.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Buttons/PrimaryPurple
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Buttons/PrimaryPurple.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Buttons/RewardYellow
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Buttons/RewardYellow.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Buttons/SecondaryCyan
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Buttons/SecondaryCyan.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Back
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Back.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Bell
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Bell.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Calendar
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Calendar.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Cards
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Cards.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Chat
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Chat.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Check
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Check.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Chess
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Chess.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Close
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Close.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Club
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Club.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Coin
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Coin.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Crown
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Crown.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Dice
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Dice.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Draughts
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Draughts.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Friends
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Friends.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Heart
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Heart.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Home
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Home.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Level
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Level.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Lock
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Lock.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Mic
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Mic.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Minimize
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Minimize.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Music
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Music.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/People
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/People.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Play
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Play.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Plus
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Plus.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Power
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Power.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Profile
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Profile.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Rooms
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Rooms.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Settings
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Settings.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Share
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Share.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Shop
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Shop.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Speaker
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Speaker.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/SpeakerMuted
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/SpeakerMuted.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Sword
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Sword.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Tasks
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Tasks.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/ToolsGrid
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/ToolsGrid.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaPainted/Icons/Trophy
+    AssetPath: Assets/JalsaFamily/Resources/JalsaPainted/Icons/Trophy.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/crest-cards
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/crest-cards.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/crest-people
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/crest-people.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/crest-royal
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/crest-royal.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/crest-settings
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/crest-settings.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/demo-avatar-1
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/demo-avatar-1.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/demo-avatar-2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/demo-avatar-2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/demo-avatar-3
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/demo-avatar-3.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/demo-avatar-4
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/demo-avatar-4.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/part-crown-large
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/part-crown-large.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/part-crown-medium
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/part-crown-medium.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/part-crown-small
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/part-crown-small.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/part-laurel-left
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/part-laurel-left.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/part-laurel-right
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/part-laurel-right.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/part-purple-wing-left
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/part-purple-wing-left.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/part-purple-wing-right
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/part-purple-wing-right.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/part-royal-ribbon
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/part-royal-ribbon.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier1-assembled
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier1-assembled.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier1-background
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier1-background.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier1-ring
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier1-ring.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier2-assembled
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-assembled.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier2-background
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-background.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier2-crown
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-crown.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier2-edge-left-v2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-edge-left-v2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier2-edge-right-v2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-edge-right-v2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier2-gem
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-gem.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier2-header-v2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-header-v2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier2-ring
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-ring.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier2-top
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-top.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier2-wing-left
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-wing-left.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier2-wing-right
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-wing-right.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier3-assembled
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-assembled.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier3-background
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-background.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier3-crown
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-crown.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier3-edge-left-v2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-edge-left-v2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier3-edge-right-v2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-edge-right-v2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier3-gem
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-gem.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier3-header-v2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-header-v2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier3-ring
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-ring.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier3-top
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-top.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier3-wing-left
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-wing-left.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier3-wing-right
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-wing-right.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-assembled
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-assembled.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-background
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-background.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-crown
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-crown.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-edge-left-v2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-edge-left-v2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-edge-right-v2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-edge-right-v2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-gem
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-gem.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-header-v2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-header-v2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-ribbon
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-ribbon.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-ring
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-ring.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-top
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-top.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-wing-left
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-wing-left.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/tier4-wing-right
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-wing-right.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Buttons/AcceptGreen
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/AcceptGreen.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Buttons/DeclineCoral
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/DeclineCoral.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Buttons/DisabledGray
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/DisabledGray.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Buttons/PrimaryPurple
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/PrimaryPurple.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Buttons/RewardYellow
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/RewardYellow.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Buttons/SecondaryCyan
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/SecondaryCyan.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Back
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Back.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Bell
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Bell.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Calendar
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Calendar.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Cards
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Cards.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Chat
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Chat.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Check
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Check.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Chess
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Chess.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Close
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Close.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Club
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Club.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Coin
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Coin.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Crown
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Crown.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Dice
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Dice.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Draughts
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Draughts.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Friends
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Friends.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Heart
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Heart.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Home
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Home.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Level
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Level.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Lock
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Lock.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Mic
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Mic.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Minimize
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Minimize.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Music
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Music.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/People
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/People.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Play
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Play.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Plus
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Plus.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Power
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Power.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Profile
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Profile.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Rooms
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Rooms.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Settings
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Settings.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Share
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Share.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Shop
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Shop.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Speaker
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Speaker.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/SpeakerMuted
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/SpeakerMuted.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Sword
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Sword.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Tasks
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Tasks.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/ToolsGrid
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/ToolsGrid.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaReferenceV2/Icons/Trophy
+    AssetPath: Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Trophy.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomBackgrounds/moon
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomBackgrounds/moon.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomBackgrounds/oasis
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomBackgrounds/oasis.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomBackgrounds/ocean
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomBackgrounds/ocean.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomBackgrounds/rose
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomBackgrounds/rose.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomBackgrounds/royal
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomBackgrounds/royal.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/garden
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/garden.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-award
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-award.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-card-achievements
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-achievements.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-card-gifts
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-gifts.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-card-relationships
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-relationships.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-chat
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-chat.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-check
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-check.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-copy
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-copy.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-crown
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-crown.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-game
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-game.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-gift
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-gift.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-heart
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-heart.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-level
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-level.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-more
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-more.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/mini10-plus
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-plus.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/profile-frame-neutral
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/profile-frame-neutral.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-award
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-award.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-card-achievements
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-card-achievements.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-card-gifts
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-card-gifts.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-card-relationships
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-card-relationships.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-chat
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-chat.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-follow
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-follow.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-following
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-following.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-gift
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-gift.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-invite
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-invite.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-level
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-level.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-relations
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-relations.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaRoomV1/social-mini-vip
+    AssetPath: Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-vip.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Back
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Back.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Bell
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Bell.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Calendar
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Calendar.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Cards
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Cards.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Chat
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Chat.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Chess
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Chess.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Club
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Club.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Coin
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Coin.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Crown
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Crown.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Cup
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Cup.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Dice
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Dice.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Draughts
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Draughts.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Friends
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Friends.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Heart
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Heart.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Home
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Home.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Level
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Level.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Lock
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Lock.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Mic
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Mic.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Minimize
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Minimize.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Music
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Music.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/People
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/People.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Plus
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Plus.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Power
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Power.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Profile
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Profile.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Rooms
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Rooms.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Settings
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Settings.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Share
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Share.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Shop
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Shop.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Speaker
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Speaker.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/SpeakerMuted
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/SpeakerMuted.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Sword
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Sword.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Tasks
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Tasks.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/ToolsGrid
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/ToolsGrid.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Icons/Trophy
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Icons/Trophy.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Surfaces/canvas
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Surfaces/canvas.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Surfaces/coral
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Surfaces/coral.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Surfaces/disabled
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Surfaces/disabled.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Surfaces/header
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Surfaces/header.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Surfaces/mint
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Surfaces/mint.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Surfaces/primary
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Surfaces/primary.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaV4/Surfaces/secondary
+    AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Surfaces/secondary.png
+    IsVector: 0
+    Replacement: {fileID: 0}

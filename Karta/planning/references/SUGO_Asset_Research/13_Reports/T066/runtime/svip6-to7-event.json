@@ -1,0 +1,114 @@
+{
+  "timestamp": "2026-11-03T14:42:26.455596+00:00",
+  "screen": "svip6-to7",
+  "action": "Observe already-open preview",
+  "confidence": "Visible-state evidence; timing alone never identifies artwork",
+  "destination_host": null,
+  "resource_url": null,
+  "content_type": null,
+  "resource_size": null,
+  "candidate_renderer": "Unconfirmed for this specific effect",
+  "frames": [
+    {
+      "timestamp": "2026-11-03T14:42:28.728134+00:00",
+      "path": "SUGO_Asset_Research/13_Reports/T066/runtime/svip6-to7-frame-0.png",
+      "sha256": "a6e91cfbb6c70f1af08fa6f3b13b52d72f16e71db467eae6084bd4cca959cc5a"
+    },
+    {
+      "timestamp": "2026-11-03T14:42:30.815820+00:00",
+      "path": "SUGO_Asset_Research/13_Reports/T066/runtime/svip6-to7-frame-1.png",
+      "sha256": "9ab71239a4e820ecf62101b77dd97db40e62d6b10907873bbbc91a01976eff05"
+    },
+    {
+      "timestamp": "2026-11-03T14:42:32.952574+00:00",
+      "path": "SUGO_Asset_Research/13_Reports/T066/runtime/svip6-to7-frame-2.png",
+      "sha256": "80f0046775e2fa8be65c15e03ff6be1dc7e4ec1de5c0d8a727fde0ab3adec460"
+    }
+  ],
+  "network_samples": [
+    {
+      "timestamp": "2026-11-03T14:42:26.455750+00:00",
+      "connections": [
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "43.174.178.28:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "43.159.113.57:80"
+        },
+        {
+          "protocol": "tcp",
+          "state": "CLOSE-WAIT",
+          "peer": "47.254.176.242:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "CLOSE-WAIT",
+          "peer": "47.254.176.242:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "43.174.178.28:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "[::ffff:43.169.32.69]:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "[::ffff:47.236.29.187]:443"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-03T14:42:35.459861+00:00",
+      "connections": [
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "43.174.178.28:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "43.159.113.57:80"
+        },
+        {
+          "protocol": "tcp",
+          "state": "CLOSE-WAIT",
+          "peer": "47.254.176.242:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "CLOSE-WAIT",
+          "peer": "47.254.176.242:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "43.174.178.28:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "[::ffff:47.236.29.187]:443"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Warm observation; first-load behavior not measured",
+    "TLS payload/hostname unavailable; IP/port only",
+    "Other UIDs discarded in memory; unattributable sockets omitted"
+  ],
+  "video": {
+    "path": "SUGO_Asset_Research/13_Reports/T066/runtime/svip6-to7.mp4",
+    "sha256": "aaa495822182a54a8baa4e1e9c52f22a5c4c8292ed5cf43b9758adfbd5adcc92"
+  }
+}

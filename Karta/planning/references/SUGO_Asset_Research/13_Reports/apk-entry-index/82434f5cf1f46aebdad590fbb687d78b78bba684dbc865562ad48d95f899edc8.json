@@ -1,0 +1,66 @@
+{
+  "sha256": "82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8",
+  "bytes": 60097252,
+  "entries": [
+    {
+      "path": "AndroidManifest.xml",
+      "bytes": 1320,
+      "compressed_bytes": 543,
+      "crc32": "f0dc717d"
+    },
+    {
+      "path": "lib/arm64-v8a/lib_burst_generated.so",
+      "bytes": 52448,
+      "compressed_bytes": 52448,
+      "crc32": "b7ada7a6"
+    },
+    {
+      "path": "lib/arm64-v8a/libil2cpp.so",
+      "bytes": 40071472,
+      "compressed_bytes": 40071472,
+      "crc32": "3a40c268"
+    },
+    {
+      "path": "lib/arm64-v8a/libmain.so",
+      "bytes": 6728,
+      "compressed_bytes": 6728,
+      "crc32": "581468ea"
+    },
+    {
+      "path": "lib/arm64-v8a/libunity.so",
+      "bytes": 19173192,
+      "compressed_bytes": 19173192,
+      "crc32": "df033516"
+    },
+    {
+      "path": "lib/arm64-v8a/libwebp.so",
+      "bytes": 426984,
+      "compressed_bytes": 426984,
+      "crc32": "afdefac0"
+    },
+    {
+      "path": "lib/arm64-v8a/libwebpdecoder.so",
+      "bytes": 215392,
+      "compressed_bytes": 215392,
+      "crc32": "c70a4a65"
+    },
+    {
+      "path": "lib/arm64-v8a/libwebpdemux.so",
+      "bytes": 13896,
+      "compressed_bytes": 13896,
+      "crc32": "854c6407"
+    },
+    {
+      "path": "lib/arm64-v8a/libwebpmux.so",
+      "bytes": 38592,
+      "compressed_bytes": 38592,
+      "crc32": "8ee51fc3"
+    },
+    {
+      "path": "stamp-cert-sha256",
+      "bytes": 32,
+      "compressed_bytes": 35,
+      "crc32": "62d68276"
+    }
+  ]
+}

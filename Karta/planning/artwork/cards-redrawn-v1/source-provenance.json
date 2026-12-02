@@ -1,0 +1,783 @@
+{
+  "task": "UI010",
+  "date": "2026-11-29",
+  "generation_mode": "built-in imagegen",
+  "status": "new redrawn traditional-pattern candidates; owner art approval pending",
+  "source_reference": "02 - Game Design/Jeu_de_ronda.jpg",
+  "source_reference_sha256": "89adc596738f5e089b127e334e364e72092e132e68af4f38163e57c38d0a5c86",
+  "transforms": "Mechanical atlas slicing, aspect-preserving down-fit if necessary, transparent padding and card corner export mask. No painted correction or pip substitution.",
+  "masters": [
+    {
+      "id": "coins",
+      "path": "05 - Art and Audio/generated_candidates/ui010/coins_master_v1.png",
+      "sha256": "8d93d8fe0b9325eafa4a184c94e6d66644c1c5be3a111870283fe446dab07316",
+      "original_generated_filename": "exec-649eb7b9-bdd6-4683-b029-51753dbd2f00.png"
+    },
+    {
+      "id": "cups",
+      "path": "05 - Art and Audio/generated_candidates/ui010/cups_master_v1.png",
+      "sha256": "eb4db92600287980fef8ae0e653d82222e290dd6ebf97e9fcaa9c747de91b0e8",
+      "original_generated_filename": "exec-e3f4323a-2792-4c71-b5b6-e1c04de92d4f.png"
+    },
+    {
+      "id": "swords",
+      "path": "05 - Art and Audio/generated_candidates/ui010/swords_master_v1.png",
+      "sha256": "bb0c6d6f815b44ac3e57f8b06ff5ffe54d46ff4edfdeae712962300b43258341",
+      "original_generated_filename": "exec-29f2081a-0ef8-42a6-9371-4140b679eb06.png"
+    },
+    {
+      "id": "clubs",
+      "path": "05 - Art and Audio/generated_candidates/ui010/clubs_master_v1.png",
+      "sha256": "25f3606b465c32de3b1075c7e5c3101d4cde2704011c865b0ced9816899f2b5e",
+      "original_generated_filename": "exec-9a983f8f-ece3-4811-8d56-ba5dcfb20c65.png"
+    },
+    {
+      "id": "icons",
+      "path": "05 - Art and Audio/generated_candidates/ui010/icons_master_v1.png",
+      "sha256": "110e2f97490f84c7b6729bf470778f6bac77f8ff5ae2222a11b97e2bc0392a04",
+      "original_generated_filename": "exec-529c21eb-fd23-4f26-9036-733dcf892363.png"
+    },
+    {
+      "id": "tea",
+      "path": "05 - Art and Audio/generated_candidates/ui010/tea_master_v1.png",
+      "sha256": "f5c72199a721b53c2bc157943e4cd8392e67a3cb948635dba506e9168e1032ee",
+      "original_generated_filename": "exec-67af1ae8-83f1-4aeb-89d2-d75bd5487c5a.png"
+    },
+    {
+      "id": "season",
+      "path": "05 - Art and Audio/generated_candidates/ui010/season_master_v1.png",
+      "sha256": "84414ca1fabc9cd5a69cf376328a1bce08587159adc2e09785145ca487745baa",
+      "original_generated_filename": "exec-c6367e7c-5ec2-4b5e-a3a7-1b096b52db6e.png"
+    },
+    {
+      "id": "portrait",
+      "path": "05 - Art and Audio/generated_candidates/ui010/portrait_master_v1.png",
+      "sha256": "febda42e993d310ad0b3a0ea31a414b7b0b98f563fc89667dcf88be756d4022e",
+      "original_generated_filename": "exec-4f9a8070-1bb9-4b5f-8619-e80031d683c7.png"
+    }
+  ],
+  "cards": [
+    {
+      "card_id": 0,
+      "suit": "coins",
+      "rank": 1,
+      "path": "assets/cards/faces/redrawn_v1/00_coins_01.png",
+      "sha256": "809776c7ffca1b46d38f838890e8639f1dcb8ca6c47bc00cdd88ce9672564aeb",
+      "source_box": [
+        25,
+        20,
+        315,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 1,
+      "suit": "coins",
+      "rank": 2,
+      "path": "assets/cards/faces/redrawn_v1/01_coins_02.png",
+      "sha256": "86a3329e37c507edf6a28ceaf6e5fab623559a5b943c2cd65735f9dd6c072349",
+      "source_box": [
+        337,
+        20,
+        622,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 2,
+      "suit": "coins",
+      "rank": 3,
+      "path": "assets/cards/faces/redrawn_v1/02_coins_03.png",
+      "sha256": "0edd8b48086d24d4399904d0ff5a9970a1424220663d9c602d242adab5753ae4",
+      "source_box": [
+        644,
+        20,
+        928,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 3,
+      "suit": "coins",
+      "rank": 4,
+      "path": "assets/cards/faces/redrawn_v1/03_coins_04.png",
+      "sha256": "a58f83270f11dcc0c9ffd87136ed3729a9b9475e8719884113954672bdc24871",
+      "source_box": [
+        949,
+        20,
+        1241,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 4,
+      "suit": "coins",
+      "rank": 5,
+      "path": "assets/cards/faces/redrawn_v1/04_coins_05.png",
+      "sha256": "6b2b2fd114fbdbb994ed44c25c551a53acb68f40104bce182c09c6bbd541a685",
+      "source_box": [
+        1257,
+        20,
+        1543,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 5,
+      "suit": "coins",
+      "rank": 6,
+      "path": "assets/cards/faces/redrawn_v1/05_coins_06.png",
+      "sha256": "0f23bde87d6741fdb0e9751ba67024d3f7ef3828260f30bd3227c4f8e2642fbe",
+      "source_box": [
+        25,
+        520,
+        314,
+        978
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 6,
+      "suit": "coins",
+      "rank": 7,
+      "path": "assets/cards/faces/redrawn_v1/06_coins_07.png",
+      "sha256": "d997ac1be74f6db96aa277a203ef6d9e30a4923e8e0286e5b6bf99af5184dda2",
+      "source_box": [
+        338,
+        520,
+        624,
+        978
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 7,
+      "suit": "coins",
+      "rank": 10,
+      "path": "assets/cards/faces/redrawn_v1/07_coins_10.png",
+      "sha256": "0853e9159a8330ec06e428966eb625be5ad72f6e7f5f371fb5bc6a463dfbe4a7",
+      "source_box": [
+        644,
+        520,
+        928,
+        978
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 8,
+      "suit": "coins",
+      "rank": 11,
+      "path": "assets/cards/faces/redrawn_v1/08_coins_11.png",
+      "sha256": "3a54d659e8c3d4511332efb079c29a207f8506506a1bc04fdfa4397eb31ed9ae",
+      "source_box": [
+        949,
+        520,
+        1240,
+        978
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 9,
+      "suit": "coins",
+      "rank": 12,
+      "path": "assets/cards/faces/redrawn_v1/09_coins_12.png",
+      "sha256": "d16589efc2dff953708a780e4b9897ddfd091028939b804e22a445da7cd6fa99",
+      "source_box": [
+        1256,
+        520,
+        1543,
+        978
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 10,
+      "suit": "cups",
+      "rank": 1,
+      "path": "assets/cards/faces/redrawn_v1/10_cups_01.png",
+      "sha256": "b7e9c44f633f6343a46ac4b34cf0b68b039d493e5489542a47829c942bc7abd2",
+      "source_box": [
+        26,
+        20,
+        313,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 11,
+      "suit": "cups",
+      "rank": 2,
+      "path": "assets/cards/faces/redrawn_v1/11_cups_02.png",
+      "sha256": "d0c18182bc9a67de8e839307c73abe3985c5221823efe5023dc749b9ac241b34",
+      "source_box": [
+        336,
+        20,
+        623,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 12,
+      "suit": "cups",
+      "rank": 3,
+      "path": "assets/cards/faces/redrawn_v1/12_cups_03.png",
+      "sha256": "10db548500e58c137d54e4d4c6f4cb35e3163bd15b25fa3bbb91095b3a67613f",
+      "source_box": [
+        644,
+        20,
+        928,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 13,
+      "suit": "cups",
+      "rank": 4,
+      "path": "assets/cards/faces/redrawn_v1/13_cups_04.png",
+      "sha256": "5962590df32ca54c06c1ceef8a3b6c1e30a5f17881b9e2bce0466b1dfaee5878",
+      "source_box": [
+        950,
+        20,
+        1240,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 14,
+      "suit": "cups",
+      "rank": 5,
+      "path": "assets/cards/faces/redrawn_v1/14_cups_05.png",
+      "sha256": "be5c913ac6c9a720c865b4b902ec802ad498d769285f9f223d4dbacf9b829357",
+      "source_box": [
+        1257,
+        20,
+        1544,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 15,
+      "suit": "cups",
+      "rank": 6,
+      "path": "assets/cards/faces/redrawn_v1/15_cups_06.png",
+      "sha256": "273a3b1e4cee166916fb89e8b9138c0eb3e08b9c7229de84d8e34772eafe63ce",
+      "source_box": [
+        25,
+        520,
+        314,
+        978
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 16,
+      "suit": "cups",
+      "rank": 7,
+      "path": "assets/cards/faces/redrawn_v1/16_cups_07.png",
+      "sha256": "9d703b78df0dda8565be3f6b74987982edb9413e24f424104be111533e0f1a29",
+      "source_box": [
+        337,
+        520,
+        624,
+        978
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 17,
+      "suit": "cups",
+      "rank": 10,
+      "path": "assets/cards/faces/redrawn_v1/17_cups_10.png",
+      "sha256": "be7bd0ee2dd170bad0bdfd387190119770d2916a9799c49357a47bb18fc6c99e",
+      "source_box": [
+        644,
+        520,
+        929,
+        978
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 18,
+      "suit": "cups",
+      "rank": 11,
+      "path": "assets/cards/faces/redrawn_v1/18_cups_11.png",
+      "sha256": "414a978ba61937906bc2e530d9bb71c5312f7882d642f9c230d7b2137d44b1a9",
+      "source_box": [
+        950,
+        520,
+        1240,
+        978
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 19,
+      "suit": "cups",
+      "rank": 12,
+      "path": "assets/cards/faces/redrawn_v1/19_cups_12.png",
+      "sha256": "c1dc8b1e4f57c026db53103a18126fac76aac03731aeca6243aac9bd4c07c58b",
+      "source_box": [
+        1256,
+        520,
+        1544,
+        978
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 20,
+      "suit": "swords",
+      "rank": 1,
+      "path": "assets/cards/faces/redrawn_v1/20_swords_01.png",
+      "sha256": "a967431ba868382440883f295d0eab208cae57de9ef1a22c6d19b7cb8ac720cc",
+      "source_box": [
+        25,
+        20,
+        315,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 21,
+      "suit": "swords",
+      "rank": 2,
+      "path": "assets/cards/faces/redrawn_v1/21_swords_02.png",
+      "sha256": "cdcead0305acd66f87d28a0c305eaa7e27b31356480f10184bb2733e56c774a9",
+      "source_box": [
+        336,
+        20,
+        624,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 22,
+      "suit": "swords",
+      "rank": 3,
+      "path": "assets/cards/faces/redrawn_v1/22_swords_03.png",
+      "sha256": "84a6f7b18c0b9e74e350bb94bf718bdb41ae61864eb2d12333a4aeb2c20154d7",
+      "source_box": [
+        644,
+        20,
+        929,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 23,
+      "suit": "swords",
+      "rank": 4,
+      "path": "assets/cards/faces/redrawn_v1/23_swords_04.png",
+      "sha256": "60d07b0fcc0438f4d7f02fd3f9c2f504dfef72c2e98686a7b3fe2b0f7e806dc2",
+      "source_box": [
+        950,
+        20,
+        1240,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 24,
+      "suit": "swords",
+      "rank": 5,
+      "path": "assets/cards/faces/redrawn_v1/24_swords_05.png",
+      "sha256": "99151f8cc5b12e03ac9f3159ab9635675bc7a91f5cc2cd2b84072000dda9c4a5",
+      "source_box": [
+        1257,
+        20,
+        1544,
+        474
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 25,
+      "suit": "swords",
+      "rank": 6,
+      "path": "assets/cards/faces/redrawn_v1/25_swords_06.png",
+      "sha256": "b24235e04ef1ecbc8684e2b17b9e4aaaf39d334366598c670640c2e93e1bb8e5",
+      "source_box": [
+        25,
+        520,
+        314,
+        975
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 26,
+      "suit": "swords",
+      "rank": 7,
+      "path": "assets/cards/faces/redrawn_v1/26_swords_07.png",
+      "sha256": "fb8bf73bc9dcea95862294c26e8c574a5a355a41c9baefe3edbdf30094171892",
+      "source_box": [
+        337,
+        520,
+        624,
+        975
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 27,
+      "suit": "swords",
+      "rank": 10,
+      "path": "assets/cards/faces/redrawn_v1/27_swords_10.png",
+      "sha256": "3fc737d9254e62fe2f269705007d2940e7a1b65e7cc8c93e49ed6e22ea07029e",
+      "source_box": [
+        644,
+        520,
+        929,
+        975
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 28,
+      "suit": "swords",
+      "rank": 11,
+      "path": "assets/cards/faces/redrawn_v1/28_swords_11.png",
+      "sha256": "789dc0ad7ee7387efa2b8a7c9096bb7e527ebda0f24f46f7baa00eec2a8b10f4",
+      "source_box": [
+        950,
+        520,
+        1240,
+        975
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 29,
+      "suit": "swords",
+      "rank": 12,
+      "path": "assets/cards/faces/redrawn_v1/29_swords_12.png",
+      "sha256": "51acc5343897bcaffecc1505c039036a276375617edfa7aab963e80347a39ebd",
+      "source_box": [
+        1257,
+        520,
+        1544,
+        975
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 30,
+      "suit": "clubs",
+      "rank": 1,
+      "path": "assets/cards/faces/redrawn_v1/30_clubs_01.png",
+      "sha256": "041c64314808058d6798d85933c33e05cce7de21753b80abd9371fe033638f9d",
+      "source_box": [
+        27,
+        20,
+        305,
+        477
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 31,
+      "suit": "clubs",
+      "rank": 2,
+      "path": "assets/cards/faces/redrawn_v1/31_clubs_02.png",
+      "sha256": "097c6328aadcc29054c2759dbd40f77e21dba67836dce87fc5cb319abfd07c6a",
+      "source_box": [
+        330,
+        20,
+        608,
+        477
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 32,
+      "suit": "clubs",
+      "rank": 3,
+      "path": "assets/cards/faces/redrawn_v1/32_clubs_03.png",
+      "sha256": "a1d30c04fb7c0219baafa39afe251ab3a3338caf2e0f3d88637fbb721ab8b732",
+      "source_box": [
+        631,
+        20,
+        909,
+        477
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 33,
+      "suit": "clubs",
+      "rank": 4,
+      "path": "assets/cards/faces/redrawn_v1/33_clubs_04.png",
+      "sha256": "fdb25b8237fb394cc9a5fddb2ec15d58db7b462d31b5e4ac33d415ef58911bb3",
+      "source_box": [
+        934,
+        20,
+        1212,
+        477
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 34,
+      "suit": "clubs",
+      "rank": 5,
+      "path": "assets/cards/faces/redrawn_v1/34_clubs_05.png",
+      "sha256": "4999ab86cbd0a1fa179c16e868b68b3452451bd19bfa2e68776c86e2811b7660",
+      "source_box": [
+        1234,
+        20,
+        1512,
+        477
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 35,
+      "suit": "clubs",
+      "rank": 6,
+      "path": "assets/cards/faces/redrawn_v1/35_clubs_06.png",
+      "sha256": "19961d35f779ed08be8d603f65293d40044f86a4eef932931e88f68fa79f9a32",
+      "source_box": [
+        27,
+        517,
+        305,
+        988
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 36,
+      "suit": "clubs",
+      "rank": 7,
+      "path": "assets/cards/faces/redrawn_v1/36_clubs_07.png",
+      "sha256": "efa5d6324418833e0aa25d544e53561ce83ee5020e27feffc1b8d51b6f14c761",
+      "source_box": [
+        330,
+        517,
+        608,
+        988
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 37,
+      "suit": "clubs",
+      "rank": 10,
+      "path": "assets/cards/faces/redrawn_v1/37_clubs_10.png",
+      "sha256": "961bf4b88a6d5ada8bb509e69f3153530fb21be72f9776f4474023f757a413c7",
+      "source_box": [
+        631,
+        517,
+        909,
+        988
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 38,
+      "suit": "clubs",
+      "rank": 11,
+      "path": "assets/cards/faces/redrawn_v1/38_clubs_11.png",
+      "sha256": "40d17515abf0a0a30311d4260636bdb6753f63687de0a566c5d2b9e4220a3e73",
+      "source_box": [
+        934,
+        517,
+        1212,
+        988
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    },
+    {
+      "card_id": 39,
+      "suit": "clubs",
+      "rank": 12,
+      "path": "assets/cards/faces/redrawn_v1/39_clubs_12.png",
+      "sha256": "0ee672debf5647192f5dc4acf43a768708154b85b244f54f6e4fa8675cda7e91",
+      "source_box": [
+        1234,
+        517,
+        1512,
+        988
+      ],
+      "visual_review": "Pip count and court identity inspected on generated master; fine engraving and traditional pattern details remain owner review."
+    }
+  ],
+  "icons": [
+    {
+      "name": "gift",
+      "path": "assets/candidates/ui010/icons/gift_v1.png",
+      "source_box": [
+        0,
+        0,
+        314,
+        314
+      ]
+    },
+    {
+      "name": "missions",
+      "path": "assets/candidates/ui010/icons/missions_v1.png",
+      "source_box": [
+        314,
+        0,
+        627,
+        314
+      ]
+    },
+    {
+      "name": "shop",
+      "path": "assets/candidates/ui010/icons/shop_v1.png",
+      "source_box": [
+        627,
+        0,
+        940,
+        314
+      ]
+    },
+    {
+      "name": "friends",
+      "path": "assets/candidates/ui010/icons/friends_v1.png",
+      "source_box": [
+        940,
+        0,
+        1254,
+        314
+      ]
+    },
+    {
+      "name": "collection",
+      "path": "assets/candidates/ui010/icons/collection_v1.png",
+      "source_box": [
+        0,
+        314,
+        314,
+        627
+      ]
+    },
+    {
+      "name": "trophy",
+      "path": "assets/candidates/ui010/icons/trophy_v1.png",
+      "source_box": [
+        314,
+        314,
+        627,
+        627
+      ]
+    },
+    {
+      "name": "events",
+      "path": "assets/candidates/ui010/icons/events_v1.png",
+      "source_box": [
+        627,
+        314,
+        940,
+        627
+      ]
+    },
+    {
+      "name": "customize",
+      "path": "assets/candidates/ui010/icons/customize_v1.png",
+      "source_box": [
+        940,
+        314,
+        1254,
+        627
+      ]
+    },
+    {
+      "name": "offline",
+      "path": "assets/candidates/ui010/icons/offline_v1.png",
+      "source_box": [
+        0,
+        627,
+        314,
+        940
+      ]
+    },
+    {
+      "name": "online",
+      "path": "assets/candidates/ui010/icons/online_v1.png",
+      "source_box": [
+        314,
+        627,
+        627,
+        940
+      ]
+    },
+    {
+      "name": "coin",
+      "path": "assets/candidates/ui010/icons/coin_v1.png",
+      "source_box": [
+        627,
+        627,
+        940,
+        940
+      ]
+    },
+    {
+      "name": "gem",
+      "path": "assets/candidates/ui010/icons/gem_v1.png",
+      "source_box": [
+        940,
+        627,
+        1254,
+        940
+      ]
+    },
+    {
+      "name": "energy",
+      "path": "assets/candidates/ui010/icons/energy_v1.png",
+      "source_box": [
+        0,
+        940,
+        314,
+        1254
+      ]
+    },
+    {
+      "name": "settings",
+      "path": "assets/candidates/ui010/icons/settings_v1.png",
+      "source_box": [
+        314,
+        940,
+        627,
+        1254
+      ]
+    },
+    {
+      "name": "chest",
+      "path": "assets/candidates/ui010/icons/chest_v1.png",
+      "source_box": [
+        627,
+        940,
+        940,
+        1254
+      ]
+    },
+    {
+      "name": "star",
+      "path": "assets/candidates/ui010/icons/star_v1.png",
+      "source_box": [
+        940,
+        940,
+        1254,
+        1254
+      ]
+    }
+  ]
+}

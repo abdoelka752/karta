@@ -1,0 +1,400 @@
+[
+  {
+    "number": 1,
+    "filename": "04127fc7.png",
+    "path": "03_VIP/Web_Page_Resources/eb73c3a2736efea697f76a4155801c120dc4f5957f3497889714b970c1c4e23b/04127fc7.png",
+    "sha256": "eb73c3a2736efea697f76a4155801c120dc4f5957f3497889714b970c1c4e23b",
+    "width": 654,
+    "height": 288,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "context": "vip[data-v-54f788ea]{background-color:#201c1a}.gift-card-svip[data-v-54f788ea]{background-color:#1a1514}.gift-card-svip[data-v-54f788ea] .gift-item--svip .item-wrap{background:url(../assets/04127fc7.png);background-position:0 0;background-repeat:no-repeat;background-size:100% auto;border-radius:0}.gift-card-svip[data-v-54f788ea] .item-wrap{border:0}.gift-card_"
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "filename": "2ff993d2.png",
+    "path": "03_VIP/Web_Page_Resources/b4fbe35edcd8990bc24451cafd6734dd5695edac97d14ab7a1432255d8c9da70/2ff993d2.png",
+    "sha256": "b4fbe35edcd8990bc24451cafd6734dd5695edac97d14ab7a1432255d8c9da70",
+    "width": 318,
+    "height": 477,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": "-list .item-new[data-v-233d49c2]:lang(ar){border-radius:1.067vw 0;left:0;right:auto}.svip-privilege .privilege-list-box .privile-list.disable[data-v-233d49c2]{background-image:url(../assets/2ff993d2.png)}.svip-privilege .privilege-list-box .privile-list.disable .item-icon[data-v-233d49c2]{opacity:.2}.svip-privilege .privilege-list-box .privile-list.disable .it"
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "filename": "39b8c753.png",
+    "path": "03_VIP/Web_Page_Resources/c26e1f02297fa002418fbfbd9901e3f275461fe88a166235a378b8be8e0f808f/39b8c753.png",
+    "sha256": "c26e1f02297fa002418fbfbd9901e3f275461fe88a166235a378b8be8e0f808f",
+    "width": 327,
+    "height": 162,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/552.dad9e5eb.css",
+        "context": "2vw;text-align:center}.game-dialog .game-footer-btn-0[data-v-5ffc6f6f]{background:url(../assets/f3edcbc7.png) round}.game-dialog .game-footer-btn-1[data-v-5ffc6f6f]{background:url(../assets/39b8c753.png) round}.game-dialog .game-footer-btn-2[data-v-5ffc6f6f]{background:url(../assets/0c3b0dd4.png) round}.game-dialog .game-footer .btn-spinning[data-v-5ffc6f6f]{o"
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "filename": "3c7bdf73.png",
+    "path": "03_VIP/Web_Page_Resources/c805cb415b7abf6bed3710b76c2e8b5ee3f96de673afa1dc89b0fece0dd533c7/3c7bdf73.png",
+    "sha256": "c805cb415b7abf6bed3710b76c2e8b5ee3f96de673afa1dc89b0fece0dd533c7",
+    "width": 96,
+    "height": 57,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": "sition:0 0;background-repeat:no-repeat;background-size:100% auto;display:inline-block;height:5.067vw;width:8.533vw}.vip-privilege__label .pre[data-v-5f5418f8]{background-image:url(../assets/3c7bdf73.png)}:root[data-channel=dobi] .vip-privilege__label .pre[data-v-5f5418f8]{background-image:none}.vip-privilege__label .next[data-v-5f5418f8]{background-image:url(."
+      }
+    ]
+  },
+  {
+    "number": 33,
+    "filename": "4969791c.png",
+    "path": "03_VIP/Web_Page_Resources/b07900540d0659efb2660a819492db776f1c27ceb57eba04e63d6a7d161b8737/4969791c.png",
+    "sha256": "b07900540d0659efb2660a819492db776f1c27ceb57eba04e63d6a7d161b8737",
+    "width": 1125,
+    "height": 690,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "context": "mportant}.gift-card[data-v-54f788ea] .gift-item__icon.pop .other{height:19.2vw;width:34.667vw}.gift-card-svip[data-v-54f788ea],.gift-card-vip[data-v-54f788ea]{background-image:url(../assets/4969791c.png)}.gift-card-svip[data-v-54f788ea] .item-wrap,.gift-card-vip[data-v-54f788ea] .item-wrap{border:.267vw solid rgba(255,209,124,.4)}.gift-card-svip .points-minus["
+      }
+    ]
+  },
+  {
+    "number": 36,
+    "filename": "4c8ba578.png",
+    "path": "03_VIP/Web_Page_Resources/2c3393161355cad639d64c9e94042b62ddbacfbad8ed7d7ff8c18d31b1f67fbe/4c8ba578.png",
+    "sha256": "2c3393161355cad639d64c9e94042b62ddbacfbad8ed7d7ff8c18d31b1f67fbe",
+    "width": 492,
+    "height": 540,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "context": "d-clip:text;-webkit-background-clip:text;background-image:linear-gradient(to bottom right,#fabb80,#fae3c6);color:transparent}.gift-item--svip[data-v-7fbf59d9]{background-image:url(../assets/4c8ba578.png)}.gift-item--svip .gift-item__name span[data-v-7fbf59d9]{-webkit-text-fill-color:transparent;background-clip:text;-webkit-background-clip:text;background-image"
+      }
+    ]
+  },
+  {
+    "number": 38,
+    "filename": "5b585996.png",
+    "path": "03_VIP/Web_Page_Resources/7a63a4ab63f7d2c2aaeebaf434a0d525775af63ed1656842b7e019f5ba5b7940/5b585996.png",
+    "sha256": "7a63a4ab63f7d2c2aaeebaf434a0d525775af63ed1656842b7e019f5ba5b7940",
+    "width": 210,
+    "height": 66,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": "tion:0 0;background-repeat:no-repeat;background-size:100% auto;display:inline-block;height:5.867vw;width:18.667vw}.svip-privilege__label .pre[data-v-233d49c2]{background-image:url(../assets/5b585996.png)}.svip-privilege__label .next[data-v-233d49c2]{background-image:url(../assets/a9642c80.png)}.svip-privilege__label span[data-v-233d49c2]{-webkit-text-fill-colo"
+      }
+    ]
+  },
+  {
+    "number": 44,
+    "filename": "69719db7.png",
+    "path": "03_VIP/Web_Page_Resources/12ec23f3c0a14ce4c5d451319d63279f7ae93ed792d217bd015b99804dba4415/69719db7.png",
+    "sha256": "12ec23f3c0a14ce4c5d451319d63279f7ae93ed792d217bd015b99804dba4415",
+    "width": 96,
+    "height": 57,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": "./assets/3c7bdf73.png)}:root[data-channel=dobi] .vip-privilege__label .pre[data-v-5f5418f8]{background-image:none}.vip-privilege__label .next[data-v-5f5418f8]{background-image:url(../assets/69719db7.png)}:root[data-channel=dobi] .vip-privilege__label .next[data-v-5f5418f8]{background-image:none}.vip-privilege__label span[data-v-5f5418f8]{-webkit-text-fill-colo"
+      }
+    ]
+  },
+  {
+    "number": 50,
+    "filename": "78aecb1d.png",
+    "path": "03_VIP/Web_Page_Resources/8ebf43a4c0bce0d3b83e3da543e0fedcb0606960bbfefb0d7d1d770ca91b60a3/78aecb1d.png",
+    "sha256": "8ebf43a4c0bce0d3b83e3da543e0fedcb0606960bbfefb0d7d1d770ca91b60a3",
+    "width": 328,
+    "height": 360,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "context": "pp-number__num{font-size:5.333vw}[data-v-3c494aba] .gray .gift-item__icon{-webkit-filter:grayscale(100%);filter:grayscale(100%)}.gift-item-lh[data-v-3c494aba]{background-image:url(../assets/78aecb1d.png);background-position:0 0;background-repeat:no-repeat;background-size:100% auto;background-size:100% 100%;box-sizing:border-box;flex-shrink:0;height:auto;margin"
+      }
+    ]
+  },
+  {
+    "number": 51,
+    "filename": "7bfce3d6.png",
+    "path": "03_VIP/Web_Page_Resources/7d685edc148191a7a12afc78944a90c881321fa95a67d6dca256848855073cd5/7bfce3d6.png",
+    "sha256": "7d685edc148191a7a12afc78944a90c881321fa95a67d6dca256848855073cd5",
+    "width": 264,
+    "height": 96,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": " .none-text[data-v-0d21fdeb]{display:none}.user-card__desc .non__progress[data-v-0d21fdeb]{line-height:3.733vw;width:53.333vw}.user-card__desc .btn[data-v-0d21fdeb]{background:url(../assets/7bfce3d6.png) no-repeat;background-size:100% 100%;bottom:0;box-sizing:border-box;color:#562711;flex-shrink:0;font-size:3.733vw;font-weight:600;left:0;line-height:4.8vw;min-"
+      },
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": " .none-text[data-v-14fec1c6]{display:none}.user-card__desc .non__progress[data-v-14fec1c6]{line-height:3.733vw;width:53.333vw}.user-card__desc .btn[data-v-14fec1c6]{background:url(../assets/7bfce3d6.png) no-repeat;background-size:100% 100%;bottom:0;box-sizing:border-box;color:#562711;flex-shrink:0;font-size:3.733vw;font-weight:600;left:0;line-height:4.8vw;min-"
+      },
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": " .none-text[data-v-8204553a]{display:none}.user-card__desc .non__progress[data-v-8204553a]{line-height:3.733vw;width:53.333vw}.user-card__desc .btn[data-v-8204553a]{background:url(../assets/7bfce3d6.png) no-repeat;background-size:100% 100%;bottom:0;box-sizing:border-box;color:#562711;flex-shrink:0;font-size:3.733vw;font-weight:600;left:0;line-height:4.8vw;min-"
+      },
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": " .none-text[data-v-e8aa4bd0]{display:none}.user-card__desc .non__progress[data-v-e8aa4bd0]{line-height:3.733vw;width:53.333vw}.user-card__desc .btn[data-v-e8aa4bd0]{background:url(../assets/7bfce3d6.png) no-repeat;background-size:100% 100%;bottom:0;box-sizing:border-box;color:#562711;flex-shrink:0;font-size:3.733vw;font-weight:600;left:0;line-height:4.8vw;min-"
+      },
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": " .none-text[data-v-63b8e302]{display:none}.user-card__desc .non__progress[data-v-63b8e302]{line-height:3.733vw;width:53.333vw}.user-card__desc .btn[data-v-63b8e302]{background:url(../assets/7bfce3d6.png) no-repeat;background-size:100% 100%;bottom:0;box-sizing:border-box;color:#562711;flex-shrink:0;font-size:3.733vw;font-weight:600;left:0;line-height:4.8vw;min-"
+      },
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": " .none-text[data-v-21cea754]{display:none}.user-card__desc .non__progress[data-v-21cea754]{line-height:3.733vw;width:53.333vw}.user-card__desc .btn[data-v-21cea754]{background:url(../assets/7bfce3d6.png) no-repeat;background-size:100% 100%;bottom:0;box-sizing:border-box;color:#562711;flex-shrink:0;font-size:3.733vw;font-weight:600;left:0;line-height:4.8vw;min-"
+      }
+    ]
+  },
+  {
+    "number": 54,
+    "filename": "892efdc8.png",
+    "path": "03_VIP/Web_Page_Resources/93e0c279a379d4afc8e1d9a944d8b1a47be33b0c76f10abac284a48b72f7ee79/892efdc8.png",
+    "sha256": "93e0c279a379d4afc8e1d9a944d8b1a47be33b0c76f10abac284a48b72f7ee79",
+    "width": 32,
+    "height": 32,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "context": " 0;background-repeat:no-repeat;background-size:100% auto;height:4.267vw;margin-inline-end:1.067vw;width:4.267vw}.gift-item__bottom .ic-points[data-v-7fbf59d9]{background-image:url(../assets/892efdc8.png)}.gift-item__bottom .ic-frag[data-v-7fbf59d9]{background-image:url(../assets/e6f2b3ce.png)}.gift-item__bottom .ic-gamecoin[data-v-7fbf59d9]{background-image:ur"
+      },
+      {
+        "document": "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "context": "fen[data-v-54f788ea]{-webkit-margin-end:1.6vw;display:inline-block;height:5.333vw;margin-inline-end:1.6vw;width:5.333vw}.gift-card .ic-points[data-v-54f788ea]{background-image:url(../assets/892efdc8.png)}.gift-card .ic-fragment[data-v-54f788ea]{background-image:url(../assets/e6f2b3ce.png)}.gift-card .ic-gamecoin[data-v-54f788ea]{background-image:url(../assets/"
+      }
+    ]
+  },
+  {
+    "number": 55,
+    "filename": "8c5a6c96.png",
+    "path": "03_VIP/Web_Page_Resources/8327059b0076ea48980027d7301be63c66e66ba179ebde528019f963b14458dc/8c5a6c96.png",
+    "sha256": "8327059b0076ea48980027d7301be63c66e66ba179ebde528019f963b14458dc",
+    "width": 48,
+    "height": 48,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/js/552.90e30d2b.js",
+        "context": "rguments[1]?arguments[1]:0,n=e.toString(),a=n.indexOf(\".\");return-1===a?n:n=n.substring(0,a+t+(t>0?1:0))}},75066:function(e,t,n){n.d(t,{A:function(){return f}});var a=n(74061),o=n.p+\"assets/8c5a6c96.png\",r=n(67381),l=function(e){return(0,a.pushScopeId)(\"data-v-5e19417e\"),e=e(),(0,a.popScopeId)(),e},c=l(function(){return(0,a.createElementVNode)(\"div\",{class:\"ca"
+      }
+    ]
+  },
+  {
+    "number": 63,
+    "filename": "a41e8e81.png",
+    "path": "03_VIP/Web_Page_Resources/1f841833849b3082d4fab0f34a609e4ef5f746f0ac00899def4d28976a6b43bf/a41e8e81.png",
+    "sha256": "1f841833849b3082d4fab0f34a609e4ef5f746f0ac00899def4d28976a6b43bf",
+    "width": 64,
+    "height": 38,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": "vip-privilege__label .pre[data-v-233d49c2]{background-image:url(../assets/dbe43cdb.png)}:root[data-channel=dobi] .svip-privilege__label .next[data-v-233d49c2]{background-image:url(../assets/a41e8e81.png)}.home-svip[data-v-e8aa4bd0]{background-position:0 0;background-repeat:no-repeat;background-size:100% auto;background:#020605;overflow-y:auto}.home-svip .ic-de"
+      }
+    ]
+  },
+  {
+    "number": 65,
+    "filename": "a9642c80.png",
+    "path": "03_VIP/Web_Page_Resources/f795ec705a460951f9a8275e980351e6e397388aa28550d4ed5a2d2d09f1efa6/a9642c80.png",
+    "sha256": "f795ec705a460951f9a8275e980351e6e397388aa28550d4ed5a2d2d09f1efa6",
+    "width": 210,
+    "height": 66,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": "5.867vw;width:18.667vw}.svip-privilege__label .pre[data-v-233d49c2]{background-image:url(../assets/5b585996.png)}.svip-privilege__label .next[data-v-233d49c2]{background-image:url(../assets/a9642c80.png)}.svip-privilege__label span[data-v-233d49c2]{-webkit-text-fill-color:transparent;background:linear-gradient(180deg,#f9d38e 18.75%,#fff3dc 48.35%,#f9d38e 83.33"
+      }
+    ]
+  },
+  {
+    "number": 66,
+    "filename": "aa57888c.png",
+    "path": "03_VIP/Web_Page_Resources/2da97b0da5053867832af7dfae3d2c3bf4af3979d8a63e4db80fad044e291b16/aa57888c.png",
+    "sha256": "2da97b0da5053867832af7dfae3d2c3bf4af3979d8a63e4db80fad044e291b16",
+    "width": 492,
+    "height": 540,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "context": "m--fragment .gift-item__name[data-v-7fbf59d9],.gift-item--gamecoin .gift-item__name[data-v-7fbf59d9]{color:hsla(0,0%,100%,.5)}.gift-item--vip[data-v-7fbf59d9]{background-image:url(../assets/aa57888c.png)}.gift-item--vip .gift-item__name span[data-v-7fbf59d9]{-webkit-text-fill-color:transparent;background-clip:text;-webkit-background-clip:text;background-image:"
+      }
+    ]
+  },
+  {
+    "number": 76,
+    "filename": "card_lock.png",
+    "path": "03_VIP/Web_Page_Resources/703356bcef2ae54bfcc6c60b0cd00e6d16e4f4cd9f372c6b400301b8185250fd/card_lock.png",
+    "sha256": "703356bcef2ae54bfcc6c60b0cd00e6d16e4f4cd9f372c6b400301b8185250fd",
+    "width": 321,
+    "height": 396,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": "ng(ar){border-radius:1.067vw 0;left:0;right:auto}.vip-privilege .privilege-list-box .privile-list.disable[data-v-5f5418f8]{background-image:url(https://oss-image.voicemaker.media/vip_config/card_lock.png)}.vip-privilege .privilege-list-box .privile-list.disable .item-icon[data-v-5f5418f8]{opacity:.2}.vip-privilege .privilege-list-box .privile-list.disable .item"
+      }
+    ]
+  },
+  {
+    "number": 83,
+    "filename": "dbe43cdb.png",
+    "path": "03_VIP/Web_Page_Resources/73a4e63be6791f3f064ccecb170004bca45f51266811653eddc4d45a6ef04bab/dbe43cdb.png",
+    "sha256": "73a4e63be6791f3f064ccecb170004bca45f51266811653eddc4d45a6ef04bab",
+    "width": 64,
+    "height": 38,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": "ata-channel=dobi] .svip-privilege__label i[data-v-233d49c2]{height:5.067vw;width:8.533vw}:root[data-channel=dobi] .svip-privilege__label .pre[data-v-233d49c2]{background-image:url(../assets/dbe43cdb.png)}:root[data-channel=dobi] .svip-privilege__label .next[data-v-233d49c2]{background-image:url(../assets/a41e8e81.png)}.home-svip[data-v-e8aa4bd0]{background-pos"
+      }
+    ]
+  },
+  {
+    "number": 95,
+    "filename": "fa0c71bb.png",
+    "path": "03_VIP/Web_Page_Resources/082a769cec81d3e7204dd42b2e46c5e9646f95b9b64e70d29fedfa137b27b271/fa0c71bb.png",
+    "sha256": "082a769cec81d3e7204dd42b2e46c5e9646f95b9b64e70d29fedfa137b27b271",
+    "width": 750,
+    "height": 600,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": "o{top:0}}@-webkit-keyframes linear-out-39d5dd3f{0%{top:0}to{top:100%}}@keyframes linear-out-39d5dd3f{0%{top:0}to{top:100%}}.privilege-detail-swiper[data-v-39d5dd3f]{background:url(../assets/fa0c71bb.png) no-repeat;background-size:100% 80vw;box-sizing:border-box;width:100%}.privilege-detail-swiper.vip[data-v-39d5dd3f]{background:url(../assets/6c4161aa.png) no-r"
+      }
+    ]
+  },
+  {
+    "number": 99,
+    "filename": "fdac5e2f.png",
+    "path": "03_VIP/Web_Page_Resources/86f9ef1814dea198b60192fd86ae08b5239fa2648c8a67c4bde049523fe51630/fdac5e2f.png",
+    "sha256": "86f9ef1814dea198b60192fd86ae08b5239fa2648c8a67c4bde049523fe51630",
+    "width": 610,
+    "height": 64,
+    "format": "PNG",
+    "animated": false,
+    "source_references": [
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": "r){direction:rtl}.vip-privilege__con[data-v-5f5418f8]{box-sizing:border-box;padding:4.267vw 4.267vw 0;width:100%}.vip-privilege__con .privile-title[data-v-5f5418f8]{background:url(../assets/fdac5e2f.png) no-repeat 50%/cover;color:hsla(37,90%,81%,.3);font-size:4.267vw;height:8.533vw;line-height:8.533vw;margin:0 auto;text-align:center;width:81.333vw}.vip-privile"
+      },
+      {
+        "document": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "context": "{direction:rtl}.svip-privilege__con[data-v-233d49c2]{box-sizing:border-box;padding:4.267vw 4.267vw 0;width:100%}.svip-privilege__con .privile-title[data-v-233d49c2]{background:url(../assets/fdac5e2f.png) no-repeat 50%/cover;color:hsla(37,90%,81%,.3);font-size:4.267vw;height:8.533vw;line-height:8.533vw;margin:0 auto;text-align:center;width:81.333vw}.svip-privil"
+      }
+    ]
+  },
+  {
+    "number": 109,
+    "filename": "inline-33f7b099eec3.png",
+    "path": "03_VIP/Web_Page_Resources/33f7b099eec31bc830bc28f8c7449da6549ff4da2e1a38b42e23740d604cbedc/inline-33f7b099eec3.png",
+    "sha256": "33f7b099eec31bc830bc28f8c7449da6549ff4da2e1a38b42e23740d604cbedc",
+    "width": 48,
+    "height": 48,
+    "format": "PNG",
+    "animated": false,
+    "source_references": []
+  },
+  {
+    "number": 111,
+    "filename": "inline-4376b4c52d1b.png",
+    "path": "03_VIP/Web_Page_Resources/4376b4c52d1baf387f28fa7b0715659ee051e1efaf0eeecb16cc92b70e27046b/inline-4376b4c52d1b.png",
+    "sha256": "4376b4c52d1baf387f28fa7b0715659ee051e1efaf0eeecb16cc92b70e27046b",
+    "width": 48,
+    "height": 48,
+    "format": "PNG",
+    "animated": false,
+    "source_references": []
+  },
+  {
+    "number": 112,
+    "filename": "inline-45bda1990c13.png",
+    "path": "03_VIP/Web_Page_Resources/45bda1990c1381120d687529258ecafb1a95b5890f35d9f824a6bab545935c6f/inline-45bda1990c13.png",
+    "sha256": "45bda1990c1381120d687529258ecafb1a95b5890f35d9f824a6bab545935c6f",
+    "width": 51,
+    "height": 46,
+    "format": "PNG",
+    "animated": false,
+    "source_references": []
+  },
+  {
+    "number": 114,
+    "filename": "inline-4ac17937382a.png",
+    "path": "03_VIP/Web_Page_Resources/4ac17937382a781cb96e7f6e2bd09c00b705e0bac0bf6d7bbe637d215a733db8/inline-4ac17937382a.png",
+    "sha256": "4ac17937382a781cb96e7f6e2bd09c00b705e0bac0bf6d7bbe637d215a733db8",
+    "width": 48,
+    "height": 48,
+    "format": "PNG",
+    "animated": false,
+    "source_references": []
+  },
+  {
+    "number": 128,
+    "filename": "inline-a5f657e0618c.png",
+    "path": "03_VIP/Web_Page_Resources/a5f657e0618c2bfb37b628ab1c16d9d7d37911178e20cacb458cdaf52d27c5e2/inline-a5f657e0618c.png",
+    "sha256": "a5f657e0618c2bfb37b628ab1c16d9d7d37911178e20cacb458cdaf52d27c5e2",
+    "width": 72,
+    "height": 72,
+    "format": "PNG",
+    "animated": false,
+    "source_references": []
+  },
+  {
+    "number": 137,
+    "filename": "inline-df49783161b7.png",
+    "path": "03_VIP/Web_Page_Resources/df49783161b768ae9c8cb927cc1d700903c5678ff5b58b8a4c18b72b13ffb74e/inline-df49783161b7.png",
+    "sha256": "df49783161b768ae9c8cb927cc1d700903c5678ff5b58b8a4c18b72b13ffb74e",
+    "width": 48,
+    "height": 48,
+    "format": "PNG",
+    "animated": false,
+    "source_references": []
+  }
+]

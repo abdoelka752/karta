@@ -1,0 +1,31 @@
+{
+  "duration": 13,
+  "animation_list": [
+    {
+      "name": "Guard.mp4",
+      "scaleType": 1,
+      "type": 2,
+      "repeat": 0,
+      "size": {
+        "width": -1,
+        "height": -1,
+        "gravity": 80
+      },
+      "animations": [
+        {
+          "duration": 13,
+          "start": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "end": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          }
+        }
+      ]
+    }
+  ]
+}

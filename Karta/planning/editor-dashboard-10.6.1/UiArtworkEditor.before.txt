@@ -1,0 +1,280 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Text.RegularExpressions;
+using Jalsa.Family.UI;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.UIElements;
+using Object = UnityEngine.Object;
+
+namespace Jalsa.Family.Editor
+{
+    public sealed class UiArtworkEditor : EditorWindow
+    {
+        private const string Root = "Assets/JalsaFamily";
+        private const string ResourcesRoot = Root + "/Resources";
+        private const string CatalogPath = ResourcesRoot + "/JalsaArtworkCatalog.asset";
+        private const string OverridePath = ResourcesRoot + "/JalsaArtworkOverrides.uss";
+        private UiArtworkCatalog catalog;
+        private string search = "", category = "All", selectedKey;
+        private Vector2 listScroll, detailScroll;
+        private UiRoute previewRoute = UiRoute.Home;
+        private UiLanguage previewLanguage = UiLanguage.Darija;
+        private string notice = "Select an asset. Replacements update all consumers of its stable key.";
+        private readonly Dictionary<string, string> usages = new Dictionary<string, string>();
+        private static readonly Regex Rules = new Regex(@"([^{}]+)\{([^{}]*)\}", RegexOptions.Singleline);
+        private static readonly Regex Url = new Regex("url\\(\\s*[\"']?([^\"')]+)[\"']?\\s*\\)");
+
+        [MenuItem("Jalsa Family/UI Artwork Editor")]
+        public static void Open()
+        {
+            var window = GetWindow<UiArtworkEditor>("UI Artwork Editor");
+            window.minSize = new Vector2(760, 460); window.Show();
+        }
+        private void OnEnable()
+        {
+            Undo.undoRedoPerformed += OnUndoRedo;
+            EditorApplication.projectChanged += OnProjectChanged;
+            catalog = AssetDatabase.LoadAssetAtPath<UiArtworkCatalog>(CatalogPath);
+        }
+        private void OnDisable()
+        {
+            Undo.undoRedoPerformed -= OnUndoRedo;
+            EditorApplication.projectChanged -= OnProjectChanged;
+        }
+        private void OnProjectChanged() { usages.Clear(); Repaint(); }
+        private void OnUndoRedo()
+        {
+            if(catalog != null) { Apply(true); notice = "Undo / Redo applied to all artwork consumers."; Repaint(); }
+        }
+        public static UiArtworkCatalog EnsureCatalog()
+        {
+            var value = AssetDatabase.LoadAssetAtPath<UiArtworkCatalog>(CatalogPath);
+            if(value == null)
+            {
+                value = CreateInstance<UiArtworkCatalog>(); AssetDatabase.CreateAsset(value, CatalogPath);
+            }
+            var known = new HashSet<string>(value.Entries.Select(e=>e.Key), StringComparer.Ordinal);
+            bool changed = false;
+            foreach(string guid in AssetDatabase.FindAssets("", new[]{ResourcesRoot}))
+            {
+                string path = AssetDatabase.GUIDToAssetPath(guid);
+                string ext = Path.GetExtension(path).ToLowerInvariant();
+                if(ext != ".png" && ext != ".jpg" && ext != ".jpeg" && ext != ".svg") continue;
+                string key = path.Substring(ResourcesRoot.Length+1); key = key.Substring(0,key.Length-ext.Length);
+                var original = AssetDatabase.LoadMainAssetAtPath(path);
+                if(!(original is Texture2D) && !(original is VectorImage)) continue;
+                if(known.Add(key)) { value.Entries.Add(new UiArtworkEntry{Key=key, AssetPath=path, IsVector=original is VectorImage}); changed=true; }
+                else
+                {
+                    var entry = value.Entries.Find(e=>e.Key==key);
+                    if(entry.AssetPath!=path||entry.IsVector!=(original is VectorImage)) { entry.AssetPath=path;entry.IsVector=original is VectorImage;changed=true; }
+                }
+            }
+            if(changed) { value.Entries.Sort((a,b)=>StringComparer.Ordinal.Compare(a.Key,b.Key)); EditorUtility.SetDirty(value); }
+            AssetDatabase.SaveAssetIfDirty(value); UiArtwork.Invalidate(); return value;
+        }
+        private void OnGUI()
+        {
+            using(new EditorGUILayout.HorizontalScope(EditorStyles.toolbar))
+            {
+                if(GUILayout.Button("Scan project assets", EditorStyles.toolbarButton))
+                {catalog=EnsureCatalog();usages.Clear();notice="Catalog refreshed. Existing replacements retained.";}
+                GUI.enabled = catalog!=null;
+                if(GUILayout.Button("Save / Apply",EditorStyles.toolbarButton)) Apply(true);
+                if(GUILayout.Button("Open catalog",EditorStyles.toolbarButton)) EditorGUIUtility.PingObject(catalog);
+                GUI.enabled=true; GUILayout.FlexibleSpace(); GUILayout.Label("Shared artwork / 10.6",EditorStyles.miniLabel);
+            }
+            if(catalog==null)
+            {
+                EditorGUILayout.HelpBox("Create the shared catalog from the existing project artwork. No original files will be changed.", MessageType.Info);
+                if(GUILayout.Button("Create artwork catalog"))catalog=EnsureCatalog();return;
+            }
+            using(new EditorGUILayout.HorizontalScope())
+            {
+                search=EditorGUILayout.TextField("Search",search);
+                var groups=new[]{"All"}.Concat(catalog.Entries.Select(e=>e.Key.Split('/')[0]).Distinct()).ToArray();
+                int index=Math.Max(0,Array.IndexOf(groups,category)); category=groups[EditorGUILayout.Popup(index,groups,GUILayout.Width(180))];
+            }
+            EditorGUILayout.HelpBox(notice+" Edit-mode and Play-mode preview rebuilds the current screen; local simulation is retained and an open drawer closes.",MessageType.Info);
+            using(new EditorGUILayout.HorizontalScope())
+            {
+                using(new EditorGUILayout.VerticalScope(GUILayout.Width(position.width*.43f)))
+                {
+                    listScroll=EditorGUILayout.BeginScrollView(listScroll);
+                    foreach(var e in catalog.Entries)
+                    {
+                        if(category!="All"&&!e.Key.StartsWith(category+"/",StringComparison.Ordinal))continue;
+                        if(!string.IsNullOrEmpty(search)&&e.Key.IndexOf(search,StringComparison.OrdinalIgnoreCase)<0)continue;
+                        using(new EditorGUILayout.HorizontalScope())
+                        {
+                            if(GUILayout.Button(new GUIContent((e.Replacement!=null?"* ":"")+e.Key),e.Key==selectedKey?EditorStyles.toolbarButton:EditorStyles.miniButton,GUILayout.Height(30)))selectedKey=e.Key;
+                        }
+                    }
+                    EditorGUILayout.EndScrollView();
+                }
+                using(new EditorGUILayout.VerticalScope())
+                {
+                    detailScroll=EditorGUILayout.BeginScrollView(detailScroll);
+                    var entry=catalog.Entries.Find(e=>e.Key==selectedKey);
+                    if(entry!=null) DrawDetails(entry);
+                    else EditorGUILayout.LabelField("Choose artwork on the left.",EditorStyles.boldLabel);
+                    EditorGUILayout.EndScrollView();
+                }
+            }
+            using(new EditorGUILayout.HorizontalScope(EditorStyles.helpBox))
+            {
+                previewRoute=(UiRoute)EditorGUILayout.EnumPopup(previewRoute);
+                previewLanguage=(UiLanguage)EditorGUILayout.EnumPopup(previewLanguage);
+                if(GUILayout.Button("Preview screen"))
+                {
+                    foreach(var app in Object.FindObjectsByType<JalsaApp>(FindObjectsInactive.Exclude,FindObjectsSortMode.None))
+                    {app.SetLanguage(previewLanguage);app.Show(previewRoute);}
+                }
+            }
+        }
+        private void DrawDetails(UiArtworkEntry entry)
+        {
+            EditorGUILayout.LabelField(entry.Key,EditorStyles.boldLabel);
+            EditorGUILayout.LabelField("Original (read only)",AssetDatabase.GetAssetPath(entry.Original),EditorStyles.wordWrappedMiniLabel);
+            using(new EditorGUILayout.HorizontalScope()) { DrawPreview("Original",entry.Original); DrawPreview("Current",entry.Current); }
+            Type type=entry.IsVector?typeof(VectorImage):typeof(Texture2D);
+            var chosen=EditorGUILayout.ObjectField("Replacement",entry.Replacement,type,false);
+            if(chosen!=entry.Replacement)
+            {
+                if(chosen!=null&&!AssetDatabase.Contains(chosen))notice="Use a persistent asset from the Project window.";
+                else {Undo.RecordObject(catalog,"Replace shared UI artwork");entry.Replacement=chosen;EditorUtility.SetDirty(catalog);Apply(true);}
+            }
+            if(GUILayout.Button("Reset this asset to original"))
+            {Undo.RecordObject(catalog,"Reset shared UI artwork");entry.Replacement=null;EditorUtility.SetDirty(catalog);Apply(true);}
+            if(entry.Current is Texture2D texture)EditorGUILayout.LabelField(texture.width+" x "+texture.height+" pixels. Keep the same proportions and transparent aperture.",EditorStyles.wordWrappedMiniLabel);
+            if(entry.Replacement is Texture2D replacement && entry.Original is Texture2D original && Math.Abs((float)replacement.width/replacement.height-(float)original.width/original.height)>.03f)
+                EditorGUILayout.HelpBox("Different aspect ratio: review every use, especially sliced controls, avatar apertures and banners.",MessageType.Warning);
+            EditorGUILayout.Space();EditorGUILayout.LabelField("Usage / shared contract",EditorStyles.boldLabel);
+            EditorGUILayout.LabelField(Usage(entry.Key),EditorStyles.wordWrappedMiniLabel);
+            EditorGUILayout.HelpBox("A key is shared everywhere it is used. Similar-looking assets with different keys stay independent. Import the replacement into Assets first; this does not open or scan phone photos.",MessageType.None);
+        }
+        private static void DrawPreview(string title,Object asset)
+        {
+            using(new EditorGUILayout.VerticalScope())
+            {
+                GUILayout.Label(title,EditorStyles.miniLabel);
+                Rect rect=GUILayoutUtility.GetRect(120,140,GUILayout.ExpandWidth(true));
+                EditorGUI.DrawRect(rect,new Color(.22f,.20f,.26f));
+                var texture=asset==null?null:asset as Texture2D ?? AssetPreview.GetAssetPreview(asset) ?? AssetPreview.GetMiniThumbnail(asset);
+                if(texture!=null)GUI.DrawTexture(rect,texture,ScaleMode.ScaleToFit,true);
+            }
+        }
+        private string Usage(string key)
+        {
+            if(usages.TryGetValue(key,out var text))return text;
+            var found=new List<string>();
+            foreach(string path in Directory.GetFiles(Root,"*",SearchOption.AllDirectories))
+            {
+                if(!path.EndsWith(".cs")&&!path.EndsWith(".uss"))continue;
+                if(path.EndsWith("UiArtworkEditor.cs")||path.EndsWith("JalsaArtworkOverrides.uss"))continue;
+                string code=File.ReadAllText(path); string shortKey=key.Substring(key.LastIndexOf('/')+1);
+                string prefix=key.Substring(0,key.IndexOf('/')+1);
+                if(code.Contains(key)||code.Contains(prefix)&&code.Contains(shortKey)||code.Contains('"'+prefix+'"'))found.Add(path.Replace('\\','/'));
+            }
+            text=found.Count==0?"No literal reference found. Retained original or dynamic key; see catalog category and runtime helper.":string.Join("\n",found.Distinct());
+            usages[key]=text;return text;
+        }
+        private void Apply(bool refresh)
+        {
+            if(catalog==null)return;
+            EditorUtility.SetDirty(catalog);AssetDatabase.SaveAssetIfDirty(catalog);
+            WriteOverrides(catalog);UiArtwork.Invalidate();
+            if(refresh)RefreshViews();
+            notice="Saved. Shared C# images, vector icons and stylesheet backgrounds now use the catalog.";
+        }
+        public static void RefreshViews()
+        {
+            foreach(var app in Object.FindObjectsByType<JalsaApp>(FindObjectsInactive.Exclude,FindObjectsSortMode.None))app.RefreshArtworkPreview();
+            EditorApplication.QueuePlayerLoopUpdate();SceneView.RepaintAll();
+        }
+        public static void WriteOverrides(UiArtworkCatalog value)
+        {
+            var output=new StringBuilder("/* Generated from shared artwork catalog; edit with Jalsa Family/UI Artwork Editor. */\n");
+            var replacements=value.Entries.Where(e=>e.Replacement!=null&&!string.IsNullOrEmpty(e.AssetPath)).ToDictionary(e=>e.AssetPath.Replace('\\','/'),e=>AssetDatabase.GetAssetPath(e.Replacement).Replace('\\','/'),StringComparer.Ordinal);
+            // Same stylesheet order as the shell; shared theme is loaded last by the app.
+            string[] sheets={"UI/Jalsa.uss","UI/V4/JalsaV4.uss","UI/Painted/JalsaPainted.uss","UI/Home/HomeArtwork.uss","UI/Home/HomeLounge.uss","UI/Room/RoomSocial.uss","Resources/JalsaUnifiedTheme.uss"};
+            foreach(string sheet in sheets)
+            {
+                string path=Root+"/"+sheet;if(!File.Exists(path))continue;
+                string clean=Regex.Replace(File.ReadAllText(path),@"/\*.*?\*/","",RegexOptions.Singleline);
+                foreach(Match rule in Rules.Matches(clean))
+                {
+                    foreach(Match declaration in Regex.Matches(rule.Groups[2].Value,@"background-image\s*:\s*([^;]+);"))
+                    {
+                        var url=Url.Match(declaration.Groups[1].Value);if(!url.Success)continue;
+                        string original=Path.GetFullPath(Path.Combine(Path.GetDirectoryName(path),url.Groups[1].Value)).Replace('\\','/');
+                        string relative=original.Substring(Path.GetFullPath(".").Replace('\\','/').Length+1);
+                        if(!replacements.TryGetValue(relative,out var replacement))continue;
+                        output.Append(rule.Groups[1].Value.Trim()).Append(" { background-image: url(\"project://database/").Append(replacement).Append("\"); }\n");
+                    }
+                }
+            }
+            if(!File.Exists(OverridePath)||File.ReadAllText(OverridePath)!=output.ToString())
+            {File.WriteAllText(OverridePath,output.ToString(),new UTF8Encoding(false));AssetDatabase.ImportAsset(OverridePath,ImportAssetOptions.ForceSynchronousImport);}
+        }
+        // Native probe uses the same persistence/Undo/USS code as the editing UI.
+        public static void RunNativeReview()
+        {
+            var window=GetWindow<UiArtworkEditor>("UI Artwork Editor");window.catalog=EnsureCatalog();
+            var value=window.catalog;var checks=new List<string>();
+            var icon=value.Entries.Find(e=>e.Key=="JalsaReferenceV2/Icons/Trophy");
+            var button=value.Entries.Find(e=>e.Key=="JalsaReferenceV2/Buttons/PrimaryPurple");
+            Object oldIcon=icon.Replacement,oldButton=button.Replacement;
+            window.selectedKey=icon.Key;window.Repaint();
+            int undo=Undo.GetCurrentGroup();Undo.IncrementCurrentGroup();undo=Undo.GetCurrentGroup();
+            try
+            {
+                Undo.RecordObject(value,"Review shared artwork replacement");
+                icon.Replacement=UiArtwork.Load<Texture2D>("JalsaReferenceV2/Icons/Coin");
+                button.Replacement=UiArtwork.Load<Texture2D>("JalsaReferenceV2/Buttons/SecondaryCyan");
+                EditorUtility.SetDirty(value);Undo.FlushUndoRecordObjects();window.Apply(true);
+                checks.Add((UiArtwork.Load<Texture2D>(icon.Key)==icon.Replacement?"PASS: ":"FAIL: ")+"shared icon resolves replacement");
+                checks.Add((UiArtwork.Load<Texture2D>(button.Key)==button.Replacement?"PASS: ":"FAIL: ")+"shared action resolves replacement");
+                string generated=File.ReadAllText(OverridePath);
+                checks.Add((generated.Contains("SecondaryCyan.png")&&generated.Contains("Button.primary")?"PASS: ":"FAIL: ")+"USS consumers retain selectors and replacement");
+                Undo.PerformUndo();
+                icon=value.Entries.Find(e=>e.Key=="JalsaReferenceV2/Icons/Trophy");button=value.Entries.Find(e=>e.Key=="JalsaReferenceV2/Buttons/PrimaryPurple");
+                checks.Add((icon.Replacement==oldIcon&&button.Replacement==oldButton?"PASS: ":"FAIL: ")+"Undo restores original catalog state");
+                Undo.PerformRedo();
+                icon=value.Entries.Find(e=>e.Key=="JalsaReferenceV2/Icons/Trophy");button=value.Entries.Find(e=>e.Key=="JalsaReferenceV2/Buttons/PrimaryPurple");
+                checks.Add((icon.Replacement!=oldIcon&&button.Replacement!=oldButton?"PASS: ":"FAIL: ")+"Redo restores shared replacements");
+            }
+            finally
+            {
+                Undo.RevertAllDownToGroup(undo);
+                icon=value.Entries.Find(e=>e.Key=="JalsaReferenceV2/Icons/Trophy");button=value.Entries.Find(e=>e.Key=="JalsaReferenceV2/Buttons/PrimaryPurple");
+                icon.Replacement=oldIcon;button.Replacement=oldButton;window.Apply(true);
+                UiArtwork.Invalidate();
+                string actual=AssetDatabase.GetAssetPath(UiArtwork.Load<Texture2D>(icon.Key));
+                string expected=oldIcon!=null?AssetDatabase.GetAssetPath(oldIcon):icon.AssetPath;
+                checks.Add((actual==expected?"PASS: ":"FAIL: ")+"review restores persistent production artwork (actual="+actual+", expected="+expected+")");
+                string path=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/ui-artwork-editor-native-review.txt"));
+                File.WriteAllLines(path,checks);Debug.Log("JALSA_ARTWORK_EDITOR_REVIEW: "+string.Join("; ",checks));
+            }
+        }
+    }
+    [InitializeOnLoad]
+    internal static class UiArtworkEditorRequests
+    {
+        private static double next;
+        static UiArtworkEditorRequests(){EditorApplication.update+=Poll;}
+        private static void Poll()
+        {
+            if(EditorApplication.timeSinceStartup<next||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            next=EditorApplication.timeSinceStartup+2;
+            if(!File.Exists("Temp/JalsaArtworkEditor.request"))return;
+            string command=File.ReadAllText("Temp/JalsaArtworkEditor.request").Trim();File.Delete("Temp/JalsaArtworkEditor.request");
+            UiArtworkEditor.EnsureCatalog();
+            if(command=="review")UiArtworkEditor.RunNativeReview();else UiArtworkEditor.Open();
+        }
+    }
+}

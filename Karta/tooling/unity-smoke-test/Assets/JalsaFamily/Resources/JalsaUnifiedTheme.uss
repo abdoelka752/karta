@@ -1,0 +1,78 @@
+/* Shared 10.6 social material. Geometry and per-game artwork stay in their original stylesheets. */
+.app.v4.unified-page {
+    --v4-primary: #8853ba;
+    --v4-ink: #381e4d;
+    --v4-muted: #766381;
+    --v4-line: #e2d4eb;
+    background-color: #f6f0fa;
+    background-image: url("JalsaProfileArt/tier2-header-v2.png");
+    background-size: cover;
+    -unity-background-image-tint-color: rgba(255,255,255,.18);
+    color: #381e4d;
+}
+.app.v4.unified-page .header {
+    background-color: #402450;
+    background-image: url("JalsaProfileArt/tier2-header-v2.png");
+    -unity-background-image-tint-color: #74538d;
+    border-bottom-width: 1px;
+    border-bottom-color: #b99acb;
+}
+.app.v4.unified-page .preview-ribbon { background-color: #ebe2f1; color: #766381; }
+.app.v4.unified-page .panel, .app.v4.unified-page .hero,
+.app.v4.unified-page .social-panel, .app.v4.unified-page .account-card,
+.app.v4.unified-page .ref-room-card, .app.v4.unified-page .ref-invite-card {
+    background-color: #fbf7ff;
+    background-image: url("JalsaMicArt/row-surface.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-slice-left: 28; -unity-slice-right: 28; -unity-slice-top: 28; -unity-slice-bottom: 28; -unity-slice-scale: 0.5px;
+    border-color: #e2d4eb;
+    border-radius: 14px;
+}
+.app.v4.unified-page .heading, .app.v4.unified-page .social-title,
+.app.v4.unified-page .title, .app.v4.unified-page .ref-title { color: #381e4d; }
+.app.v4.unified-page .header .heading { color: white; }
+.app.v4.unified-page .badge, .app.v4.unified-page .ref-tag,
+.app.v4.unified-page Button.ref-pill, .app.v4.unified-page .account-level { background-color: #ece0f5; color: #694887; }
+.app.v4.unified-page Button.ref-pill.active, .app.v4.unified-page Button.selected { background-color: #8853ba; color: white; border-color: #8853ba; }
+.app.v4.unified-page Button.ref-tab-label.active { color: #76459f; border-bottom-color: #a366d2; }
+.app.v4.unified-page .ref-own-room, .app.v4.unified-page Button.ref-own-room { background-color: #eee3f7; border-color: #d9c4e8; }
+.app.v4.unified-page .ref-cover, .app.v4.unified-page .contact-avatar,
+.app.v4.unified-page .ref-person-avatar { background-color: #e9def1; border-color: #c4a7d8; color: #74548a; }
+.app.v4.unified-page TextField .unity-text-field__input { background-color: #fffaff; color: #381e4d; border-color: #ccb5dc; }
+.app.v4.unified-page TextField:focus .unity-text-field__input { border-color: #8853ba; }
+.app.v4.unified-page Button.game-tile { background-color: #f2e8fa; border-color: #decaeb; color: #694887; }
+/* Same purple action material, with native live labels and original disabled state. */
+.app.v4.unified-page Button.primary, .app.v4.unified-page Button.ref-accept {
+    background-image: url("JalsaReferenceV2/Buttons/PrimaryPurple.png"); color: white;
+}
+.app.v4.unified-page Button.primary:disabled, .app.v4.unified-page Button.ref-accept:disabled {
+    background-image: url("JalsaReferenceV2/Buttons/DisabledGray.png"); color: #706378;
+}
+.app.v4.unified-page .ref-message-row { border-bottom-color: #e5d7ed; }
+.app.v4.unified-page .conversation-message { background-color: #eee2f6; color: #381e4d; }
+/* Shared ordinary modal palette; specialized room sheets retain their approved artwork. */
+.app.v4.unified-ui .sheet { border-color: #dac7e7; }
+.app.v4.unified-page .sheet, .app.v4.home-art .sheet {
+    background-color: #f8f1fc; background-image: url("JalsaMicArt/row-surface.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-slice-left: 28; -unity-slice-right: 28; -unity-slice-top: 28; -unity-slice-bottom: 28; -unity-slice-scale: 0.5px;
+}
+.app.v4.unified-page .sheet > .heading, .app.v4.home-art .sheet > .heading { color: #381e4d; }
+.app.v4.unified-page Button, .app.v4.home-art .sheet Button {
+    transition-property: background-color; transition-duration: 90ms; transition-timing-function: ease-out;
+}
+.app.v4.unified-page Button:focus { border-color: #8051a7; }
+
+/* Ordinary application sheets reuse the room drawer's gesture and transform lifecycle. */
+.app.v4.unified-ui .sheet.app-drawer { padding-top: 8px; }
+.app.v4.unified-ui .app-drawer-grip { height: 44px; min-height: 44px; flex-shrink: 0; align-items: center; justify-content: center; }
+.app.v4.unified-ui .app-drawer-crest { width: 180px; max-width: 64%; height: 44px; background-size: contain; }
+.app.v4.unified-ui .app-drawer > .heading { -unity-text-align: middle-center; margin: 4px 48px 12px 48px; }
+.app.v4.unified-ui .app-drawer #sheet-close { position: absolute; top: 8px; right: 12px; min-height: 44px; max-width: 72px; padding: 3px 8px; font-size: 12px; }
+
+/* The same portrait layers and white toolbar glyphs used by room profiles. */
+.app.v4.unified-page .account-avatar, .app.v4.unified-page .unified-profile-portrait { position: relative; width: 64px; height: 64px; min-width: 64px; min-height: 64px; align-items: center; justify-content: center; overflow: visible; background-color: transparent; flex-shrink: 0; }
+.app.v4.unified-page .unified-profile-portrait { align-self: center; margin: 8px 0 12px 0; }
+.app.v4.unified-page .room-tier-frame { position: absolute; overflow: visible; background-size: contain; }
+.app.v4.unified-page .room-tier-layer { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-size: contain; }
+.app.v4.unified-page .header Button.icon-button { width: 44px; height: 44px; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; padding: 8px; }

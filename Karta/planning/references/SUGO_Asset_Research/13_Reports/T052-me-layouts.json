@@ -1,0 +1,1707 @@
+[
+  {
+    "layout": "fragment_main_me_new.xml",
+    "views": [
+      {
+        "depth": 0,
+        "tag": "com.voicemaker.main.widget.MainFitsWindowsRootFrameLayout",
+        "id": "@id/id_main_home_fragment_me",
+        "layout_width": "match_parent",
+        "layout_height": "match_parent"
+      },
+      {
+        "depth": 1,
+        "tag": "androidx.core.widget.NestedScrollView",
+        "id": "@id/parentScrollView",
+        "layout_width": "match_parent",
+        "layout_height": "match_parent"
+      },
+      {
+        "depth": 2,
+        "tag": "LinearLayout",
+        "orientation": "vertical",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 3,
+        "tag": "FrameLayout",
+        "id": "@id/id_me_userinfo_fl",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 4,
+        "tag": "FrameLayout",
+        "layout_width": "@dimen/dimens_86",
+        "layout_height": "@dimen/dimens_86"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.clipping.RoundedClipFrameLayout",
+        "layout_width": "match_parent",
+        "layout_height": "match_parent"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.image.fresco.widget.LibxFrescoImageView",
+        "id": "@id/id_user_avatar_iv",
+        "layout_width": "match_parent",
+        "layout_height": "match_parent"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "id": "@id/iv_fake_warning",
+        "visibility": "gone",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/ic_fake_warning"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "orientation": "vertical",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "LinearLayout",
+        "orientation": "horizontal",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "com.biz.biz_colorful_name.ui.NicknameView",
+        "id": "@id/id_user_name_tv",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "ImageView",
+        "id": "@id/iv_me_vip",
+        "visibility": "visible",
+        "layout_width": "@dimen/dimens_42",
+        "layout_height": "@dimen/dimens_14"
+      },
+      {
+        "depth": 6,
+        "tag": "com.widget.SVipTagView",
+        "id": "@id/iv_svip",
+        "visibility": "gone",
+        "layout_width": "65.0dp",
+        "layout_height": "20.0dp"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.image.fresco.widget.LibxFrescoImageView",
+        "id": "@id/image_noble",
+        "visibility": "gone",
+        "layout_width": "@dimen/dimens_18",
+        "layout_height": "@dimen/dimens_18"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_user_intro_tv",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_view_edit_profile",
+        "resolved_text": "View or edit profile"
+      },
+      {
+        "depth": 4,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_me_profile_red_tip",
+        "visibility": "gone",
+        "layout_width": "@dimen/dimens_8",
+        "layout_height": "@dimen/dimens_8"
+      },
+      {
+        "depth": 4,
+        "tag": "libx.android.design.core.featuring.LibxImageView",
+        "layout_width": "@dimen/dimens_12",
+        "layout_height": "@dimen/dimens_12",
+        "src": "@drawable/icon_me_profile_arrow_right"
+      },
+      {
+        "depth": 3,
+        "tag": "include",
+        "layout": "@layout/item_me_relations"
+      },
+      {
+        "depth": 3,
+        "tag": "include",
+        "layout": "@layout/item_me_vip_and_recharge_and_noble"
+      },
+      {
+        "depth": 3,
+        "tag": "include",
+        "layout": "@layout/item_me_common_function"
+      },
+      {
+        "depth": 3,
+        "tag": "include",
+        "layout": "@layout/item_me_games"
+      },
+      {
+        "depth": 3,
+        "tag": "libx.android.design.core.featuring.LibxLinearLayout",
+        "orientation": "vertical",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/ll_me_anchor",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/ic_anchor"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v2230_host_center",
+        "resolved_text": "Host Center"
+      },
+      {
+        "depth": 5,
+        "tag": "LinearLayout",
+        "orientation": "horizontal",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.image.fresco.widget.LibxFrescoImageView",
+        "id": "@id/iv_anchor_tips_icon",
+        "visibility": "gone",
+        "layout_width": "@dimen/dimens_20",
+        "layout_height": "@dimen/dimens_20"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_anchor_tips",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_anchor_red_tip",
+        "visibility": "gone",
+        "layout_width": "@dimen/dimens_8",
+        "layout_height": "@dimen/dimens_8"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/ll_me_union",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_agency"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v280_Agency",
+        "resolved_text": "My Agency"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_union_tip_text",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_union_tip",
+        "visibility": "gone",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/ll_party_center",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_party_center"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_party_center_desc",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "View",
+        "layout_width": "0.0dp",
+        "layout_height": "0.0dp"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_party_center_tip",
+        "visibility": "gone",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/ll_me_store",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_store"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v2210_store_tab",
+        "resolved_text": "Store"
+      },
+      {
+        "depth": 5,
+        "tag": "View",
+        "layout_width": "0.0dp",
+        "layout_height": "0.0dp"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_store_tip",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/ll_me_equipment",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_me_profile_backpack"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_equipment",
+        "resolved_text": "Backpack"
+      },
+      {
+        "depth": 5,
+        "tag": "View",
+        "layout_width": "0.0dp",
+        "layout_height": "0.0dp"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_equipment_tip",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/linear_wealth_level",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_me_profile_charm"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_my_level",
+        "resolved_text": "My Level"
+      },
+      {
+        "depth": 5,
+        "tag": "LinearLayout",
+        "orientation": "horizontal",
+        "visibility": "visible",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "com.voicemaker.main.me.view.WealthView",
+        "id": "@id/view_wealth",
+        "layout_width": "32.0dp",
+        "layout_height": "14.0dp"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_wealth_tip",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/linear_charm_level",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_me_profile_charm"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_my_level",
+        "resolved_text": "My Level"
+      },
+      {
+        "depth": 5,
+        "tag": "LinearLayout",
+        "orientation": "horizontal",
+        "visibility": "visible",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxImageView",
+        "id": "@id/image_charm_level",
+        "layout_width": "32.0dp",
+        "layout_height": "14.0dp"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_charm_tip",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/linear_ludo_game",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_me_profile_game"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_ludo_name",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v290_mine_page_game",
+        "resolved_text": "Games"
+      },
+      {
+        "depth": 4,
+        "tag": "FrameLayout",
+        "id": "@id/fl_invite_entrance",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_me_profile_share"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/inviteTitleTv",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "LinearLayout",
+        "orientation": "horizontal",
+        "id": "@id/ll_invite_entrance_num",
+        "visibility": "gone",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "FrameLayout",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 7,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_invite_entrance_num",
+        "background": "@drawable/bg_invite_entrance_num",
+        "layout_width": "wrap_content",
+        "layout_height": "@dimen/dimens_14"
+      },
+      {
+        "depth": 7,
+        "tag": "libx.android.image.fresco.widget.LibxFrescoImageView",
+        "id": "@id/icon_invite_reward_code",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/id_invite_reward_red_tip",
+        "visibility": "gone",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "FrameLayout",
+        "id": "@id/fl_invite_code",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_me_invite_code"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/inviteCodeTitleTv",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 4,
+        "tag": "libx.android.design.core.featuring.LibxLinearLayout",
+        "orientation": "horizontal",
+        "id": "@id/fl_recall_whale_invite_code",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_invite_code"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_recall_whale_invite_code_title",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "Space",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_recall_whale_invite_code_countdown",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/id_certification_centre_fl",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_me_profile_certification"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_certification_centre",
+        "resolved_text": "Verification center"
+      },
+      {
+        "depth": 5,
+        "tag": "LinearLayout",
+        "orientation": "horizontal",
+        "id": "@id/id_certification_centre_tips_ll",
+        "visibility": "gone",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_certification_centre_tips_tv",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "FrameLayout",
+        "id": "@id/id_online_customer_service",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_facebook"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_online_customer_service",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_connect_live_chat",
+        "resolved_text": "Online customer service"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/id_online_customer_service_tip",
+        "visibility": "gone",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "FrameLayout",
+        "id": "@id/id_me_settings_fl",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_me_profile_setting"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/me_setting",
+        "resolved_text": "Settings"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/id_me_settings_tip",
+        "visibility": "gone",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      }
+    ]
+  },
+  {
+    "layout": "fragment_main_me_female_new.xml",
+    "views": [
+      {
+        "depth": 0,
+        "tag": "com.voicemaker.main.widget.MainFitsWindowsRootFrameLayout",
+        "id": "@id/id_main_home_fragment_me",
+        "layout_width": "match_parent",
+        "layout_height": "match_parent"
+      },
+      {
+        "depth": 1,
+        "tag": "androidx.core.widget.NestedScrollView",
+        "id": "@id/id_nsv",
+        "layout_width": "match_parent",
+        "layout_height": "match_parent"
+      },
+      {
+        "depth": 2,
+        "tag": "LinearLayout",
+        "orientation": "vertical",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 3,
+        "tag": "FrameLayout",
+        "id": "@id/id_me_userinfo_fl",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 4,
+        "tag": "FrameLayout",
+        "layout_width": "@dimen/dimens_86",
+        "layout_height": "@dimen/dimens_86"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.clipping.RoundedClipFrameLayout",
+        "layout_width": "match_parent",
+        "layout_height": "match_parent"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.image.fresco.widget.LibxFrescoImageView",
+        "id": "@id/id_user_avatar_iv",
+        "layout_width": "match_parent",
+        "layout_height": "match_parent"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "id": "@id/iv_fake_warning",
+        "visibility": "gone",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/ic_fake_warning"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "orientation": "vertical",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "LinearLayout",
+        "orientation": "horizontal",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "com.biz.biz_colorful_name.ui.NicknameView",
+        "id": "@id/id_user_name_tv",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "ImageView",
+        "id": "@id/iv_me_vip",
+        "visibility": "visible",
+        "layout_width": "@dimen/dimens_42",
+        "layout_height": "@dimen/dimens_14"
+      },
+      {
+        "depth": 6,
+        "tag": "com.widget.SVipTagView",
+        "id": "@id/iv_svip",
+        "visibility": "gone",
+        "layout_width": "65.0dp",
+        "layout_height": "20.0dp"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.image.fresco.widget.LibxFrescoImageView",
+        "id": "@id/image_noble",
+        "visibility": "gone",
+        "layout_width": "@dimen/dimens_18",
+        "layout_height": "@dimen/dimens_18"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_user_intro_tv",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_view_edit_profile",
+        "resolved_text": "View or edit profile"
+      },
+      {
+        "depth": 4,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_me_profile_red_tip",
+        "visibility": "gone",
+        "layout_width": "@dimen/dimens_8",
+        "layout_height": "@dimen/dimens_8"
+      },
+      {
+        "depth": 4,
+        "tag": "libx.android.design.core.featuring.LibxImageView",
+        "layout_width": "@dimen/dimens_12",
+        "layout_height": "@dimen/dimens_12",
+        "src": "@drawable/icon_me_profile_arrow_right"
+      },
+      {
+        "depth": 3,
+        "tag": "include",
+        "layout": "@layout/item_me_relations"
+      },
+      {
+        "depth": 3,
+        "tag": "include",
+        "layout": "@layout/item_me_vip_and_recharge_and_noble"
+      },
+      {
+        "depth": 3,
+        "tag": "include",
+        "layout": "@layout/item_me_common_function"
+      },
+      {
+        "depth": 3,
+        "tag": "include",
+        "layout": "@layout/item_me_games"
+      },
+      {
+        "depth": 3,
+        "tag": "libx.android.design.core.featuring.LibxLinearLayout",
+        "orientation": "vertical",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/ll_me_growing",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_chat_growing"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_chat_growing_title",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v293_chat_growth",
+        "resolved_text": "Chat Growth"
+      },
+      {
+        "depth": 5,
+        "tag": "Space",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_tv_me_growing",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/id_certification_centre_fl",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_certification"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content",
+        "text": "@string/string_certification_centre",
+        "resolved_text": "Verification center"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_certification_centre_tips_tv",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "id": "@id/id_certification_centre_tips_icon",
+        "layout_width": "@dimen/dimens_20",
+        "layout_height": "@dimen/dimens_20",
+        "src": "@drawable/ic_give_cash"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/ll_me_anchor",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/ic_anchor"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v2230_host_center",
+        "resolved_text": "Host Center"
+      },
+      {
+        "depth": 5,
+        "tag": "LinearLayout",
+        "orientation": "horizontal",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.image.fresco.widget.LibxFrescoImageView",
+        "id": "@id/iv_anchor_tips_icon",
+        "visibility": "gone",
+        "layout_width": "@dimen/dimens_20",
+        "layout_height": "@dimen/dimens_20"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_anchor_tips",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_anchor_red_tip",
+        "visibility": "gone",
+        "layout_width": "@dimen/dimens_8",
+        "layout_height": "@dimen/dimens_8"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/ll_party_center",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_party_center"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_party_center_desc",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "View",
+        "layout_width": "0.0dp",
+        "layout_height": "0.0dp"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_party_center_tip",
+        "visibility": "gone",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/ll_me_union",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_agency"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v280_Agency",
+        "resolved_text": "My Agency"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_union_tip_text",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_union_tip",
+        "visibility": "gone",
+        "layout_width": "@dimen/dimens_8",
+        "layout_height": "@dimen/dimens_8"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/ll_me_store",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_store"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v2210_store_tab",
+        "resolved_text": "Store"
+      },
+      {
+        "depth": 5,
+        "tag": "View",
+        "layout_width": "0.0dp",
+        "layout_height": "0.0dp"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_store_tip",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/ll_me_equipment",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_backpack"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_equipment",
+        "resolved_text": "Backpack"
+      },
+      {
+        "depth": 5,
+        "tag": "View",
+        "layout_width": "0.0dp",
+        "layout_height": "0.0dp"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_equipment_tip",
+        "layout_width": "@dimen/dimens_8",
+        "layout_height": "@dimen/dimens_8"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/linear_wealth_level",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_charm"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_my_level",
+        "resolved_text": "My Level"
+      },
+      {
+        "depth": 5,
+        "tag": "LinearLayout",
+        "orientation": "horizontal",
+        "visibility": "visible",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "com.voicemaker.main.me.view.WealthView",
+        "id": "@id/view_wealth",
+        "layout_width": "32.0dp",
+        "layout_height": "14.0dp"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_wealth_tip",
+        "layout_width": "@dimen/dimens_8",
+        "layout_height": "@dimen/dimens_8"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/linear_charm_level",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_charm"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_my_level",
+        "resolved_text": "My Level"
+      },
+      {
+        "depth": 5,
+        "tag": "LinearLayout",
+        "orientation": "horizontal",
+        "visibility": "visible",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxImageView",
+        "id": "@id/image_charm_level",
+        "layout_width": "32.0dp",
+        "layout_height": "14.0dp"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_charm_tip",
+        "layout_width": "@dimen/dimens_8",
+        "layout_height": "@dimen/dimens_8"
+      },
+      {
+        "depth": 4,
+        "tag": "LinearLayout",
+        "id": "@id/linear_ludo_game",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_game"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_ludo_name",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v290_mine_page_game",
+        "resolved_text": "Games"
+      },
+      {
+        "depth": 4,
+        "tag": "FrameLayout",
+        "id": "@id/fl_invite_entrance",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_me_profile_share"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/inviteTitleTv",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "LinearLayout",
+        "orientation": "horizontal",
+        "id": "@id/ll_invite_entrance_num",
+        "visibility": "gone",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 6,
+        "tag": "FrameLayout",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 7,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_invite_entrance_num",
+        "background": "@drawable/bg_invite_entrance_num",
+        "layout_width": "wrap_content",
+        "layout_height": "@dimen/dimens_14"
+      },
+      {
+        "depth": 7,
+        "tag": "libx.android.image.fresco.widget.LibxFrescoImageView",
+        "id": "@id/icon_invite_reward_code",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24"
+      },
+      {
+        "depth": 6,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/id_invite_reward_red_tip",
+        "visibility": "gone",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "FrameLayout",
+        "id": "@id/fl_invite_code",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "24.0dp",
+        "layout_height": "24.0dp",
+        "src": "@drawable/icon_me_invite_code"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/inviteCodeTitleTv",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "Invitation code"
+      },
+      {
+        "depth": 4,
+        "tag": "libx.android.design.core.featuring.LibxLinearLayout",
+        "orientation": "horizontal",
+        "id": "@id/fl_recall_whale_invite_code",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_invite_code"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_recall_whale_invite_code_title",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "Space",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_recall_whale_invite_code_countdown",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 4,
+        "tag": "FrameLayout",
+        "id": "@id/id_online_customer_service",
+        "background": "@drawable/ripple_item_click",
+        "visibility": "gone"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_facebook"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_online_customer_service",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_connect_live_chat",
+        "resolved_text": "Online customer service"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/id_online_customer_service_tip",
+        "visibility": "gone",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      },
+      {
+        "depth": 4,
+        "tag": "FrameLayout",
+        "id": "@id/id_me_settings_fl",
+        "background": "@drawable/ripple_item_click"
+      },
+      {
+        "depth": 5,
+        "tag": "ImageView",
+        "layout_width": "@dimen/dimens_24",
+        "layout_height": "@dimen/dimens_24",
+        "src": "@drawable/icon_me_profile_setting"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/me_setting",
+        "resolved_text": "Settings"
+      },
+      {
+        "depth": 5,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/id_me_settings_tip",
+        "visibility": "gone",
+        "layout_width": "8.0dp",
+        "layout_height": "8.0dp"
+      }
+    ]
+  },
+  {
+    "layout": "item_me_relations.xml",
+    "views": [
+      {
+        "depth": 0,
+        "tag": "androidx.constraintlayout.widget.ConstraintLayout",
+        "layout_width": "match_parent",
+        "layout_height": "@dimen/dimens_55"
+      },
+      {
+        "depth": 1,
+        "tag": "LinearLayout",
+        "orientation": "vertical",
+        "id": "@id/ll_relation_following",
+        "layout_width": "0.0dp",
+        "layout_height": "@dimen/dimens_40"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_relation_following",
+        "layout_width": "wrap_content",
+        "layout_height": "0.0dp",
+        "text": "0"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v230_me_follow_tab",
+        "resolved_text": "Following"
+      },
+      {
+        "depth": 1,
+        "tag": "LinearLayout",
+        "orientation": "vertical",
+        "id": "@id/ll_relation_friends",
+        "layout_width": "0.0dp",
+        "layout_height": "@dimen/dimens_40"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_relation_friends",
+        "layout_width": "wrap_content",
+        "layout_height": "0.0dp",
+        "text": "0"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v230_me_friend_tab",
+        "resolved_text": "Friends"
+      },
+      {
+        "depth": 1,
+        "tag": "LinearLayout",
+        "orientation": "vertical",
+        "id": "@id/ll_relation_followers",
+        "layout_width": "0.0dp",
+        "layout_height": "@dimen/dimens_40"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/tv_relation_followers",
+        "layout_width": "wrap_content",
+        "layout_height": "0.0dp",
+        "text": "0"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v230_me_fans_tab",
+        "resolved_text": "Followers"
+      }
+    ]
+  },
+  {
+    "layout": "item_me_vip_and_recharge_and_noble.xml",
+    "views": [
+      {
+        "depth": 0,
+        "tag": "libx.android.design.core.featuring.LibxConstraintLayout",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 1,
+        "tag": "libx.android.design.core.featuring.LibxLinearLayout",
+        "id": "@id/ll_recharge",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v290_mine_page_recharge",
+        "resolved_text": "Recharge"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/text_first_recharge_tip",
+        "background": "@drawable/shape_ff418d_r20",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_me_first_recharge_tip",
+        "resolved_text": "Reward"
+      },
+      {
+        "depth": 2,
+        "tag": "androidx.legacy.widget.Space",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 2,
+        "tag": "com.recharge.LibxImageCoinBeanView",
+        "id": "@id/iv_coin",
+        "layout_width": "@dimen/dimens_16",
+        "layout_height": "@dimen/dimens_16",
+        "src": "@drawable/ic_common_coin_16"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_tv_recharge_coins",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxImageView",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "src": "@drawable/icon_me_profile_arrow_right"
+      },
+      {
+        "depth": 1,
+        "tag": "libx.android.design.core.featuring.LibxConstraintLayout",
+        "id": "@id/frame_vip",
+        "background": "@drawable/shape_vip_bg_r12",
+        "layout_width": "0.0dp",
+        "layout_height": "@dimen/dimens_68"
+      },
+      {
+        "depth": 2,
+        "tag": "FrameLayout",
+        "id": "@id/fl_vip_icon_layers",
+        "layout_width": "@dimen/dimens_62",
+        "layout_height": "@dimen/dimens_62"
+      },
+      {
+        "depth": 3,
+        "tag": "libx.android.image.fresco.widget.LibxFrescoImageView",
+        "id": "@id/iv_vip_icon",
+        "layout_width": "match_parent",
+        "layout_height": "match_parent"
+      },
+      {
+        "depth": 3,
+        "tag": "libx.android.image.fresco.widget.LibxFrescoImageView",
+        "id": "@id/iv_vip_icon_remind",
+        "layout_width": "match_parent",
+        "layout_height": "match_parent"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_vip_title",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v290_me_vip_center",
+        "resolved_text": "VIP/SVIP"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/item_vip_flag",
+        "layout_width": "0.0dp",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 1,
+        "tag": "libx.android.design.core.featuring.LibxConstraintLayout",
+        "id": "@id/frame_noble",
+        "background": "@drawable/shape_noble_bg_r12",
+        "layout_width": "0.0dp",
+        "layout_height": "@dimen/dimens_68"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxImageView",
+        "layout_width": "@dimen/dimens_60",
+        "layout_height": "@dimen/dimens_60",
+        "src": "@drawable/ic_aristocracy"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_noble_title",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/string_me_noble_text",
+        "resolved_text": "Aristocracy"
+      },
+      {
+        "depth": 2,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/item_noble_flag",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      }
+    ]
+  },
+  {
+    "layout": "item_me_common_function.xml",
+    "views": [
+      {
+        "depth": 0,
+        "tag": "libx.android.design.core.featuring.LibxConstraintLayout",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 1,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_tv_title",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v290_mine_page_commonly_feature",
+        "resolved_text": "General Tools"
+      },
+      {
+        "depth": 1,
+        "tag": "libx.android.design.recyclerview.LibxRecyclerView",
+        "id": "@id/id_rv_functions",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      }
+    ]
+  },
+  {
+    "layout": "item_me_games.xml",
+    "views": [
+      {
+        "depth": 0,
+        "tag": "libx.android.design.core.featuring.LibxConstraintLayout",
+        "id": "@id/id_item_me_games",
+        "visibility": "gone",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 1,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_tv_title",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "text": "@string/v290_mine_page_game",
+        "resolved_text": "Games"
+      },
+      {
+        "depth": 1,
+        "tag": "libx.android.design.core.featuring.LibxImageView",
+        "id": "@id/id_iv_arrow",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content",
+        "src": "@drawable/icon_me_profile_arrow_down"
+      },
+      {
+        "depth": 1,
+        "tag": "libx.android.design.recyclerview.LibxRecyclerView",
+        "id": "@id/id_rv_games",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      }
+    ]
+  },
+  {
+    "layout": "item_layout_me_function.xml",
+    "views": [
+      {
+        "depth": 0,
+        "tag": "androidx.constraintlayout.widget.ConstraintLayout",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 1,
+        "tag": "libx.android.image.fresco.widget.LibxFrescoImageView",
+        "id": "@id/id_fiv_icon",
+        "layout_width": "@dimen/dimens_52",
+        "layout_height": "@dimen/dimens_56"
+      },
+      {
+        "depth": 1,
+        "tag": "libx.android.design.core.featuring.LibxTextView",
+        "id": "@id/id_function_name",
+        "layout_width": "match_parent",
+        "layout_height": "wrap_content"
+      },
+      {
+        "depth": 1,
+        "tag": "libx.android.design.core.featuring.LibxView",
+        "id": "@id/view_red_tip",
+        "visibility": "gone",
+        "layout_width": "@dimen/dimens_12",
+        "layout_height": "@dimen/dimens_12"
+      },
+      {
+        "depth": 1,
+        "tag": "com.common.base.widget.main.widget.TipsCountView",
+        "id": "@id/tv_count",
+        "visibility": "gone",
+        "layout_width": "wrap_content",
+        "layout_height": "wrap_content"
+      }
+    ]
+  }
+]

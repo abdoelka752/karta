@@ -1,0 +1,8 @@
+{
+  "command_scope": "Only appUID10780, maximum10buffered lines; raw output discarded",
+  "returncode": 0,
+  "nonmarker_lines_discarded": 3,
+  "permission_denied": false,
+  "unknown_option": false,
+  "limitation": "Validates transport now; old probe did not count raw lines, so its exact raw-log coverage is unmeasured"
+}

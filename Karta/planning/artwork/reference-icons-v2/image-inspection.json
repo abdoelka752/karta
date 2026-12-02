@@ -1,0 +1,14 @@
+{
+  "mode": "RGBA",
+  "size": [
+    1161,
+    1354
+  ],
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "fully_transparent_fraction": 0.4864,
+  "sha256": "4a0005c365063e850ac5cfc37b7853102992f09d11a043cc0ab8b5e4c293602f",
+  "scope": "Review image only; no slicing or Unity import"
+}

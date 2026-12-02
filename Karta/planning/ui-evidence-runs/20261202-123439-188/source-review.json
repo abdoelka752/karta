@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "date": "2026-12-02",
+  "baseline_file_count": 153,
+  "baseline_changed_files": [
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomIdentity.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomPhotoPicker.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomWireframe.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiReviewCapture.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Editor/UiSetupRequests.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/UI/Room/RoomSocial.uss",
+    "AGENTS.md",
+    "planning/STATUS.md",
+    "planning/tools/verify_unity_ui.py"
+  ],
+  "preservation": {
+    "project_settings": {
+      "status": "PASS",
+      "tracked_files": 24
+    },
+    "unity_packages": {
+      "status": "PASS",
+      "tracked_files": 2
+    },
+    "domain_runtime": {
+      "status": "PASS",
+      "tracked_files": 29
+    },
+    "meta_guids": {
+      "status": "PASS",
+      "tracked_files": 67
+    },
+    "pure_test_source_hashes": {
+      "status": "PASS",
+      "drift": []
+    }
+  },
+  "additional_authored_documentation": [
+    "planning/89-ui-native-review-10.5.5.md",
+    "planning/14-engineering-research.md"
+  ],
+  "updated_test_evidence": "planning/backend/ronda-practice-test-result.json",
+  "native_run": "planning/ui-evidence-runs/20261202-123439-188",
+  "native_status": "PASS",
+  "captures": 220,
+  "local_checks": 311,
+  "device_status": "NOT RUN",
+  "limitations": [
+    "Baseline covers selected source/configuration/meta files, not every binary artwork or scene.",
+    "Native UI and pure local tests do not establish Android, accessibility, performance or backend correctness."
+  ]
+}

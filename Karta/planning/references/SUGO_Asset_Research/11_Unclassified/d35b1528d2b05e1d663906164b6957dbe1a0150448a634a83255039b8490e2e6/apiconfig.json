@@ -1,0 +1,41 @@
+{
+  "rpc": {
+    "ip": "rpc.voicemaker.media",
+    "port": "443"
+  },
+  "rpc-ph": {
+    "ip": "rpc.voicelinkhub.net",
+    "port": "443"
+  },
+  "rpc-ae": {
+    "ip": "rpc.q0w8e6r4t2.xyz",
+    "port": "443"
+  },
+  "image_origin": "https://oss-image.voicemaker.media/",
+  "web_h5": "https://web-app.voicemaker.media",
+  "im_image_origin": "https://oss-im-image.voicemaker.media",
+  "share": "https://m-share.sugo.com",
+  "official_url": "https://www.voicemaker.media",
+  "privacy": "https://www.voicemaker.media/privacy.html",
+  "terms": "https://www.voicemaker.media/terms.html",
+  "platform": "https://www.voicemaker.media/platform-guidelines.html",
+  "children_policy": "https://www.voicemaker.media/child_safety_policy.html",
+  "sso": [
+    {
+      "ip": "47.241.236.76",
+      "port": "80"
+    },
+    {
+      "ip": "47.241.236.76",
+      "port": "443"
+    },
+    {
+      "ip": "47.241.232.164",
+      "port": "80"
+    },
+    {
+      "ip": "47.241.232.164",
+      "port": "443"
+    }
+  ]
+}

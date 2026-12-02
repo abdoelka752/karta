@@ -1,0 +1,97 @@
+{
+  "official-ps-game.png": {
+    "width": 965,
+    "height": 1707,
+    "format": "PNG"
+  },
+  "official-ps-lobby.png": {
+    "width": 965,
+    "height": 1707,
+    "format": "PNG"
+  },
+  "official-screenshot.png": {
+    "width": 2014,
+    "height": 1022,
+    "format": "PNG"
+  },
+  "play-01.jpg": {
+    "width": 347,
+    "height": 592,
+    "format": "JPEG"
+  },
+  "play-02.jpg": {
+    "width": 347,
+    "height": 592,
+    "format": "JPEG"
+  },
+  "play-03.jpg": {
+    "width": 347,
+    "height": 592,
+    "format": "JPEG"
+  },
+  "play-04.jpg": {
+    "width": 347,
+    "height": 592,
+    "format": "JPEG"
+  },
+  "play-05.jpg": {
+    "width": 347,
+    "height": 592,
+    "format": "JPEG"
+  },
+  "play-06.jpg": {
+    "width": 347,
+    "height": 592,
+    "format": "JPEG"
+  },
+  "play-07.jpg": {
+    "width": 1010,
+    "height": 592,
+    "format": "JPEG"
+  },
+  "play-08.jpg": {
+    "width": 333,
+    "height": 592,
+    "format": "JPEG"
+  },
+  "appstore-gb-01.jpg": {
+    "width": 392,
+    "height": 696,
+    "format": "JPEG"
+  },
+  "appstore-gb-02.jpg": {
+    "width": 392,
+    "height": 696,
+    "format": "JPEG"
+  },
+  "appstore-gb-03.jpg": {
+    "width": 392,
+    "height": 696,
+    "format": "JPEG"
+  },
+  "appstore-gb-04.jpg": {
+    "width": 392,
+    "height": 696,
+    "format": "JPEG"
+  },
+  "appstore-gb-05.jpg": {
+    "width": 392,
+    "height": 696,
+    "format": "JPEG"
+  },
+  "appstore-gb-06.jpg": {
+    "width": 392,
+    "height": 696,
+    "format": "JPEG"
+  },
+  "appstore-gb-07.png": {
+    "width": 392,
+    "height": 696,
+    "format": "PNG"
+  },
+  "appstore-gb-08.png": {
+    "width": 392,
+    "height": 696,
+    "format": "PNG"
+  }
+}

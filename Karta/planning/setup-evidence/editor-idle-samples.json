@@ -1,0 +1,50 @@
+﻿[
+    {
+        "At":  "2026-11-29T18:06:10.6176943+00:00",
+        "PID":  9276,
+        "WindowTitle":  "Opening project...",
+        "Responding":  true,
+        "EditorWorkingSetMB":  330,
+        "CPUSeconds":  8.8
+    },
+    {
+        "At":  "2026-11-29T18:06:15.7973217+00:00",
+        "PID":  9276,
+        "WindowTitle":  "Opening project...",
+        "Responding":  true,
+        "EditorWorkingSetMB":  330,
+        "CPUSeconds":  9
+    },
+    {
+        "At":  "2026-11-29T18:06:20.9108371+00:00",
+        "PID":  9276,
+        "WindowTitle":  "Opening project...",
+        "Responding":  true,
+        "EditorWorkingSetMB":  330.1,
+        "CPUSeconds":  9.2
+    },
+    {
+        "At":  "2026-11-29T18:06:26.0395342+00:00",
+        "PID":  9276,
+        "WindowTitle":  "Opening project...",
+        "Responding":  true,
+        "EditorWorkingSetMB":  330.1,
+        "CPUSeconds":  9.4
+    },
+    {
+        "At":  "2026-11-29T18:06:31.0951061+00:00",
+        "PID":  9276,
+        "WindowTitle":  "Opening project...",
+        "Responding":  true,
+        "EditorWorkingSetMB":  334.9,
+        "CPUSeconds":  12.9
+    },
+    {
+        "At":  "2026-11-29T18:06:36.2056936+00:00",
+        "PID":  9276,
+        "WindowTitle":  "Opening project...",
+        "Responding":  true,
+        "EditorWorkingSetMB":  354.7,
+        "CPUSeconds":  15.4
+    }
+]

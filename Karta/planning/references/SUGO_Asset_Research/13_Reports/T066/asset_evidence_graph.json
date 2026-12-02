@@ -1,0 +1,4280 @@
+{
+  "task": "T066",
+  "loading_graph": "asset_loader_call_graph.json",
+  "known_candidate_urls": "resource_url_candidates.json",
+  "url_cache_results": "svga_url_cache_mappings.json",
+  "runtime_events": "screen_runtime_events.json",
+  "hypothesis_prior_basis": "Subjective engineering probabilities for test prioritization, not measured population statistics",
+  "hero_hypotheses": [
+    {
+      "id": "remote_layers",
+      "prior": 0.75,
+      "description": "Server-selected background/pedestal plus animated foreground image",
+      "evidence_likelihood": 0.95,
+      "posterior": 0.9576612903225806,
+      "probability_basis": "Explicit engineering judgment, not empirical probability"
+    },
+    {
+      "id": "single_composition",
+      "prior": 0.2,
+      "description": "One baked animation supplies almost the whole hero",
+      "evidence_likelihood": 0.15,
+      "posterior": 0.040322580645161296,
+      "probability_basis": "Explicit engineering judgment, not empirical probability"
+    },
+    {
+      "id": "native_gpu",
+      "prior": 0.05,
+      "description": "Native PAG/Unity/custom GPU effect supplies the hero",
+      "evidence_likelihood": 0.03,
+      "posterior": 0.002016129032258065,
+      "probability_basis": "Explicit engineering judgment, not empirical probability"
+    }
+  ],
+  "ranked_executed_tests": [
+    {
+      "id": "resolve_source_aliases",
+      "cost_units": 1,
+      "expected_uncertainty_reduction": 0.8,
+      "observation": "detail endpoint + dynamic/static fields + origin constructor resolved",
+      "priority_value": 0.8
+    },
+    {
+      "id": "partial_layer_and_motion",
+      "cost_units": 2,
+      "expected_uncertainty_reduction": 0.4,
+      "observation": "16 frames,6 candidates; no independent geometry/source confirmation",
+      "priority_value": 0.2
+    },
+    {
+      "id": "synchronized_theme_log",
+      "cost_units": 2,
+      "expected_uncertainty_reduction": 0.15,
+      "observation": "Controlled transition confirmed,0theme identifier observations",
+      "priority_value": 0.075
+    }
+  ],
+  "vision": {
+    "source_video_sha256": "f946ce14852b14a8454e093bdb34ea69d5e4d8f2376c2a4c32082085669ce562",
+    "sample_count": 16,
+    "dynamic_fraction": 0.26834881068752037,
+    "candidate_regions": [
+      {
+        "path": "SUGO_Asset_Research/03_VIP/Entry_Effects/27eae30bccfe1818b7c024836f3bdf2e46846fe1cb631e3684969ab13c80f998/ic_chat_room_entrance_svip7_head.webp",
+        "sha256": "27eae30bccfe1818b7c024836f3bdf2e46846fe1cb631e3684969ab13c80f998",
+        "filename": "ic_chat_room_entrance_svip7_head.webp",
+        "original_format": "WEBP",
+        "reason": "Targeted native same-tier / known membership surface candidate; source/state alone does not prove hero layer use",
+        "frame_durations_ms": [],
+        "source_pre_scale": 1.0,
+        "regions": [
+          {
+            "source_rect": [
+              0,
+              0,
+              60,
+              60
+            ],
+            "source_coverage": 0.25,
+            "scale": 0.5,
+            "target_rect": [
+              99,
+              99,
+              30,
+              30
+            ],
+            "gray_correlation": 0.9574328064918518,
+            "edge_overlap": 0.1790633608815427,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-0",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              60.0,
+              60.0
+            ]
+          },
+          {
+            "source_rect": [
+              60,
+              60,
+              120,
+              120
+            ],
+            "source_coverage": 0.25,
+            "scale": 0.75,
+            "target_rect": [
+              173,
+              98,
+              45,
+              45
+            ],
+            "gray_correlation": 0.9379032850265503,
+            "edge_overlap": 0.17848101265822786,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-8",
+            "original_source_rect": [
+              60.0,
+              60.0,
+              120.0,
+              120.0
+            ]
+          },
+          {
+            "source_rect": [
+              0,
+              0,
+              60,
+              60
+            ],
+            "source_coverage": 0.25,
+            "scale": 0.5,
+            "target_rect": [
+              99,
+              99,
+              30,
+              30
+            ],
+            "gray_correlation": 0.9576780200004578,
+            "edge_overlap": 0.17222222222222222,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-15",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              60.0,
+              60.0
+            ]
+          },
+          {
+            "source_rect": [
+              60,
+              0,
+              120,
+              60
+            ],
+            "source_coverage": 0.25,
+            "scale": 0.5,
+            "target_rect": [
+              146,
+              128,
+              30,
+              30
+            ],
+            "gray_correlation": 0.9457860589027405,
+            "edge_overlap": 0.171990171990172,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-15",
+            "original_source_rect": [
+              60.0,
+              0.0,
+              120.0,
+              60.0
+            ]
+          },
+          {
+            "source_rect": [
+              0,
+              60,
+              60,
+              120
+            ],
+            "source_coverage": 0.25,
+            "scale": 0.75,
+            "target_rect": [
+              138,
+              99,
+              45,
+              45
+            ],
+            "gray_correlation": 0.9221726655960083,
+            "edge_overlap": 0.16613076098606644,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-8",
+            "original_source_rect": [
+              0.0,
+              60.0,
+              60.0,
+              120.0
+            ]
+          }
+        ]
+      },
+      {
+        "path": "SUGO_Asset_Research/03_VIP/Labels/646be8261f1e9110c799bb4ba38c8c5fbfe6702ecb1ede2592b11a460f371146/bg_svip_upgrade_tip_img_level_7.webp",
+        "sha256": "646be8261f1e9110c799bb4ba38c8c5fbfe6702ecb1ede2592b11a460f371146",
+        "filename": "bg_svip_upgrade_tip_img_level_7.webp",
+        "original_format": "WEBP",
+        "reason": "Targeted native same-tier / known membership surface candidate; source/state alone does not prove hero layer use",
+        "frame_durations_ms": [],
+        "source_pre_scale": 0.44742729306487694,
+        "regions": [
+          {
+            "source_rect": [
+              153,
+              0,
+              307,
+              200
+            ],
+            "source_coverage": 0.250814332247557,
+            "scale": 1.0,
+            "target_rect": [
+              103,
+              53,
+              154,
+              200
+            ],
+            "gray_correlation": 0.8008127212524414,
+            "edge_overlap": 0.09194560669456067,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-8",
+            "original_source_rect": [
+              341.96,
+              0.0,
+              686.14,
+              447.0
+            ]
+          },
+          {
+            "source_rect": [
+              0,
+              0,
+              153,
+              200
+            ],
+            "source_coverage": 0.249185667752443,
+            "scale": 1.0,
+            "target_rect": [
+              73,
+              51,
+              153,
+              200
+            ],
+            "gray_correlation": 0.7854540348052979,
+            "edge_overlap": 0.08673577321768564,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-8",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              341.96,
+              447.0
+            ]
+          },
+          {
+            "source_rect": [
+              0,
+              0,
+              153,
+              200
+            ],
+            "source_coverage": 0.249185667752443,
+            "scale": 1.0,
+            "target_rect": [
+              68,
+              54,
+              153,
+              200
+            ],
+            "gray_correlation": 0.7927695512771606,
+            "edge_overlap": 0.08459894251321859,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-15",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              341.96,
+              447.0
+            ]
+          },
+          {
+            "source_rect": [
+              153,
+              0,
+              307,
+              200
+            ],
+            "source_coverage": 0.250814332247557,
+            "scale": 1.0,
+            "target_rect": [
+              106,
+              61,
+              154,
+              200
+            ],
+            "gray_correlation": 0.7815855741500854,
+            "edge_overlap": 0.08336515209367443,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "median",
+            "original_source_rect": [
+              341.96,
+              0.0,
+              686.14,
+              447.0
+            ]
+          },
+          {
+            "source_rect": [
+              153,
+              0,
+              307,
+              200
+            ],
+            "source_coverage": 0.250814332247557,
+            "scale": 1.0,
+            "target_rect": [
+              94,
+              64,
+              154,
+              200
+            ],
+            "gray_correlation": 0.7786596417427063,
+            "edge_overlap": 0.08175690367471189,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-15",
+            "original_source_rect": [
+              341.96,
+              0.0,
+              686.14,
+              447.0
+            ]
+          }
+        ]
+      },
+      {
+        "path": "SUGO_Asset_Research/03_VIP/Labels/7c6a786ee128251323fac9593fcb15525ff6f58ac60a5f297e3caae39273f6c1/bg_svip_upgrade_tip_img_level_7_new.webp",
+        "sha256": "7c6a786ee128251323fac9593fcb15525ff6f58ac60a5f297e3caae39273f6c1",
+        "filename": "bg_svip_upgrade_tip_img_level_7_new.webp",
+        "original_format": "WEBP",
+        "reason": "Targeted native same-tier / known membership surface candidate; source/state alone does not prove hero layer use",
+        "frame_durations_ms": [],
+        "source_pre_scale": 0.29828486204325133,
+        "regions": [
+          {
+            "source_rect": [
+              0,
+              0,
+              153,
+              200
+            ],
+            "source_coverage": 0.249185667752443,
+            "scale": 0.5,
+            "target_rect": [
+              95,
+              156,
+              76,
+              100
+            ],
+            "gray_correlation": 0.8320526480674744,
+            "edge_overlap": 0.10790212595266747,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-8",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              512.93,
+              670.5
+            ]
+          },
+          {
+            "source_rect": [
+              0,
+              0,
+              153,
+              200
+            ],
+            "source_coverage": 0.249185667752443,
+            "scale": 0.5,
+            "target_rect": [
+              131,
+              146,
+              76,
+              100
+            ],
+            "gray_correlation": 0.8311851024627686,
+            "edge_overlap": 0.10734732824427481,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "median",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              512.93,
+              670.5
+            ]
+          },
+          {
+            "source_rect": [
+              0,
+              0,
+              153,
+              200
+            ],
+            "source_coverage": 0.249185667752443,
+            "scale": 1.25,
+            "target_rect": [
+              60,
+              117,
+              191,
+              250
+            ],
+            "gray_correlation": 0.7413415908813477,
+            "edge_overlap": 0.0940189563133239,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-8",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              512.93,
+              670.5
+            ]
+          },
+          {
+            "source_rect": [
+              0,
+              0,
+              153,
+              200
+            ],
+            "source_coverage": 0.249185667752443,
+            "scale": 1.25,
+            "target_rect": [
+              64,
+              116,
+              191,
+              250
+            ],
+            "gray_correlation": 0.7378285527229309,
+            "edge_overlap": 0.09360955825934451,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-15",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              512.93,
+              670.5
+            ]
+          },
+          {
+            "source_rect": [
+              0,
+              0,
+              153,
+              200
+            ],
+            "source_coverage": 0.249185667752443,
+            "scale": 1.25,
+            "target_rect": [
+              64,
+              116,
+              191,
+              250
+            ],
+            "gray_correlation": 0.7384079694747925,
+            "edge_overlap": 0.0922399559713814,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-0",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              512.93,
+              670.5
+            ]
+          }
+        ]
+      },
+      {
+        "path": "SUGO_Asset_Research/03_VIP/Web_Page_Resources/2fd83e51f717676366c7cf3f829298cae5c53b5753c992f2064cdd7a5fd56e05/05c48025.webp",
+        "sha256": "2fd83e51f717676366c7cf3f829298cae5c53b5753c992f2064cdd7a5fd56e05",
+        "filename": "05c48025.webp",
+        "original_format": "WEBP",
+        "reason": "Targeted native same-tier / known membership surface candidate; source/state alone does not prove hero layer use",
+        "frame_durations_ms": [
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62,
+          62
+        ],
+        "source_pre_scale": 0.5333333333333333,
+        "regions": [
+          {
+            "source_rect": [
+              200,
+              133,
+              400,
+              267
+            ],
+            "source_coverage": 0.250936329588015,
+            "scale": 0.75,
+            "target_rect": [
+              73,
+              103,
+              150,
+              100
+            ],
+            "gray_correlation": 0.9838660359382629,
+            "edge_overlap": 0.045762037405491444,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-36",
+            "target_sample": "median",
+            "original_source_rect": [
+              375.0,
+              249.38,
+              750.0,
+              500.62
+            ]
+          },
+          {
+            "source_rect": [
+              200,
+              0,
+              400,
+              133
+            ],
+            "source_coverage": 0.24906367041198502,
+            "scale": 0.5,
+            "target_rect": [
+              100,
+              75,
+              100,
+              66
+            ],
+            "gray_correlation": 0.9867194294929504,
+            "edge_overlap": 0.04470854555744199,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "median",
+            "original_source_rect": [
+              375.0,
+              0.0,
+              750.0,
+              249.38
+            ]
+          },
+          {
+            "source_rect": [
+              200,
+              0,
+              400,
+              133
+            ],
+            "source_coverage": 0.24906367041198502,
+            "scale": 0.5,
+            "target_rect": [
+              117,
+              121,
+              100,
+              66
+            ],
+            "gray_correlation": 0.9848085641860962,
+            "edge_overlap": 0.04221954161640531,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-0",
+            "original_source_rect": [
+              375.0,
+              0.0,
+              750.0,
+              249.38
+            ]
+          },
+          {
+            "source_rect": [
+              0,
+              0,
+              400,
+              267
+            ],
+            "source_coverage": 1.0,
+            "scale": 0.5,
+            "target_rect": [
+              46,
+              96,
+              200,
+              134
+            ],
+            "gray_correlation": 0.9663946628570557,
+            "edge_overlap": 0.04088150750558927,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-24",
+            "target_sample": "sample-8",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              750.0,
+              500.62
+            ]
+          },
+          {
+            "source_rect": [
+              200,
+              0,
+              400,
+              133
+            ],
+            "source_coverage": 0.24906367041198502,
+            "scale": 0.5,
+            "target_rect": [
+              95,
+              80,
+              100,
+              66
+            ],
+            "gray_correlation": 0.9865431189537048,
+            "edge_overlap": 0.0399002493765586,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-8",
+            "original_source_rect": [
+              375.0,
+              0.0,
+              750.0,
+              249.38
+            ]
+          }
+        ],
+        "animation_motion": {
+          "status": "Declared-timing samples, black compositing background",
+          "cycle_seconds": 2.976,
+          "declared_loop": 0,
+          "fingerprint": [
+            {
+              "seconds": 0.5189017921146953,
+              "energy": 0.000607018475420773
+            },
+            {
+              "seconds": 1.0378035842293907,
+              "energy": 0.0007501069339923561
+            },
+            {
+              "seconds": 1.5999471923536441,
+              "energy": 0.000758047797717154
+            },
+            {
+              "seconds": 2.1188489844683396,
+              "energy": 0.0006179371848702431
+            },
+            {
+              "seconds": 2.637750776583035,
+              "energy": 0.000507910328451544
+            },
+            {
+              "seconds": 3.1998943847072883,
+              "energy": 0.0005410481826402247
+            },
+            {
+              "seconds": 3.7187961768219835,
+              "energy": 0.0006358805112540722
+            },
+            {
+              "seconds": 4.237697968936679,
+              "energy": 0.0006594741134904325
+            },
+            {
+              "seconds": 4.799841577060932,
+              "energy": 0.0005958707188256085
+            },
+            {
+              "seconds": 5.318743369175627,
+              "energy": 0.00047744487528689206
+            },
+            {
+              "seconds": 5.837645161290323,
+              "energy": 0.0004384277272038162
+            },
+            {
+              "seconds": 6.3997887694145765,
+              "energy": 0.0005494471988640726
+            },
+            {
+              "seconds": 6.918690561529272,
+              "energy": 0.0007462127832695842
+            },
+            {
+              "seconds": 7.437592353643967,
+              "energy": 0.0007612546323798597
+            },
+            {
+              "seconds": 7.99973596176822,
+              "energy": 0.0006320627871900797
+            }
+          ],
+          "limitation": "Different background/geometry can change energy; not a renderer-equivalent identity test"
+        },
+        "motion_comparison": {
+          "mean_absolute_motion_difference": 0.04737327747473804,
+          "sample_count": 15,
+          "status": "Motion evidence only; geometry/source/decoder evidence also required"
+        }
+      },
+      {
+        "path": "SUGO_Asset_Research/03_VIP/Web_Page_Resources/b4fbe35edcd8990bc24451cafd6734dd5695edac97d14ab7a1432255d8c9da70/2ff993d2.png",
+        "sha256": "b4fbe35edcd8990bc24451cafd6734dd5695edac97d14ab7a1432255d8c9da70",
+        "filename": "2ff993d2.png",
+        "original_format": "PNG",
+        "reason": "Targeted native same-tier / known membership surface candidate; source/state alone does not prove hero layer use",
+        "frame_durations_ms": [],
+        "source_pre_scale": 0.8385744234800838,
+        "regions": [
+          {
+            "source_rect": [
+              133,
+              200,
+              267,
+              400
+            ],
+            "source_coverage": 0.250936329588015,
+            "scale": 0.5,
+            "target_rect": [
+              113,
+              146,
+              67,
+              100
+            ],
+            "gray_correlation": 0.8850969076156616,
+            "edge_overlap": 0.06750823271130625,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-15",
+            "original_source_rect": [
+              158.6,
+              238.5,
+              318.4,
+              477.0
+            ]
+          },
+          {
+            "source_rect": [
+              133,
+              200,
+              267,
+              400
+            ],
+            "source_coverage": 0.250936329588015,
+            "scale": 0.5,
+            "target_rect": [
+              113,
+              146,
+              67,
+              100
+            ],
+            "gray_correlation": 0.8852503895759583,
+            "edge_overlap": 0.06710310965630115,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-0",
+            "original_source_rect": [
+              158.6,
+              238.5,
+              318.4,
+              477.0
+            ]
+          },
+          {
+            "source_rect": [
+              133,
+              0,
+              267,
+              200
+            ],
+            "source_coverage": 0.250936329588015,
+            "scale": 0.5,
+            "target_rect": [
+              101,
+              89,
+              67,
+              100
+            ],
+            "gray_correlation": 0.9504452347755432,
+            "edge_overlap": 0.05720492396813903,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "median",
+            "original_source_rect": [
+              158.6,
+              0.0,
+              318.4,
+              238.5
+            ]
+          },
+          {
+            "source_rect": [
+              0,
+              0,
+              267,
+              400
+            ],
+            "source_coverage": 1.0,
+            "scale": 0.5,
+            "target_rect": [
+              103,
+              80,
+              134,
+              200
+            ],
+            "gray_correlation": 0.8760576248168945,
+            "edge_overlap": 0.0550951503990178,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-8",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              318.4,
+              477.0
+            ]
+          },
+          {
+            "source_rect": [
+              0,
+              0,
+              133,
+              200
+            ],
+            "source_coverage": 0.24906367041198502,
+            "scale": 0.5,
+            "target_rect": [
+              157,
+              86,
+              66,
+              100
+            ],
+            "gray_correlation": 0.9266616702079773,
+            "edge_overlap": 0.05314009661835749,
+            "alpha_mask_used": true,
+            "status": "Candidate subregion only; never automatic identity confirmation",
+            "source_sample": "frame-0",
+            "target_sample": "sample-8",
+            "original_source_rect": [
+              0.0,
+              0.0,
+              158.6,
+              238.5
+            ]
+          }
+        ]
+      },
+      {
+        "path": "SUGO_Asset_Research/03_VIP/Web_Page_Resources/7580d607fde48bac62c0384c71c61bd47e178787f39d4550a19e732224c8f8b8/419f94e2.png",
+        "sha256": "7580d607fde48bac62c0384c71c61bd47e178787f39d4550a19e732224c8f8b8",
+        "filename": "419f94e2.png",
+        "original_format": "PNG",
+        "reason": "Targeted native same-tier / known membership surface candidate; source/state alone does not prove hero layer use",
+        "frame_durations_ms": [],
+        "source_pre_scale": 0.352112676056338,
+        "regions": []
+      }
+    ],
+    "identity_status": "Unresolved; all similarity results remain candidates"
+  },
+  "tool_prerequisites": "diagnostic-prerequisites.json",
+  "blocked_or_low_value_tests": [
+    {
+      "tool": "Frida/Layout Inspector/RenderDoc/AGI",
+      "reason": "Release not debuggable; no WebView devtools socket/authorized debug build; no attachment attempted"
+    },
+    {
+      "tool": "PCAPdroid",
+      "reason": "Not installed; metadata-only capture would not expose encrypted URL paths; no VPN installation/setup"
+    },
+    {
+      "tool": "Perfetto",
+      "reason": "Could correlate scheduling/render activity, not reveal the missing image URL or export textures; existing synchronized recording answers timing question"
+    },
+    {
+      "tool": "Ghidra",
+      "reason": "Missing input data identified before browser decode; no unexplained native loader question justifies binary decompilation"
+    }
+  ],
+  "new_original_resources_recovered": 0,
+  "nodes": [
+    {
+      "id": "ui_svip7",
+      "kind": "Screen",
+      "label": "Observed SVIP7 hero, ordinary carousel selection",
+      "status": "Confirmed"
+    },
+    {
+      "id": "selected_entry",
+      "kind": "UI state",
+      "label": "Selected membership entry with visible SVIP7",
+      "status": "Confirmed"
+    },
+    {
+      "id": "request_detail",
+      "kind": "Request contract",
+      "label": "36828.sJ = GET /api/svip/detail via79282.b and proxyMaker",
+      "status": "Confirmed static contract; not queried"
+    },
+    {
+      "id": "config",
+      "kind": "Configuration",
+      "label": "requestResult.data.value.config entries",
+      "status": "Confirmed static field path; runtime contents unavailable"
+    },
+    {
+      "id": "backgroundCutout",
+      "kind": "Resource identifier",
+      "label": "selectedEntry.svipTheme.backgroundCutout",
+      "actual_value": null,
+      "status": "Unresolved value"
+    },
+    {
+      "id": "medalBottom",
+      "kind": "Resource identifier",
+      "label": "selectedEntry.svipTheme.medalBottom, modern branch",
+      "actual_value": null,
+      "status": "Unresolved value"
+    },
+    {
+      "id": "dynamicImage",
+      "kind": "Resource identifier",
+      "label": "selectedEntry.dynamicImage, Android/normal branch",
+      "actual_value": null,
+      "status": "Unresolved value"
+    },
+    {
+      "id": "staticImage",
+      "kind": "Resource identifier",
+      "label": "selectedEntry.staticImage, old-iOS fallback",
+      "actual_value": null,
+      "status": "Unresolved value"
+    },
+    {
+      "id": "url_helper",
+      "kind": "Loader",
+      "label": "39430.xn; HTTPS passthrough or origin/path + x-oss-process transform",
+      "status": "Confirmed static contract"
+    },
+    {
+      "id": "origin",
+      "kind": "URL origin",
+      "label": "__SG_DYNAMIC_DOMAIN__.config.imageOrigin override; otherwise host-derived oss-image suffix",
+      "actual_value": null,
+      "status": "Unresolved current runtime override"
+    },
+    {
+      "id": "hero_url",
+      "kind": "URL",
+      "label": "Actual hero resource URL",
+      "actual_value": null,
+      "status": "Unresolved"
+    },
+    {
+      "id": "browser_decoder",
+      "kind": "Decoder",
+      "label": "WebView HTML image/CSS decoder; actual encoding unknown",
+      "status": "Probable runtime path backed by static component"
+    },
+    {
+      "id": "css_layers",
+      "kind": "Renderer",
+      "label": "CSS background + pedestal image + dynamic foreground + native HTML text/control overlays",
+      "status": "Confirmed static composition; exact runtime branch uninspected"
+    },
+    {
+      "id": "pixels",
+      "kind": "Final pixels",
+      "label": "Recorded SVIP7 animated dragon/arch/pedestal",
+      "status": "Confirmed"
+    },
+    {
+      "id": "svga_key",
+      "kind": "Cache key",
+      "label": "MD5 of Java URL.toString UTF8",
+      "actual_value": null,
+      "status": "Confirmed library contract, not assigned to hero"
+    },
+    {
+      "id": "all_slide_sources",
+      "kind": "DOM resource assignments",
+      "label": "renderList config assigns img/background sources for multiple slides; no explicit lazy attr in inspected markup",
+      "status": "Confirmed static; actual preload/cache timing not captured"
+    },
+    {
+      "id": "candidate-url-0",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/0169caaf.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-feb3d6d9e06b83cf1b09960be3666a2943503e5b1d7e56c7b919d566dac02ea2",
+      "kind": "Preserved file hash",
+      "sha256": "feb3d6d9e06b83cf1b09960be3666a2943503e5b1d7e56c7b919d566dac02ea2",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-3256157f4070ab8ddd21833612933f40",
+      "kind": "Computed cache key",
+      "value": "3256157f4070ab8ddd21833612933f40",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-1",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/04127fc7.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-eb73c3a2736efea697f76a4155801c120dc4f5957f3497889714b970c1c4e23b",
+      "kind": "Preserved file hash",
+      "sha256": "eb73c3a2736efea697f76a4155801c120dc4f5957f3497889714b970c1c4e23b",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-be22ed9d820fddd8d3182634efd61d7b",
+      "kind": "Computed cache key",
+      "value": "be22ed9d820fddd8d3182634efd61d7b",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-2",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/05c48025.webp",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-2fd83e51f717676366c7cf3f829298cae5c53b5753c992f2064cdd7a5fd56e05",
+      "kind": "Preserved file hash",
+      "sha256": "2fd83e51f717676366c7cf3f829298cae5c53b5753c992f2064cdd7a5fd56e05",
+      "format": "WEBP"
+    },
+    {
+      "id": "computed-md5-d33d13ab1b2f0c1c443e6123fe6ea1dc",
+      "kind": "Computed cache key",
+      "value": "d33d13ab1b2f0c1c443e6123fe6ea1dc",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-3",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/07b427b6.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-e24b4385d98330afe7fbd014635fc2584e0acd25da9ea311896b6f08a4d2dff2",
+      "kind": "Preserved file hash",
+      "sha256": "e24b4385d98330afe7fbd014635fc2584e0acd25da9ea311896b6f08a4d2dff2",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-5c3bc85c14b4c53e2d32590028afcc33",
+      "kind": "Computed cache key",
+      "value": "5c3bc85c14b4c53e2d32590028afcc33",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-4",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/0a2a15ea.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-8e6ccc831feeb38949f299b36092ffe8046de7641943a7686ddf6cec3e39d46b",
+      "kind": "Preserved file hash",
+      "sha256": "8e6ccc831feeb38949f299b36092ffe8046de7641943a7686ddf6cec3e39d46b",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-c36fdd601c0df6bf41cf3e762c300f22",
+      "kind": "Computed cache key",
+      "value": "c36fdd601c0df6bf41cf3e762c300f22",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-5",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/0c3b0dd4.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-bd6f2c8440440370ce71557859629162c71e376c95199f810f68211f16b44947",
+      "kind": "Preserved file hash",
+      "sha256": "bd6f2c8440440370ce71557859629162c71e376c95199f810f68211f16b44947",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-a02015d14fc45d1c5c42441c650c5b9b",
+      "kind": "Computed cache key",
+      "value": "a02015d14fc45d1c5c42441c650c5b9b",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-6",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/0d7a548f.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-b20d4f68174f8c30608a5192463854c04dc2ce49364e57330d897552e12f8a03",
+      "kind": "Preserved file hash",
+      "sha256": "b20d4f68174f8c30608a5192463854c04dc2ce49364e57330d897552e12f8a03",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-b1531e2b64a1e37bc6343ae3a9bf24db",
+      "kind": "Computed cache key",
+      "value": "b1531e2b64a1e37bc6343ae3a9bf24db",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-7",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/11041f9b.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-6f5f309759e4bf546830c9c1c7ef877dc210427f6394a4bdb5141d83f3282720",
+      "kind": "Preserved file hash",
+      "sha256": "6f5f309759e4bf546830c9c1c7ef877dc210427f6394a4bdb5141d83f3282720",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-e6a9586f5c456c90df72a22b5aab0793",
+      "kind": "Computed cache key",
+      "value": "e6a9586f5c456c90df72a22b5aab0793",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-8",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/11548b36.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-dc6145b30f467f3340489f43752157c60a56c8fdf56211cdbcbc47f32c5d2b5b",
+      "kind": "Preserved file hash",
+      "sha256": "dc6145b30f467f3340489f43752157c60a56c8fdf56211cdbcbc47f32c5d2b5b",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-b5e53ef894546d9298f97576163a0671",
+      "kind": "Computed cache key",
+      "value": "b5e53ef894546d9298f97576163a0671",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-9",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/13a27580.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-7ab6416cc55feb31a335bbbe9948ea33a716afb1fbd6781e5cd6f4efd5bd8883",
+      "kind": "Preserved file hash",
+      "sha256": "7ab6416cc55feb31a335bbbe9948ea33a716afb1fbd6781e5cd6f4efd5bd8883",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-e7038348e1a99390289e1429a9395560",
+      "kind": "Computed cache key",
+      "value": "e7038348e1a99390289e1429a9395560",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-10",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/1a562e17.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-040e79dad5cfbc9e4ffae8dbcca0c0b59f3f8dc471e12f0706b58fd7128a8f79",
+      "kind": "Preserved file hash",
+      "sha256": "040e79dad5cfbc9e4ffae8dbcca0c0b59f3f8dc471e12f0706b58fd7128a8f79",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-b9e6b29e7acd9ec4a21d9b950e9bd87f",
+      "kind": "Computed cache key",
+      "value": "b9e6b29e7acd9ec4a21d9b950e9bd87f",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-11",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/1a93a571.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-122b49aefc28c814ccff14d31e58ac646d7698936c85d484c5832cf2c79d5029",
+      "kind": "Preserved file hash",
+      "sha256": "122b49aefc28c814ccff14d31e58ac646d7698936c85d484c5832cf2c79d5029",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-0c9977ad8d4f496f4a5d6879cc8046ea",
+      "kind": "Computed cache key",
+      "value": "0c9977ad8d4f496f4a5d6879cc8046ea",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-12",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/1b3597d3.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-62e9c4850db11f72cd03af2b0eb1d50f7f7667a09ad5db24a6e1dfb2b4a0c1ae",
+      "kind": "Preserved file hash",
+      "sha256": "62e9c4850db11f72cd03af2b0eb1d50f7f7667a09ad5db24a6e1dfb2b4a0c1ae",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-ec6b59104b60e667d320da57b56e06c7",
+      "kind": "Computed cache key",
+      "value": "ec6b59104b60e667d320da57b56e06c7",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-13",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/207961c9.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-33e6154f11692d4a2eadc92b9b529210c87902095ce8f4ba2d9a3e3a75cf37de",
+      "kind": "Preserved file hash",
+      "sha256": "33e6154f11692d4a2eadc92b9b529210c87902095ce8f4ba2d9a3e3a75cf37de",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-cad2946ae144f9a2f24e3799065f1631",
+      "kind": "Computed cache key",
+      "value": "cad2946ae144f9a2f24e3799065f1631",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-14",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/22169d50.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-51b4d62094e281ae52a915db01745f7646f1d7efa30bb4d4b166ce8c6a4ec005",
+      "kind": "Preserved file hash",
+      "sha256": "51b4d62094e281ae52a915db01745f7646f1d7efa30bb4d4b166ce8c6a4ec005",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-753292167ca230c9e763d5a614e90f47",
+      "kind": "Computed cache key",
+      "value": "753292167ca230c9e763d5a614e90f47",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-15",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/24398057.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-c91aa3e660d439e74f6a92e5b8d8f77f454fec90f760a4adb9721a273a776c5b",
+      "kind": "Preserved file hash",
+      "sha256": "c91aa3e660d439e74f6a92e5b8d8f77f454fec90f760a4adb9721a273a776c5b",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-1e176165ec1ba73fceb90a2a0d5d2336",
+      "kind": "Computed cache key",
+      "value": "1e176165ec1ba73fceb90a2a0d5d2336",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-16",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/27405047.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-cde78fabecd5ca5b0122667bc9f85fe336711225758f3cb87f000a719c7a5d68",
+      "kind": "Preserved file hash",
+      "sha256": "cde78fabecd5ca5b0122667bc9f85fe336711225758f3cb87f000a719c7a5d68",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-0525ad5065454cc24cfa8ceb12caee78",
+      "kind": "Computed cache key",
+      "value": "0525ad5065454cc24cfa8ceb12caee78",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-17",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/2912bc6e.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-485d0591b67ee8d34796ed8a75402a02adfcc6651ed520143055110c81dabfed",
+      "kind": "Preserved file hash",
+      "sha256": "485d0591b67ee8d34796ed8a75402a02adfcc6651ed520143055110c81dabfed",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-0053ebae6996bb79ce8e9de0c6a13967",
+      "kind": "Computed cache key",
+      "value": "0053ebae6996bb79ce8e9de0c6a13967",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-18",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/2ca12356.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-aa1695db2f1dcb7323bb830cc965ebaa523ac9acc7ba3df07da750a4362ff341",
+      "kind": "Preserved file hash",
+      "sha256": "aa1695db2f1dcb7323bb830cc965ebaa523ac9acc7ba3df07da750a4362ff341",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-40006f24aadcae2d192635fd23ea3406",
+      "kind": "Computed cache key",
+      "value": "40006f24aadcae2d192635fd23ea3406",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-19",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/2e582dd1.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-4dc6c7125bfaa6a1c82b6c263c17f087f4e8d7710615565577352dea8eacb37c",
+      "kind": "Preserved file hash",
+      "sha256": "4dc6c7125bfaa6a1c82b6c263c17f087f4e8d7710615565577352dea8eacb37c",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-99c08ff1f594449beff32deca475ea8d",
+      "kind": "Computed cache key",
+      "value": "99c08ff1f594449beff32deca475ea8d",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-20",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/2ff993d2.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-b4fbe35edcd8990bc24451cafd6734dd5695edac97d14ab7a1432255d8c9da70",
+      "kind": "Preserved file hash",
+      "sha256": "b4fbe35edcd8990bc24451cafd6734dd5695edac97d14ab7a1432255d8c9da70",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-c7f9aaa2e20e38d3e65648cbd7b21a35",
+      "kind": "Computed cache key",
+      "value": "c7f9aaa2e20e38d3e65648cbd7b21a35",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-21",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/30e13db6.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-2071ee5a846cf4c148f1cc3a7bcde523bfc3955527116f8b328d6d45af291ee9",
+      "kind": "Preserved file hash",
+      "sha256": "2071ee5a846cf4c148f1cc3a7bcde523bfc3955527116f8b328d6d45af291ee9",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-1d0e009f34fbdf31ccaee4dea5c83bdb",
+      "kind": "Computed cache key",
+      "value": "1d0e009f34fbdf31ccaee4dea5c83bdb",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-22",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/3132ab97.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-bfafe74a0436b1858854e11a85e89118f58d3b010ad6f3e2a064e564a6d187d3",
+      "kind": "Preserved file hash",
+      "sha256": "bfafe74a0436b1858854e11a85e89118f58d3b010ad6f3e2a064e564a6d187d3",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-2930e8c7279cc5693e1dfaff56818c49",
+      "kind": "Computed cache key",
+      "value": "2930e8c7279cc5693e1dfaff56818c49",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-23",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/39653ae5.svg",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-a6bf76fdef01d6a3aeb9bf6c14279340c6c034a6c1359c6d54f23a3a174e0df4",
+      "kind": "Preserved file hash",
+      "sha256": "a6bf76fdef01d6a3aeb9bf6c14279340c6c034a6c1359c6d54f23a3a174e0df4",
+      "format": "SVG"
+    },
+    {
+      "id": "computed-md5-47946c742a2cb53532a4b002e46608d3",
+      "kind": "Computed cache key",
+      "value": "47946c742a2cb53532a4b002e46608d3",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-24",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/39b8c753.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-c26e1f02297fa002418fbfbd9901e3f275461fe88a166235a378b8be8e0f808f",
+      "kind": "Preserved file hash",
+      "sha256": "c26e1f02297fa002418fbfbd9901e3f275461fe88a166235a378b8be8e0f808f",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-69a65eda141982ac21556f5ef27532fc",
+      "kind": "Computed cache key",
+      "value": "69a65eda141982ac21556f5ef27532fc",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-25",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/3c7bdf73.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-c805cb415b7abf6bed3710b76c2e8b5ee3f96de673afa1dc89b0fece0dd533c7",
+      "kind": "Preserved file hash",
+      "sha256": "c805cb415b7abf6bed3710b76c2e8b5ee3f96de673afa1dc89b0fece0dd533c7",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-fa36eacd9b05bfe20fe9fbe776a7b3a9",
+      "kind": "Computed cache key",
+      "value": "fa36eacd9b05bfe20fe9fbe776a7b3a9",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-26",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/3d3475dc.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-3a000beb241a8fd8eb07549f7919503184fe1e47beaf26d62638c604b355b25e",
+      "kind": "Preserved file hash",
+      "sha256": "3a000beb241a8fd8eb07549f7919503184fe1e47beaf26d62638c604b355b25e",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-ba70067ca4643f1ca1227580f14886be",
+      "kind": "Computed cache key",
+      "value": "ba70067ca4643f1ca1227580f14886be",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-27",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/3dc56dfd.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-4edbd5af054bb83426133590263cc009e17408edf0f1453cae01df767d18b8d9",
+      "kind": "Preserved file hash",
+      "sha256": "4edbd5af054bb83426133590263cc009e17408edf0f1453cae01df767d18b8d9",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-190c7c123fd2bc07368139f1d3eff60d",
+      "kind": "Computed cache key",
+      "value": "190c7c123fd2bc07368139f1d3eff60d",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-28",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/3e6b37c9.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-8e7dfd69e28e1d6a0003c2e1158d007c28f9eb41dfb6368ce2365cf5c58fa994",
+      "kind": "Preserved file hash",
+      "sha256": "8e7dfd69e28e1d6a0003c2e1158d007c28f9eb41dfb6368ce2365cf5c58fa994",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-cb769f104b94cda501142bd139aaf52b",
+      "kind": "Computed cache key",
+      "value": "cb769f104b94cda501142bd139aaf52b",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-29",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/3f7324e2.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-b34d7398d179d2b46c0feae2429835b212d5b3a348195dede99735cb8db77d38",
+      "kind": "Preserved file hash",
+      "sha256": "b34d7398d179d2b46c0feae2429835b212d5b3a348195dede99735cb8db77d38",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-e61d1d4134785b255c0b6331f044b2fd",
+      "kind": "Computed cache key",
+      "value": "e61d1d4134785b255c0b6331f044b2fd",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-30",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/419f94e2.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-7580d607fde48bac62c0384c71c61bd47e178787f39d4550a19e732224c8f8b8",
+      "kind": "Preserved file hash",
+      "sha256": "7580d607fde48bac62c0384c71c61bd47e178787f39d4550a19e732224c8f8b8",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-694f85a872529a50bf57bfc288b97ada",
+      "kind": "Computed cache key",
+      "value": "694f85a872529a50bf57bfc288b97ada",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-31",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/42385163.webp",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-b7973751372e42748bf4ca3e1f809678329f05af84225ee98a4195aab76b0158",
+      "kind": "Preserved file hash",
+      "sha256": "b7973751372e42748bf4ca3e1f809678329f05af84225ee98a4195aab76b0158",
+      "format": "WEBP"
+    },
+    {
+      "id": "computed-md5-11f8d96def08bf5e3b8b5a455f39b377",
+      "kind": "Computed cache key",
+      "value": "11f8d96def08bf5e3b8b5a455f39b377",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-32",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/43c75483.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-5340f8dded5396ffc53804a9ef17c1f6a72aa1519643d448a52a077e794e7687",
+      "kind": "Preserved file hash",
+      "sha256": "5340f8dded5396ffc53804a9ef17c1f6a72aa1519643d448a52a077e794e7687",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-92ac1e67972e434124d8e4ba71c2a36c",
+      "kind": "Computed cache key",
+      "value": "92ac1e67972e434124d8e4ba71c2a36c",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-33",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/47c20463.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-3fb136e728a352ef7323c1d3779074ddefe3b19f9e80dae24716da5dbefee066",
+      "kind": "Preserved file hash",
+      "sha256": "3fb136e728a352ef7323c1d3779074ddefe3b19f9e80dae24716da5dbefee066",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-9f8b88d4a7fbbb98dbba51f73dc78027",
+      "kind": "Computed cache key",
+      "value": "9f8b88d4a7fbbb98dbba51f73dc78027",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-34",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/4969791c.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-b07900540d0659efb2660a819492db776f1c27ceb57eba04e63d6a7d161b8737",
+      "kind": "Preserved file hash",
+      "sha256": "b07900540d0659efb2660a819492db776f1c27ceb57eba04e63d6a7d161b8737",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-42eb81ad8ed77ccae56df8e93df50016",
+      "kind": "Computed cache key",
+      "value": "42eb81ad8ed77ccae56df8e93df50016",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-35",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/4bfe088f.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-d2821d36e55134cd90b64b124b8f79e442dc650027bd1b7b36dc905f274321ee",
+      "kind": "Preserved file hash",
+      "sha256": "d2821d36e55134cd90b64b124b8f79e442dc650027bd1b7b36dc905f274321ee",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-651a3cb18c83de37869940eec6a59d93",
+      "kind": "Computed cache key",
+      "value": "651a3cb18c83de37869940eec6a59d93",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-36",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/4c672706.webp",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-dcfc6eaaab0e6f13ac12e832451671725edc151ad98b85411031fa1e9b286e02",
+      "kind": "Preserved file hash",
+      "sha256": "dcfc6eaaab0e6f13ac12e832451671725edc151ad98b85411031fa1e9b286e02",
+      "format": "WEBP"
+    },
+    {
+      "id": "computed-md5-b04f113cf064c9befd2655d8b0b4f49c",
+      "kind": "Computed cache key",
+      "value": "b04f113cf064c9befd2655d8b0b4f49c",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-37",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/4c8ba578.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-2c3393161355cad639d64c9e94042b62ddbacfbad8ed7d7ff8c18d31b1f67fbe",
+      "kind": "Preserved file hash",
+      "sha256": "2c3393161355cad639d64c9e94042b62ddbacfbad8ed7d7ff8c18d31b1f67fbe",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-cdab4bc85ccecca148c427ab45b653a4",
+      "kind": "Computed cache key",
+      "value": "cdab4bc85ccecca148c427ab45b653a4",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-38",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/562132ae.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-e1e7cc3c55373c94470629dd4afe873dd01a0f650887feed3046ca43b4ee168f",
+      "kind": "Preserved file hash",
+      "sha256": "e1e7cc3c55373c94470629dd4afe873dd01a0f650887feed3046ca43b4ee168f",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-0bb338267024c180884fd486cd766571",
+      "kind": "Computed cache key",
+      "value": "0bb338267024c180884fd486cd766571",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-39",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/5b585996.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-7a63a4ab63f7d2c2aaeebaf434a0d525775af63ed1656842b7e019f5ba5b7940",
+      "kind": "Preserved file hash",
+      "sha256": "7a63a4ab63f7d2c2aaeebaf434a0d525775af63ed1656842b7e019f5ba5b7940",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-34104f1ee0c0a8ab7f0c0128cb25c3d3",
+      "kind": "Computed cache key",
+      "value": "34104f1ee0c0a8ab7f0c0128cb25c3d3",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-40",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/5bf98b61.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-731ffe1c04ab58297f8cdf4805aa1afed91c56b4745cef962e1dbd9207346952",
+      "kind": "Preserved file hash",
+      "sha256": "731ffe1c04ab58297f8cdf4805aa1afed91c56b4745cef962e1dbd9207346952",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-a664becc9f83c282933d5b4fb80c1123",
+      "kind": "Computed cache key",
+      "value": "a664becc9f83c282933d5b4fb80c1123",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-41",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/5c05b95d.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-3fb19c5561bdb1e013f4eef61a67a4ee8d4ec0ea00b5cb40e67a5511204058e9",
+      "kind": "Preserved file hash",
+      "sha256": "3fb19c5561bdb1e013f4eef61a67a4ee8d4ec0ea00b5cb40e67a5511204058e9",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-3a04c607de748c43bc8aefc8c1f6d1ee",
+      "kind": "Computed cache key",
+      "value": "3a04c607de748c43bc8aefc8c1f6d1ee",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-42",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/623c7432.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-71aa44b9bb76fe12426570f366007602d516f44e6ea287ffbdcb6cc7640b9ae2",
+      "kind": "Preserved file hash",
+      "sha256": "71aa44b9bb76fe12426570f366007602d516f44e6ea287ffbdcb6cc7640b9ae2",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-2b88b1e9d7d9e216496d1c1c0d5b3ef9",
+      "kind": "Computed cache key",
+      "value": "2b88b1e9d7d9e216496d1c1c0d5b3ef9",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-43",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/637be20f.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-0e508596717ad9330a5b1f517297be9ffa84cb80ab45018df22981ff117a1a1a",
+      "kind": "Preserved file hash",
+      "sha256": "0e508596717ad9330a5b1f517297be9ffa84cb80ab45018df22981ff117a1a1a",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-2fc1a07d09dcba140abd9b15fbe54005",
+      "kind": "Computed cache key",
+      "value": "2fc1a07d09dcba140abd9b15fbe54005",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-44",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/66287cc0.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-a77e284efa3622e13675ebc0c85cb4c771e408fa48e6201546e58cd574665e25",
+      "kind": "Preserved file hash",
+      "sha256": "a77e284efa3622e13675ebc0c85cb4c771e408fa48e6201546e58cd574665e25",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-5f918f31f1969a60e5bf3bfd1e99b41f",
+      "kind": "Computed cache key",
+      "value": "5f918f31f1969a60e5bf3bfd1e99b41f",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-45",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/69719db7.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-12ec23f3c0a14ce4c5d451319d63279f7ae93ed792d217bd015b99804dba4415",
+      "kind": "Preserved file hash",
+      "sha256": "12ec23f3c0a14ce4c5d451319d63279f7ae93ed792d217bd015b99804dba4415",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-ea7e25a8a252256b96940ff1318edaa1",
+      "kind": "Computed cache key",
+      "value": "ea7e25a8a252256b96940ff1318edaa1",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-46",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/69e2ff4f.webp",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-62c08b6914c2aa3608a275836ca9b15791e5d40d00fd0485b6c696cf78d7dc7f",
+      "kind": "Preserved file hash",
+      "sha256": "62c08b6914c2aa3608a275836ca9b15791e5d40d00fd0485b6c696cf78d7dc7f",
+      "format": "WEBP"
+    },
+    {
+      "id": "computed-md5-91a303596891bd16115ff16f2ac45ed4",
+      "kind": "Computed cache key",
+      "value": "91a303596891bd16115ff16f2ac45ed4",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-47",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/6c4161aa.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-90ccb1ec11ef2f4a3c36c9337be0d71ecc27020488dadef516a9fe3711ee73a2",
+      "kind": "Preserved file hash",
+      "sha256": "90ccb1ec11ef2f4a3c36c9337be0d71ecc27020488dadef516a9fe3711ee73a2",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-0875835b1b3e8e1f20eba59997881dc2",
+      "kind": "Computed cache key",
+      "value": "0875835b1b3e8e1f20eba59997881dc2",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-48",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/6dd270af.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-fefd15f3e709de92911100c5b9e6bc517a59cb7553ee743623c670baae2ba242",
+      "kind": "Preserved file hash",
+      "sha256": "fefd15f3e709de92911100c5b9e6bc517a59cb7553ee743623c670baae2ba242",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-c28c550a4f6dfda4be299e4008c33017",
+      "kind": "Computed cache key",
+      "value": "c28c550a4f6dfda4be299e4008c33017",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-49",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/6ef2e6e9.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-28c8cc8bbeb50900c71dc5e822387677224981a0f14bb8c7423aad9368e2a771",
+      "kind": "Preserved file hash",
+      "sha256": "28c8cc8bbeb50900c71dc5e822387677224981a0f14bb8c7423aad9368e2a771",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-fc548b6c3e950177af52e565875af409",
+      "kind": "Computed cache key",
+      "value": "fc548b6c3e950177af52e565875af409",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-50",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/6f0200b9.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-ff586eb5f1fcedc7c4fff917aec26b9e68bdad7f474726a35f2d2eeb22665b32",
+      "kind": "Preserved file hash",
+      "sha256": "ff586eb5f1fcedc7c4fff917aec26b9e68bdad7f474726a35f2d2eeb22665b32",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-6c2e204491888bcf2270e9e1bde07c3b",
+      "kind": "Computed cache key",
+      "value": "6c2e204491888bcf2270e9e1bde07c3b",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-51",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/78aecb1d.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-8ebf43a4c0bce0d3b83e3da543e0fedcb0606960bbfefb0d7d1d770ca91b60a3",
+      "kind": "Preserved file hash",
+      "sha256": "8ebf43a4c0bce0d3b83e3da543e0fedcb0606960bbfefb0d7d1d770ca91b60a3",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-180f929a9f1a0cf315ffa22cf91538c4",
+      "kind": "Computed cache key",
+      "value": "180f929a9f1a0cf315ffa22cf91538c4",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-52",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/7bfce3d6.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-7d685edc148191a7a12afc78944a90c881321fa95a67d6dca256848855073cd5",
+      "kind": "Preserved file hash",
+      "sha256": "7d685edc148191a7a12afc78944a90c881321fa95a67d6dca256848855073cd5",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-a72f6a3f0dd56b88efae13bbdd6b9156",
+      "kind": "Computed cache key",
+      "value": "a72f6a3f0dd56b88efae13bbdd6b9156",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-53",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/7cc3a777.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-d5762931520577c70ff5a088b58bd59ce950d5c2392bf5c8f9351c19cb061c73",
+      "kind": "Preserved file hash",
+      "sha256": "d5762931520577c70ff5a088b58bd59ce950d5c2392bf5c8f9351c19cb061c73",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-b32dd2bf54bb4f78814c6adab743faa9",
+      "kind": "Computed cache key",
+      "value": "b32dd2bf54bb4f78814c6adab743faa9",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-54",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/88920865.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-83006b2411c74d35b10c57751a9ce4f199e1ff600339ee4086894e0d93c58e80",
+      "kind": "Preserved file hash",
+      "sha256": "83006b2411c74d35b10c57751a9ce4f199e1ff600339ee4086894e0d93c58e80",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-34be7f9eea6d4778596a6f6f4246d422",
+      "kind": "Computed cache key",
+      "value": "34be7f9eea6d4778596a6f6f4246d422",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-55",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/892efdc8.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-93e0c279a379d4afc8e1d9a944d8b1a47be33b0c76f10abac284a48b72f7ee79",
+      "kind": "Preserved file hash",
+      "sha256": "93e0c279a379d4afc8e1d9a944d8b1a47be33b0c76f10abac284a48b72f7ee79",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-924a31ae06752fd4151c67613911e673",
+      "kind": "Computed cache key",
+      "value": "924a31ae06752fd4151c67613911e673",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-56",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/8c5a6c96.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-8327059b0076ea48980027d7301be63c66e66ba179ebde528019f963b14458dc",
+      "kind": "Preserved file hash",
+      "sha256": "8327059b0076ea48980027d7301be63c66e66ba179ebde528019f963b14458dc",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-7651b0deb3dc85aca53a1b6fc2774a55",
+      "kind": "Computed cache key",
+      "value": "7651b0deb3dc85aca53a1b6fc2774a55",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-57",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/905e9fea.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-0f7d80ce60b24cc5382b0e8684c53d3d4161554b5778ee8abb53139e9ad81651",
+      "kind": "Preserved file hash",
+      "sha256": "0f7d80ce60b24cc5382b0e8684c53d3d4161554b5778ee8abb53139e9ad81651",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-3b00b68721e21dc46c88c09eedcb47b9",
+      "kind": "Computed cache key",
+      "value": "3b00b68721e21dc46c88c09eedcb47b9",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-58",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/952d3d2e.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-aeb16b27177eae9779ccca90e34553153629202b313968f53c97986270ba689b",
+      "kind": "Preserved file hash",
+      "sha256": "aeb16b27177eae9779ccca90e34553153629202b313968f53c97986270ba689b",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-93eca34198611449a2bfe3284655370b",
+      "kind": "Computed cache key",
+      "value": "93eca34198611449a2bfe3284655370b",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-59",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/956fb163.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-b45a7d9722b837dd3554eb8a57b43181563017c33dde785ce73fa117cd74555f",
+      "kind": "Preserved file hash",
+      "sha256": "b45a7d9722b837dd3554eb8a57b43181563017c33dde785ce73fa117cd74555f",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-6578c8fa9c9644c79856853c5d9db1db",
+      "kind": "Computed cache key",
+      "value": "6578c8fa9c9644c79856853c5d9db1db",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-60",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/95992df7.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-bf00d422ed9b0b2d3fc6225235ce1029e5ddcbfe785c2245d223e2f152047b45",
+      "kind": "Preserved file hash",
+      "sha256": "bf00d422ed9b0b2d3fc6225235ce1029e5ddcbfe785c2245d223e2f152047b45",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-8a00ef8da401af8ff89c50dddcfb399c",
+      "kind": "Computed cache key",
+      "value": "8a00ef8da401af8ff89c50dddcfb399c",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-61",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/9d459b3e.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-b13b849ea48ece21ae33ad5367aa434d03a390be7feb2837523550adb43c60ac",
+      "kind": "Preserved file hash",
+      "sha256": "b13b849ea48ece21ae33ad5367aa434d03a390be7feb2837523550adb43c60ac",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-7055bb23f8b03434a256f242868a544b",
+      "kind": "Computed cache key",
+      "value": "7055bb23f8b03434a256f242868a544b",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-62",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/9f5f836d.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-40482d926fd49bca836258103a7ae561f98f7a8d0d4de5a1e0d816d15e03618c",
+      "kind": "Preserved file hash",
+      "sha256": "40482d926fd49bca836258103a7ae561f98f7a8d0d4de5a1e0d816d15e03618c",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-553029976692b46f6eed4c07aca4f055",
+      "kind": "Computed cache key",
+      "value": "553029976692b46f6eed4c07aca4f055",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-63",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/9f859d97.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-e63606fd4e569b730060c12081e18a6ca6da0e82bb031bf44db2ac911cf4be08",
+      "kind": "Preserved file hash",
+      "sha256": "e63606fd4e569b730060c12081e18a6ca6da0e82bb031bf44db2ac911cf4be08",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-98327344a9264b3312be79471f582580",
+      "kind": "Computed cache key",
+      "value": "98327344a9264b3312be79471f582580",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-64",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/a41e8e81.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-1f841833849b3082d4fab0f34a609e4ef5f746f0ac00899def4d28976a6b43bf",
+      "kind": "Preserved file hash",
+      "sha256": "1f841833849b3082d4fab0f34a609e4ef5f746f0ac00899def4d28976a6b43bf",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-86bbbc7ba937fbec14670e3724e484f5",
+      "kind": "Computed cache key",
+      "value": "86bbbc7ba937fbec14670e3724e484f5",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-65",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/a4472b13.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-0f9446405cc3a60aa6f185f11451a623f5afc7d4a503e4678ba1a0c910081ab2",
+      "kind": "Preserved file hash",
+      "sha256": "0f9446405cc3a60aa6f185f11451a623f5afc7d4a503e4678ba1a0c910081ab2",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-9eef20ea7cd396fc3ade509698900238",
+      "kind": "Computed cache key",
+      "value": "9eef20ea7cd396fc3ade509698900238",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-66",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/a9642c80.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-f795ec705a460951f9a8275e980351e6e397388aa28550d4ed5a2d2d09f1efa6",
+      "kind": "Preserved file hash",
+      "sha256": "f795ec705a460951f9a8275e980351e6e397388aa28550d4ed5a2d2d09f1efa6",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-60b195842a5e7cdbadaca56ac62eddd4",
+      "kind": "Computed cache key",
+      "value": "60b195842a5e7cdbadaca56ac62eddd4",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-67",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/aa57888c.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-2da97b0da5053867832af7dfae3d2c3bf4af3979d8a63e4db80fad044e291b16",
+      "kind": "Preserved file hash",
+      "sha256": "2da97b0da5053867832af7dfae3d2c3bf4af3979d8a63e4db80fad044e291b16",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-aea66ab4108519dd41a3ea09647309e0",
+      "kind": "Computed cache key",
+      "value": "aea66ab4108519dd41a3ea09647309e0",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-68",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/aaa521d7.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-a91e0d023fb9cbe3a371bb64dc0025d9e5d6ea3f050f524b036580546ffb7d19",
+      "kind": "Preserved file hash",
+      "sha256": "a91e0d023fb9cbe3a371bb64dc0025d9e5d6ea3f050f524b036580546ffb7d19",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-7fc245c66893c2cf2c62ee10be4f4c2b",
+      "kind": "Computed cache key",
+      "value": "7fc245c66893c2cf2c62ee10be4f4c2b",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-69",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/aaaabc33.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-a4044b58dad3d88bee1a7113572207a90aefddc6d51307260d4aa75b1d8bbef5",
+      "kind": "Preserved file hash",
+      "sha256": "a4044b58dad3d88bee1a7113572207a90aefddc6d51307260d4aa75b1d8bbef5",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-8787426fa6b51bc12160c88e760c7252",
+      "kind": "Computed cache key",
+      "value": "8787426fa6b51bc12160c88e760c7252",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-70",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/b112f296.webp",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-8084e6482faa86dba1e940275f526a00f7f59d7856558275d65b8e0c20d441e2",
+      "kind": "Preserved file hash",
+      "sha256": "8084e6482faa86dba1e940275f526a00f7f59d7856558275d65b8e0c20d441e2",
+      "format": "WEBP"
+    },
+    {
+      "id": "computed-md5-9b190f17e10e880d871e83dc1612655a",
+      "kind": "Computed cache key",
+      "value": "9b190f17e10e880d871e83dc1612655a",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-71",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/b696840a.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-2ec44f2c1bbecd0296eecfd99b889cd9ab8e33514431ff84d42bb721308acff1",
+      "kind": "Preserved file hash",
+      "sha256": "2ec44f2c1bbecd0296eecfd99b889cd9ab8e33514431ff84d42bb721308acff1",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-1d68d0206da656cd64b035dff6d649a4",
+      "kind": "Computed cache key",
+      "value": "1d68d0206da656cd64b035dff6d649a4",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-72",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/bae6c646.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-7ad9b2dc67289d3895e1de8192609f95c3395bda8fe827adf6b68f083e6ee7dc",
+      "kind": "Preserved file hash",
+      "sha256": "7ad9b2dc67289d3895e1de8192609f95c3395bda8fe827adf6b68f083e6ee7dc",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-0a0a8c1d568d1baff62cf6fd1a088e11",
+      "kind": "Computed cache key",
+      "value": "0a0a8c1d568d1baff62cf6fd1a088e11",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-73",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/bb1f1ef3.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-1ed3b06def7d102c6deb0eb6f6fd627c7c8b6cb315f12ae42ec103d6b4900754",
+      "kind": "Preserved file hash",
+      "sha256": "1ed3b06def7d102c6deb0eb6f6fd627c7c8b6cb315f12ae42ec103d6b4900754",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-9e71a1b6dd3a3b59725f7b3c54217b1b",
+      "kind": "Computed cache key",
+      "value": "9e71a1b6dd3a3b59725f7b3c54217b1b",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-74",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/c95950a9.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-bb4ed400e20ed17679d60586a074721d400ecdf2ad8d3c03d27dcf2e0666f0e7",
+      "kind": "Preserved file hash",
+      "sha256": "bb4ed400e20ed17679d60586a074721d400ecdf2ad8d3c03d27dcf2e0666f0e7",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-c865f1b469b29d9d91c1ec85efbba985",
+      "kind": "Computed cache key",
+      "value": "c865f1b469b29d9d91c1ec85efbba985",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-75",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/c9c68cb3.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-2e090e0529ca0c6d9bf4d6ed750d22826153f68947a5e394d54c904c949b0b85",
+      "kind": "Preserved file hash",
+      "sha256": "2e090e0529ca0c6d9bf4d6ed750d22826153f68947a5e394d54c904c949b0b85",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-6b943555828b64c0593ebc241c53a319",
+      "kind": "Computed cache key",
+      "value": "6b943555828b64c0593ebc241c53a319",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-76",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/ca46bdf4.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-fa6c901eae6db0c6d8a9a32c7a146251f43d68b9bc3c8a16504fd873a46abfe1",
+      "kind": "Preserved file hash",
+      "sha256": "fa6c901eae6db0c6d8a9a32c7a146251f43d68b9bc3c8a16504fd873a46abfe1",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-365d1935f252a5b9fe480b7bd49270bd",
+      "kind": "Computed cache key",
+      "value": "365d1935f252a5b9fe480b7bd49270bd",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-77",
+      "kind": "Candidate URL",
+      "exact_url": "https://oss-image.voicemaker.media/vip_config/card_lock.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-703356bcef2ae54bfcc6c60b0cd00e6d16e4f4cd9f372c6b400301b8185250fd",
+      "kind": "Preserved file hash",
+      "sha256": "703356bcef2ae54bfcc6c60b0cd00e6d16e4f4cd9f372c6b400301b8185250fd",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-940f07820d84dde17204b9ae7333b2bd",
+      "kind": "Computed cache key",
+      "value": "940f07820d84dde17204b9ae7333b2bd",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-78",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/cdb3791f.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-4b27ef440924f6aac111556b821055d55ead5b49cb6c7684b596cdae6f77f467",
+      "kind": "Preserved file hash",
+      "sha256": "4b27ef440924f6aac111556b821055d55ead5b49cb6c7684b596cdae6f77f467",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-e93fdd3e6666f10d2eedaadc67cfbdf4",
+      "kind": "Computed cache key",
+      "value": "e93fdd3e6666f10d2eedaadc67cfbdf4",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-79",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/cdde86b2.svg",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-1743f7ede694d7e657b2b528e6ebd867b95be15747aa9c01fde5cc60aaf2081c",
+      "kind": "Preserved file hash",
+      "sha256": "1743f7ede694d7e657b2b528e6ebd867b95be15747aa9c01fde5cc60aaf2081c",
+      "format": "SVG"
+    },
+    {
+      "id": "computed-md5-ee2040159a73bbd158e23b51463e7333",
+      "kind": "Computed cache key",
+      "value": "ee2040159a73bbd158e23b51463e7333",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-80",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/ce541c4e.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-cda9b96a961447c8fc6b4e5384ca867a580e7ff30dc1435b88475e8720a13530",
+      "kind": "Preserved file hash",
+      "sha256": "cda9b96a961447c8fc6b4e5384ca867a580e7ff30dc1435b88475e8720a13530",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-51c2034012dd03d284df95c8e7598085",
+      "kind": "Computed cache key",
+      "value": "51c2034012dd03d284df95c8e7598085",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-81",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/d0cd2a09.webp",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-6ab12273bf2fffc4fe84493b63774bfc7fdcb48fb3cbecbaebaf34e0df214e8b",
+      "kind": "Preserved file hash",
+      "sha256": "6ab12273bf2fffc4fe84493b63774bfc7fdcb48fb3cbecbaebaf34e0df214e8b",
+      "format": "WEBP"
+    },
+    {
+      "id": "computed-md5-c300f2df54d61efb97375dd5a6d65ab4",
+      "kind": "Computed cache key",
+      "value": "c300f2df54d61efb97375dd5a6d65ab4",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-82",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/d426b2d6.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-c1e3c3bf6179baa028e9b7d3c21a84fc818d0e11cb4501e571b5181762bad193",
+      "kind": "Preserved file hash",
+      "sha256": "c1e3c3bf6179baa028e9b7d3c21a84fc818d0e11cb4501e571b5181762bad193",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-736647480f103e3ab37ff2ae347f93f3",
+      "kind": "Computed cache key",
+      "value": "736647480f103e3ab37ff2ae347f93f3",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-83",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/da793b6f.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-8d464a90d211ac84a4b2badca2152b9a88b776817fd9077b985d235918ee8635",
+      "kind": "Preserved file hash",
+      "sha256": "8d464a90d211ac84a4b2badca2152b9a88b776817fd9077b985d235918ee8635",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-488f51c7732facbf5790f58f2c2e7182",
+      "kind": "Computed cache key",
+      "value": "488f51c7732facbf5790f58f2c2e7182",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-84",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/da8c13ae.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-577552e0c0d47759fe6a9dd791069782114eb8aa8fadbb0c9520ae6bb8520053",
+      "kind": "Preserved file hash",
+      "sha256": "577552e0c0d47759fe6a9dd791069782114eb8aa8fadbb0c9520ae6bb8520053",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-50235d8dabb08b49fae45bdb7dce7b3b",
+      "kind": "Computed cache key",
+      "value": "50235d8dabb08b49fae45bdb7dce7b3b",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-85",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/dbe43cdb.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-73a4e63be6791f3f064ccecb170004bca45f51266811653eddc4d45a6ef04bab",
+      "kind": "Preserved file hash",
+      "sha256": "73a4e63be6791f3f064ccecb170004bca45f51266811653eddc4d45a6ef04bab",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-fb57a658fc93245f313f2105d716cdb5",
+      "kind": "Computed cache key",
+      "value": "fb57a658fc93245f313f2105d716cdb5",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-86",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/dd52be21.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-415ee71c82c081da4854a4ea2a0402dda324ce40bb87feb60b5cc2f501ec4772",
+      "kind": "Preserved file hash",
+      "sha256": "415ee71c82c081da4854a4ea2a0402dda324ce40bb87feb60b5cc2f501ec4772",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-6b58f3afa2ab053455ec1c97f6fd904e",
+      "kind": "Computed cache key",
+      "value": "6b58f3afa2ab053455ec1c97f6fd904e",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-87",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/dd79b158.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-bb13751ad26836cf9b1da4cb6ec7f5ef2e83ac3820c1b613dec30b680d7c5396",
+      "kind": "Preserved file hash",
+      "sha256": "bb13751ad26836cf9b1da4cb6ec7f5ef2e83ac3820c1b613dec30b680d7c5396",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-3e52a6c1c6b57b95b1c6a1b7a3416cfe",
+      "kind": "Computed cache key",
+      "value": "3e52a6c1c6b57b95b1c6a1b7a3416cfe",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-88",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/dea3af1d.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-7b13000ed543a0fdd2ee6390b43e13c5859e8c91f64474f56fcf3b4f5ddc8456",
+      "kind": "Preserved file hash",
+      "sha256": "7b13000ed543a0fdd2ee6390b43e13c5859e8c91f64474f56fcf3b4f5ddc8456",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-7c9c1bc41c6d1b89da3aef551155a1ae",
+      "kind": "Computed cache key",
+      "value": "7c9c1bc41c6d1b89da3aef551155a1ae",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-89",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/e6eff1a6.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-59f47d859d19304f79f3b156083fe0d21bb5e80201122f735bdedbc8f66632a5",
+      "kind": "Preserved file hash",
+      "sha256": "59f47d859d19304f79f3b156083fe0d21bb5e80201122f735bdedbc8f66632a5",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-497719029c7d851542c34fae880ffd92",
+      "kind": "Computed cache key",
+      "value": "497719029c7d851542c34fae880ffd92",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-90",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/e6f2b3ce.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-126536bea07a916a07e151851b4b5d6220a5e4e665ac43cb82320911b392af12",
+      "kind": "Preserved file hash",
+      "sha256": "126536bea07a916a07e151851b4b5d6220a5e4e665ac43cb82320911b392af12",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-ad4d42dab00e55949e6cdc3e4742359e",
+      "kind": "Computed cache key",
+      "value": "ad4d42dab00e55949e6cdc3e4742359e",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-91",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/e8949b42.svg",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-54f864986a9a86b1d329590c649e1e56f696ac1f391f5ed0b4b4f31f914e0dfa",
+      "kind": "Preserved file hash",
+      "sha256": "54f864986a9a86b1d329590c649e1e56f696ac1f391f5ed0b4b4f31f914e0dfa",
+      "format": "SVG"
+    },
+    {
+      "id": "computed-md5-52eb0ad12484b4ac0be82fd7cffeede5",
+      "kind": "Computed cache key",
+      "value": "52eb0ad12484b4ac0be82fd7cffeede5",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-92",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/eb6e799e.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-cb535b3707837dbf2b10d1aefe23afc87cbbe5973daa45d149639e271be41c08",
+      "kind": "Preserved file hash",
+      "sha256": "cb535b3707837dbf2b10d1aefe23afc87cbbe5973daa45d149639e271be41c08",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-7222b6422631099f6af1d60b941794d3",
+      "kind": "Computed cache key",
+      "value": "7222b6422631099f6af1d60b941794d3",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-93",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/ed423b93.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-edccc82ed90cc6993a4b911a9b68ceaaa203cc7c600f255cf8ce0b0dfe3e8951",
+      "kind": "Preserved file hash",
+      "sha256": "edccc82ed90cc6993a4b911a9b68ceaaa203cc7c600f255cf8ce0b0dfe3e8951",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-61069ab201b95274eea0fda2cc9202a2",
+      "kind": "Computed cache key",
+      "value": "61069ab201b95274eea0fda2cc9202a2",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-94",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/efbcf8c6.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-f80051cc5989636740453d97d84835061abe240298153f9759023ff165d8ba24",
+      "kind": "Preserved file hash",
+      "sha256": "f80051cc5989636740453d97d84835061abe240298153f9759023ff165d8ba24",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-575301dd0a07a6c8a21018452b265e06",
+      "kind": "Computed cache key",
+      "value": "575301dd0a07a6c8a21018452b265e06",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-95",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/f3edcbc7.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-891d291bd7601e4521c9a428662c245940aa39f65f42016c69125c5ed34628cb",
+      "kind": "Preserved file hash",
+      "sha256": "891d291bd7601e4521c9a428662c245940aa39f65f42016c69125c5ed34628cb",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-e5b6d10261cb41842677ad5870242581",
+      "kind": "Computed cache key",
+      "value": "e5b6d10261cb41842677ad5870242581",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-96",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/f4edd7ff.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-f63ba57a2d0297efb5737490a9cd41ffbaa58f493ec2efe61a4fba5b9f3233eb",
+      "kind": "Preserved file hash",
+      "sha256": "f63ba57a2d0297efb5737490a9cd41ffbaa58f493ec2efe61a4fba5b9f3233eb",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-64ce941dde3b45e18bb8dc175093be07",
+      "kind": "Computed cache key",
+      "value": "64ce941dde3b45e18bb8dc175093be07",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-97",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/f7735142.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-0551b5ceb52ea33531c9c8321874699b704552d1a6e10cf5ef086d8df14f2329",
+      "kind": "Preserved file hash",
+      "sha256": "0551b5ceb52ea33531c9c8321874699b704552d1a6e10cf5ef086d8df14f2329",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-1340822fa9b18861b223c99edf21867a",
+      "kind": "Computed cache key",
+      "value": "1340822fa9b18861b223c99edf21867a",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-98",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/fa0c71bb.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-082a769cec81d3e7204dd42b2e46c5e9646f95b9b64e70d29fedfa137b27b271",
+      "kind": "Preserved file hash",
+      "sha256": "082a769cec81d3e7204dd42b2e46c5e9646f95b9b64e70d29fedfa137b27b271",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-03709f9edf63112e8e55316ecc508e3b",
+      "kind": "Computed cache key",
+      "value": "03709f9edf63112e8e55316ecc508e3b",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-99",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/fb526b9b.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-8a82891c8148be2f0d92c7410157dcb3f7a82f6084a6b76327748d1851689f35",
+      "kind": "Preserved file hash",
+      "sha256": "8a82891c8148be2f0d92c7410157dcb3f7a82f6084a6b76327748d1851689f35",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-bd14628f345a8720fe01a5aae1727826",
+      "kind": "Computed cache key",
+      "value": "bd14628f345a8720fe01a5aae1727826",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-100",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/fd13aece.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-2a502baa39a366f59755b165d9458ca7843005b0f460b5d6a7255eabf57b9e10",
+      "kind": "Preserved file hash",
+      "sha256": "2a502baa39a366f59755b165d9458ca7843005b0f460b5d6a7255eabf57b9e10",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-a720dd40faece91de298cfb4a7260158",
+      "kind": "Computed cache key",
+      "value": "a720dd40faece91de298cfb4a7260158",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-101",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/fd414d60.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-d32b654b18b2b1a9c0a3e8901a4c664f81a5b4c7b22b51c9e0694a294250ae4d",
+      "kind": "Preserved file hash",
+      "sha256": "d32b654b18b2b1a9c0a3e8901a4c664f81a5b4c7b22b51c9e0694a294250ae4d",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-2d6e7fa1ab10070376202a396918f3f4",
+      "kind": "Computed cache key",
+      "value": "2d6e7fa1ab10070376202a396918f3f4",
+      "observed_in_target_cache": false
+    },
+    {
+      "id": "candidate-url-102",
+      "kind": "Candidate URL",
+      "exact_url": "https://web-app.voicemaker.media/assets/fdac5e2f.png",
+      "hero_association": "Unresolved"
+    },
+    {
+      "id": "file-86f9ef1814dea198b60192fd86ae08b5239fa2648c8a67c4bde049523fe51630",
+      "kind": "Preserved file hash",
+      "sha256": "86f9ef1814dea198b60192fd86ae08b5239fa2648c8a67c4bde049523fe51630",
+      "format": "PNG"
+    },
+    {
+      "id": "computed-md5-79de5eecb422b01c346bd9e460c70eec",
+      "kind": "Computed cache key",
+      "value": "79de5eecb422b01c346bd9e460c70eec",
+      "observed_in_target_cache": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "ui_svip7",
+      "to": "selected_entry",
+      "status": "Confirmed",
+      "evidence": "controlled-after.png and selected label"
+    },
+    {
+      "from": "request_detail",
+      "to": "config",
+      "status": "Confirmed static",
+      "evidence": "hero-field-contexts.json; module36828.sJ"
+    },
+    {
+      "from": "config",
+      "to": "selected_entry",
+      "status": "Confirmed static",
+      "evidence": "selected-index render list; runtime config values unavailable"
+    },
+    {
+      "from": "selected_entry",
+      "to": "backgroundCutout",
+      "status": "Confirmed static",
+      "evidence": "H5 background-image source"
+    },
+    {
+      "from": "selected_entry",
+      "to": "dynamicImage",
+      "status": "Confirmed static",
+      "evidence": "H5 Android img branch"
+    },
+    {
+      "from": "selected_entry",
+      "to": "staticImage",
+      "status": "Confirmed static",
+      "evidence": "H5 old-iOS fallback"
+    },
+    {
+      "from": "selected_entry",
+      "to": "medalBottom",
+      "status": "Confirmed static",
+      "evidence": "H5 module63709 modern pedestal branch"
+    },
+    {
+      "from": "backgroundCutout",
+      "to": "url_helper",
+      "status": "Confirmed static",
+      "evidence": "39430.xn via se/ge alias"
+    },
+    {
+      "from": "medalBottom",
+      "to": "url_helper",
+      "status": "Confirmed static",
+      "evidence": "modern pedestal img src"
+    },
+    {
+      "from": "dynamicImage",
+      "to": "url_helper",
+      "status": "Confirmed static",
+      "evidence": "Android img src"
+    },
+    {
+      "from": "staticImage",
+      "to": "url_helper",
+      "status": "Confirmed static",
+      "evidence": "old iOS img src with resize=true"
+    },
+    {
+      "from": "origin",
+      "to": "url_helper",
+      "status": "Confirmed static",
+      "evidence": "19669.G override or96169.YY suffix"
+    },
+    {
+      "from": "url_helper",
+      "to": "hero_url",
+      "status": "Unresolved",
+      "evidence": "Field values/current origin missing"
+    },
+    {
+      "from": "hero_url",
+      "to": "browser_decoder",
+      "status": "Unresolved",
+      "evidence": "No actual URL or encoding recovered"
+    },
+    {
+      "from": "browser_decoder",
+      "to": "css_layers",
+      "status": "Probable",
+      "evidence": "H5 DOM/style pipeline and actual WebView activity"
+    },
+    {
+      "from": "css_layers",
+      "to": "pixels",
+      "status": "Probable",
+      "evidence": "Static contract/geometry aligns; no live DOM/computed-style inspection"
+    },
+    {
+      "from": "config",
+      "to": "all_slide_sources",
+      "status": "Confirmed static",
+      "evidence": "renderList ge.value/Fe.value creates image-bearing slides and backgrounds"
+    },
+    {
+      "from": "all_slide_sources",
+      "to": "selected_entry",
+      "status": "Confirmed static",
+      "evidence": "onSlideChange Ue/Xe updates activeIndex; no request call in inspected handler"
+    },
+    {
+      "from": "candidate-url-0",
+      "to": "file-feb3d6d9e06b83cf1b09960be3666a2943503e5b1d7e56c7b919d566dac02ea2",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-0",
+      "to": "computed-md5-3256157f4070ab8ddd21833612933f40",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-1",
+      "to": "file-eb73c3a2736efea697f76a4155801c120dc4f5957f3497889714b970c1c4e23b",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-1",
+      "to": "computed-md5-be22ed9d820fddd8d3182634efd61d7b",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-2",
+      "to": "file-2fd83e51f717676366c7cf3f829298cae5c53b5753c992f2064cdd7a5fd56e05",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-2",
+      "to": "computed-md5-d33d13ab1b2f0c1c443e6123fe6ea1dc",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-3",
+      "to": "file-e24b4385d98330afe7fbd014635fc2584e0acd25da9ea311896b6f08a4d2dff2",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-3",
+      "to": "computed-md5-5c3bc85c14b4c53e2d32590028afcc33",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-4",
+      "to": "file-8e6ccc831feeb38949f299b36092ffe8046de7641943a7686ddf6cec3e39d46b",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-4",
+      "to": "computed-md5-c36fdd601c0df6bf41cf3e762c300f22",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-5",
+      "to": "file-bd6f2c8440440370ce71557859629162c71e376c95199f810f68211f16b44947",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-5",
+      "to": "computed-md5-a02015d14fc45d1c5c42441c650c5b9b",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-6",
+      "to": "file-b20d4f68174f8c30608a5192463854c04dc2ce49364e57330d897552e12f8a03",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-6",
+      "to": "computed-md5-b1531e2b64a1e37bc6343ae3a9bf24db",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-7",
+      "to": "file-6f5f309759e4bf546830c9c1c7ef877dc210427f6394a4bdb5141d83f3282720",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-7",
+      "to": "computed-md5-e6a9586f5c456c90df72a22b5aab0793",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-8",
+      "to": "file-dc6145b30f467f3340489f43752157c60a56c8fdf56211cdbcbc47f32c5d2b5b",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-8",
+      "to": "computed-md5-b5e53ef894546d9298f97576163a0671",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-9",
+      "to": "file-7ab6416cc55feb31a335bbbe9948ea33a716afb1fbd6781e5cd6f4efd5bd8883",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-9",
+      "to": "computed-md5-e7038348e1a99390289e1429a9395560",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-10",
+      "to": "file-040e79dad5cfbc9e4ffae8dbcca0c0b59f3f8dc471e12f0706b58fd7128a8f79",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-10",
+      "to": "computed-md5-b9e6b29e7acd9ec4a21d9b950e9bd87f",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-11",
+      "to": "file-122b49aefc28c814ccff14d31e58ac646d7698936c85d484c5832cf2c79d5029",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-11",
+      "to": "computed-md5-0c9977ad8d4f496f4a5d6879cc8046ea",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-12",
+      "to": "file-62e9c4850db11f72cd03af2b0eb1d50f7f7667a09ad5db24a6e1dfb2b4a0c1ae",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-12",
+      "to": "computed-md5-ec6b59104b60e667d320da57b56e06c7",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-13",
+      "to": "file-33e6154f11692d4a2eadc92b9b529210c87902095ce8f4ba2d9a3e3a75cf37de",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-13",
+      "to": "computed-md5-cad2946ae144f9a2f24e3799065f1631",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-14",
+      "to": "file-51b4d62094e281ae52a915db01745f7646f1d7efa30bb4d4b166ce8c6a4ec005",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-14",
+      "to": "computed-md5-753292167ca230c9e763d5a614e90f47",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-15",
+      "to": "file-c91aa3e660d439e74f6a92e5b8d8f77f454fec90f760a4adb9721a273a776c5b",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-15",
+      "to": "computed-md5-1e176165ec1ba73fceb90a2a0d5d2336",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-16",
+      "to": "file-cde78fabecd5ca5b0122667bc9f85fe336711225758f3cb87f000a719c7a5d68",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-16",
+      "to": "computed-md5-0525ad5065454cc24cfa8ceb12caee78",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-17",
+      "to": "file-485d0591b67ee8d34796ed8a75402a02adfcc6651ed520143055110c81dabfed",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-17",
+      "to": "computed-md5-0053ebae6996bb79ce8e9de0c6a13967",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-18",
+      "to": "file-aa1695db2f1dcb7323bb830cc965ebaa523ac9acc7ba3df07da750a4362ff341",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-18",
+      "to": "computed-md5-40006f24aadcae2d192635fd23ea3406",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-19",
+      "to": "file-4dc6c7125bfaa6a1c82b6c263c17f087f4e8d7710615565577352dea8eacb37c",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-19",
+      "to": "computed-md5-99c08ff1f594449beff32deca475ea8d",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-20",
+      "to": "file-b4fbe35edcd8990bc24451cafd6734dd5695edac97d14ab7a1432255d8c9da70",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-20",
+      "to": "computed-md5-c7f9aaa2e20e38d3e65648cbd7b21a35",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-21",
+      "to": "file-2071ee5a846cf4c148f1cc3a7bcde523bfc3955527116f8b328d6d45af291ee9",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-21",
+      "to": "computed-md5-1d0e009f34fbdf31ccaee4dea5c83bdb",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-22",
+      "to": "file-bfafe74a0436b1858854e11a85e89118f58d3b010ad6f3e2a064e564a6d187d3",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-22",
+      "to": "computed-md5-2930e8c7279cc5693e1dfaff56818c49",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-23",
+      "to": "file-a6bf76fdef01d6a3aeb9bf6c14279340c6c034a6c1359c6d54f23a3a174e0df4",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-23",
+      "to": "computed-md5-47946c742a2cb53532a4b002e46608d3",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-24",
+      "to": "file-c26e1f02297fa002418fbfbd9901e3f275461fe88a166235a378b8be8e0f808f",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-24",
+      "to": "computed-md5-69a65eda141982ac21556f5ef27532fc",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-25",
+      "to": "file-c805cb415b7abf6bed3710b76c2e8b5ee3f96de673afa1dc89b0fece0dd533c7",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-25",
+      "to": "computed-md5-fa36eacd9b05bfe20fe9fbe776a7b3a9",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-26",
+      "to": "file-3a000beb241a8fd8eb07549f7919503184fe1e47beaf26d62638c604b355b25e",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-26",
+      "to": "computed-md5-ba70067ca4643f1ca1227580f14886be",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-27",
+      "to": "file-4edbd5af054bb83426133590263cc009e17408edf0f1453cae01df767d18b8d9",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-27",
+      "to": "computed-md5-190c7c123fd2bc07368139f1d3eff60d",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-28",
+      "to": "file-8e7dfd69e28e1d6a0003c2e1158d007c28f9eb41dfb6368ce2365cf5c58fa994",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-28",
+      "to": "computed-md5-cb769f104b94cda501142bd139aaf52b",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-29",
+      "to": "file-b34d7398d179d2b46c0feae2429835b212d5b3a348195dede99735cb8db77d38",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-29",
+      "to": "computed-md5-e61d1d4134785b255c0b6331f044b2fd",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-30",
+      "to": "file-7580d607fde48bac62c0384c71c61bd47e178787f39d4550a19e732224c8f8b8",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-30",
+      "to": "computed-md5-694f85a872529a50bf57bfc288b97ada",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-31",
+      "to": "file-b7973751372e42748bf4ca3e1f809678329f05af84225ee98a4195aab76b0158",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-31",
+      "to": "computed-md5-11f8d96def08bf5e3b8b5a455f39b377",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-32",
+      "to": "file-5340f8dded5396ffc53804a9ef17c1f6a72aa1519643d448a52a077e794e7687",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-32",
+      "to": "computed-md5-92ac1e67972e434124d8e4ba71c2a36c",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-33",
+      "to": "file-3fb136e728a352ef7323c1d3779074ddefe3b19f9e80dae24716da5dbefee066",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-33",
+      "to": "computed-md5-9f8b88d4a7fbbb98dbba51f73dc78027",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-34",
+      "to": "file-b07900540d0659efb2660a819492db776f1c27ceb57eba04e63d6a7d161b8737",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-34",
+      "to": "computed-md5-42eb81ad8ed77ccae56df8e93df50016",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-35",
+      "to": "file-d2821d36e55134cd90b64b124b8f79e442dc650027bd1b7b36dc905f274321ee",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-35",
+      "to": "computed-md5-651a3cb18c83de37869940eec6a59d93",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-36",
+      "to": "file-dcfc6eaaab0e6f13ac12e832451671725edc151ad98b85411031fa1e9b286e02",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-36",
+      "to": "computed-md5-b04f113cf064c9befd2655d8b0b4f49c",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-37",
+      "to": "file-2c3393161355cad639d64c9e94042b62ddbacfbad8ed7d7ff8c18d31b1f67fbe",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-37",
+      "to": "computed-md5-cdab4bc85ccecca148c427ab45b653a4",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-38",
+      "to": "file-e1e7cc3c55373c94470629dd4afe873dd01a0f650887feed3046ca43b4ee168f",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-38",
+      "to": "computed-md5-0bb338267024c180884fd486cd766571",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-39",
+      "to": "file-7a63a4ab63f7d2c2aaeebaf434a0d525775af63ed1656842b7e019f5ba5b7940",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-39",
+      "to": "computed-md5-34104f1ee0c0a8ab7f0c0128cb25c3d3",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-40",
+      "to": "file-731ffe1c04ab58297f8cdf4805aa1afed91c56b4745cef962e1dbd9207346952",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-40",
+      "to": "computed-md5-a664becc9f83c282933d5b4fb80c1123",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-41",
+      "to": "file-3fb19c5561bdb1e013f4eef61a67a4ee8d4ec0ea00b5cb40e67a5511204058e9",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-41",
+      "to": "computed-md5-3a04c607de748c43bc8aefc8c1f6d1ee",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-42",
+      "to": "file-71aa44b9bb76fe12426570f366007602d516f44e6ea287ffbdcb6cc7640b9ae2",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-42",
+      "to": "computed-md5-2b88b1e9d7d9e216496d1c1c0d5b3ef9",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-43",
+      "to": "file-0e508596717ad9330a5b1f517297be9ffa84cb80ab45018df22981ff117a1a1a",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-43",
+      "to": "computed-md5-2fc1a07d09dcba140abd9b15fbe54005",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-44",
+      "to": "file-a77e284efa3622e13675ebc0c85cb4c771e408fa48e6201546e58cd574665e25",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-44",
+      "to": "computed-md5-5f918f31f1969a60e5bf3bfd1e99b41f",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-45",
+      "to": "file-12ec23f3c0a14ce4c5d451319d63279f7ae93ed792d217bd015b99804dba4415",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-45",
+      "to": "computed-md5-ea7e25a8a252256b96940ff1318edaa1",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-46",
+      "to": "file-62c08b6914c2aa3608a275836ca9b15791e5d40d00fd0485b6c696cf78d7dc7f",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-46",
+      "to": "computed-md5-91a303596891bd16115ff16f2ac45ed4",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-47",
+      "to": "file-90ccb1ec11ef2f4a3c36c9337be0d71ecc27020488dadef516a9fe3711ee73a2",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-47",
+      "to": "computed-md5-0875835b1b3e8e1f20eba59997881dc2",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-48",
+      "to": "file-fefd15f3e709de92911100c5b9e6bc517a59cb7553ee743623c670baae2ba242",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-48",
+      "to": "computed-md5-c28c550a4f6dfda4be299e4008c33017",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-49",
+      "to": "file-28c8cc8bbeb50900c71dc5e822387677224981a0f14bb8c7423aad9368e2a771",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-49",
+      "to": "computed-md5-fc548b6c3e950177af52e565875af409",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-50",
+      "to": "file-ff586eb5f1fcedc7c4fff917aec26b9e68bdad7f474726a35f2d2eeb22665b32",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-50",
+      "to": "computed-md5-6c2e204491888bcf2270e9e1bde07c3b",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-51",
+      "to": "file-8ebf43a4c0bce0d3b83e3da543e0fedcb0606960bbfefb0d7d1d770ca91b60a3",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-51",
+      "to": "computed-md5-180f929a9f1a0cf315ffa22cf91538c4",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-52",
+      "to": "file-7d685edc148191a7a12afc78944a90c881321fa95a67d6dca256848855073cd5",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-52",
+      "to": "computed-md5-a72f6a3f0dd56b88efae13bbdd6b9156",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-53",
+      "to": "file-d5762931520577c70ff5a088b58bd59ce950d5c2392bf5c8f9351c19cb061c73",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-53",
+      "to": "computed-md5-b32dd2bf54bb4f78814c6adab743faa9",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-54",
+      "to": "file-83006b2411c74d35b10c57751a9ce4f199e1ff600339ee4086894e0d93c58e80",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-54",
+      "to": "computed-md5-34be7f9eea6d4778596a6f6f4246d422",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-55",
+      "to": "file-93e0c279a379d4afc8e1d9a944d8b1a47be33b0c76f10abac284a48b72f7ee79",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-55",
+      "to": "computed-md5-924a31ae06752fd4151c67613911e673",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-56",
+      "to": "file-8327059b0076ea48980027d7301be63c66e66ba179ebde528019f963b14458dc",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-56",
+      "to": "computed-md5-7651b0deb3dc85aca53a1b6fc2774a55",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-57",
+      "to": "file-0f7d80ce60b24cc5382b0e8684c53d3d4161554b5778ee8abb53139e9ad81651",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-57",
+      "to": "computed-md5-3b00b68721e21dc46c88c09eedcb47b9",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-58",
+      "to": "file-aeb16b27177eae9779ccca90e34553153629202b313968f53c97986270ba689b",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-58",
+      "to": "computed-md5-93eca34198611449a2bfe3284655370b",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-59",
+      "to": "file-b45a7d9722b837dd3554eb8a57b43181563017c33dde785ce73fa117cd74555f",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-59",
+      "to": "computed-md5-6578c8fa9c9644c79856853c5d9db1db",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-60",
+      "to": "file-bf00d422ed9b0b2d3fc6225235ce1029e5ddcbfe785c2245d223e2f152047b45",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-60",
+      "to": "computed-md5-8a00ef8da401af8ff89c50dddcfb399c",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-61",
+      "to": "file-b13b849ea48ece21ae33ad5367aa434d03a390be7feb2837523550adb43c60ac",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-61",
+      "to": "computed-md5-7055bb23f8b03434a256f242868a544b",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-62",
+      "to": "file-40482d926fd49bca836258103a7ae561f98f7a8d0d4de5a1e0d816d15e03618c",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-62",
+      "to": "computed-md5-553029976692b46f6eed4c07aca4f055",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-63",
+      "to": "file-e63606fd4e569b730060c12081e18a6ca6da0e82bb031bf44db2ac911cf4be08",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-63",
+      "to": "computed-md5-98327344a9264b3312be79471f582580",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-64",
+      "to": "file-1f841833849b3082d4fab0f34a609e4ef5f746f0ac00899def4d28976a6b43bf",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-64",
+      "to": "computed-md5-86bbbc7ba937fbec14670e3724e484f5",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-65",
+      "to": "file-0f9446405cc3a60aa6f185f11451a623f5afc7d4a503e4678ba1a0c910081ab2",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-65",
+      "to": "computed-md5-9eef20ea7cd396fc3ade509698900238",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-66",
+      "to": "file-f795ec705a460951f9a8275e980351e6e397388aa28550d4ed5a2d2d09f1efa6",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-66",
+      "to": "computed-md5-60b195842a5e7cdbadaca56ac62eddd4",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-67",
+      "to": "file-2da97b0da5053867832af7dfae3d2c3bf4af3979d8a63e4db80fad044e291b16",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-67",
+      "to": "computed-md5-aea66ab4108519dd41a3ea09647309e0",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-68",
+      "to": "file-a91e0d023fb9cbe3a371bb64dc0025d9e5d6ea3f050f524b036580546ffb7d19",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-68",
+      "to": "computed-md5-7fc245c66893c2cf2c62ee10be4f4c2b",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-69",
+      "to": "file-a4044b58dad3d88bee1a7113572207a90aefddc6d51307260d4aa75b1d8bbef5",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-69",
+      "to": "computed-md5-8787426fa6b51bc12160c88e760c7252",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-70",
+      "to": "file-8084e6482faa86dba1e940275f526a00f7f59d7856558275d65b8e0c20d441e2",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-70",
+      "to": "computed-md5-9b190f17e10e880d871e83dc1612655a",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-71",
+      "to": "file-2ec44f2c1bbecd0296eecfd99b889cd9ab8e33514431ff84d42bb721308acff1",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-71",
+      "to": "computed-md5-1d68d0206da656cd64b035dff6d649a4",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-72",
+      "to": "file-7ad9b2dc67289d3895e1de8192609f95c3395bda8fe827adf6b68f083e6ee7dc",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-72",
+      "to": "computed-md5-0a0a8c1d568d1baff62cf6fd1a088e11",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-73",
+      "to": "file-1ed3b06def7d102c6deb0eb6f6fd627c7c8b6cb315f12ae42ec103d6b4900754",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-73",
+      "to": "computed-md5-9e71a1b6dd3a3b59725f7b3c54217b1b",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-74",
+      "to": "file-bb4ed400e20ed17679d60586a074721d400ecdf2ad8d3c03d27dcf2e0666f0e7",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-74",
+      "to": "computed-md5-c865f1b469b29d9d91c1ec85efbba985",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-75",
+      "to": "file-2e090e0529ca0c6d9bf4d6ed750d22826153f68947a5e394d54c904c949b0b85",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-75",
+      "to": "computed-md5-6b943555828b64c0593ebc241c53a319",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-76",
+      "to": "file-fa6c901eae6db0c6d8a9a32c7a146251f43d68b9bc3c8a16504fd873a46abfe1",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-76",
+      "to": "computed-md5-365d1935f252a5b9fe480b7bd49270bd",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-77",
+      "to": "file-703356bcef2ae54bfcc6c60b0cd00e6d16e4f4cd9f372c6b400301b8185250fd",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-77",
+      "to": "computed-md5-940f07820d84dde17204b9ae7333b2bd",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-78",
+      "to": "file-4b27ef440924f6aac111556b821055d55ead5b49cb6c7684b596cdae6f77f467",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-78",
+      "to": "computed-md5-e93fdd3e6666f10d2eedaadc67cfbdf4",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-79",
+      "to": "file-1743f7ede694d7e657b2b528e6ebd867b95be15747aa9c01fde5cc60aaf2081c",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-79",
+      "to": "computed-md5-ee2040159a73bbd158e23b51463e7333",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-80",
+      "to": "file-cda9b96a961447c8fc6b4e5384ca867a580e7ff30dc1435b88475e8720a13530",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-80",
+      "to": "computed-md5-51c2034012dd03d284df95c8e7598085",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-81",
+      "to": "file-6ab12273bf2fffc4fe84493b63774bfc7fdcb48fb3cbecbaebaf34e0df214e8b",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-81",
+      "to": "computed-md5-c300f2df54d61efb97375dd5a6d65ab4",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-82",
+      "to": "file-c1e3c3bf6179baa028e9b7d3c21a84fc818d0e11cb4501e571b5181762bad193",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-82",
+      "to": "computed-md5-736647480f103e3ab37ff2ae347f93f3",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-83",
+      "to": "file-8d464a90d211ac84a4b2badca2152b9a88b776817fd9077b985d235918ee8635",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-83",
+      "to": "computed-md5-488f51c7732facbf5790f58f2c2e7182",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-84",
+      "to": "file-577552e0c0d47759fe6a9dd791069782114eb8aa8fadbb0c9520ae6bb8520053",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-84",
+      "to": "computed-md5-50235d8dabb08b49fae45bdb7dce7b3b",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-85",
+      "to": "file-73a4e63be6791f3f064ccecb170004bca45f51266811653eddc4d45a6ef04bab",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-85",
+      "to": "computed-md5-fb57a658fc93245f313f2105d716cdb5",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-86",
+      "to": "file-415ee71c82c081da4854a4ea2a0402dda324ce40bb87feb60b5cc2f501ec4772",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-86",
+      "to": "computed-md5-6b58f3afa2ab053455ec1c97f6fd904e",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-87",
+      "to": "file-bb13751ad26836cf9b1da4cb6ec7f5ef2e83ac3820c1b613dec30b680d7c5396",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-87",
+      "to": "computed-md5-3e52a6c1c6b57b95b1c6a1b7a3416cfe",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-88",
+      "to": "file-7b13000ed543a0fdd2ee6390b43e13c5859e8c91f64474f56fcf3b4f5ddc8456",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-88",
+      "to": "computed-md5-7c9c1bc41c6d1b89da3aef551155a1ae",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-89",
+      "to": "file-59f47d859d19304f79f3b156083fe0d21bb5e80201122f735bdedbc8f66632a5",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-89",
+      "to": "computed-md5-497719029c7d851542c34fae880ffd92",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-90",
+      "to": "file-126536bea07a916a07e151851b4b5d6220a5e4e665ac43cb82320911b392af12",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-90",
+      "to": "computed-md5-ad4d42dab00e55949e6cdc3e4742359e",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-91",
+      "to": "file-54f864986a9a86b1d329590c649e1e56f696ac1f391f5ed0b4b4f31f914e0dfa",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-91",
+      "to": "computed-md5-52eb0ad12484b4ac0be82fd7cffeede5",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-92",
+      "to": "file-cb535b3707837dbf2b10d1aefe23afc87cbbe5973daa45d149639e271be41c08",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-92",
+      "to": "computed-md5-7222b6422631099f6af1d60b941794d3",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-93",
+      "to": "file-edccc82ed90cc6993a4b911a9b68ceaaa203cc7c600f255cf8ce0b0dfe3e8951",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-93",
+      "to": "computed-md5-61069ab201b95274eea0fda2cc9202a2",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-94",
+      "to": "file-f80051cc5989636740453d97d84835061abe240298153f9759023ff165d8ba24",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-94",
+      "to": "computed-md5-575301dd0a07a6c8a21018452b265e06",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-95",
+      "to": "file-891d291bd7601e4521c9a428662c245940aa39f65f42016c69125c5ed34628cb",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-95",
+      "to": "computed-md5-e5b6d10261cb41842677ad5870242581",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-96",
+      "to": "file-f63ba57a2d0297efb5737490a9cd41ffbaa58f493ec2efe61a4fba5b9f3233eb",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-96",
+      "to": "computed-md5-64ce941dde3b45e18bb8dc175093be07",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-97",
+      "to": "file-0551b5ceb52ea33531c9c8321874699b704552d1a6e10cf5ef086d8df14f2329",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-97",
+      "to": "computed-md5-1340822fa9b18861b223c99edf21867a",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-98",
+      "to": "file-082a769cec81d3e7204dd42b2e46c5e9646f95b9b64e70d29fedfa137b27b271",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-98",
+      "to": "computed-md5-03709f9edf63112e8e55316ecc508e3b",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-99",
+      "to": "file-8a82891c8148be2f0d92c7410157dcb3f7a82f6084a6b76327748d1851689f35",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-99",
+      "to": "computed-md5-bd14628f345a8720fe01a5aae1727826",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-100",
+      "to": "file-2a502baa39a366f59755b165d9458ca7843005b0f460b5d6a7255eabf57b9e10",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-100",
+      "to": "computed-md5-a720dd40faece91de298cfb4a7260158",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-101",
+      "to": "file-d32b654b18b2b1a9c0a3e8901a4c664f81a5b4c7b22b51c9e0694a294250ae4d",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-101",
+      "to": "computed-md5-2d6e7fa1ab10070376202a396918f3f4",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    },
+    {
+      "from": "candidate-url-102",
+      "to": "file-86f9ef1814dea198b60192fd86ae08b5239fa2648c8a67c4bde049523fe51630",
+      "status": "Catalog source association",
+      "evidence": "Preserved source occurrence; not a hero match"
+    },
+    {
+      "from": "candidate-url-102",
+      "to": "computed-md5-79de5eecb422b01c346bd9e460c70eec",
+      "status": "Algorithmic derivation",
+      "evidence": "SVGACache contract plus host-JDK parity; no actual cache match"
+    }
+  ],
+  "corrected_source_finding": "Hero config received from /api/svip/detail; /api/svip/config merely declared separately. Android dynamicImage differs from old-iOS staticImage.",
+  "preload_evidence": "Source assigns image src values to multiple slides; tier warm transitions need not initiate network loads.",
+  "log_coverage_limit": "Initial/controlled probe captured no selected fields but did not count raw lines. Separate bounded transport test passed,3lines discarded. No negative claim about all loading."
+}

@@ -1,0 +1,2877 @@
+{
+  "date": "2026-12-02",
+  "scope": "Existing reusable UI artwork, no new generation",
+  "assets": [
+    {
+      "key": "JalsaCards/RedrawnV1/00_coins_01",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/00_coins_01.png",
+      "category": "JalsaCards",
+      "sha256": "809776c7ffca1b46d38f838890e8639f1dcb8ca6c47bc00cdd88ce9672564aeb",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/01_coins_02",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/01_coins_02.png",
+      "category": "JalsaCards",
+      "sha256": "86a3329e37c507edf6a28ceaf6e5fab623559a5b943c2cd65735f9dd6c072349",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/02_coins_03",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/02_coins_03.png",
+      "category": "JalsaCards",
+      "sha256": "0edd8b48086d24d4399904d0ff5a9970a1424220663d9c602d242adab5753ae4",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/03_coins_04",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/03_coins_04.png",
+      "category": "JalsaCards",
+      "sha256": "a58f83270f11dcc0c9ffd87136ed3729a9b9475e8719884113954672bdc24871",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/04_coins_05",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/04_coins_05.png",
+      "category": "JalsaCards",
+      "sha256": "6b2b2fd114fbdbb994ed44c25c551a53acb68f40104bce182c09c6bbd541a685",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/05_coins_06",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/05_coins_06.png",
+      "category": "JalsaCards",
+      "sha256": "0f23bde87d6741fdb0e9751ba67024d3f7ef3828260f30bd3227c4f8e2642fbe",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/06_coins_07",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/06_coins_07.png",
+      "category": "JalsaCards",
+      "sha256": "d997ac1be74f6db96aa277a203ef6d9e30a4923e8e0286e5b6bf99af5184dda2",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/07_coins_10",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/07_coins_10.png",
+      "category": "JalsaCards",
+      "sha256": "0853e9159a8330ec06e428966eb625be5ad72f6e7f5f371fb5bc6a463dfbe4a7",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/08_coins_11",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/08_coins_11.png",
+      "category": "JalsaCards",
+      "sha256": "3a54d659e8c3d4511332efb079c29a207f8506506a1bc04fdfa4397eb31ed9ae",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/09_coins_12",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/09_coins_12.png",
+      "category": "JalsaCards",
+      "sha256": "d16589efc2dff953708a780e4b9897ddfd091028939b804e22a445da7cd6fa99",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/10_cups_01",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/10_cups_01.png",
+      "category": "JalsaCards",
+      "sha256": "b7e9c44f633f6343a46ac4b34cf0b68b039d493e5489542a47829c942bc7abd2",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/11_cups_02",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/11_cups_02.png",
+      "category": "JalsaCards",
+      "sha256": "d0c18182bc9a67de8e839307c73abe3985c5221823efe5023dc749b9ac241b34",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/12_cups_03",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/12_cups_03.png",
+      "category": "JalsaCards",
+      "sha256": "10db548500e58c137d54e4d4c6f4cb35e3163bd15b25fa3bbb91095b3a67613f",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/13_cups_04",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/13_cups_04.png",
+      "category": "JalsaCards",
+      "sha256": "5962590df32ca54c06c1ceef8a3b6c1e30a5f17881b9e2bce0466b1dfaee5878",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/14_cups_05",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/14_cups_05.png",
+      "category": "JalsaCards",
+      "sha256": "be5c913ac6c9a720c865b4b902ec802ad498d769285f9f223d4dbacf9b829357",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/15_cups_06",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/15_cups_06.png",
+      "category": "JalsaCards",
+      "sha256": "273a3b1e4cee166916fb89e8b9138c0eb3e08b9c7229de84d8e34772eafe63ce",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/16_cups_07",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/16_cups_07.png",
+      "category": "JalsaCards",
+      "sha256": "9d703b78df0dda8565be3f6b74987982edb9413e24f424104be111533e0f1a29",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/17_cups_10",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/17_cups_10.png",
+      "category": "JalsaCards",
+      "sha256": "be7bd0ee2dd170bad0bdfd387190119770d2916a9799c49357a47bb18fc6c99e",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/18_cups_11",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/18_cups_11.png",
+      "category": "JalsaCards",
+      "sha256": "414a978ba61937906bc2e530d9bb71c5312f7882d642f9c230d7b2137d44b1a9",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/19_cups_12",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/19_cups_12.png",
+      "category": "JalsaCards",
+      "sha256": "c1dc8b1e4f57c026db53103a18126fac76aac03731aeca6243aac9bd4c07c58b",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/20_swords_01",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/20_swords_01.png",
+      "category": "JalsaCards",
+      "sha256": "a967431ba868382440883f295d0eab208cae57de9ef1a22c6d19b7cb8ac720cc",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/21_swords_02",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/21_swords_02.png",
+      "category": "JalsaCards",
+      "sha256": "cdcead0305acd66f87d28a0c305eaa7e27b31356480f10184bb2733e56c774a9",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/22_swords_03",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/22_swords_03.png",
+      "category": "JalsaCards",
+      "sha256": "84a6f7b18c0b9e74e350bb94bf718bdb41ae61864eb2d12333a4aeb2c20154d7",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/23_swords_04",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/23_swords_04.png",
+      "category": "JalsaCards",
+      "sha256": "60d07b0fcc0438f4d7f02fd3f9c2f504dfef72c2e98686a7b3fe2b0f7e806dc2",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/24_swords_05",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/24_swords_05.png",
+      "category": "JalsaCards",
+      "sha256": "99151f8cc5b12e03ac9f3159ab9635675bc7a91f5cc2cd2b84072000dda9c4a5",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/25_swords_06",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/25_swords_06.png",
+      "category": "JalsaCards",
+      "sha256": "b24235e04ef1ecbc8684e2b17b9e4aaaf39d334366598c670640c2e93e1bb8e5",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/26_swords_07",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/26_swords_07.png",
+      "category": "JalsaCards",
+      "sha256": "fb8bf73bc9dcea95862294c26e8c574a5a355a41c9baefe3edbdf30094171892",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/27_swords_10",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/27_swords_10.png",
+      "category": "JalsaCards",
+      "sha256": "3fc737d9254e62fe2f269705007d2940e7a1b65e7cc8c93e49ed6e22ea07029e",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/28_swords_11",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/28_swords_11.png",
+      "category": "JalsaCards",
+      "sha256": "789dc0ad7ee7387efa2b8a7c9096bb7e527ebda0f24f46f7baa00eec2a8b10f4",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/29_swords_12",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/29_swords_12.png",
+      "category": "JalsaCards",
+      "sha256": "51acc5343897bcaffecc1505c039036a276375617edfa7aab963e80347a39ebd",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/30_clubs_01",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/30_clubs_01.png",
+      "category": "JalsaCards",
+      "sha256": "041c64314808058d6798d85933c33e05cce7de21753b80abd9371fe033638f9d",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/31_clubs_02",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/31_clubs_02.png",
+      "category": "JalsaCards",
+      "sha256": "097c6328aadcc29054c2759dbd40f77e21dba67836dce87fc5cb319abfd07c6a",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/32_clubs_03",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/32_clubs_03.png",
+      "category": "JalsaCards",
+      "sha256": "a1d30c04fb7c0219baafa39afe251ab3a3338caf2e0f3d88637fbb721ab8b732",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/33_clubs_04",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/33_clubs_04.png",
+      "category": "JalsaCards",
+      "sha256": "fdb25b8237fb394cc9a5fddb2ec15d58db7b462d31b5e4ac33d415ef58911bb3",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/34_clubs_05",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/34_clubs_05.png",
+      "category": "JalsaCards",
+      "sha256": "4999ab86cbd0a1fa179c16e868b68b3452451bd19bfa2e68776c86e2811b7660",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/35_clubs_06",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/35_clubs_06.png",
+      "category": "JalsaCards",
+      "sha256": "19961d35f779ed08be8d603f65293d40044f86a4eef932931e88f68fa79f9a32",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/36_clubs_07",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/36_clubs_07.png",
+      "category": "JalsaCards",
+      "sha256": "efa5d6324418833e0aa25d544e53561ce83ee5020e27feffc1b8d51b6f14c761",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/37_clubs_10",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/37_clubs_10.png",
+      "category": "JalsaCards",
+      "sha256": "961bf4b88a6d5ada8bb509e69f3153530fb21be72f9776f4474023f757a413c7",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/38_clubs_11",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/38_clubs_11.png",
+      "category": "JalsaCards",
+      "sha256": "40d17515abf0a0a30311d4260636bdb6753f63687de0a566c5d2b9e4220a3e73",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaCards/RedrawnV1/39_clubs_12",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaCards/RedrawnV1/39_clubs_12.png",
+      "category": "JalsaCards",
+      "sha256": "0ee672debf5647192f5dc4acf43a768708154b85b244f54f6e4fa8675cda7e91",
+      "width": 320,
+      "height": 500,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV1/background",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/background.png",
+      "category": "JalsaHomeV1",
+      "sha256": "c6678798bc2ff837ffb1ad827b9a5e717ffef96a334b58cb1ab914098278ee63",
+      "width": 576,
+      "height": 1023,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV1/chess",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/chess.png",
+      "category": "JalsaHomeV1",
+      "sha256": "bf15d00991ac7edeea2bbbfcaab717def413cb7bec23a69e81b9dd8215492e83",
+      "width": 512,
+      "height": 301,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV1/draughts",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/draughts.png",
+      "category": "JalsaHomeV1",
+      "sha256": "2cc5268c60c0de09e6d1737811d2a6bfebc464df7c7ca863349c88c1b82a39ad",
+      "width": 512,
+      "height": 301,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV1/event",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/event.png",
+      "category": "JalsaHomeV1",
+      "sha256": "5cf4bd2b8513f9682d1375fd07e76582f8b68c1f411eb50730cc511deebbf0c2",
+      "width": 768,
+      "height": 256,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV1/hez2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/hez2.png",
+      "category": "JalsaHomeV1",
+      "sha256": "7ce73249bcbd5251051a27b93fbac44177aff4490aba97e5f02c54fc3fa2161a",
+      "width": 512,
+      "height": 301,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV1/logo",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/logo.png",
+      "category": "JalsaHomeV1",
+      "sha256": "c5cec1b73528371f24d6b2a010ffb72fbdd49dced7a7abe1d1496a436065f5bc",
+      "width": 512,
+      "height": 402,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV1/parchisi",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/parchisi.png",
+      "category": "JalsaHomeV1",
+      "sha256": "95c0fcb47c358537bdbb24b82aab5c7d20e0b985e84fb6c684af0399447d22f8",
+      "width": 512,
+      "height": 301,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV1/quinza",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/quinza.png",
+      "category": "JalsaHomeV1",
+      "sha256": "7da28491b82eaafd9e2abff351e55dfee84823f1cc6cedf8c1ebf448c0fcb7ab",
+      "width": 512,
+      "height": 301,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV1/ronda",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/ronda.png",
+      "category": "JalsaHomeV1",
+      "sha256": "1cbc4fc8772323d882b4922cc02412aef61303c5ac354fc8514011965da8e2b1",
+      "width": 512,
+      "height": 301,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV1/touti",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/touti.png",
+      "category": "JalsaHomeV1",
+      "sha256": "74f522ec5afe914bd180c2f8eb6c357354ce492f267df767a0b2045af7e300ca",
+      "width": 512,
+      "height": 301,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/ad-icon",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/ad-icon.png",
+      "category": "JalsaHomeV2",
+      "sha256": "1a1a530bb00d6cb288ada01cabe46dd24500a41b4f642174c630607065641c45",
+      "width": 128,
+      "height": 114,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/background",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/background.png",
+      "category": "JalsaHomeV2",
+      "sha256": "efedd72b35a752cf1a3dac98a9741ca7457d5950f0e4998bc443ee5b31ac47c2",
+      "width": 683,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/chess",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/chess.png",
+      "category": "JalsaHomeV2",
+      "sha256": "b81bf9c380e47fc1f350d5c28fc6700ddbad59c5bb2a1a0fa698e89445553c80",
+      "width": 512,
+      "height": 341,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/draughts",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/draughts.png",
+      "category": "JalsaHomeV2",
+      "sha256": "52b7cc0147f1a88b17a0114a3beb5f4b64d84634f3ae412bec8ae049395d5695",
+      "width": 512,
+      "height": 341,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/event-cards",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/event-cards.png",
+      "category": "JalsaHomeV2",
+      "sha256": "acbb06c3aeb0e4afc98600faffb704aea97e66f4db31c6da402e9e5117777678",
+      "width": 768,
+      "height": 320,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/event-friends",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/event-friends.png",
+      "category": "JalsaHomeV2",
+      "sha256": "092c55e61e3a3126b1a2a9bb44cc875d59cabed480201022e95e4ed90028c9d6",
+      "width": 768,
+      "height": 320,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/event-parchisi",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/event-parchisi.png",
+      "category": "JalsaHomeV2",
+      "sha256": "6a7f94458cf2f8b7b23993069a8c73ee43c9dc4cdbe50688769afa891a534ed7",
+      "width": 768,
+      "height": 320,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/hez2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/hez2.png",
+      "category": "JalsaHomeV2",
+      "sha256": "8cae3021a14023daca2df2e42a16db23b688b0ee228192eb64f138cd9ae647fc",
+      "width": 512,
+      "height": 341,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/parchisi",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/parchisi.png",
+      "category": "JalsaHomeV2",
+      "sha256": "71954a1d7fd95c8c3b58097144c7d00f056fc3b655a9d9d8ce9d87b2d878b60a",
+      "width": 512,
+      "height": 341,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/quinza",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/quinza.png",
+      "category": "JalsaHomeV2",
+      "sha256": "37cc7a279e1309f3ac9c02b44ce7d27f9c510786ee03e9d770f46a3d4d8c9539",
+      "width": 512,
+      "height": 341,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/ronda",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/ronda.png",
+      "category": "JalsaHomeV2",
+      "sha256": "23dae70fc97ea9d1c5769555dec4a445b1f9cdb99d1adc86527fd102e7f8d4ea",
+      "width": 512,
+      "height": 341,
+      "alpha": true
+    },
+    {
+      "key": "JalsaHomeV2/touti",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV2/touti.png",
+      "category": "JalsaHomeV2",
+      "sha256": "669cd6b316cd510ba582ae584e4d48fea88479cd3edfa6a1494157a73ccd0a79",
+      "width": 512,
+      "height": 341,
+      "alpha": true
+    },
+    {
+      "key": "JalsaLucide/arrow-down",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/arrow-down.svg",
+      "category": "JalsaLucide",
+      "sha256": "e775cfd9bffa3211ac33c04d7364f34ed7f11b32ad2b90e002281aba37064dad"
+    },
+    {
+      "key": "JalsaLucide/at-sign",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/at-sign.svg",
+      "category": "JalsaLucide",
+      "sha256": "b7d8e27b64ad5a8a840fa7f8cb57f9a609dde2919224e104ef624d8b5d0dcfb1"
+    },
+    {
+      "key": "JalsaLucide/ban",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/ban.svg",
+      "category": "JalsaLucide",
+      "sha256": "8aa0718cb17d66671eafea08b9dca1d051a37753f80b629f8b8941717b56cda6"
+    },
+    {
+      "key": "JalsaLucide/calendar",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/calendar.svg",
+      "category": "JalsaLucide",
+      "sha256": "d4a99ca21a9ac52a464bd894506c0599d19bff02e9d495d2f036db5b47f2c185"
+    },
+    {
+      "key": "JalsaLucide/check",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/check.svg",
+      "category": "JalsaLucide",
+      "sha256": "bd0c7f3c5ee93c9f8acf90ee18586df0b56017f53768fb96d70fccc8afd46e26"
+    },
+    {
+      "key": "JalsaLucide/chevron-left",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/chevron-left.svg",
+      "category": "JalsaLucide",
+      "sha256": "f78bd4e0e5a894be9d9c87baea09e236aba608566e8da02da783532e0bb8ee48"
+    },
+    {
+      "key": "JalsaLucide/chevron-right",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/chevron-right.svg",
+      "category": "JalsaLucide",
+      "sha256": "278134418e6bfffa581dae5798fab134c1e9543515aa8792bb84cf598ef3cca9"
+    },
+    {
+      "key": "JalsaLucide/clock",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/clock.svg",
+      "category": "JalsaLucide",
+      "sha256": "74affb35af3eaba2efb75067c1076affd2d2ec1e793bad12a130133451933481"
+    },
+    {
+      "key": "JalsaLucide/copy",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/copy.svg",
+      "category": "JalsaLucide",
+      "sha256": "2dd78e7b20c6ea1e75639cfa85c0e6b6eaf5590ecc0153ae9ff61f40e5e10c85"
+    },
+    {
+      "key": "JalsaLucide/ellipsis",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/ellipsis.svg",
+      "category": "JalsaLucide",
+      "sha256": "d1dc9c85a5cf06a5262647bfc9d935543b8d4c78e7085df33eb6d438d5cd117e"
+    },
+    {
+      "key": "JalsaLucide/heart",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/heart.svg",
+      "category": "JalsaLucide",
+      "sha256": "eec44bd60c63182db3c0db60f076c57d5947d51d694501e8a7817374f388d0ee"
+    },
+    {
+      "key": "JalsaLucide/image",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/image.svg",
+      "category": "JalsaLucide",
+      "sha256": "9529e23f52e72475afa4dcfdeb501ac5b6a37ae6ad8538b3e8d551bc1e1d1ef7"
+    },
+    {
+      "key": "JalsaLucide/layout-grid",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/layout-grid.svg",
+      "category": "JalsaLucide",
+      "sha256": "06cddc2b2cf9b671d34574f40706455500fa6b57c3a5eb4b1c4a71cc37072a55"
+    },
+    {
+      "key": "JalsaLucide/lock-open",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/lock-open.svg",
+      "category": "JalsaLucide",
+      "sha256": "309e2f6af9b8c53e850b079c022e5dc33f2fc704f7f498ad1b7ce1b2e47cfe00"
+    },
+    {
+      "key": "JalsaLucide/lock",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/lock.svg",
+      "category": "JalsaLucide",
+      "sha256": "5769882daa1b635952487c8d35e375810473f54933d557a50c69adcc854df0cd"
+    },
+    {
+      "key": "JalsaLucide/log-out",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/log-out.svg",
+      "category": "JalsaLucide",
+      "sha256": "b833694555105fc18aed0b54f7f0b8336973dd815f89c83471a5aee48c606767"
+    },
+    {
+      "key": "JalsaLucide/message-circle",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/message-circle.svg",
+      "category": "JalsaLucide",
+      "sha256": "86870c4f8c19c7c475b0f6b987fba3a090cfd0040d22e59fb39f7cd282baebae"
+    },
+    {
+      "key": "JalsaLucide/mic-off",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/mic-off.svg",
+      "category": "JalsaLucide",
+      "sha256": "b6a96cb00aac00bc8d789b6788f05abd03b8daa0644ac0c4eac66643148d12b5"
+    },
+    {
+      "key": "JalsaLucide/mic",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/mic.svg",
+      "category": "JalsaLucide",
+      "sha256": "514d7971e0b8f4ac6f7fe8230c5f856d59ffb6ac40d0b8bd45c7dee6fd8c51da"
+    },
+    {
+      "key": "JalsaLucide/minimize-2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/minimize-2.svg",
+      "category": "JalsaLucide",
+      "sha256": "03556c4bbbd7816cf4134909ef53035944448414656f2ef5cec72872d6aa5330"
+    },
+    {
+      "key": "JalsaLucide/music",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/music.svg",
+      "category": "JalsaLucide",
+      "sha256": "fd44d0c16a377c2168a872ae608bf9e2e6ec8c1f1ef738a59bdbd173b992f2bf"
+    },
+    {
+      "key": "JalsaLucide/pencil",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/pencil.svg",
+      "category": "JalsaLucide",
+      "sha256": "66617727aac924fa663bf8a749e47e53191ab6090d317729d8b18335e50739b2"
+    },
+    {
+      "key": "JalsaLucide/plus",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/plus.svg",
+      "category": "JalsaLucide",
+      "sha256": "76471f1b2e805eb8db89d62e56f706b6be8f65b6364640c205c5cdf02ded6b65"
+    },
+    {
+      "key": "JalsaLucide/power",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/power.svg",
+      "category": "JalsaLucide",
+      "sha256": "8c44fb3ab3f1446e1fbe6435e3194119fcd5dae09eff86db3cbecb6e7df53909"
+    },
+    {
+      "key": "JalsaLucide/send",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/send.svg",
+      "category": "JalsaLucide",
+      "sha256": "c232bad904fdc7be0cfb554e3c4e21487a9723b674bbaba918e9d28258d2972c"
+    },
+    {
+      "key": "JalsaLucide/settings",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/settings.svg",
+      "category": "JalsaLucide",
+      "sha256": "47551dd377068fe522561603501cc544eb444ba550f435e2bb8d09a31524947e"
+    },
+    {
+      "key": "JalsaLucide/share-2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/share-2.svg",
+      "category": "JalsaLucide",
+      "sha256": "bc23b79de26dfbf8c5d70f5dc6a6eab2d5c2eddae3af7c908f9ec126bf7dc22f"
+    },
+    {
+      "key": "JalsaLucide/shield",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/shield.svg",
+      "category": "JalsaLucide",
+      "sha256": "f7b5f4d0b6e74f38c31ccae0c2c1c4620e70ae04f211e00eae3e33a77c40da33"
+    },
+    {
+      "key": "JalsaLucide/user-round",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/user-round.svg",
+      "category": "JalsaLucide",
+      "sha256": "d1d8af1e331fdcc43e23db6cda7731c1d48ba785ff1ddafd56bc88e3bf6c87db"
+    },
+    {
+      "key": "JalsaLucide/users",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/users.svg",
+      "category": "JalsaLucide",
+      "sha256": "00a53670d1a6ddb90102cab4831c7eda0815a52065c40c77974fbf1216ccd675"
+    },
+    {
+      "key": "JalsaLucide/volume-2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/volume-2.svg",
+      "category": "JalsaLucide",
+      "sha256": "fdce29a3c0baabccfeb939e2b72913c6120ebe09af26b5e95daa48f85889aab1"
+    },
+    {
+      "key": "JalsaLucide/volume-x",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/volume-x.svg",
+      "category": "JalsaLucide",
+      "sha256": "4c95e54e73f814afb492d37c833f01fcc6f9855440d15a744efffe7c4aa61c60"
+    },
+    {
+      "key": "JalsaLucide/x",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaLucide/x.svg",
+      "category": "JalsaLucide",
+      "sha256": "dcb48d936e380d76c5e158de65cb8bdcdc1d5ca97e52749be40a406c50eaea69"
+    },
+    {
+      "key": "JalsaMicArt/avatar-ring",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/avatar-ring.png",
+      "category": "JalsaMicArt",
+      "sha256": "f5ffac7cc23ba04dad73633a5777f0a830a101f52062a587ff4ffe3f5b19bb7e",
+      "width": 224,
+      "height": 220,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/crest",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/crest.png",
+      "category": "JalsaMicArt",
+      "sha256": "f7662914e42ac8df11c849b42695b419932e3e3f7cfa624dfcb2c331a7b5849e",
+      "width": 686,
+      "height": 198,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/eye",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/eye.png",
+      "category": "JalsaMicArt",
+      "sha256": "a1bedb8aa613227da49a8f4354d3300646dd6f7ad8e1dfc386873d2e209ad634",
+      "width": 66,
+      "height": 52,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/handle",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/handle.png",
+      "category": "JalsaMicArt",
+      "sha256": "772acccaff7409b99385dcef18e02239757e7ac61f2f8f71eebb0157bee7451f",
+      "width": 188,
+      "height": 54,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/invite-button",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/invite-button.png",
+      "category": "JalsaMicArt",
+      "sha256": "07503b93742bd9149b52ef6ab21ee642da3a93959b7675bacaae58f3e0ccd280",
+      "width": 348,
+      "height": 138,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/level-gold",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/level-gold.png",
+      "category": "JalsaMicArt",
+      "sha256": "9a2e6fa0ecc410379a15c0ca458da08529f64c893bd2ece09a34b09f2ebb142b",
+      "width": 308,
+      "height": 82,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/level-lilac",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/level-lilac.png",
+      "category": "JalsaMicArt",
+      "sha256": "30d847278a5441aa850325b72dfeb0da29303df66c64403f878f9293a7422906",
+      "width": 308,
+      "height": 82,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/mic-plus",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/mic-plus.png",
+      "category": "JalsaMicArt",
+      "sha256": "eed4810022960d308f3eb4130951d1f484460d33adda9873aed70fa264d4645f",
+      "width": 78,
+      "height": 76,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/ribbon-center",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/ribbon-center.png",
+      "category": "JalsaMicArt",
+      "sha256": "a793434133b778c833468799b8f956501c94382833ff6c2e9e960fb9b3d0cd6f",
+      "width": 486,
+      "height": 114,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/ribbon-left",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/ribbon-left.png",
+      "category": "JalsaMicArt",
+      "sha256": "11fb311d50ecf8086e766a74836a604d9d34dbd28fdb95024b1591fa5dd2b9b6",
+      "width": 300,
+      "height": 114,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/ribbon-right",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/ribbon-right.png",
+      "category": "JalsaMicArt",
+      "sha256": "aaf13e47dd4890770c025a5c9bc68bc18ba31c52ba5a311b9226b7518a631003",
+      "width": 296,
+      "height": 114,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/row-surface",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/row-surface.png",
+      "category": "JalsaMicArt",
+      "sha256": "41c208fa5ef8ddbda133dfc9224922953146cc4758df2245c0aa7f69e7881803",
+      "width": 1062,
+      "height": 186,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/social-card-achievements",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/social-card-achievements.png",
+      "category": "JalsaMicArt",
+      "sha256": "885fd8920a20215dab1a1cfa8c495e92aa1aa61c73b4e05485473066cdddc33e",
+      "width": 1062,
+      "height": 186,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/social-card-gifts",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/social-card-gifts.png",
+      "category": "JalsaMicArt",
+      "sha256": "d8f68efb5945b6118d1585e31c5942b81be3968f7636498fde73c8ac55f11f00",
+      "width": 1062,
+      "height": 186,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/social-card-relationships",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/social-card-relationships.png",
+      "category": "JalsaMicArt",
+      "sha256": "aa1ec3c0bb010f76c83cd09ed59d4a06d32d810c1630315f097a08837fcfa2bc",
+      "width": 1062,
+      "height": 186,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/social-chip-achievements",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/social-chip-achievements.png",
+      "category": "JalsaMicArt",
+      "sha256": "1fc0baa89907167614bf18ca316b367737fc93f7eadb00015a2e9081ccc8f3bd",
+      "width": 348,
+      "height": 138,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/social-chip-gifts",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/social-chip-gifts.png",
+      "category": "JalsaMicArt",
+      "sha256": "fc275f26d2380bcdab287b02fa9b70bbfeab3a6d927484a4fb49ade040083f95",
+      "width": 348,
+      "height": 138,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/social-chip-level",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/social-chip-level.png",
+      "category": "JalsaMicArt",
+      "sha256": "3c26d220a1fb2a68644e707a8b120818639d386c20295c10e298136b92f7880d",
+      "width": 348,
+      "height": 138,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/social-chip-relationships",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/social-chip-relationships.png",
+      "category": "JalsaMicArt",
+      "sha256": "7f1f122d8245b81667d939eb9a20431b07a9e9f2c3632bb9c0d5a4a280a8abec",
+      "width": 348,
+      "height": 138,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/social-chip-vip",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/social-chip-vip.png",
+      "category": "JalsaMicArt",
+      "sha256": "e69b66d0d0bcb75bed8bacbc505ae58dff8e77ab0c0b65835b99565f07911af8",
+      "width": 348,
+      "height": 138,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/switch-off",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/switch-off.png",
+      "category": "JalsaMicArt",
+      "sha256": "7febd2d45b4d31eb5e287227b6bcd139fa2d2100770b2ffa7543bc3978ae7ec9",
+      "width": 190,
+      "height": 106,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/switch-on",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/switch-on.png",
+      "category": "JalsaMicArt",
+      "sha256": "ddf65683074215454e5a2826e0aa9106579fe4e93c2a7414b09a4661ab62cc3b",
+      "width": 178,
+      "height": 106,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/wave-left",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/wave-left.png",
+      "category": "JalsaMicArt",
+      "sha256": "1b012f4313252c4de3cf221d47570669ff1b2d0ba6355c2dafa9f21164f0ed6d",
+      "width": 106,
+      "height": 94,
+      "alpha": true
+    },
+    {
+      "key": "JalsaMicArt/wave-right",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaMicArt/wave-right.png",
+      "category": "JalsaMicArt",
+      "sha256": "b1efe2f7ac51b85bcf01cc18be80e9d6319de428a78c972b56aa9c806e0ff134",
+      "width": 108,
+      "height": 94,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Buttons/AcceptGreen",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Buttons/AcceptGreen.png",
+      "category": "JalsaPainted",
+      "sha256": "9a9c7b583769b83203053b04bf642bcd8697dda025b8ba8af92ef50a6a9adfb1",
+      "width": 179,
+      "height": 92,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Buttons/DeclineCoral",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Buttons/DeclineCoral.png",
+      "category": "JalsaPainted",
+      "sha256": "b412fa03e5a5aa0bf6a476862a7dd6666100ab6aa7ffc83869a42469c72f2b82",
+      "width": 182,
+      "height": 92,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Buttons/DisabledGray",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Buttons/DisabledGray.png",
+      "category": "JalsaPainted",
+      "sha256": "3a7f7caab2e5f55b4e4bd314d77b85d43fbd18d56da1a1a785c119f0edd52826",
+      "width": 184,
+      "height": 92,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Buttons/PrimaryPurple",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Buttons/PrimaryPurple.png",
+      "category": "JalsaPainted",
+      "sha256": "d2251823b4fc68e1d4ceeb6ec5bb3f522e2b59d38d8749c1a4f8a1b8c18f1e4e",
+      "width": 185,
+      "height": 92,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Buttons/RewardYellow",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Buttons/RewardYellow.png",
+      "category": "JalsaPainted",
+      "sha256": "878a6cc8c2967bf68bef7ceba79778b987fe2220db532267a4d6a6370ba830af",
+      "width": 181,
+      "height": 92,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Buttons/SecondaryCyan",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Buttons/SecondaryCyan.png",
+      "category": "JalsaPainted",
+      "sha256": "d645fc57d7d322c2acc5534c4ecc015acc3b64893d69ea72a6459ae820e0b1b3",
+      "width": 184,
+      "height": 92,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Back",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Back.png",
+      "category": "JalsaPainted",
+      "sha256": "b749862e251a77f4fb9117ccf5376dc2a58df8241d1c1163e1ecfb82f053dd54",
+      "width": 175,
+      "height": 160,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Bell",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Bell.png",
+      "category": "JalsaPainted",
+      "sha256": "6606b8a736cfd9f21e6c25a55c8cbb8cca3ed5d298a2b951587e9fb764b79847",
+      "width": 157,
+      "height": 174,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Calendar",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Calendar.png",
+      "category": "JalsaPainted",
+      "sha256": "10991b9832c99f77c4d8eeedc86cf506b2db109fd617ca40d55069cb23aebf5b",
+      "width": 192,
+      "height": 177,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Cards",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Cards.png",
+      "category": "JalsaPainted",
+      "sha256": "bfd285155a1112e4b5f8216963b79b4c6fe018300aeab744b6ac2189fb67617e",
+      "width": 180,
+      "height": 183,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Chat",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Chat.png",
+      "category": "JalsaPainted",
+      "sha256": "4246fd1cef9a2ecfcb15a038cb5ebf8c3bd32f62bbb265a094c8c4bc34174849",
+      "width": 179,
+      "height": 173,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Check",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Check.png",
+      "category": "JalsaPainted",
+      "sha256": "91ace0548a6a07203662813507ce59c807cb4b3365cdc2afc320b22ab135704f",
+      "width": 164,
+      "height": 147,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Chess",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Chess.png",
+      "category": "JalsaPainted",
+      "sha256": "a8bc0e54e2229260d2f576bdaae37fca7c5ce5ac699c86dfb0d813828f725738",
+      "width": 151,
+      "height": 185,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Close",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Close.png",
+      "category": "JalsaPainted",
+      "sha256": "04f1f167a8f104edab27a6caedf66d5efc322b23a2951b38debabfe411210d13",
+      "width": 154,
+      "height": 155,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Club",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Club.png",
+      "category": "JalsaPainted",
+      "sha256": "90e32bfe08943d65cf191f654629f82b23df1d10a9042340d2b724b7f43037b1",
+      "width": 150,
+      "height": 181,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Coin",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Coin.png",
+      "category": "JalsaPainted",
+      "sha256": "445a16ec3c50da569c9420666495e7487c257511571f4a8cbb04c2af34dc6a9a",
+      "width": 168,
+      "height": 169,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Crown",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Crown.png",
+      "category": "JalsaPainted",
+      "sha256": "087036bd7a9bfce9dc800c99dfa3cd23618a2e96e0b1e821d6b2f395006b5551",
+      "width": 187,
+      "height": 146,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Dice",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Dice.png",
+      "category": "JalsaPainted",
+      "sha256": "a284bcba7344654d50cb2707e3080d791b1b1e8ea107c41a5b09f7d1fcd53594",
+      "width": 156,
+      "height": 172,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Draughts",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Draughts.png",
+      "category": "JalsaPainted",
+      "sha256": "f0a4aa9e3c7f4f3d5d091ced75cba3a10ac6d9cd23da9641af88e0af9f75e716",
+      "width": 176,
+      "height": 171,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Friends",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Friends.png",
+      "category": "JalsaPainted",
+      "sha256": "07453876c2cb8ed5e12414a05ec9fe04f3ebf2ea19ae44a47115c3d34f914278",
+      "width": 170,
+      "height": 169,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Heart",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Heart.png",
+      "category": "JalsaPainted",
+      "sha256": "6091f35ac084d79dda71d4126d954bc9d00394e2454907f76819f59b79a91b0f",
+      "width": 174,
+      "height": 151,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Home",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Home.png",
+      "category": "JalsaPainted",
+      "sha256": "5325d378da1b68b9553bc83dd4013f2d9832ef9e359b3f738a5e7506d9556361",
+      "width": 197,
+      "height": 195,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Level",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Level.png",
+      "category": "JalsaPainted",
+      "sha256": "b8e8a3eda89e37e86e3e4fa44c03ca5467abb9922ec6a29ca97cb35b9db451a9",
+      "width": 162,
+      "height": 182,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Lock",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Lock.png",
+      "category": "JalsaPainted",
+      "sha256": "e25fc91358167bcccc86305b6f6a8d140b29fd4b26cb24f977dc069841c4c5f9",
+      "width": 154,
+      "height": 180,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Mic",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Mic.png",
+      "category": "JalsaPainted",
+      "sha256": "e8a3ed44b663016cbd428c4f5397540b6a88347e61dc1cd8bf4c220e01e0a620",
+      "width": 140,
+      "height": 189,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Minimize",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Minimize.png",
+      "category": "JalsaPainted",
+      "sha256": "75a25a98ed8a312732fcaf0c43e20e81c84047b65fed6c2cb07cb6f5a923b5b0",
+      "width": 153,
+      "height": 158,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Music",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Music.png",
+      "category": "JalsaPainted",
+      "sha256": "5cb38c6ae5c5a1e157cf20b96c31b0d9dcc34ecb992ab17e86701dbe171e0c18",
+      "width": 184,
+      "height": 166,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/People",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/People.png",
+      "category": "JalsaPainted",
+      "sha256": "43e92ec2c9e9fb646edc70956853183ba27af66d8527dfa2c794e4b6c9231095",
+      "width": 197,
+      "height": 145,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Play",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Play.png",
+      "category": "JalsaPainted",
+      "sha256": "c69999b576f66194368ea4214d95920ef2055662d50cf4ff0653f5e7ee7559bb",
+      "width": 132,
+      "height": 145,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Plus",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Plus.png",
+      "category": "JalsaPainted",
+      "sha256": "eee01ef4109cd98b1c7b56c19d06a697dbc2f21a7f7781268c9f849b282788eb",
+      "width": 168,
+      "height": 162,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Power",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Power.png",
+      "category": "JalsaPainted",
+      "sha256": "715c7c4eedbc214d04e89a506d4d469b9b4fc233f1e6c11cf46e3cd76a2e6ec8",
+      "width": 166,
+      "height": 170,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Profile",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Profile.png",
+      "category": "JalsaPainted",
+      "sha256": "c1cf35f06e9caca27950d400cd26cf890b5879d23410a9e388d62c4c174ed20b",
+      "width": 149,
+      "height": 178,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Rooms",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Rooms.png",
+      "category": "JalsaPainted",
+      "sha256": "642a46cb97a23a87854e19814445fc17a93e7191c67f3015af8dcc3ac57ffe83",
+      "width": 175,
+      "height": 207,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Settings",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Settings.png",
+      "category": "JalsaPainted",
+      "sha256": "a1e6e61f25de80c29fb02194234fcef3c9e1d2f4d8f8ae0b1f576f27755e8709",
+      "width": 193,
+      "height": 188,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Share",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Share.png",
+      "category": "JalsaPainted",
+      "sha256": "3ab5230570f8a3cc29e1384a02deb2d19ee660571dde1683f3c8c9997bd03d4c",
+      "width": 160,
+      "height": 169,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Shop",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Shop.png",
+      "category": "JalsaPainted",
+      "sha256": "5e0f0dbc5cf8f20ec814aca18cf9c21c7e56bad3f4bf7fcca4c3dd5b9b9fd9ab",
+      "width": 199,
+      "height": 175,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Speaker",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Speaker.png",
+      "category": "JalsaPainted",
+      "sha256": "e4a4ba5b34b37861bf0535e2a6c9b72e0be686dae12599747d5728f2b1421aa9",
+      "width": 180,
+      "height": 144,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/SpeakerMuted",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/SpeakerMuted.png",
+      "category": "JalsaPainted",
+      "sha256": "6d7c1d691aaa27ee7b5935c31b87840af9ba4503e49d89d3f51d961bc889d9d6",
+      "width": 166,
+      "height": 152,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Sword",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Sword.png",
+      "category": "JalsaPainted",
+      "sha256": "2a4b9404615775f7f1809851756a62600951c5f87161e5e332ba904c450e5993",
+      "width": 160,
+      "height": 178,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Tasks",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Tasks.png",
+      "category": "JalsaPainted",
+      "sha256": "99b94dc268b0b6f40db0ea58ef5f9de60e05266fa7aa32db878475a4a8c6af49",
+      "width": 170,
+      "height": 188,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/ToolsGrid",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/ToolsGrid.png",
+      "category": "JalsaPainted",
+      "sha256": "d05dede3624e340f439f67763508e9b5e461dbffb6d6be13576f809fe464894f",
+      "width": 156,
+      "height": 155,
+      "alpha": true
+    },
+    {
+      "key": "JalsaPainted/Icons/Trophy",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaPainted/Icons/Trophy.png",
+      "category": "JalsaPainted",
+      "sha256": "d046df8752f40ddfcc65141816b8115cc672f6703340a1015acc63a96b733d4a",
+      "width": 200,
+      "height": 174,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/crest-cards",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/crest-cards.png",
+      "category": "JalsaProfileArt",
+      "sha256": "77920b27c936641e539c6b7775d7857520cc4e09e3e3f77fb3e3be4b60ac063e",
+      "width": 323,
+      "height": 74,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/crest-people",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/crest-people.png",
+      "category": "JalsaProfileArt",
+      "sha256": "27ad7bb6b1cdfb9f1e671eaa2829b9b2686dc469a2a63904c39097c31de1e719",
+      "width": 323,
+      "height": 69,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/crest-royal",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/crest-royal.png",
+      "category": "JalsaProfileArt",
+      "sha256": "dfdcc3f67de485c499d83d563de3bfc651329a35d98cb28cf902ef4550baf140",
+      "width": 887,
+      "height": 287,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/crest-settings",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/crest-settings.png",
+      "category": "JalsaProfileArt",
+      "sha256": "3fbd93dee7dddcef9666e22fb691ba8f42d2faf05799f045fac743ad5d68721b",
+      "width": 311,
+      "height": 72,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/demo-avatar-1",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/demo-avatar-1.png",
+      "category": "JalsaProfileArt",
+      "sha256": "5165af65f93496905b52b18c42274e4bc81e59f86b8b358592dabc4e3ec6e21e",
+      "width": 128,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/demo-avatar-2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/demo-avatar-2.png",
+      "category": "JalsaProfileArt",
+      "sha256": "47fcab34a2c599c4fb6a9a0bf8c4c2d2aaced9079577f25f023288b94af4f209",
+      "width": 128,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/demo-avatar-3",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/demo-avatar-3.png",
+      "category": "JalsaProfileArt",
+      "sha256": "ed3fd6d32bd796866a6754c7dbfa6dae6b6f6c4373930d21ba86b18f4a814eda",
+      "width": 128,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/demo-avatar-4",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/demo-avatar-4.png",
+      "category": "JalsaProfileArt",
+      "sha256": "a74421956b0ef770542352368491566249d6402f149d39fcbea2a32117baee23",
+      "width": 128,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/part-crown-large",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/part-crown-large.png",
+      "category": "JalsaProfileArt",
+      "sha256": "15f6e061d3a908bdc1a9366727a9db085780dbe081b9c185e21c4936a7a26fc6",
+      "width": 136,
+      "height": 66,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/part-crown-medium",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/part-crown-medium.png",
+      "category": "JalsaProfileArt",
+      "sha256": "76b7eac3f98828cebb67e285a978167277ec356fd2d66c601cf20e72fd674142",
+      "width": 112,
+      "height": 52,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/part-crown-small",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/part-crown-small.png",
+      "category": "JalsaProfileArt",
+      "sha256": "b1eb16adf6e09b7a341335099354d0d12f12943659acc90c232f0f2bb8e9010f",
+      "width": 99,
+      "height": 53,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/part-laurel-left",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/part-laurel-left.png",
+      "category": "JalsaProfileArt",
+      "sha256": "b762ff3f327e27731dd4f49dcf56087580ef3eb1442735ba8ea379e112c6f3f0",
+      "width": 57,
+      "height": 89,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/part-laurel-right",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/part-laurel-right.png",
+      "category": "JalsaProfileArt",
+      "sha256": "1ed913f066c90dedffab48e0a17b46dbfd7be13a2327220091895df97b10ba31",
+      "width": 60,
+      "height": 92,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/part-purple-wing-left",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/part-purple-wing-left.png",
+      "category": "JalsaProfileArt",
+      "sha256": "ecaa6f8b53e64e0eb448fccc7ccd818a01826725615c04dc5e9dc377f1a9d62d",
+      "width": 57,
+      "height": 84,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/part-purple-wing-right",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/part-purple-wing-right.png",
+      "category": "JalsaProfileArt",
+      "sha256": "437afcb9a6cfa61433f8f89e37fa53614a10e86a4839228ee88648399751e0c3",
+      "width": 55,
+      "height": 84,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/part-royal-ribbon",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/part-royal-ribbon.png",
+      "category": "JalsaProfileArt",
+      "sha256": "8fc4c2f8a1912b6e909ac11aec0ecd8051773bbfca8b78a77f8747433500b643",
+      "width": 166,
+      "height": 102,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier1-assembled",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier1-assembled.png",
+      "category": "JalsaProfileArt",
+      "sha256": "479c0de89ab5ff9ca7551e86e9da25772a67578cb693ae051e9a8aed3fab3f96",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier1-background",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier1-background.png",
+      "category": "JalsaProfileArt",
+      "sha256": "16685a03de1201cc275d97d6186ba91b588b7f219da51666899fbd7b847f4c53",
+      "width": 384,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier1-ring",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier1-ring.png",
+      "category": "JalsaProfileArt",
+      "sha256": "479c0de89ab5ff9ca7551e86e9da25772a67578cb693ae051e9a8aed3fab3f96",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier2-assembled",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-assembled.png",
+      "category": "JalsaProfileArt",
+      "sha256": "25f52b85692fea17f4b1bb47122b463038bc5a73b4aee20ab2744a16af2c29eb",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier2-background",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-background.png",
+      "category": "JalsaProfileArt",
+      "sha256": "e186f74425df7018db60999431540c4fb030d57d0e6e063524fdbf309195e32c",
+      "width": 384,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier2-crown",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-crown.png",
+      "category": "JalsaProfileArt",
+      "sha256": "2bb5ec4b5fb2c4595eaa8a03137fd7807329f461537c32acef4aabd4ea54007f",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier2-edge-left-v2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-edge-left-v2.png",
+      "category": "JalsaProfileArt",
+      "sha256": "8f0b7ae608502844a784f59668bfe0b7dbe83d2f2b5f5874e1e72bb8271dfe54",
+      "width": 360,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier2-edge-right-v2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-edge-right-v2.png",
+      "category": "JalsaProfileArt",
+      "sha256": "393960d9d79ddd5bb9fec31606846f71d75275279f1debe52224cb2e2210562e",
+      "width": 360,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier2-gem",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-gem.png",
+      "category": "JalsaProfileArt",
+      "sha256": "542fc5fa34c8d53992b6235ec61553a137184b7120f10ae6ad7e5c026a368859",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier2-header-v2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-header-v2.png",
+      "category": "JalsaProfileArt",
+      "sha256": "c849e4a6b700ca2bea85b01637e7bdcf68513951d2d1cec94f208ed94dcb0172",
+      "width": 768,
+      "height": 380,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier2-ring",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-ring.png",
+      "category": "JalsaProfileArt",
+      "sha256": "b894730fb249cdb35d948f7dda75128c1e4dc8e531a30b18e90908b2514e5ff2",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier2-top",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-top.png",
+      "category": "JalsaProfileArt",
+      "sha256": "3e5aa996ffd50c86590a0baf9d37b4df99f7a1a05f7a3cfc172f47cb5f2e136b",
+      "width": 225,
+      "height": 37,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier2-wing-left",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-wing-left.png",
+      "category": "JalsaProfileArt",
+      "sha256": "9ecfe05a4df9c46ece392e173291dcef6a08754f73c67d878e388940a2009a66",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier2-wing-right",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier2-wing-right.png",
+      "category": "JalsaProfileArt",
+      "sha256": "d1d923604451f0292417ccc2e31ec0d7a7904b87a07d3bc2c68ae037984a5148",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier3-assembled",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-assembled.png",
+      "category": "JalsaProfileArt",
+      "sha256": "22b1f68bddfecb68273a628ff466e4bf582348d27547aaddaefb9834463e64e7",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier3-background",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-background.png",
+      "category": "JalsaProfileArt",
+      "sha256": "97401462ec63afa64ae68ee8e61c92e4bd6b56110e9e761853ad53ffad836432",
+      "width": 384,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier3-crown",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-crown.png",
+      "category": "JalsaProfileArt",
+      "sha256": "b3c352586698e4e33180117960ec6ac083b609d85eef52e9114850c06f6b7fb8",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier3-edge-left-v2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-edge-left-v2.png",
+      "category": "JalsaProfileArt",
+      "sha256": "d8cdf4037410ac896644fb8a52785ebbcd2c86502d3a5ee351253e02a767a222",
+      "width": 360,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier3-edge-right-v2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-edge-right-v2.png",
+      "category": "JalsaProfileArt",
+      "sha256": "083adb36b619f66aa3ab2f561762101158e0cfe7781817b5ade04dee0b3e28d3",
+      "width": 360,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier3-gem",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-gem.png",
+      "category": "JalsaProfileArt",
+      "sha256": "c615860a1fd8686e40eb50ef700faccca7d288fabf52ab33dbd5b378ead9a8a5",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier3-header-v2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-header-v2.png",
+      "category": "JalsaProfileArt",
+      "sha256": "176e6686fc7f2286bb9720223392e7e831da278a4e1e06dd9dc469081a2df0c9",
+      "width": 768,
+      "height": 380,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier3-ring",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-ring.png",
+      "category": "JalsaProfileArt",
+      "sha256": "390c860cb95e556975c35d7bebb7fc77acff8499f77511cab85309852f241018",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier3-top",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-top.png",
+      "category": "JalsaProfileArt",
+      "sha256": "7f308bf7c124e88cdea2246f9985faf5d91dbfb234eabe6e5b97adafcd755625",
+      "width": 280,
+      "height": 44,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier3-wing-left",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-wing-left.png",
+      "category": "JalsaProfileArt",
+      "sha256": "5144a64f654103e7734e1482b09df9f64b3dea1320b6d7cfbda91c41d4231bfb",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier3-wing-right",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier3-wing-right.png",
+      "category": "JalsaProfileArt",
+      "sha256": "8f924284c313908cde0a55375e44a2dcadb11aa15048e8827c49421d426d9668",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-assembled",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-assembled.png",
+      "category": "JalsaProfileArt",
+      "sha256": "8cf9e09c62242235a38247446dec8e585d7ab3e4d07d6b7858b799926c03b034",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-background",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-background.png",
+      "category": "JalsaProfileArt",
+      "sha256": "fca71ab6ae62c67cff2109ed09c9bfcabb8f47ba85a398262ee049045315308d",
+      "width": 384,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-crown",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-crown.png",
+      "category": "JalsaProfileArt",
+      "sha256": "6ba7ee7fc1d174916cd7f03b0b17c32cc5205acb49ee69cfec822988ddd409b4",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-edge-left-v2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-edge-left-v2.png",
+      "category": "JalsaProfileArt",
+      "sha256": "025f03adbc1f3341a5bcca12e8fc780b0a2d2df04d50b04547a070ad02bbf40f",
+      "width": 360,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-edge-right-v2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-edge-right-v2.png",
+      "category": "JalsaProfileArt",
+      "sha256": "8646e221a1b81e7adcb95e9c6efe5d571d8dc0ff354d5e54c7fa4f1beb7c30f1",
+      "width": 360,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-gem",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-gem.png",
+      "category": "JalsaProfileArt",
+      "sha256": "cc4ae4a1723fbeebed1bf9a59b741cff1790a2a00477c9311a1ad5ba6a0754a3",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-header-v2",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-header-v2.png",
+      "category": "JalsaProfileArt",
+      "sha256": "5195bc24b30f06fb59ebaad25f5c43cc45cfe9a555d44dd4b146b38efb98d43e",
+      "width": 768,
+      "height": 380,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-ribbon",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-ribbon.png",
+      "category": "JalsaProfileArt",
+      "sha256": "96cf6ca40b4e99b015e35f395b49cc1a66d3c7753f7b4a2c5a053c88719c57f0",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-ring",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-ring.png",
+      "category": "JalsaProfileArt",
+      "sha256": "646cf5f3de24b46505cd168b8ac25841aedb343593bbf4096a0d73cd978b733b",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-top",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-top.png",
+      "category": "JalsaProfileArt",
+      "sha256": "ca06f71c75ceb4e36fb2dd03a76636b9859db0b343f7198e7e24842f5e30ebd0",
+      "width": 302,
+      "height": 48,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-wing-left",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-wing-left.png",
+      "category": "JalsaProfileArt",
+      "sha256": "46f57fb18bb10a17d6ff8a0de59446f1513d6c264244bf77f9075c0268f98f30",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaProfileArt/tier4-wing-right",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaProfileArt/tier4-wing-right.png",
+      "category": "JalsaProfileArt",
+      "sha256": "420a482aee6fe332eb22cfa58814071646481ed5bb8b273f874194b70fd5ce23",
+      "width": 192,
+      "height": 192,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Buttons/AcceptGreen",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/AcceptGreen.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "64b7314e0138aea7c6f84fc5ff94c833f5077442466eb3becfb1203560c9d4a2",
+      "width": 185,
+      "height": 95,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Buttons/DeclineCoral",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/DeclineCoral.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "234dd08c70c59fb9be4201a4abb2cb9a56e261bde52c4b75f82cce5f78ebcb79",
+      "width": 185,
+      "height": 95,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Buttons/DisabledGray",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/DisabledGray.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "a43865c1f59c2967c2b14ffdd02b03984c86e58b18ec020a436be85f8b9ebb26",
+      "width": 189,
+      "height": 95,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Buttons/PrimaryPurple",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/PrimaryPurple.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "3e9f86725fc73a8a6b9cb5701f62e53e0e2b6043d3c8076fb458211a44f21638",
+      "width": 190,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Buttons/RewardYellow",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/RewardYellow.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "682f64983589799a042a353e96cb01593036f367cf7dd0665fbfb344e71e12ec",
+      "width": 186,
+      "height": 95,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Buttons/SecondaryCyan",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/SecondaryCyan.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "6a74c6b20d44a99f3ed42b4ddf4ef12db0bb59ff60bfc8c859646b9c90e8249a",
+      "width": 190,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Back",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Back.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "708a1abe4f37157703c1f9b2246660dad7bd118c921459c2882c7eea871451f7",
+      "width": 165,
+      "height": 148,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Bell",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Bell.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "02957f4f307fb373f85e2d2fcfe885d1ff972931a35053e35919a37db1479bb0",
+      "width": 154,
+      "height": 176,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Calendar",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Calendar.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "845ba647f99b3c57e36a86566d81d1aec88187f8c33252f0b898b1ef350f38af",
+      "width": 170,
+      "height": 166,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Cards",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Cards.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "53a92383fd8515fddb376282b08b4bf68cb52978f881030b4dddf3db5e294e9c",
+      "width": 170,
+      "height": 166,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Chat",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Chat.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "c4f573a53e93e0b9e6329cb35be42b2d271d0bf1e18597f7a9e6898d0c37b861",
+      "width": 175,
+      "height": 158,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Check",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Check.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "65d2277585f4a9fcbc27e14ffa98f50c173d3109cdbbc1f7dd4d1301167f9bae",
+      "width": 157,
+      "height": 159,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Chess",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Chess.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "0cdd67c7d4ec1fdeac3bbe550710952439eb3631961a64a508f34bf2f857b894",
+      "width": 133,
+      "height": 173,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Close",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Close.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "a06858c8eb04ddbd38395537baeab4cf8e1e59f573390e9ea40dddf26aaa9bd2",
+      "width": 162,
+      "height": 161,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Club",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Club.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "8c88a0d81dd4719a748fdcea64e48464dd5a4ba8469d3339aceb03eaf52b8423",
+      "width": 150,
+      "height": 173,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Coin",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Coin.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "7b09b2d7f7c81ca61cd41347df0b1121627141b8214d21988a625500865c4a4c",
+      "width": 163,
+      "height": 163,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Crown",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Crown.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "e13c841885acfa1387fc37aac3064c7eedc68a7cde581a1c9cd1a5c832cda4c0",
+      "width": 178,
+      "height": 148,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Dice",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Dice.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "3ff9db7e28d044c87c913160444653852c7f8b87c86b85c155fee325dcd08e9c",
+      "width": 154,
+      "height": 169,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Draughts",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Draughts.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "77968daa507e17abf249da5b18fb4208888a2d95f3a05cbeb0c300a75e9bac43",
+      "width": 174,
+      "height": 158,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Friends",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Friends.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "9a0a9243fd0ad434b6f5c09748390904a54dbe9f7fe7f134db2bf770ed423986",
+      "width": 173,
+      "height": 153,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Heart",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Heart.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "347156a390bd3b4369c6b06427e00a25b27c525333094ae8c0dac4182f2e3eeb",
+      "width": 162,
+      "height": 147,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Home",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Home.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "5b31812358d04b2491c8860272a08d1c77c8e93e635e8d65da880777f25d2bf7",
+      "width": 184,
+      "height": 175,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Level",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Level.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "bb85a38168923cc05546831499fcab1b58a81176d5a0bcbe06c1cf7b20c2bca9",
+      "width": 172,
+      "height": 181,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Lock",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Lock.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "2b9abc621fdada3a251625a9a621af3555a6c259888cddaf9cd8152f2c410507",
+      "width": 151,
+      "height": 171,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Mic",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Mic.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "b1d5a53d8614c25b07dd73d3f06b01180b1cd5f167c0a76d95be1058f81ae17b",
+      "width": 136,
+      "height": 178,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Minimize",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Minimize.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "1030e1d71edf68a381910a8d1cd745420f52cc93eb539f4e8101eb545ebfdad2",
+      "width": 160,
+      "height": 162,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Music",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Music.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "2faefefd234485735d5da170a0d8d92f9adfb6ed67b8dc6943309a9a950e7a1f",
+      "width": 178,
+      "height": 170,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/People",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/People.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "b2806b2e8bd54e30744b239aef9e46f9a7a26a79c1158aa45bad19a6dada7cc1",
+      "width": 192,
+      "height": 161,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Play",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Play.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "bdbb24bc821deddcffc0d20d457a559ca4c53e618c0f8ae0b5dd91797100c70e",
+      "width": 165,
+      "height": 162,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Plus",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Plus.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "a1aa4276b5a1a7bdf929db4e10cfb529250f2e607022196cdfa711d138384a64",
+      "width": 159,
+      "height": 153,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Power",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Power.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "208ec96590c2d724065c76ddcf8061d11fabb2941eaec47314128c0b8e50e7e1",
+      "width": 159,
+      "height": 162,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Profile",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Profile.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "a5eb1114dfe9febb0e5c6c9616769d8512f93029ab955d5a29edf8c3e238dbc5",
+      "width": 171,
+      "height": 172,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Rooms",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Rooms.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "7e4f64e9993d01efad3f2902be8b88c133e4105d6d4df7504fdf5b4fb54479af",
+      "width": 167,
+      "height": 170,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Settings",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Settings.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "45eeebef108e78d5506e967b6a17f862d5dd3b5c6a6740510dfdb591bb2b75a1",
+      "width": 174,
+      "height": 171,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Share",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Share.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "c09a1222e18bef588cf8908afd7cb68e00234d04937aaebc0e8c692bbdc12e0b",
+      "width": 155,
+      "height": 165,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Shop",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Shop.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "0887128a6d0e3647737229cd1a094c62d5178fcbfb7cce753cb6199463542936",
+      "width": 186,
+      "height": 176,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Speaker",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Speaker.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "3ff7321a034609fbbeeb09d12e4617b55fbc7076dc85ad3c5e65aa557e042db6",
+      "width": 172,
+      "height": 155,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/SpeakerMuted",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/SpeakerMuted.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "8b98316f5713db05303676d6c258c8c0cd8d2d8722432c9057511df5b464be19",
+      "width": 156,
+      "height": 153,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Sword",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Sword.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "77a19eb3c9d053b335ce20d76c8fe21ffe970c4d1f73af512db49ade98b24ab4",
+      "width": 154,
+      "height": 174,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Tasks",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Tasks.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "229d4f1217beaed247ae3c4b28dde6d3f67c03e1ad913b436177bb12120ce74e",
+      "width": 177,
+      "height": 175,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/ToolsGrid",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/ToolsGrid.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "9ecdee9b843a389b0b2597dbbc21b5a5c40dd6f72ccca00f8643dd0ddbe0f115",
+      "width": 173,
+      "height": 169,
+      "alpha": true
+    },
+    {
+      "key": "JalsaReferenceV2/Icons/Trophy",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Trophy.png",
+      "category": "JalsaReferenceV2",
+      "sha256": "b068c044b947d1724684b559b2ffcb7bf8d90ebace1ea9acb42a3dd84ba19232",
+      "width": 192,
+      "height": 169,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomBackgrounds/moon",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomBackgrounds/moon.png",
+      "category": "JalsaRoomBackgrounds",
+      "sha256": "b853ac6af5691de1ee8e4b238eeacb4b39695c9821c574f1240596822b68e648",
+      "width": 432,
+      "height": 960,
+      "alpha": false
+    },
+    {
+      "key": "JalsaRoomBackgrounds/oasis",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomBackgrounds/oasis.png",
+      "category": "JalsaRoomBackgrounds",
+      "sha256": "01bf6ce118d050c67922ce93534504fb3bae5392d5d9fbf129fce0c32000f9ae",
+      "width": 432,
+      "height": 960,
+      "alpha": false
+    },
+    {
+      "key": "JalsaRoomBackgrounds/ocean",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomBackgrounds/ocean.png",
+      "category": "JalsaRoomBackgrounds",
+      "sha256": "96f502be7ca27690905a841a402b9ba186c8a1ba810e2d7377d664c4da578cd0",
+      "width": 432,
+      "height": 960,
+      "alpha": false
+    },
+    {
+      "key": "JalsaRoomBackgrounds/rose",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomBackgrounds/rose.png",
+      "category": "JalsaRoomBackgrounds",
+      "sha256": "0181f6c9eec1fae7ce9036db04a9dc82ef98f039ec0f029d43a84c3ead6aaba8",
+      "width": 432,
+      "height": 960,
+      "alpha": false
+    },
+    {
+      "key": "JalsaRoomBackgrounds/royal",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomBackgrounds/royal.png",
+      "category": "JalsaRoomBackgrounds",
+      "sha256": "0eb77e492144b5779cb6a2362b54e060e47cc32659d1b8653929c80b2abd7e31",
+      "width": 432,
+      "height": 960,
+      "alpha": false
+    },
+    {
+      "key": "JalsaRoomV1/garden",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/garden.png",
+      "category": "JalsaRoomV1",
+      "sha256": "53171ddac4155322a924bc6ba7818a09f625821d4a66b044b950b0b740019f68",
+      "width": 841,
+      "height": 1870,
+      "alpha": false
+    },
+    {
+      "key": "JalsaRoomV1/mini10-award",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-award.png",
+      "category": "JalsaRoomV1",
+      "sha256": "2f63df7b348368f3f5f5a4b7b450cb8971b2ccb682a2874c8b9bc0292b49d1eb",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-card-achievements",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-achievements.png",
+      "category": "JalsaRoomV1",
+      "sha256": "0ccc0e916eb20cd2a2bd4caeb85c3ebf72aeecad3d87967528134714ef131aed",
+      "width": 308,
+      "height": 132,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-card-gifts",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-gifts.png",
+      "category": "JalsaRoomV1",
+      "sha256": "32b0095e219cd3ab6573f79a5933e2b1242eca0b7bc22d321fcc34eb7cbc10c8",
+      "width": 308,
+      "height": 132,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-card-relationships",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-relationships.png",
+      "category": "JalsaRoomV1",
+      "sha256": "1e67e118a6a3b64d8a3c8b84457b1e216413efd28b40ff1c3552d946db3d38f7",
+      "width": 308,
+      "height": 132,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-chat",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-chat.png",
+      "category": "JalsaRoomV1",
+      "sha256": "22085aff8f3f76ea887886061041612a7a55978bbae135af03317219466d55ee",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-check",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-check.png",
+      "category": "JalsaRoomV1",
+      "sha256": "6a881d1f7192ab76f32897eae402a9bc2457e6a5c6a772ade539aef5d5d58f7a",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-copy",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-copy.png",
+      "category": "JalsaRoomV1",
+      "sha256": "1edf6acbf1f8f2d08afd97624ccb573efae3eb7d7ec8a9d227afa4b0fa674351",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-crown",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-crown.png",
+      "category": "JalsaRoomV1",
+      "sha256": "aa3c304a44a3062b2b5ca34a1813a8f85604c397dcfc0e68f96b0d0a92c71c2a",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-game",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-game.png",
+      "category": "JalsaRoomV1",
+      "sha256": "72c5b7b590fd71f57cb15263d98f23c993ee2ddfe7b96b164a2110f5c6f52b48",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-gift",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-gift.png",
+      "category": "JalsaRoomV1",
+      "sha256": "4eb0917f3a25daff0cc4aa4e65c16e0961eeb8cae065aa3852b7ac5dc803336b",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-heart",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-heart.png",
+      "category": "JalsaRoomV1",
+      "sha256": "72809c8965119fde6da9ee3f298c02fc0d56b74ae5ff9d14a9f54405cae18e74",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-level",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-level.png",
+      "category": "JalsaRoomV1",
+      "sha256": "a6ac28ea88576302817d07f12b668ba2e8d4ce573b3d27afb355fea8394ad3b7",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-more",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-more.png",
+      "category": "JalsaRoomV1",
+      "sha256": "2504b9dafef2b515750169f46266bf4d0451218dcdb5fd6df9b899440b945f14",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/mini10-plus",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-plus.png",
+      "category": "JalsaRoomV1",
+      "sha256": "745df0ecfc2b94d71579a96d4c65c0f55675e84b31ac542a72f4ba93fe18ec59",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/profile-frame-neutral",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/profile-frame-neutral.png",
+      "category": "JalsaRoomV1",
+      "sha256": "9b699e4c6bcf3648390a4be2e53abc52f80e710eec3ef064fb65b63fad9f3098",
+      "width": 256,
+      "height": 256,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-award",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-award.png",
+      "category": "JalsaRoomV1",
+      "sha256": "1fd5f8016a4a3551f599fb7772aa2ddaf1b177b49f2239b3588829c5fe9c5c0f",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-card-achievements",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-card-achievements.png",
+      "category": "JalsaRoomV1",
+      "sha256": "d0be7d4e54cd40114122e07f75adb1bd31c4183da27cf8d664fac4add048de3f",
+      "width": 320,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-card-gifts",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-card-gifts.png",
+      "category": "JalsaRoomV1",
+      "sha256": "23b82a7d2106494a2a516244ddfadc60482b0b4f6609f18be6fbe51af2bab5da",
+      "width": 320,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-card-relationships",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-card-relationships.png",
+      "category": "JalsaRoomV1",
+      "sha256": "8624b43f3cfd2bad45f40fd5798c5514a3fc0a868a11a87660df7eb6113ce010",
+      "width": 320,
+      "height": 128,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-chat",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-chat.png",
+      "category": "JalsaRoomV1",
+      "sha256": "8427b7267860d5fcc0dfcb0ff14c214ecfa9dc186c3b8b105b4976b2916e756e",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-follow",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-follow.png",
+      "category": "JalsaRoomV1",
+      "sha256": "b6aaf10cf8bf4f2054669bbfc64ca4e9226b130d451105730df6238a2ea6775a",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-following",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-following.png",
+      "category": "JalsaRoomV1",
+      "sha256": "6a403449edb063510fc70ea259ffbfeb0de8d62a0c41f4f8dd54cd35954e3ff2",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-gift",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-gift.png",
+      "category": "JalsaRoomV1",
+      "sha256": "9f9b525c3ce61879af576495aac0eb291e95383b091dce039aa1f98032573edc",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-invite",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-invite.png",
+      "category": "JalsaRoomV1",
+      "sha256": "be1c5c4d7fb0a6499a043e8d63eef6a66296e4b3c2c5db7e21b38b026ac032d6",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-level",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-level.png",
+      "category": "JalsaRoomV1",
+      "sha256": "b620d745d91a2ff1f391bfbac25abee302d5b8de7a79137677463db1be4284d9",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-relations",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-relations.png",
+      "category": "JalsaRoomV1",
+      "sha256": "c0ee8bdbc4d8c3efd9ed7496576913f7bc161ff26674ab4a56c704617a9e8abb",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaRoomV1/social-mini-vip",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/social-mini-vip.png",
+      "category": "JalsaRoomV1",
+      "sha256": "1fe2f7e93e2c864d76f1f1184e237bb4c5f5563f7ad197150e2fb5564b599fbe",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Back",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Back.png",
+      "category": "JalsaV4",
+      "sha256": "47cbbf14e5adc631014d5304778e535e944b9d1cfc4f1daebbe7a3172e3d3577",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Bell",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Bell.png",
+      "category": "JalsaV4",
+      "sha256": "3337a93d121dcb875889a0de11e839b30b42b3d0eef9b3f70ebad6e32090815a",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Calendar",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Calendar.png",
+      "category": "JalsaV4",
+      "sha256": "c77735f31b992e41139506f418986a0225922d10881519c7d499573aafa86dc3",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Cards",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Cards.png",
+      "category": "JalsaV4",
+      "sha256": "38dd5900dc87ca0f914740323fac89aeb80a4b360e4559b6743f4b34fb209afa",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Chat",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Chat.png",
+      "category": "JalsaV4",
+      "sha256": "3f13190ee1478a3393aed01b25be6676d5afab29e56164f6d6f2c27e7c9d5b1a",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Chess",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Chess.png",
+      "category": "JalsaV4",
+      "sha256": "064840d811c26681237fa81d5cced9328db7b0d122c4a81e5b44c4717ba85f2e",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Club",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Club.png",
+      "category": "JalsaV4",
+      "sha256": "4c0a34436fbd83583a373c53b58e1d58549811d07ed9309653a7989f5af7c923",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Coin",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Coin.png",
+      "category": "JalsaV4",
+      "sha256": "4ff68aa72198df7acd6e8834a31e993fac0244ef77917dee4ffd66577ce402c1",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Crown",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Crown.png",
+      "category": "JalsaV4",
+      "sha256": "ea48cca49c261161c40d0db4e78c6cd79c2c788ac68f59a291df4ef97c86fd84",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Cup",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Cup.png",
+      "category": "JalsaV4",
+      "sha256": "c09c6177732e0d5472f7ea323ef71ea93a4bb9c3ac089f9917394f90f1f598a5",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Dice",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Dice.png",
+      "category": "JalsaV4",
+      "sha256": "ef70b432aa9e070eabb4cb7f08cb18b3dc19b54a05c3168a22a59886c2d92214",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Draughts",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Draughts.png",
+      "category": "JalsaV4",
+      "sha256": "5bcd05450047e6563416c950d459b8ec1b3f10780458294937edd9a1b3768b00",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Friends",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Friends.png",
+      "category": "JalsaV4",
+      "sha256": "750eecca2b5dad62183734a1710e656442e64d3d1f976893b82ba3ef7bdc77ce",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Heart",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Heart.png",
+      "category": "JalsaV4",
+      "sha256": "50b6b53642ed4a710f48760f14ce6a9bad3b950075ddfa8c078d90caf357d2ec",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Home",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Home.png",
+      "category": "JalsaV4",
+      "sha256": "e790c41caaf0967f454d6bada3ed0b5f95eedafe79db94e15b6b0de0c331bfa3",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Level",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Level.png",
+      "category": "JalsaV4",
+      "sha256": "b204b5af22cdfaf8e18f07ab1650ad2ebc197bfabe9995ffc73912cc630dc4e9",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Lock",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Lock.png",
+      "category": "JalsaV4",
+      "sha256": "03e4fbd43fb5cfd329209403e3d28db384008aa1c86d54f524bff6b68c005288",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Mic",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Mic.png",
+      "category": "JalsaV4",
+      "sha256": "e316417595f08bcab24e57a11a053b13bb9a4fad91a03c044e4275a1776392c8",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Minimize",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Minimize.png",
+      "category": "JalsaV4",
+      "sha256": "bc7bc3757092d5bc4d12775271a684b9362c8cce5098f73c5e81a1598c90791e",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Music",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Music.png",
+      "category": "JalsaV4",
+      "sha256": "a37ad52320759c1f6adc3b0279630e257133c979ad34828c3bdd513fb890a67e",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/People",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/People.png",
+      "category": "JalsaV4",
+      "sha256": "750eecca2b5dad62183734a1710e656442e64d3d1f976893b82ba3ef7bdc77ce",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Plus",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Plus.png",
+      "category": "JalsaV4",
+      "sha256": "b99c3e4c64b3c1a80e0fe973059b04f9a8572a73b15c86b58380224ea6f5577c",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Power",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Power.png",
+      "category": "JalsaV4",
+      "sha256": "570dcf3854f99b59938221b5f944e8b3d41ac4018193f4f066ef6ba3b15228ca",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Profile",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Profile.png",
+      "category": "JalsaV4",
+      "sha256": "8deba4d4b0010476af502eafcb95d5bcbd66ce325edb7d07407163f76d79db48",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Rooms",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Rooms.png",
+      "category": "JalsaV4",
+      "sha256": "5405e76672ce7f973b68c59b8fa772f4ca7d58885db921c210c8bfb541c69062",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Settings",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Settings.png",
+      "category": "JalsaV4",
+      "sha256": "15bcc4806da8407e38788c0eac10436576a1b0f4420c7f4f67159e4c8673ec96",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Share",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Share.png",
+      "category": "JalsaV4",
+      "sha256": "46afade4b831bc52329314ba27f2a89c389ab75b0f6e870a7f295f050c8d7bd0",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Shop",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Shop.png",
+      "category": "JalsaV4",
+      "sha256": "b5a833f3e719d09353c105890e80502c5c78ad4d1c916d1743a01ca648762c62",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Speaker",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Speaker.png",
+      "category": "JalsaV4",
+      "sha256": "e83956a7fcd4d9f7af8430dfc02e48ce41a3b8d91aa214757b7363c018af6eff",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/SpeakerMuted",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/SpeakerMuted.png",
+      "category": "JalsaV4",
+      "sha256": "53b8db3c8c90d8512c7017d5ae66378826507afd58fd89c1d26ae533b26868af",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Sword",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Sword.png",
+      "category": "JalsaV4",
+      "sha256": "0e664a4f4e507789b6dd9e507b9bd1cebe06343c680a73dee82177a7a6ace024",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Tasks",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Tasks.png",
+      "category": "JalsaV4",
+      "sha256": "a1a06d0830f81801dc42a12c2d5c1ea7511caa4b420750e669a275d4160253c2",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/ToolsGrid",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/ToolsGrid.png",
+      "category": "JalsaV4",
+      "sha256": "8f2fa66f58331b7a422feb0a03c4bbb0b8d29360f88519daaba19b6b8469debd",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Icons/Trophy",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Icons/Trophy.png",
+      "category": "JalsaV4",
+      "sha256": "c09c6177732e0d5472f7ea323ef71ea93a4bb9c3ac089f9917394f90f1f598a5",
+      "width": 96,
+      "height": 96,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Surfaces/canvas",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Surfaces/canvas.png",
+      "category": "JalsaV4",
+      "sha256": "f89e18acd6868032f3004ad6d17a22c1d34437bc3f0c7f611a86fa4bba0292e4",
+      "width": 512,
+      "height": 1024,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Surfaces/coral",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Surfaces/coral.png",
+      "category": "JalsaV4",
+      "sha256": "2ba031a93f5d20f451b6db1a908713d3b09e7604d4242f853d2a8c59ff4c4514",
+      "width": 192,
+      "height": 64,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Surfaces/disabled",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Surfaces/disabled.png",
+      "category": "JalsaV4",
+      "sha256": "3592fce2fb6ab9c807b431cf00554bba08a1067f25ccaa664a23a44bab06dfd1",
+      "width": 192,
+      "height": 64,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Surfaces/header",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Surfaces/header.png",
+      "category": "JalsaV4",
+      "sha256": "30acad7b33dfdf78bb8eff1824172938bedb3f1a8a7c5e2596de68a1be0dacdb",
+      "width": 512,
+      "height": 100,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Surfaces/mint",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Surfaces/mint.png",
+      "category": "JalsaV4",
+      "sha256": "868e9942d7b414754fa4b7047b7a7a77ebfb577d2b1e02fec90784182195c30a",
+      "width": 192,
+      "height": 64,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Surfaces/primary",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Surfaces/primary.png",
+      "category": "JalsaV4",
+      "sha256": "353beef905c03f2100124c901367f42d8f12e213b1496abba750cfff0b054668",
+      "width": 192,
+      "height": 64,
+      "alpha": true
+    },
+    {
+      "key": "JalsaV4/Surfaces/secondary",
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaV4/Surfaces/secondary.png",
+      "category": "JalsaV4",
+      "sha256": "36f7eb6a510feed3e917f6d82b800ac14f85757c074800a36e13f60b9e623724",
+      "width": 192,
+      "height": 64,
+      "alpha": true
+    }
+  ]
+}

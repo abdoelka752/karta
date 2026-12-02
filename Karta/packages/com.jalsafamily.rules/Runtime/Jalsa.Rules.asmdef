@@ -1,0 +1,7 @@
+{
+  "name": "Jalsa.Rules",
+  "rootNamespace": "Jalsa.Rules",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": true
+}

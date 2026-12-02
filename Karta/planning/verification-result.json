@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "documents": 77,
+  "original_images": 19,
+  "hashes_verified": 19,
+  "local_links_checked": 506,
+  "errors": [],
+  "visual_review": "19-file contact sheet, official lobby/game and additional App Store lobby reviewed full-size; HTML browser preview not tested",
+  "gameplay_device_export_checks": "NOT TESTED: planning phase"
+}

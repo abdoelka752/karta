@@ -1,0 +1,49 @@
+# Jalsa Family / Karta - project memory
+
+Updated2026-12-02. This is the assistant's memory of agreements, accepted choices, standing decisions and things to remember. Read it before acting.
+
+Do not put task names, progress reports, test counts, pending work, roadmaps or next steps here. Those belong in `planning/STATUS.md` and the existing planning documents. This file explains what we agreed and what must carry forward, not what work to do next.
+
+## Working project and scope
+
+- Active project: `C:/Users/TAWAB/Downloads/Karta-Unity-test-candidate/Karta`.
+- Unity project: `tooling/unity-smoke-test`; scene: `Assets/JalsaFamily/Scenes/JalsaFamilyUI.unity`; Unity6000.3.29f1. Use the existing editor/project.
+- `C:/Users/TAWAB/Documents/Karta` is an older workspace, not this active Unity project. Historical KARTA Godot handoffs/references are not the current Jalsa Family runtime. Do not silently switch projects.
+- Edit the active project directly. No ZIP unless explicitly requested. Preserve engine, packages, Android toolchain, fonts, Input System, .meta GUIDs and existing domain logic.
+- UI/UX first: complete a consistent interactive mobile prototype using local simulation. Production auth/databases/network/audio/cloud/payments/complex game work remain deferred unless explicitly authorized.
+
+## User decisions that must carry forward
+
+| Decision | Standing requirement |
+| --- | --- |
+| Consistency | Reuse the same approved UI/UX/artwork across screens. Improve within the existing system; do not start a fresh design family for each page. |
+| Accepted artwork | Current direction is the accepted social/game UI; do not impose Moroccan motifs or old Godot art rules on this Unity project. Preserve original images and layered transparent components. Do not replace approved art with generic shapes, baked full-screen mockups, unrelated icon packs or new AI art. |
+| New artwork | Inspect retained visual references and inventory first. Reuse what exists. Record missing assets before generation; generate only within explicit authorization. Never silently regenerate an accepted asset. |
+| Editable visual direction | UI, UX and artwork may evolve with new user decisions. Keep shared authoring in one place so assets can be replaced, added or retired without spreading edits across page code. Preserve existing game/domain logic. |
+| Editor experience | The user wants a simple authoring dashboard: category tabs, thumbnail grid, short names, previews and direct Replace. Keep technical details secondary; reuse the same catalog and shared bindings. |
+| Shared changes | Replace shared artwork through the Unity catalog/editor, so every consumer of the same key updates. Similar-looking different keys are independent. |
+| Home | Keep accepted V1 Arabic logo, V2 lounge/game/event banners, large center Home icon and icon-only dock. Preserve routes and native localized titles. |
+| Room | Keep approved garden/social-room composition, line glyphs, layered profile frames, compact mic/audience rows, usable chat area, game tables and card drag. Minimize/restore and draggable mini-room are local previews; no actual background audio. |
+| Social behavior | Room follow, room membership and person relationships are separate. Private text requires mutual person follow or accepted friendship. Role/seat/invitation consent and permissions must be preserved. |
+| Games | Seven games retained: Ronda,Hez2,Quinza,Touti,Parchisi,Draughts,Chess. Respect each game's legal counts/modes; do not invent universal FFA or regional rules. Preserve independent rules and hidden-hand mapping. |
+| Localization | Portrait Darija RTL,French,English. Keep live labels and correct mixed Arabic/numeric direction. Test narrow/wide layouts and interaction states. |
+| Evidence | Distinguish implementation, visual approval, native checks and device proof. A screenshot/build/"mzyan" is not blanket approval or proof of every state. |
+
+## Current shared design and source of truth
+
+Paths below are relative to `tooling/unity-smoke-test/Assets/JalsaFamily/` unless stated otherwise.
+
+- `Resources/JalsaUnifiedTheme.uss`: common cream/lilac material, purple accents, white headers, panels/fields/tabs and ordinary drawers. Specialized Home/game/room geometry stays intact.
+- `Resources/JalsaArtworkCatalog.asset` + `Scripts/UiArtworkCatalog.cs`: stable artwork keys; defaults load lazily and optional replacements are persistent. New code consumers use `UiArtwork.Load<T>`.
+- Menu **Jalsa Family > UI Artwork Editor**, source `Editor/UiArtworkEditor.cs`: search, preview, replace/reset, save/apply, Undo/Redo and route/language preview. Applying refreshes the screen and closes open drawers while keeping local simulation.
+- `Resources/JalsaArtworkOverrides.uss` is generated for USS consumers; edit through the editor/catalog, not by hand. Preserve selectors, disabled states and cache invalidation.
+- Approved resource families: `JalsaHomeV1` logo,`JalsaHomeV2` lounge/banners,`JalsaRoomV1` garden,`JalsaMicArt` shared drawer/control material,`JalsaProfileArt` tier layers/crests,`JalsaReferenceV2` painted icons/buttons,`JalsaLucide` line glyphs,`JalsaCards/RedrawnV1` unchanged40 card faces. Retained legacy assets are not automatic replacements for current art.
+- Reference locations: [editor guide](planning/UI-ARTWORK-EDITOR.md) and [asset inventory](planning/ui-artwork-audit-10.6.json). Consult the existing planning files for generation work.
+
+## How to update this memory
+
+1. Before editing: identify the active project, user's current request, accepted design/assets and relevant source paths here. Inspect actual files; memory is not a substitute for current verification.
+2. When the user explicitly accepts something (for example "mzyan" or "keep this"), record exactly what was accepted, its date, artifact/resource key and affected screens. Do not generalize acceptance to unrelated work.
+3. Update this memory when an agreement, accepted choice, standing decision or useful recurring reminder changes. Put implementation progress, verification results, pending approval, remaining work and next steps only in `planning/STATUS.md` or the relevant planning document.
+4. When a newer explicit user decision supersedes an older one: retain a short dated supersession note and preserve original reference/art files. Ask only if a real conflict remains unresolved.
+5. Before reporting completion: compare the changed screen with the accepted reference/system and check shared usage. Do not introduce a second icon/material family or placeholder because an existing asset was overlooked.

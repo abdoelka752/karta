@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,viewport-fit=cover"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><title></title>
+  <script>
+    window.onerror = function (message, source, lineno, colno, error) {
+      console.info(
+        '[H5日志] Global error:',
+        message,
+        'Source:',
+        source,
+        'Line:',
+        lineno,
+        'Column:',
+        colno,
+        'Error:',
+        error
+      );
+    };
+    window.addEventListener('unhandledrejection', function (event) {
+      console.info('[H5日志] Unhandled promise rejection:', event.reason);
+    });
+    window.addEventListener('error', function (event) {
+      console.info(
+        '[H5日志] Error:',
+        event.message,
+        'Source:',
+        event.source,
+        'Line:',
+        event.lineno,
+        'Column:',
+        event.colno
+      );
+    });
+  </script>
+<script>window.BUILD_TIME = "9/29/2026, 6:15:07 PM"</script><script defer='defer' src="v3/vue@3.4.24.js?_bid=commonv3"></script><script defer='defer' src="v3/axios.js?_bid=commonv3"></script><script defer='defer' src="v3/vue-router@4.3.2.js?_bid=commonv3"></script><script defer='defer' src="v3/vue-i18n@9.13.1.js?_bid=commonv3"></script><script defer src="js/mico-base-common.3d3213aa.js"></script><script defer src="js/673.61f87a45.js"></script><script defer src="js/main.8134c12d.js"></script><link href="css/673.f0f7829d.css" rel="stylesheet"><link href="css/main.13b0f6e8.css" rel="stylesheet"><style>.no-overflow{overflow:hidden!important}.skeleton-common,.skeleton-father-bg{position:fixed;background:#f4f4f4}.skeleton-common.in-father{background:#fff}#skeleton-mico,#skeleton-mico-loading{position:fixed;left:0;top:0;width:100vw;height:100vh;overflow:hidden;z-index:99999;background-color:#fff;opacity:1;transition:all .3s linear;color:transparent}#skeleton-mico::before{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(110deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.5) 50%,rgba(255,255,255,0) 60%) transparent;background-size:200% 100%;background-position-x:180%;animation:1.2s loading ease-in-out infinite;z-index:99999}@keyframes loading{to{background-position-x:-20%}}#skeleton-mico-loading{background-color:#f4f4f4}#skeleton-mico-loader{position:absolute;top:50%;left:50%;width:24vw;height:24vw;margin-top:-12vw;margin-inline-start:-12vw;display:flex;align-items:center;justify-content:center;z-index:100}.skeleton-ball-default{width:100%;height:100%;border-radius:50%;animation:ball-scale-default 2s ease-in-out infinite}.skeleton-ball-pink-default{background:#ff60f0}.skeleton-ball-blue-default{background:#00c5ff}@keyframes ball-scale-default{0%,100%,50%{transform:scale(1)}25%,75%{transform:scale(1.3)}}.ball-move-wrapper-default{position:absolute;left:50%;top:50%;width:2.666666666666667vw;height:2.666666666666667vw;animation:ball-move-default 1s ease-in-out infinite alternate;mix-blend-mode:multiply}.pink-move-default{animation-name:move-pink-default}.blue-move-default{animation-name:move-blue-default}@keyframes move-pink-default{0%{transform:translate(calc(-50% - 2.666666666666667vw),-50%)}100%{transform:translate(calc(-50% + 2.666666666666667vw),-50%)}}@keyframes move-blue-default{0%{transform:translate(calc(-50% + 2.666666666666667vw),-50%)}100%{transform:translate(calc(-50% - 2.666666666666667vw),-50%)}}</style></head><body><script>!function(){function e(e){let t=window.location.pathname.replace(/\.\w+$/,"");0!==t.indexOf("/micro-app")&&(t="/micro-app"+t);return t+(void 0!==e?e:(window.location.hash||"").split("?")[0])}const t=(window.location.hash||"").split("?")[0];let o=localStorage.getItem("sk-cache:"+e());if(o||t||(o=localStorage.getItem("sk-cache:"+e("#/")),o||(o=localStorage.getItem("sk-cache:"+e("#/home")))),o)return;const n=location.hash.split("?")[0]||"#/",l=["#/","#/mall","#/uniqueRule","#/rule","#/record","#/customizeGift","#/fragmentRecord"],a=new URLSearchParams(window.parent.location.search).get("toMicroPage");if(l.includes(n)||l.includes("#/"+a))return;const c=window.location.origin+window.location.pathname+n+"-"+window.innerWidth+"-"+window.innerHeight,i=localStorage.getItem(c),d=document.createElement("div"),s=[].find(e=>n===e.path);if(s&&s.customStyle&&(d.style.cssText=s.customStyle),i)d.innerHTML=i,d.id="skeleton-mico";else{d.id="skeleton-mico-loading";const e=document.createElement("div");e.id="skeleton-mico-loader";const t=document.createElement("div");t.className="ball-move-wrapper-default pink-move-default";const o=document.createElement("div");o.className="skeleton-ball-default skeleton-ball-pink-default",t.appendChild(o);const n=document.createElement("div");n.className="ball-move-wrapper-default blue-move-default";const l=document.createElement("div");l.className="skeleton-ball-default skeleton-ball-blue-default",n.appendChild(l),e.appendChild(t),e.appendChild(n),d.appendChild(e)}const m=document.createTextNode("loading...");d.prepend(m),document.body.appendChild(d),document.body.classList.add("no-overflow")}()</script><div id="app" v-cloak></div>
+  <script>
+      setTimeout(function() {
+        console.info('当前页面地址:', location.href, 'buildTime:', '9/29/2026, 6:15:07 PM', 'bodyWidth:', document.body.offsetWidth,'bodyHeight:', document.body.offsetHeight,'windowWidth:', window.innerWidth,'windowHeight:', window.innerHeight)
+      },1500)
+  </script>
+</body></html><!-- build time: 9/29/2026, 6:15:07 PM -->

@@ -1,0 +1,26 @@
+{
+  "package": "com.voicemaker.android",
+  "version": "2.52.0.2",
+  "version_code": 327,
+  "base_apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+  "base_apk_bytes": 138618667,
+  "decompiled_classes": 6,
+  "all_final_decompilations_successful": true,
+  "parsed_layouts": 7,
+  "screenshots_inspected": [
+    "reference_screenshots/me/Screenshot_2026-10-28-16-11-26-148_com.voicemaker.android.jpg.jpeg",
+    "reference_screenshots/me/Screenshot_2026-10-28-16-11-31-845_com.voicemaker.android.jpg.jpeg",
+    "reference_screenshots/WhatsApp Image 2026-10-18 at 14.46.55 (17).jpeg",
+    "reference_screenshots/me/Screenshot_2026-10-28-16-11-39-734_com.voicemaker.android.jpg.jpeg"
+  ],
+  "typecheck": "PASS",
+  "lint": "PASS",
+  "jest": {
+    "suites": 53,
+    "tests": 401,
+    "seconds": 239.049,
+    "result": "PASS"
+  },
+  "live_phone_navigation": "NOT TESTED",
+  "product_changes": false
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "name": "80 initial cards and no desktop overflow",
+    "pass": true
+  },
+  {
+    "name": "Newest batch ignores repeat paths, old APK content and missing dates",
+    "pass": true
+  },
+  {
+    "name": "New assets shortcut clears stale filters and selects latest batch",
+    "pass": true
+  },
+  {
+    "name": "New animations shortcut selects only latest animated originals",
+    "pass": true
+  },
+  {
+    "name": "New animation opens without leaving the page",
+    "pass": true
+  },
+  {
+    "name": "Closing new preview preserves collection and animation filters",
+    "pass": true
+  },
+  {
+    "name": "Reset restores the full library",
+    "pass": true
+  },
+  {
+    "name": "Pagination adds 80",
+    "pass": true
+  },
+  {
+    "name": "Animation shortcut selects the full animation inventory",
+    "pass": true
+  },
+  {
+    "name": "Public web source filter includes the saved originals",
+    "pass": true
+  },
+  {
+    "name": "Published VIP page category combines with source filter",
+    "pass": true
+  },
+  {
+    "name": "New web animations are signature-confirmed",
+    "pass": true
+  },
+  {
+    "name": "Web preview retains source URL and document hash evidence",
+    "pass": true
+  },
+  {
+    "name": "05c48025.webp visibly advances frames inside the gallery",
+    "pass": true
+  },
+  {
+    "name": "42385163.webp visibly advances frames inside the gallery",
+    "pass": true
+  },
+  {
+    "name": "4c672706.webp visibly advances frames inside the gallery",
+    "pass": true
+  },
+  {
+    "name": "637be20f.png visibly advances frames inside the gallery",
+    "pass": true
+  },
+  {
+    "name": "69e2ff4f.webp visibly advances frames inside the gallery",
+    "pass": true
+  },
+  {
+    "name": "9d459b3e.png visibly advances frames inside the gallery",
+    "pass": true
+  },
+  {
+    "name": "b112f296.webp one-shot loads inline and browser decodes distinct frames",
+    "pass": true,
+    "oneShot": true,
+    "frames": 61,
+    "different": true
+  },
+  {
+    "name": "d0cd2a09.webp one-shot loads inline and browser decodes distinct frames",
+    "pass": true,
+    "oneShot": true,
+    "frames": 20,
+    "different": true
+  },
+  {
+    "name": "Combined source, animation and player filters",
+    "pass": true
+  },
+  {
+    "name": "Category combines with other filters",
+    "pass": true
+  },
+  {
+    "name": "SHA-256 search",
+    "pass": true
+  },
+  {
+    "name": "Empty state",
+    "pass": true
+  },
+  {
+    "name": "Size sort",
+    "pass": true
+  },
+  {
+    "name": "Original image and full metadata in modal",
+    "pass": true
+  },
+  {
+    "name": "Downloaded original hash and metadata verified",
+    "pass": true
+  },
+  {
+    "name": "Escape closes, restores focus and preserves filters",
+    "pass": true
+  },
+  {
+    "name": "PAG embedded without leaving gallery",
+    "pass": true
+  },
+  {
+    "name": "PAG playing",
+    "pass": true
+  },
+  {
+    "name": "PAG pauses",
+    "pass": true
+  },
+  {
+    "name": "Lottie embedded without leaving gallery",
+    "pass": true
+  },
+  {
+    "name": "Lottie playing",
+    "pass": true
+  },
+  {
+    "name": "Lottie pauses",
+    "pass": true
+  },
+  {
+    "name": "Escape inside composition player closes and removes iframe",
+    "pass": true
+  },
+  {
+    "name": "Animated WebP original loads inline",
+    "pass": true
+  },
+  {
+    "name": "MP4 time advances inside modal",
+    "pass": true
+  },
+  {
+    "name": "Unsupported composition explained honestly",
+    "pass": true
+  },
+  {
+    "name": "Filtered metadata JSON downloaded with correct selection",
+    "pass": true
+  },
+  {
+    "name": "Mobile grid no horizontal overflow",
+    "pass": true
+  },
+  {
+    "name": "Mobile new animation view has no horizontal overflow",
+    "pass": true
+  },
+  {
+    "name": "Mobile modal no horizontal overflow",
+    "pass": true
+  }
+]

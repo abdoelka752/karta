@@ -1,0 +1,51 @@
+{
+  "summary": {
+    "unique_files": 8314,
+    "source_occurrences": 8518,
+    "duplicate_occurrences": 204,
+    "unique_bytes": 154058714,
+    "thumbnails": 3984,
+    "animated_files": 234,
+    "formats": {
+      "Android binary XML": 4113,
+      "PNG": 3022,
+      "WEBP": 824,
+      "PAG": 76,
+      "Lottie": 58,
+      "OpenType": 1,
+      "TrueType": 1,
+      "unknown": 194,
+      "ZIP": 2,
+      "MP4": 1,
+      "JSON (nonvisual)": 9,
+      "JPEG": 3,
+      "Unity AssetBundle": 5,
+      "XML (nonvisual)": 4,
+      "SVGA v2": 1
+    },
+    "categories": {
+      "03_VIP/Entry_Effects": 30,
+      "03_VIP/Labels": 134,
+      "03_VIP/Web_Page_Resources": 142,
+      "04_Levels/Charm": 40,
+      "04_Levels/User_Levels": 2,
+      "04_Levels/Wealth": 44,
+      "05_Chips_And_Medals": 109,
+      "06_Profile_Frames": 8,
+      "07_Room_Assets": 370,
+      "08_Animated_Gifts": 23,
+      "09_UI_Icons": 1933,
+      "10_Fonts_And_Textures": 2,
+      "11_Unclassified": 5477
+    },
+    "source_occurrences_by_kind": {
+      "apk": 8289,
+      "cache": 87,
+      "web": 142
+    }
+  },
+  "web_original_hashes_verified": 142,
+  "all_organized_files_present": 8314,
+  "packaged_script_hashes_match": 20,
+  "gallery_checks_passed": 36
+}

@@ -1,0 +1,217 @@
+[
+  {
+    "apk": "00_Original_APKs/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/base.apk",
+    "tool": "apktool",
+    "command": [
+      "java",
+      "-Xmx1536m",
+      "-jar",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\apktool_3.0.3.jar",
+      "d",
+      "--no-src",
+      "--no-assets",
+      "-p",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\apktool-framework",
+      "-o",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\01_APK_Resources\\decoded\\20261029T194339774164Z\\base\\apktool",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\00_Original_APKs\\b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91\\base.apk"
+    ],
+    "returncode": 0,
+    "log": "01_APK_Resources/decoded/20261029T194339774164Z/base-apktool.log",
+    "output": "01_APK_Resources/decoded/20261029T194339774164Z/base/apktool",
+    "note": "Derived decoded resources, not byte-identical originals. Source decompilation intentionally unnecessary for asset inventory."
+  },
+  {
+    "apk": "00_Original_APKs/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/base.apk",
+    "tool": "jadx",
+    "command": [
+      "java",
+      "-Xmx1536m",
+      "-cp",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\jadx-1.5.6\\lib\\jadx-1.5.6-all.jar",
+      "jadx.cli.JadxCLI",
+      "--no-src",
+      "-j",
+      "2",
+      "-d",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\01_APK_Resources\\decoded\\20261029T194339774164Z\\base\\jadx",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\00_Original_APKs\\b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91\\base.apk"
+    ],
+    "returncode": 0,
+    "log": "01_APK_Resources/decoded/20261029T194339774164Z/base-jadx.log",
+    "output": "01_APK_Resources/decoded/20261029T194339774164Z/base/jadx",
+    "note": "Derived decoded resources, not byte-identical originals. Source decompilation intentionally unnecessary for asset inventory."
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "tool": "apktool",
+    "command": [
+      "java",
+      "-Xmx1536m",
+      "-jar",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\apktool_3.0.3.jar",
+      "d",
+      "--no-src",
+      "--no-assets",
+      "-p",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\apktool-framework",
+      "-o",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\01_APK_Resources\\decoded\\20261029T194339774164Z\\split_config.arm64_v8a\\apktool",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\00_Original_APKs\\b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5\\split_config.arm64_v8a.apk"
+    ],
+    "returncode": 0,
+    "log": "01_APK_Resources/decoded/20261029T194339774164Z/split_config.arm64_v8a-apktool.log",
+    "output": "01_APK_Resources/decoded/20261029T194339774164Z/split_config.arm64_v8a/apktool",
+    "note": "Derived decoded resources, not byte-identical originals. Source decompilation intentionally unnecessary for asset inventory."
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "tool": "jadx",
+    "command": [
+      "java",
+      "-Xmx1536m",
+      "-cp",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\jadx-1.5.6\\lib\\jadx-1.5.6-all.jar",
+      "jadx.cli.JadxCLI",
+      "--no-src",
+      "-j",
+      "2",
+      "-d",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\01_APK_Resources\\decoded\\20261029T194339774164Z\\split_config.arm64_v8a\\jadx",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\00_Original_APKs\\b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5\\split_config.arm64_v8a.apk"
+    ],
+    "returncode": 0,
+    "log": "01_APK_Resources/decoded/20261029T194339774164Z/split_config.arm64_v8a-jadx.log",
+    "output": "01_APK_Resources/decoded/20261029T194339774164Z/split_config.arm64_v8a/jadx",
+    "note": "Derived decoded resources, not byte-identical originals. Source decompilation intentionally unnecessary for asset inventory."
+  },
+  {
+    "apk": "00_Original_APKs/d8d20d9e4b367e0dd75b4f57fd42369f97b4695dc83ca0ec033a23565dd7d081/split_config.xxhdpi.apk",
+    "tool": "apktool",
+    "command": [
+      "java",
+      "-Xmx1536m",
+      "-jar",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\apktool_3.0.3.jar",
+      "d",
+      "--no-src",
+      "--no-assets",
+      "-p",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\apktool-framework",
+      "-o",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\01_APK_Resources\\decoded\\20261029T194339774164Z\\split_config.xxhdpi\\apktool",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\00_Original_APKs\\d8d20d9e4b367e0dd75b4f57fd42369f97b4695dc83ca0ec033a23565dd7d081\\split_config.xxhdpi.apk"
+    ],
+    "returncode": 0,
+    "log": "01_APK_Resources/decoded/20261029T194339774164Z/split_config.xxhdpi-apktool.log",
+    "output": "01_APK_Resources/decoded/20261029T194339774164Z/split_config.xxhdpi/apktool",
+    "note": "Derived decoded resources, not byte-identical originals. Source decompilation intentionally unnecessary for asset inventory."
+  },
+  {
+    "apk": "00_Original_APKs/d8d20d9e4b367e0dd75b4f57fd42369f97b4695dc83ca0ec033a23565dd7d081/split_config.xxhdpi.apk",
+    "tool": "jadx",
+    "command": [
+      "java",
+      "-Xmx1536m",
+      "-cp",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\jadx-1.5.6\\lib\\jadx-1.5.6-all.jar",
+      "jadx.cli.JadxCLI",
+      "--no-src",
+      "-j",
+      "2",
+      "-d",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\01_APK_Resources\\decoded\\20261029T194339774164Z\\split_config.xxhdpi\\jadx",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\00_Original_APKs\\d8d20d9e4b367e0dd75b4f57fd42369f97b4695dc83ca0ec033a23565dd7d081\\split_config.xxhdpi.apk"
+    ],
+    "returncode": 0,
+    "log": "01_APK_Resources/decoded/20261029T194339774164Z/split_config.xxhdpi-jadx.log",
+    "output": "01_APK_Resources/decoded/20261029T194339774164Z/split_config.xxhdpi/jadx",
+    "note": "Derived decoded resources, not byte-identical originals. Source decompilation intentionally unnecessary for asset inventory."
+  },
+  {
+    "apk": "00_Original_APKs/1aad5c9175f3a5b482ab030056c82384f667995070e9322eeaa6f9cf5033c529/split_unity_feature.apk",
+    "tool": "apktool",
+    "command": [
+      "java",
+      "-Xmx1536m",
+      "-jar",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\apktool_3.0.3.jar",
+      "d",
+      "--no-src",
+      "--no-assets",
+      "-p",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\apktool-framework",
+      "-o",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\01_APK_Resources\\decoded\\20261029T194339774164Z\\split_unity_feature\\apktool",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\00_Original_APKs\\1aad5c9175f3a5b482ab030056c82384f667995070e9322eeaa6f9cf5033c529\\split_unity_feature.apk"
+    ],
+    "returncode": 0,
+    "log": "01_APK_Resources/decoded/20261029T194339774164Z/split_unity_feature-apktool.log",
+    "output": "01_APK_Resources/decoded/20261029T194339774164Z/split_unity_feature/apktool",
+    "note": "Derived decoded resources, not byte-identical originals. Source decompilation intentionally unnecessary for asset inventory."
+  },
+  {
+    "apk": "00_Original_APKs/1aad5c9175f3a5b482ab030056c82384f667995070e9322eeaa6f9cf5033c529/split_unity_feature.apk",
+    "tool": "jadx",
+    "command": [
+      "java",
+      "-Xmx1536m",
+      "-cp",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\jadx-1.5.6\\lib\\jadx-1.5.6-all.jar",
+      "jadx.cli.JadxCLI",
+      "--no-src",
+      "-j",
+      "2",
+      "-d",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\01_APK_Resources\\decoded\\20261029T194339774164Z\\split_unity_feature\\jadx",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\00_Original_APKs\\1aad5c9175f3a5b482ab030056c82384f667995070e9322eeaa6f9cf5033c529\\split_unity_feature.apk"
+    ],
+    "returncode": 0,
+    "log": "01_APK_Resources/decoded/20261029T194339774164Z/split_unity_feature-jadx.log",
+    "output": "01_APK_Resources/decoded/20261029T194339774164Z/split_unity_feature/jadx",
+    "note": "Derived decoded resources, not byte-identical originals. Source decompilation intentionally unnecessary for asset inventory."
+  },
+  {
+    "apk": "00_Original_APKs/82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8/split_unity_feature.config.arm64_v8a.apk",
+    "tool": "apktool",
+    "command": [
+      "java",
+      "-Xmx1536m",
+      "-jar",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\apktool_3.0.3.jar",
+      "d",
+      "--no-src",
+      "--no-assets",
+      "-p",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\apktool-framework",
+      "-o",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\01_APK_Resources\\decoded\\20261029T194339774164Z\\split_unity_feature.config.arm64_v8a\\apktool",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\00_Original_APKs\\82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8\\split_unity_feature.config.arm64_v8a.apk"
+    ],
+    "returncode": 0,
+    "log": "01_APK_Resources/decoded/20261029T194339774164Z/split_unity_feature.config.arm64_v8a-apktool.log",
+    "output": "01_APK_Resources/decoded/20261029T194339774164Z/split_unity_feature.config.arm64_v8a/apktool",
+    "note": "Derived decoded resources, not byte-identical originals. Source decompilation intentionally unnecessary for asset inventory."
+  },
+  {
+    "apk": "00_Original_APKs/82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8/split_unity_feature.config.arm64_v8a.apk",
+    "tool": "jadx",
+    "command": [
+      "java",
+      "-Xmx1536m",
+      "-cp",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\tools\\jadx-1.5.6\\lib\\jadx-1.5.6-all.jar",
+      "jadx.cli.JadxCLI",
+      "--no-src",
+      "-j",
+      "2",
+      "-d",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\01_APK_Resources\\decoded\\20261029T194339774164Z\\split_unity_feature.config.arm64_v8a\\jadx",
+      "C:\\Users\\TAWAB\\Documents\\Devs\\Lego\\SUGO_Asset_Research\\00_Original_APKs\\82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8\\split_unity_feature.config.arm64_v8a.apk"
+    ],
+    "returncode": 0,
+    "log": "01_APK_Resources/decoded/20261029T194339774164Z/split_unity_feature.config.arm64_v8a-jadx.log",
+    "output": "01_APK_Resources/decoded/20261029T194339774164Z/split_unity_feature.config.arm64_v8a/jadx",
+    "note": "Derived decoded resources, not byte-identical originals. Source decompilation intentionally unnecessary for asset inventory."
+  }
+]

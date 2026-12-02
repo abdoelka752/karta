@@ -1,0 +1,7 @@
+{
+  "name": "com.jalsafamily.rules",
+  "version": "0.1.0",
+  "displayName": "Jalsa Family Rules",
+  "description": "Deterministic, engine-independent card rules. No transport, economy or Unity services.",
+  "unity": "6000.3"
+}

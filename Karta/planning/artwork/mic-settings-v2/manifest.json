@@ -1,0 +1,216 @@
+{
+  "source": "user-approved generated mic settings asset sheet",
+  "assets": {
+    "crest": {
+      "source_rect_2x": [
+        216,
+        4,
+        902,
+        202
+      ],
+      "size": [
+        686,
+        198
+      ],
+      "sha256": "f7662914e42ac8df11c849b42695b419932e3e3f7cfa624dfcb2c331a7b5849e"
+    },
+    "wave-left": {
+      "source_rect_2x": [
+        208,
+        216,
+        314,
+        310
+      ],
+      "size": [
+        106,
+        94
+      ],
+      "sha256": "1b012f4313252c4de3cf221d47570669ff1b2d0ba6355c2dafa9f21164f0ed6d"
+    },
+    "wave-right": {
+      "source_rect_2x": [
+        806,
+        216,
+        914,
+        310
+      ],
+      "size": [
+        108,
+        94
+      ],
+      "sha256": "b1efe2f7ac51b85bcf01cc18be80e9d6319de428a78c972b56aa9c806e0ff134"
+    },
+    "handle": {
+      "source_rect_2x": [
+        468,
+        328,
+        656,
+        382
+      ],
+      "size": [
+        188,
+        54
+      ],
+      "sha256": "772acccaff7409b99385dcef18e02239757e7ac61f2f8f71eebb0157bee7451f"
+    },
+    "switch-on": {
+      "source_rect_2x": [
+        192,
+        570,
+        370,
+        676
+      ],
+      "size": [
+        178,
+        106
+      ],
+      "sha256": "e8e04742590632cfa31d8cfd0177edbfab4306232cdfebbb2972f8ab056d09f8"
+    },
+    "switch-off": {
+      "source_rect_2x": [
+        492,
+        570,
+        682,
+        676
+      ],
+      "size": [
+        190,
+        106
+      ],
+      "sha256": "370e0587218842fcce2925bf0e866edc6db084362e6d6621ffd222c1efce8a23"
+    },
+    "row-surface": {
+      "source_rect_2x": [
+        30,
+        800,
+        1092,
+        986
+      ],
+      "size": [
+        1062,
+        186
+      ],
+      "sha256": "05e3dc7c08c1e262f828b1cb3267b9c27f28b7da80168fd5dadbbcd8a478ac23"
+    },
+    "invite-button": {
+      "source_rect_2x": [
+        64,
+        1028,
+        412,
+        1166
+      ],
+      "size": [
+        348,
+        138
+      ],
+      "sha256": "c7b6b0e8b8041f32676b329cf2f5e7db0d566217b7e99d7c0c525ca410e473dc"
+    },
+    "avatar-ring": {
+      "source_rect_2x": [
+        448,
+        986,
+        672,
+        1206
+      ],
+      "size": [
+        224,
+        220
+      ],
+      "sha256": "f5ffac7cc23ba04dad73633a5777f0a830a101f52062a587ff4ffe3f5b19bb7e"
+    },
+    "level-gold": {
+      "source_rect_2x": [
+        738,
+        1006,
+        1046,
+        1088
+      ],
+      "size": [
+        308,
+        82
+      ],
+      "sha256": "9a2e6fa0ecc410379a15c0ca458da08529f64c893bd2ece09a34b09f2ebb142b"
+    },
+    "level-lilac": {
+      "source_rect_2x": [
+        738,
+        1094,
+        1046,
+        1176
+      ],
+      "size": [
+        308,
+        82
+      ],
+      "sha256": "30d847278a5441aa850325b72dfeb0da29303df66c64403f878f9293a7422906"
+    },
+    "eye": {
+      "source_rect_2x": [
+        212,
+        1268,
+        278,
+        1320
+      ],
+      "size": [
+        66,
+        52
+      ],
+      "sha256": "a1bedb8aa613227da49a8f4354d3300646dd6f7ad8e1dfc386873d2e209ad634"
+    },
+    "ribbon-center": {
+      "derived_from": "ribbon",
+      "rect": [
+        300,
+        0,
+        786,
+        114
+      ],
+      "size": [
+        486,
+        114
+      ],
+      "sha256": "ad39f63abf180350e87cb07dc275e74ce32aca003131c733254f3a1c9fb7ff78"
+    },
+    "ribbon-left": {
+      "derived_from": "ribbon",
+      "rect": [
+        0,
+        0,
+        300,
+        114
+      ],
+      "size": [
+        300,
+        114
+      ],
+      "sha256": "11fb311d50ecf8086e766a74836a604d9d34dbd28fdb95024b1591fa5dd2b9b6"
+    },
+    "ribbon-right": {
+      "derived_from": "ribbon",
+      "rect": [
+        786,
+        0,
+        1082,
+        114
+      ],
+      "size": [
+        296,
+        114
+      ],
+      "sha256": "aaf13e47dd4890770c025a5c9bc68bc18ba31c52ba5a311b9226b7518a631003"
+    },
+    "mic-plus": {
+      "source_rect_2x": [
+        278,
+        1060,
+        356,
+        1136
+      ],
+      "size": [
+        78,
+        76
+      ],
+      "sha256": "eed4810022960d308f3eb4130951d1f484460d33adda9873aed70fa264d4645f"
+    }
+  }
+}

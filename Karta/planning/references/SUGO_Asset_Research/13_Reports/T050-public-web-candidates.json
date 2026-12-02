@@ -1,0 +1,132 @@
+[
+  {
+    "dex": "classes3.dex",
+    "url": "https://activity-h5-test.voicemaker.media/ActivityProjectStatic/image/202505_Anniversary/op_v4.mp4",
+    "query_keys": [
+      "webviewType",
+      "ratio"
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://h5-test.micoworld.net/hybrid.html#/",
+    "query_keys": []
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://h5-test.micoworld.net/hybrid.html",
+    "query_keys": [
+      "fullPage"
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://oss-image.voicemaker.media/image/224c532d05430e00986f0717cdcdb430",
+    "query_keys": []
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://oss-image.voicemaker.media/image/d462c56fddb6a49b12c2e1674dc4ad54",
+    "query_keys": []
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://oss-public-resources.micoworld.net/socialgame/ludo/client/2023/01/04/",
+    "query_keys": []
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://oss-public-resources.micoworld.net/socialgame/ludo/client/2023/01/06/",
+    "query_keys": []
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://oss-public-resources.micoworld.net/socialgame/ludo/client/2023/01/06/c54e7625466082ddbdd6db01d167db2e.zip",
+    "query_keys": []
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://rpc.voicemaker.media",
+    "query_keys": []
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://web-app-test.voicemaker.media/cot_test/WebGL/1.1.17/index.html",
+    "query_keys": []
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://web-app-test.voicemaker.media/deeplink.html",
+    "query_keys": []
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://web-app-test.voicemaker.media/fission-share.html",
+    "query_keys": [
+      "fullPage",
+      "shareUid"
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://web-app-test.voicemaker.media/test-page-share.html",
+    "query_keys": []
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://web-app-test.voicemaker.media/tiger-fight-lion-half.html",
+    "query_keys": [
+      "webviewType",
+      "ratio",
+      "transparent",
+      "fullPage"
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://web-app.voicemaker.media",
+    "query_keys": []
+  },
+  {
+    "dex": "classes3.dex",
+    "url": "https://web-app.voicemaker.media/my-agency.html",
+    "query_keys": [
+      "fullPage",
+      "coinType",
+      "diamondType",
+      "catCoinType",
+      "from_page",
+      "sub_from_page"
+    ]
+  },
+  {
+    "dex": "classes5.dex",
+    "url": "https://oss-image.voicemaker.media/media/2024/03/15/ab776a94e29711ee8ab60242c0a80002.png",
+    "query_keys": []
+  },
+  {
+    "dex": "classes6.dex",
+    "url": "https://activity-h5.voicemaker.media",
+    "query_keys": []
+  },
+  {
+    "dex": "classes6.dex",
+    "url": "https://oss-image.voicemaker.media",
+    "query_keys": []
+  },
+  {
+    "dex": "classes6.dex",
+    "url": "https://web-app.voicemaker.media",
+    "query_keys": []
+  },
+  {
+    "dex": "classes8.dex",
+    "url": "https://oss-public-resources.micoworld.net/socialgame/ludo/client/2023/01/06/",
+    "query_keys": []
+  },
+  {
+    "dex": "classes8.dex",
+    "url": "https://www.voicemaker.media",
+    "query_keys": []
+  }
+]

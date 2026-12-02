@@ -1,0 +1,407 @@
+{
+  "file": "icons-buttons-sheet.png",
+  "sha256": "59db4948b10b23ad83d5288da30431009330bac636422abd8580ff292d37da2c",
+  "mode": "RGBA",
+  "size": [
+    1162,
+    1353
+  ],
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "fully_transparent_fraction": 0.4582,
+  "fully_opaque_fraction": 0.0039,
+  "large_components_alpha128": 43,
+  "components": [
+    {
+      "bbox": [
+        30,
+        47,
+        219,
+        234
+      ],
+      "solid_pixels": 26734
+    },
+    {
+      "bbox": [
+        235,
+        40,
+        402,
+        239
+      ],
+      "solid_pixels": 26325
+    },
+    {
+      "bbox": [
+        416,
+        66,
+        587,
+        231
+      ],
+      "solid_pixels": 20270
+    },
+    {
+      "bbox": [
+        595,
+        71,
+        757,
+        232
+      ],
+      "solid_pixels": 19432
+    },
+    {
+      "bbox": [
+        784,
+        65,
+        925,
+        235
+      ],
+      "solid_pixels": 18112
+    },
+    {
+      "bbox": [
+        946,
+        57,
+        1131,
+        237
+      ],
+      "solid_pixels": 24043
+    },
+    {
+      "bbox": [
+        38,
+        282,
+        205,
+        434
+      ],
+      "solid_pixels": 14719
+    },
+    {
+      "bbox": [
+        223,
+        270,
+        395,
+        445
+      ],
+      "solid_pixels": 21772
+    },
+    {
+      "bbox": [
+        416,
+        275,
+        564,
+        439
+      ],
+      "solid_pixels": 18092
+    },
+    {
+      "bbox": [
+        580,
+        278,
+        748,
+        441
+      ],
+      "solid_pixels": 19917
+    },
+    {
+      "bbox": [
+        782,
+        266,
+        925,
+        443
+      ],
+      "solid_pixels": 18113
+    },
+    {
+      "bbox": [
+        969,
+        269,
+        1101,
+        451
+      ],
+      "solid_pixels": 16091
+    },
+    {
+      "bbox": [
+        37,
+        479,
+        197,
+        641
+      ],
+      "solid_pixels": 20118
+    },
+    {
+      "bbox": [
+        212,
+        474,
+        404,
+        641
+      ],
+      "solid_pixels": 21467
+    },
+    {
+      "bbox": [
+        412,
+        470,
+        564,
+        640
+      ],
+      "solid_pixels": 14130
+    },
+    {
+      "bbox": [
+        598,
+        471,
+        740,
+        644
+      ],
+      "solid_pixels": 11387
+    },
+    {
+      "bbox": [
+        766,
+        483,
+        926,
+        637
+      ],
+      "solid_pixels": 16262
+    },
+    {
+      "bbox": [
+        964,
+        472,
+        1110,
+        644
+      ],
+      "solid_pixels": 19476
+    },
+    {
+      "bbox": [
+        34,
+        659,
+        183,
+        825
+      ],
+      "solid_pixels": 17209
+    },
+    {
+      "bbox": [
+        217,
+        679,
+        383,
+        822
+      ],
+      "solid_pixels": 17162
+    },
+    {
+      "bbox": [
+        411,
+        671,
+        559,
+        818
+      ],
+      "solid_pixels": 19755
+    },
+    {
+      "bbox": [
+        580,
+        661,
+        732,
+        822
+      ],
+      "solid_pixels": 13242
+    },
+    {
+      "bbox": [
+        760,
+        676,
+        898,
+        812
+      ],
+      "solid_pixels": 11668
+    },
+    {
+      "bbox": [
+        879,
+        676,
+        932,
+        803
+      ],
+      "solid_pixels": 4033
+    },
+    {
+      "bbox": [
+        952,
+        676,
+        1110,
+        820
+      ],
+      "solid_pixels": 15768
+    },
+    {
+      "bbox": [
+        26,
+        845,
+        202,
+        1003
+      ],
+      "solid_pixels": 18716
+    },
+    {
+      "bbox": [
+        225,
+        855,
+        371,
+        1005
+      ],
+      "solid_pixels": 17266
+    },
+    {
+      "bbox": [
+        398,
+        848,
+        556,
+        1010
+      ],
+      "solid_pixels": 20183
+    },
+    {
+      "bbox": [
+        573,
+        832,
+        735,
+        1012
+      ],
+      "solid_pixels": 23215
+    },
+    {
+      "bbox": [
+        748,
+        839,
+        932,
+        1008
+      ],
+      "solid_pixels": 24680
+    },
+    {
+      "bbox": [
+        948,
+        854,
+        1127,
+        992
+      ],
+      "solid_pixels": 17783
+    },
+    {
+      "bbox": [
+        33,
+        1019,
+        187,
+        1193
+      ],
+      "solid_pixels": 20026
+    },
+    {
+      "bbox": [
+        206,
+        1043,
+        395,
+        1180
+      ],
+      "solid_pixels": 20226
+    },
+    {
+      "bbox": [
+        406,
+        1041,
+        562,
+        1180
+      ],
+      "solid_pixels": 12039
+    },
+    {
+      "bbox": [
+        586,
+        1038,
+        732,
+        1185
+      ],
+      "solid_pixels": 16413
+    },
+    {
+      "bbox": [
+        779,
+        1043,
+        903,
+        1180
+      ],
+      "solid_pixels": 11588
+    },
+    {
+      "bbox": [
+        936,
+        1019,
+        1127,
+        1186
+      ],
+      "solid_pixels": 23636
+    },
+    {
+      "bbox": [
+        31,
+        1233,
+        208,
+        1317
+      ],
+      "solid_pixels": 14108
+    },
+    {
+      "bbox": [
+        219,
+        1233,
+        395,
+        1317
+      ],
+      "solid_pixels": 13963
+    },
+    {
+      "bbox": [
+        405,
+        1233,
+        576,
+        1317
+      ],
+      "solid_pixels": 13497
+    },
+    {
+      "bbox": [
+        586,
+        1233,
+        760,
+        1317
+      ],
+      "solid_pixels": 13839
+    },
+    {
+      "bbox": [
+        771,
+        1233,
+        944,
+        1317
+      ],
+      "solid_pixels": 13750
+    },
+    {
+      "bbox": [
+        955,
+        1233,
+        1131,
+        1317
+      ],
+      "solid_pixels": 14024
+    }
+  ],
+  "status": "PASS",
+  "scope": "Alpha and component inspection only. No crops, no runtime import, no approval or small-size readability certification."
+}

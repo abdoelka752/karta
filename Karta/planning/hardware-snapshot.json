@@ -1,0 +1,12 @@
+{
+  "verified_date": "2026-11-29",
+  "method": "Read-only Windows CIM queries",
+  "model": "Dell Vostro 15-3568",
+  "cpu": "Intel Core i5-7200U @ 2.50GHz",
+  "physical_cores": 2,
+  "ram_gb_rounded": 7.9,
+  "gpu": "Intel HD Graphics 620",
+  "c_drive_free_gb_at_check": 24.9,
+  "performance_benchmark": "NOT TESTED",
+  "notes": "Free disk space is a point-in-time measurement. GPU API support and drivers have not been validated."
+}

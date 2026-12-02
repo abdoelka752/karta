@@ -1,0 +1,58 @@
+[
+  {
+    "class": "libx.android.image.fresco.controller.FrescoUriParse",
+    "dex": "classes3.dex",
+    "dex_sha256": "d22da13feab06a6c48f2a7c4e3fc395c07658fce40791373bb3df7ba237eed0f",
+    "returncode": 0,
+    "output": "SUGO_Asset_Research/13_Reports/T065/classes/FrescoUriParse.java",
+    "sha256": "ca45894cd3ac088fd1e979736d8e62fe391b8365cfc4019ce5ac8526ad439452"
+  },
+  {
+    "class": "com.common.base.image.loader.fresco.FrescoImage",
+    "dex": "classes3.dex",
+    "dex_sha256": "d22da13feab06a6c48f2a7c4e3fc395c07658fce40791373bb3df7ba237eed0f",
+    "returncode": 0,
+    "output": "SUGO_Asset_Research/13_Reports/T065/classes/FrescoImage.java",
+    "sha256": "7de4666eceed8f540759bc805f7693cc81948913e3e3ec08bea91447bf68275c"
+  },
+  {
+    "class": "com.biz.audio.gift.effect.EffectAnimView",
+    "dex": "classes2.dex",
+    "dex_sha256": "ec98349149ac44236ac523d941475b287f70cce95792ae6f531421fd5a293e1c",
+    "returncode": 0,
+    "output": "SUGO_Asset_Research/13_Reports/T065/classes/EffectAnimView.java",
+    "sha256": "3d5bb444e469e8fbc756d266c623b9ed53b0f615cf292661e039aea771c4078b"
+  },
+  {
+    "class": "com.biz.audio.joineffect.widget.enterView.SVIPEnterView",
+    "dex": "classes2.dex",
+    "dex_sha256": "ec98349149ac44236ac523d941475b287f70cce95792ae6f531421fd5a293e1c",
+    "returncode": 0,
+    "output": "SUGO_Asset_Research/13_Reports/T065/classes/SVIPEnterView.java",
+    "sha256": "588712e95e27a520b995ac974672b45337eb520f9850aaf00c9d3dabfc65b300"
+  },
+  {
+    "class": "com.web.WebViewActivity",
+    "dex": "classes7.dex",
+    "dex_sha256": "fc3481de2b4cf0bc04cdaeb7970e5a9632a21c65a19dca7f410abbe264c18fe1",
+    "returncode": 0,
+    "output": "SUGO_Asset_Research/13_Reports/T065/classes/WebViewActivity.java",
+    "sha256": "1d218ddfdf6757c9daefaed6dffd25f68cfa6afca325dce86121ee8665c2186c"
+  },
+  {
+    "class": "libx.android.image.fresco.options.PagCacheMode",
+    "dex": "classes8.dex",
+    "dex_sha256": "cf08f6be27f181b60c678e9e5b745dec70e7054e6ac765d45138fe899493ac0a",
+    "returncode": 0,
+    "output": "SUGO_Asset_Research/13_Reports/T065/classes/PagCacheMode.java",
+    "sha256": "65369e5a7eea7d1482b595bd19f1a1b49244391f4b04372b723eb4265a8b319e"
+  },
+  {
+    "class": "com.opensource.svgaplayer.SVGAParser",
+    "dex": "classes5.dex",
+    "dex_sha256": "7a34a87a424daa439d84ec90219687fdedd43db2343a700c7f2403637cbae299",
+    "returncode": 0,
+    "output": "SUGO_Asset_Research/13_Reports/T065/classes/SVGAParser.java",
+    "sha256": "1ad791e9408c1b0f805a91a569833a7b0db8d9891134dc27eb2587edd7d78a7a"
+  }
+]

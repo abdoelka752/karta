@@ -1,0 +1,160 @@
+{
+  "appConfig": [
+    {
+      "regex": "SUGOGroup",
+      "channelId": "sugo-group",
+      "appName": "SUGO Group",
+      "additionalChecks": [
+        {
+          "type": "args",
+          "key": "group",
+          "value": "1"
+        },
+        {
+          "type": "host",
+          "pattern": ".voicelitehub.live"
+        }
+      ],
+      "suffix": "group",
+      "images": {
+        "shareIcon": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/04/28/956c94c4-939e-4b05-b1e4-d489257e2662.png",
+        "logo": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/04/28/388a18c5-eded-40fe-b21a-dff879bee1fc.png",
+        "text": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/04/28/d8af81b0-356d-4fe6-abad-10649c5851a8.png",
+        "text2": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/04/28/cbaf6790-9f18-48bf-a371-5f867725401d.png",
+        "channelBg": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/04/28/bced5bd8-db75-420d-b396-24f7e5dd5abd.png"
+      },
+      "themePrimary": "#8b72ff",
+      "default": false
+    },
+    {
+      "regex": "SUGOLite",
+      "channelId": "sugo-lite",
+      "appName": "SUGO Lite",
+      "additionalChecks": [
+        {
+          "type": "args",
+          "key": "lite",
+          "value": "1"
+        }
+      ],
+      "suffix": "lite",
+      "images": {
+        "shareIcon": "https://oss-image.voicemaker.media/media/2025/11/17/0f948d67-877d-45e4-9959-bf7b266adf60.png",
+        "logo": "https://oss-image.r4nd0m5tr1ng.cc/H5HideClientResource/ic_sugolite_logo.png",
+        "text": "https://oss-image.r4nd0m5tr1ng.cc/H5HideClientResource/ic_sugolite_text.png",
+        "text2": "https://oss-image.r4nd0m5tr1ng.cc/H5HideClientResource/ic_sugolite_text_2.png",
+        "channelBg": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/03/095dbbbc-3634-4163-b1a9-6223d741d511.png"
+      },
+      "themePrimary": "#8b72ff",
+      "default": false
+    },
+    {
+      "regex": "Toki",
+      "channelId": "toki",
+      "additionalChecks": [
+        {
+          "type": "host",
+          "pattern": ".tokiapp.net"
+        },
+        {
+          "type": "args",
+          "key": "toki",
+          "value": "1"
+        }
+      ],
+      "appName": "Toki",
+      "images": {
+        "shareIcon": "https://oss-image.tokiapp.net/media/2024/10/23/87662490911211efb9e90242c0a80004.png",
+        "logo": "https://oss-image.r4nd0m5tr1ng.cc/H5HideClientResource/ic_toki_logo.png",
+        "text": "https://oss-image.r4nd0m5tr1ng.cc/H5HideClientResource/ic_toki_text.png",
+        "channelBg": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/03/8b40d465-4035-423e-8fc3-ed151bc89e00.png"
+      },
+      "themePrimary": "#8b72ff"
+    },
+    {
+      "regex": "SUGOChat",
+      "channelId": "sugo-chat",
+      "appName": "SUGO Chat",
+      "additionalChecks": [
+        {
+          "type": "args",
+          "key": "chat",
+          "value": "1"
+        },
+        {
+          "type": "host",
+          "pattern": ".joinsugochat.com"
+        }
+      ],
+      "images": {
+        "shareIcon": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/02/28/a967b6b6-dc9d-41d5-b501-d95aadbe7a0c.png",
+        "logo": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/03/689b5352-ee91-4fff-9841-182f633838d0.png",
+        "text": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/03/b0041d9d-34ee-4d8a-ad4c-718181c7b268.png",
+        "channelBg": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/04/6c9d6370-d264-46ee-b315-97f4fab40032.png"
+      },
+      "suffix": "chat",
+      "themePrimary": "#8b72ff"
+    },
+    {
+      "regex": "SUGOWEB",
+      "channelId": "sugo-web",
+      "appName": "SUGO Web",
+      "additionalChecks": [
+        {
+          "type": "platInfo"
+        },
+        {
+          "type": "args",
+          "key": "web",
+          "value": "1"
+        }
+      ],
+      "images": {
+        "shareIcon": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/02/28/a967b6b6-dc9d-41d5-b501-d95aadbe7a0c.png",
+        "logo": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/03/689b5352-ee91-4fff-9841-182f633838d0.png",
+        "text": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/03/b0041d9d-34ee-4d8a-ad4c-718181c7b268.png",
+        "channelBg": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/04/6c9d6370-d264-46ee-b315-97f4fab40032.png"
+      },
+      "suffix": "chat",
+      "themePrimary": "#8b72ff"
+    },
+    {
+      "regex": "Dobi",
+      "channelId": "dobi",
+      "appName": "Dobi",
+      "bizName": "Dobi",
+      "additionalChecks": [
+        {
+          "type": "args",
+          "key": "dobi",
+          "value": "1"
+        },
+        {
+          "type": "host",
+          "pattern": ".getdobi.com"
+        }
+      ],
+      "images": {
+        "shareIcon": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/12/a241f297-56d1-42a6-aeb1-8470e78e26d0.png",
+        "logo": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/12/9c52ed80-c71f-4f22-91f5-ae458a1ca508.png",
+        "text": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/20/cd30fff4-40fb-46bb-9ebd-bacd63993629.png",
+        "channelBg": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/20/53b0743f-7ff9-4eff-ae06-a98f518b892e.png"
+      },
+      "suffix": "dobi",
+      "themePrimary": "#FE0374"
+    },
+    {
+      "regex": "SUGO(?!(?:Lite|Chat))",
+      "channelId": "sugo",
+      "appName": "SUGO",
+      "images": {
+        "shareIcon": "https://oss-image.voicemaker.media/media/2024/03/15/ab776a94e29711ee8ab60242c0a80002.png",
+        "logo": "https://oss-image.r4nd0m5tr1ng.cc/H5HideClientResource/ic_sugo_logo.png",
+        "text": "https://oss-image.r4nd0m5tr1ng.cc/H5HideClientResource/ic_sugo_text.png",
+        "channelBg": "https://oss-image.r4nd0m5tr1ng.cc/media/2026/03/03/8b40d465-4035-423e-8fc3-ed151bc89e00.png"
+      },
+      "themePrimary": "#8b72ff",
+      "default": true
+    }
+  ]
+}

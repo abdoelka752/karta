@@ -1,0 +1,50 @@
+{
+  "started_utc": "2026-11-03T14:50:27.975363+00:00",
+  "duration_limit_seconds": 20,
+  "app_uid": 10780,
+  "observations": [],
+  "samples": [
+    {
+      "timestamp_utc": "2026-11-03T14:50:28.143424+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:30.274598+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:32.412122+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:34.518016+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:36.672677+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:38.817930+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:40.959476+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:43.102701+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:45.255924+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:47.442528+00:00",
+      "sugo_foreground": true
+    }
+  ],
+  "privacy": "Raw lines discarded in memory; only selected theme art identifiers retained",
+  "limitation": "Release logging may omit fields; zero observations does not mean no resource load"
+}

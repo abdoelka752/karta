@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)../../tooling/rules-build/obj/rules/</BaseIntermediateOutputPath>
+    <OutputPath>$(MSBuildThisFileDirectory)../../tooling/rules-build/bin/rules/</OutputPath>
+  </PropertyGroup>
+</Project>

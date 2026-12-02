@@ -1,0 +1,4 @@
+/* Generated from shared artwork catalog; edit with Jalsa Family/UI Artwork Editor. */
+.app.v4 Button.primary { background-image: url("project://database/Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/SecondaryCyan.png"); }
+.app.v4.home-art { background-image: url("project://database/Assets/JalsaFamily/Resources/JalsaRoomV1/garden.png"); }
+.app.v4.unified-page Button.primary, .app.v4.unified-page Button.ref-accept { background-image: url("project://database/Assets/JalsaFamily/Resources/JalsaReferenceV2/Buttons/SecondaryCyan.png"); }

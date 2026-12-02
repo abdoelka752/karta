@@ -1,0 +1,13 @@
+# Patch 10.4.3 — room background gallery (2026-12-01)
+
+Apply over 10.4.2.1. User requested removal of the redundant guest microphone menu in Tools, and a large scrollable room-background gallery with green selection check, locked options and room-level unlocks. No profile, banner, cover, portal, game, input, Android or voice logic changes.
+
+- Remove Tools guest-mic row and its obsolete alternate drawer; actual ten mics, one-tap joining, long-press administration, invitations and lock controls remain. Existing admin-only restrictions access remains.
+- Add one Tools entry for background, owner and Super Admin only (same as room identity editing); revalidate active room, staff role, restriction and level on each selection. Visitors and Admin cannot change it. No duplicate entry. Gallery uses same shared crest and flat shadow-free social materials; two columns, fixed 86% height capped at 88%, independent ScrollView, compact gaps, no geometry sizing callbacks.
+- Stable per-room BackgroundId + independent RoomLevel (initial 1). Existing garden stays selected, five new procedural placeholder illustrations with provisional unlock thresholds 2–6. These are not final artwork. Room level progression is not implemented; QA can set PreviewRoom.RoomLevel in editor/source to exercise unlocks. Profile level/VIP do not unlock rooms. No purchase or entitlement. Selected background changes only app background + gallery badges without rebuilding room or closing gallery. In-session state survives route switching; no persistence after app restart or backend. Invalid/missing selection falls back to garden, without auto-equipping unlocked art.
+- Arabic/French/English names and state text. Existing approved fonts and RTL; new outline image/check glyphs. Asset PNGs 512x1024, original garden not repacked. All five .meta files unique. No new SDK.
+- Update editor review to exercise mic settings via guarded editor-only hook rather than removed Tools path; native long-press still needs manual testing. Add checks for default selection, lock, level 2, in-place change, per-room isolation and downgrade fallback. Tests NOT RUN.
+
+Research: https://docs.unity3d.com/6000.3/Documentation/Manual/UIB-styling-ui-backgrounds.html ; https://docs.unity3d.com/6000.3/Documentation/Manual/UIE-uxml-element-ScrollView.html
+
+Static review only; Unity not installed/run here. Native compile, layout, Android, input and visual checks outstanding. Test Tools (no guest menu), hold an empty and occupied mic, gallery scroll, locked cards, default check, level 2 in review fixture, switch room, reopen, and verify no new console errors.

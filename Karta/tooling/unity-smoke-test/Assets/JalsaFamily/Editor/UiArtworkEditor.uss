@@ -1,0 +1,51 @@
+/* Authoring dashboard only. Game UI and artwork are untouched. */
+.artwork-dashboard { background-color: #25232b; color: #eee9f6; padding: 12px; }
+.artwork-dashboard .dashboard-heading { flex-direction: row; align-items: center; margin-bottom: 10px; }
+.artwork-dashboard #dashboard-title { font-size: 22px; -unity-font-style: bold; margin: 0; }
+.artwork-dashboard .dashboard-hint { color: #aaa2b9; font-size: 11px; white-space: normal; }
+.artwork-dashboard .dashboard-button { min-height: 28px; margin: 3px; padding: 4px 10px; border-radius: 6px; background-color: #3b3647; border-color: #585065; color: #eee9f6; }
+.artwork-dashboard .dashboard-button:hover { background-color: #51465f; }
+.artwork-dashboard .dashboard-button:focus { border-color: #b28ae4; }
+.artwork-dashboard .dashboard-button.primary { background-color: #8657b6; color: white; border-color: #a77bcd; min-height: 34px; }
+.artwork-dashboard .dashboard-button:disabled { opacity: .45; }
+.artwork-dashboard .dashboard-filters { flex-direction: row; align-items: center; margin: 0 0 8px 0; }
+.artwork-dashboard #artwork-search { min-width: 170px; margin-right: 16px; }
+.artwork-dashboard .dashboard-filters Toggle { margin-left: 12px; flex-shrink: 0; }
+.artwork-dashboard .dashboard-tabs { flex-direction: row; flex-wrap: wrap; margin-bottom: 10px; }
+.artwork-dashboard .dashboard-tab { min-height: 30px; margin: 0 6px 4px 0; padding: 5px 10px; border-radius: 7px; color: #bcb3ca; background-color: #302c39; border-width: 1px; border-color: #413a4e; }
+.artwork-dashboard .dashboard-tab.selected { background-color: #62447e; color: white; border-color: #a780ce; }
+.artwork-dashboard .dashboard-body { flex-direction: row; flex-grow: 1; min-height: 160px; }
+.artwork-dashboard .artwork-browser { flex-grow: 1; flex-shrink: 1; min-width: 200px; position: relative; }
+.artwork-dashboard .artwork-grid { flex-grow: 1; background-color: transparent; border-width: 0; }
+.artwork-dashboard .artwork-grid-row { flex-direction: row; height: 194px; padding: 0; }
+.artwork-dashboard .artwork-grid-slot { height: 194px; flex-shrink: 0; padding: 4px; }
+.artwork-dashboard Button.artwork-card { flex-grow: 1; min-width: 0; margin: 0; padding: 8px; background-color: #312d3a; border-width: 1px; border-color: #484050; border-radius: 9px; justify-content: flex-start; }
+.artwork-dashboard Button.artwork-card:hover { background-color: #3c3448; border-color: #a080bb; }
+.artwork-dashboard Button.artwork-card:focus, .artwork-dashboard Button.artwork-card.selected { border-width: 2px; border-color: #c095ed; background-color: #42334e; }
+.artwork-dashboard .artwork-thumbnail { width: 100%; height: 112px; flex-shrink: 0; background-color: #24212b; border-radius: 6px; padding: 8px; }
+.artwork-dashboard .artwork-card-name { margin: 6px 0 1px 0; height: 30px; min-height: 30px; white-space: normal; font-size: 11px; color: #f1ebf8; -unity-text-align: middle-center; }
+.artwork-dashboard .artwork-card-state { margin: 0; color: #b7a7c8; font-size: 10px; -unity-text-align: middle-center; }
+.artwork-dashboard .artwork-empty { flex-grow: 1; align-items: center; justify-content: center; padding: 20px; }
+.artwork-dashboard .artwork-empty Label { white-space: normal; color: #c4b9d0; margin: 5px; }
+.artwork-dashboard .artwork-inspector { width: 296px; min-width: 296px; max-width: 296px; flex-shrink: 0; padding: 12px; margin-left: 12px; border-left-width: 1px; border-left-color: #4d425b; background-color: #2d2835; border-radius: 9px; }
+.artwork-dashboard .inspector-title { font-size: 18px; -unity-font-style: bold; margin: 0 0 6px 0; white-space: normal; }
+.artwork-dashboard .inspector-key { font-size: 10px; color: #aa9cb8; white-space: normal; margin-bottom: 10px; }
+.artwork-dashboard .inspector-previews { flex-direction: row; margin: 8px 0 12px 0; }
+.artwork-dashboard .inspector-preview-column { padding: 0 3px; flex-shrink: 0; }
+.artwork-dashboard .inspector-preview-column Label { color: #bdb0cd; font-size: 11px; margin-bottom: 6px; }
+.artwork-dashboard .inspector-image { width: 100%; height: 116px; flex-shrink: 0; padding: 8px; background-color: #211e27; border-radius: 8px; }
+.artwork-dashboard #artwork-replacement { margin: 8px 0; }
+.artwork-dashboard #artwork-replacement > Label { font-size: 11px; min-width: 0; width: 110px; }
+.artwork-dashboard .inspector-note { color: #c4b5d2; font-size: 11px; white-space: normal; margin: 12px 0; }
+.artwork-dashboard .dashboard-footer { flex-direction: row; justify-content: space-between; margin-top: 8px; }
+.artwork-dashboard .dashboard-footer Label { font-size: 11px; color: #aaa2b9; }
+.artwork-dashboard .dashboard-notice { color: #c4b5d2; font-size: 11px; white-space: normal; margin: 5px 0; }
+.artwork-dashboard .dashboard-scene-preview { margin-top: 3px; }
+.artwork-dashboard .dashboard-preview-row { flex-direction: row; align-items: center; }
+.artwork-dashboard .dashboard-preview-row EnumField { min-width: 120px; margin-right: 8px; }
+/* Unity light editor preference keeps text readable; thumbnails retain neutral dark mats. */
+.artwork-dashboard.light { background-color: #eeeaf3; color: #352c42; }
+.artwork-dashboard.light .dashboard-hint, .artwork-dashboard.light .dashboard-footer Label, .artwork-dashboard.light .dashboard-notice { color: #65556e; }
+.artwork-dashboard.light .artwork-inspector { background-color: #e4ddeb; border-left-color: #c8bad6; }
+.artwork-dashboard.light .inspector-title { color: #352c42; }
+.artwork-dashboard.light .inspector-key, .artwork-dashboard.light .inspector-note, .artwork-dashboard.light .inspector-preview-column Label { color: #65556e; }

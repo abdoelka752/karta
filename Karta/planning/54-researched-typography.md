@@ -1,0 +1,9 @@
+# Patch 09.4 — researched typography and diagnostics
+
+Prerequisite: 09.3. User screenshot: Play Mode, zero errors/warnings visible, JALSA_UI_FONTS Arabic=JalsaNaskhUI (NotoNaskhArabic-Regular), Latin=JalsaArabic (NotoSansArabic…). The user rejects the still-small typography. Log confirms resource selection, not actual glyphs or per-element style. Screenshot preview is at 0.27x. No evidence of a missing ATG setting: source ProjectSettings has m_EnableAdvancedText: 1 and Jalsa.uss root already uses advanced.
+
+Changes: explicit root ATG and text-bearing label direction; no manual reversal or reshaping. Scoped Naskh USS candidate: mini status/bio/relation 20, actions 18, badges 17, tiles 18; slightly larger room lobby/chat labels. No global panel scale, fixed table/chair geometry, icons or mechanics change. Existing source fonts, generated assets, branded display font and Latin fallback preserved. Editor-only resolved label report JALSA_FONT_RENDER prints font/source, size, generator and bounds after layout, not user content. Added native review assertions for the font and ATG. See engineering research log for official links.
+
+Changed files: JalsaApp.cs, RoomSeats.cs, RoomSocial.uss, UiReviewCapture.cs, AGENTS.md, planning/STATUS.md, planning/14-engineering-research.md and this note.
+
+Verification: static source and ZIP checks only. Unity editor is unavailable here; compile, real font rendering, text clipping/wrapping, compact drawer bounds, device IME, French/English regression and visual acceptance NOT TESTED. No claim that new sizes solve all issues. User should Extract & Replace over 09.3, restart Play Mode, open P6, inspect JALSA_FONT_RENDER (status Naskh/20/Advanced, actions Naskh/18/Advanced) and compare at 390x844/1x or phone. If rejected, obtain actual font metrics and screenshot; do not repeat import without evidence. User's explicit research-first instruction is recorded in AGENTS.md.

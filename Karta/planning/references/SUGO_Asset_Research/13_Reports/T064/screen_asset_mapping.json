@@ -1,0 +1,765 @@
+{
+  "task": "T064",
+  "mapping_policy": "Confirmed/Probable/Unresolved; source declaration and runtime observations explicitly scoped",
+  "mappings": [
+    {
+      "component": "navigation.back",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "4376b4c52d1baf387f28fa7b0715659ee051e1efaf0eeecb16cc92b70e27046b",
+      "filename": "inline-4376b4c52d1b.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "navigation.help",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "a5f657e0618c2bfb37b628ab1c16d9d7d37911178e20cacb458cdaf52d27c5e2",
+      "filename": "inline-a5f657e0618c.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "navigation.records",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "df49783161b768ae9c8cb927cc1d700903c5678ff5b58b8a4c18b72b13ffb74e",
+      "filename": "inline-df49783161b7.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "hero.lock",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "d37caefd6e45289d904613c7bb4fa6369875037fd7a4e3ba03471fcfb6f30441",
+      "filename": "inline-d37caefd6e45.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "hero.recharge-surface",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "7d685edc148191a7a12afc78944a90c881321fa95a67d6dca256848855073cd5",
+      "filename": "7bfce3d6.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "vip.benefits.flourish-left",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "c805cb415b7abf6bed3710b76c2e8b5ee3f96de673afa1dc89b0fece0dd533c7",
+      "filename": "3c7bdf73.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "vip.benefits.flourish-right",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "12ec23f3c0a14ce4c5d451319d63279f7ae93ed792d217bd015b99804dba4415",
+      "filename": "69719db7.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "svip.benefits.flourish-left",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "7a63a4ab63f7d2c2aaeebaf434a0d525775af63ed1656842b7e019f5ba5b7940",
+      "filename": "5b585996.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "svip.benefits.flourish-right",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "f795ec705a460951f9a8275e980351e6e397388aa28550d4ed5a2d2d09f1efa6",
+      "filename": "a9642c80.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "store.svip.card-surface",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "2c3393161355cad639d64c9e94042b62ddbacfbad8ed7d7ff8c18d31b1f67fbe",
+      "filename": "4c8ba578.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "store.vip.card-surface",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "2da97b0da5053867832af7dfae3d2c3bf4af3979d8a63e4db80fad044e291b16",
+      "filename": "aa57888c.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "store.item.points",
+      "status": "Confirmed",
+      "scope": "T062 source association and T063 native common-art review; not whole-screen parity",
+      "asset_sha256": "93e0c279a379d4afc8e1d9a944d8b1a47be33b0c76f10abac284a48b72f7ee79",
+      "filename": "892efdc8.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "rail.selection-marker",
+      "status": "Probable",
+      "scope": "Historical T063 generic diamond substitute; active VIP use superseded by confirmed winged SVG in T064. Original retained.",
+      "asset_sha256": "45bda1990c1381120d687529258ecafb1a95b5890f35d9f824a6bab545935c6f",
+      "filename": "inline-45bda1990c13.png",
+      "channel_ids": [],
+      "state": "shared declaration; runtime channel unresolved",
+      "evidence": [
+        "docs/screens/membership-common-artwork.md",
+        "docs/asset-research/T062-membership-assets.json"
+      ]
+    },
+    {
+      "component": "VIP selected rail marker",
+      "status": "Confirmed",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "a6bf76fdef01d6a3aeb9bf6c14279340c6c034a6c1359c6d54f23a3a174e0df4",
+      "filename": "39653ae5.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-vip .vip-level-bar .vip-levels__item:nth-child(3) .vip-levels__item_arrow[data-v-14fec1c6]"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-vip .vip-level-bar .vip-levels__item:nth-child(3) .vip-levels__item_arrow[data-v-0d21fdeb]"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "1743f7ede694d7e657b2b528e6ebd867b95be15747aa9c01fde5cc60aaf2081c",
+      "filename": "cdde86b2.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-svip .svip-level-bar-bg_next[data-v-e8aa4bd0]"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-svip .svip-level-bar-bg_next[data-v-8204553a]"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "54f864986a9a86b1d329590c649e1e56f696ac1f391f5ed0b4b4f31f914e0dfa",
+      "filename": "e8949b42.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-svip .svip-level-bar-bg_pre[data-v-8204553a]"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-svip .svip-level-bar-bg_pre[data-v-e8aa4bd0]"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "0885abcca806dd9a202d1366e6b0e5d1e62aafeea24623905b3691510064475f",
+      "filename": "inline-0885abcca806.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-svip .svip-level-bar .svip-levels__item_arrow[data-v-e8aa4bd0]"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-svip .svip-level-bar .svip-levels__item_arrow[data-v-8204553a]"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "0dcf67d7f288c259919a4d275d6ee17987e0ea44866b3cf4fad9b7905c336c45",
+      "filename": "inline-0dcf67d7f288.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-vip .vip-level-bar .vip-levels__item_arrow[data-v-14fec1c6]"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-vip .vip-level-bar .vip-levels__item_arrow[data-v-0d21fdeb]"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "3c4f735f8d31ce446229b302a4eb332c2839ef970fa1537a4177c4de7955c96b",
+      "filename": "inline-3c4f735f8d31.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/js/main.8134c12d.js",
+          "sha256": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5",
+          "css_selector": null
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Embedded icon font declaration",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "4990826783677cfd08d0c19c14624bf9f363dd95bf3ba14edd6122de3c455b08",
+      "filename": "inline-499082678367.woff2",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/673.f0f7829d.css",
+          "sha256": "f07716104f41251287ee99794b9723091458177e5fc383442c8be9467c5f6434",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/673.f0f7829d.css",
+          "sha256": "f07716104f41251287ee99794b9723091458177e5fc383442c8be9467c5f6434",
+          "css_selector": "@font-face"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "546f4912ac7f590b4c1a39542dfe622dd7decc26024885aa0f6b8b12c22f10bb",
+      "filename": "inline-546f4912ac7f.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-svip .svip-level-bar .svip-levels__item.active .svip-levels__item_arrow[data-v-e8aa4bd0]"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-svip .svip-level-bar .svip-levels__item.active .svip-levels__item_arrow[data-v-8204553a]"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "6d83d76b1671d07156045824b3375c3693f11e9f8750c5cc549a11418784805e",
+      "filename": "inline-6d83d76b1671.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-vip .vip-level-bar .vip-levels__item:first-child .vip-levels__item_arrow[data-v-0d21fdeb]"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-vip .vip-level-bar .vip-levels__item:first-child .vip-levels__item_arrow[data-v-14fec1c6]"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": null
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "VIP/SVIP expand/pack chevron",
+      "status": "Confirmed",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "7bd3483dc43b434d9539796f9ebb68248ce3b534c127adc5b76302418371f103",
+      "filename": "inline-7bd3483dc43b.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".svip-privilege .privilege-list-footer .footer-text i[data-v-233d49c2]"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".vip-privilege .privilege-list-footer .footer-text i[data-v-5f5418f8]"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "7d1530daf4fe85893a612ff897b21763a344e6fb282f51acc324d41422c86061",
+      "filename": "inline-7d1530daf4fe.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/js/126.f7fc3eb1.js",
+          "sha256": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37",
+          "css_selector": null
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "92a255b1002d9eefe51d6a5688092f4f330b33630886d8b03d3be47f2fb4e3b9",
+      "filename": "inline-92a255b1002d.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/js/126.f7fc3eb1.js",
+          "sha256": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37",
+          "css_selector": null
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "a996668ea6ad370a189c2a775932875d2413ca8ebd2a9679dd2550e3f3b8d7b6",
+      "filename": "inline-a996668ea6ad.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/js/126.f7fc3eb1.js",
+          "sha256": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37",
+          "css_selector": null
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "adcbb4225cbb1ee1ffbdb4a19a191106d6f30120ce7d3d02674bc528a653be28",
+      "filename": "inline-adcbb4225cbb.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".dia-close[data-v-39d5dd3f]"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Embedded icon font declaration",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "c239fbd2387ceff073b22f05559eb6a3a9425ccde003eccb22a998429465302f",
+      "filename": "inline-c239fbd2387c.woff",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/673.f0f7829d.css",
+          "sha256": "f07716104f41251287ee99794b9723091458177e5fc383442c8be9467c5f6434",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/673.f0f7829d.css",
+          "sha256": "f07716104f41251287ee99794b9723091458177e5fc383442c8be9467c5f6434",
+          "css_selector": "@font-face"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "c821efaabb6f2a96708dc2fe5e876864b9484eb87c2ea0dbeb5711ea4ab6ea65",
+      "filename": "inline-c821efaabb6f.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-vip .vip-level-bar .vip-levels__item:nth-child(5) .vip-levels__item_arrow[data-v-0d21fdeb]"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+          "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+          "css_selector": ".home-vip .vip-level-bar .vip-levels__item:nth-child(5) .vip-levels__item_arrow[data-v-14fec1c6]"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Static SVG declaration; exact runtime mapping pending",
+      "status": "Probable",
+      "scope": "Literal source use; confirmed items additionally visually reviewed on main SUGO and original references",
+      "asset_sha256": "ea1ba14425018a9cd6059c3d9ce51100d84523df7fc5e79b9ecd76280e352461",
+      "filename": "inline-ea1ba1442501.svg",
+      "channel_ids": [],
+      "state": "selectors below; no invented entitlement/state rule",
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/js/126.f7fc3eb1.js",
+          "sha256": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37",
+          "css_selector": null
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md",
+        ".expo/qa/T064/svg-contact.png",
+        ".expo/qa/T064/svip7-loaded.png",
+        "reference_screenshots/WhatsApp Image 2026-10-24 at 16.49.57.jpeg"
+      ]
+    },
+    {
+      "component": "Dobi header override",
+      "status": "Probable",
+      "scope": "CSS channel association confirmed; no live Dobi runtime available",
+      "asset_sha256": "33f7b099eec31bc830bc28f8c7449da6549ff4da2e1a38b42e23740d604cbedc",
+      "filename": "inline-33f7b099eec3.png",
+      "channel_ids": [
+        "dobi"
+      ],
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/main.13b0f6e8.css",
+          "sha256": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc",
+          "css_selector": null
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/main.13b0f6e8.css",
+          "sha256": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc",
+          "css_selector": ":root[data-channel=dobi] .ic-rule"
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md"
+      ]
+    },
+    {
+      "component": "Dobi header override",
+      "status": "Probable",
+      "scope": "CSS channel association confirmed; no live Dobi runtime available",
+      "asset_sha256": "4ac17937382a781cb96e7f6e2bd09c00b705e0bac0bf6d7bbe637d215a733db8",
+      "filename": "inline-4ac17937382a.png",
+      "channel_ids": [
+        "dobi"
+      ],
+      "source_links": [
+        {
+          "url": "https://web-app.voicemaker.media/css/main.13b0f6e8.css",
+          "sha256": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc",
+          "css_selector": ":root[data-channel=dobi] .icon-right .ic-record"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/main.13b0f6e8.css",
+          "sha256": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc",
+          "css_selector": ":root[data-channel=dobi] .icon-end .ic-record"
+        },
+        {
+          "url": "https://web-app.voicemaker.media/css/main.13b0f6e8.css",
+          "sha256": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc",
+          "css_selector": null
+        }
+      ],
+      "evidence": [
+        "docs/asset-research/T064/channel_analysis.md"
+      ]
+    },
+    {
+      "component": "SVIP7 ornamental hero/pedestal",
+      "status": "Unresolved",
+      "reason": "Runtime theme fields; absent from static resources, no cache delta after actual SVIP7.",
+      "evidence": [
+        "docs/asset-research/T064/missing_assets.md"
+      ]
+    },
+    {
+      "component": "SVIP7 active benefit shelf",
+      "status": "Unresolved",
+      "reason": "rewardBottom runtime reference; disabled2ff993d2.png is not substitute.",
+      "evidence": [
+        "docs/asset-research/T064/missing_assets.md"
+      ]
+    },
+    {
+      "component": "SVIP7 full badge/frame/entry/vehicle/bubble",
+      "status": "Unresolved",
+      "reason": "Visible in main app/preview; no corresponding newly preserved original.",
+      "evidence": [
+        "docs/asset-research/T064/missing_assets.md"
+      ]
+    },
+    {
+      "component": "Exact body/display font",
+      "status": "Unresolved",
+      "reason": "Recovered fonts declare vant-icon/swiper-icons; not body font evidence.",
+      "evidence": [
+        "docs/asset-research/T064/missing_assets.md"
+      ]
+    },
+    {
+      "component": "SUGO Lite live assets",
+      "status": "Unresolved",
+      "reason": "com.fiya.android not installed and no supplied Lite archive.",
+      "evidence": [
+        "docs/asset-research/T064/missing_assets.md"
+      ]
+    },
+    {
+      "component": "Other channels live appearance",
+      "status": "Unresolved",
+      "reason": "Static channel definitions only; no Dobi/Toki/Chat/Group installation tested.",
+      "evidence": [
+        "docs/asset-research/T064/missing_assets.md"
+      ]
+    },
+    {
+      "component": "Rewards/profile/live-room runtime mappings",
+      "status": "Unresolved",
+      "reason": "Not walked in this bounded run; prior catalog entries remain candidates, not freshly verified mappings.",
+      "evidence": [
+        "docs/asset-research/T064/missing_assets.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "term": "Config",
+    "line": 2175,
+    "context": " userVipAmount: u.userVipAmount, }), (Re.value = u.vipConfigInfo || []), (tn.value = u.vipMallEntrance || !1), +Ue.value.currentLevel > 0 && "
+  },
+  {
+    "term": "Config",
+    "line": 3165,
+    "context": "eList: { default: function () { return {}; }, }, vipConfig: { default: function () { return {}; }, }, lockLevel: { default: function () { "
+  },
+  {
+    "term": "Config",
+    "line": 3191,
+    "context": " B = (0, a.computed)(function () { var e; return ( (null === (e = i.vipConfig[i.curIndex].vipTheme) || void 0 === e ? void 0 : e.pageBackgroundColor) || '' ); }), "
+  },
+  {
+    "term": "Config",
+    "line": 3251,
+    "context": " 'background-image': 'url('.concat( e.vipConfig[e.curIndex].vipThemeInfo ? F( e.vipConfig[e.curIndex].vipThemeInfo "
+  },
+  {
+    "term": "Config",
+    "line": 3253,
+    "context": "ipThemeInfo ? F( e.vipConfig[e.curIndex].vipThemeInfo .rewardBottom, ) "
+  },
+  {
+    "term": "Config",
+    "line": 6469,
+    "context": " userVipAmount: u.userVipAmount, }), (Pe.value = u.vipConfigInfo || []), (Qe.value = u.vipMallEntrance || !1), +Me.value.currentLevel > 0 && "
+  },
+  {
+    "term": "Config",
+    "line": 7424,
+    "context": "List: { default: function () { return {}; }, }, svipConfig: { default: function () { return {}; }, }, lockLevel: { default: function () { "
+  },
+  {
+    "term": "Config",
+    "line": 7456,
+    "context": " b = (0, a.computed)(function () { var e; return ( (null === (e = i.svipConfig[i.curIndex].svipTheme) || void 0 === e ? void 0 : e.pageBackgroundColor) || '' ); }); r"
+  },
+  {
+    "term": "Config",
+    "line": 7513,
+    "context": " 'background-image': 'url('.concat( e.svipConfig[e.curIndex].svipTheme ? B( e.svipConfig[e.curIndex].svipTheme "
+  },
+  {
+    "term": "Config",
+    "line": 7515,
+    "context": ".svipTheme ? B( e.svipConfig[e.curIndex].svipTheme .rewardBottom, ) "
+  },
+  {
+    "term": "config",
+    "line": 738,
+    "context": " (t = n.data), (u = t.value) && ((ge.value = u.config), (u.basicInfo = oe( oe({}, u.basicInfo), {}, "
+  },
+  {
+    "term": "config",
+    "line": 1485,
+    "context": "'privilege-list': Ge.value, unlocked: Ce.value, 'svip-config': ge.value, 'lock-level': je.value, 'total-num': he.value, 'svip-"
+  },
+  {
+    "term": "config",
+    "line": 1497,
+    "context": " 'privilege-list', 'unlocked', 'svip-config', 'lock-level', 'total-num', 'svip-mall-entrance', "
+  },
+  {
+    "term": "config",
+    "line": 2907,
+    "context": "ivilege-list': on.value, unlocked: Ze.value, 'vip-config': Re.value, 'lock-level': Ke.value, 'total-num': Ge.value, "
+  },
+  {
+    "term": "config",
+    "line": 2918,
+    "context": " 'privilege-list', 'unlocked', 'vip-config', 'lock-level', 'total-num', ], "
+  },
+  {
+    "term": "config",
+    "line": 3696,
+    "context": ", 0 === (u = t.value).rspHead.code && ((I.value = u.config.svipShowStatus), (L.value = u.config.svipRedDot)), (e.next = 3)); "
+  },
+  {
+    "term": "config",
+    "line": 3697,
+    "context": " ((I.value = u.config.svipShowStatus), (L.value = u.config.svipRedDot)), (e.next = 3)); break; case 2: "
+  },
+  {
+    "term": "config",
+    "line": 5029,
+    "context": " (t = n.data), (u = t.value) && ((Fe.value = u.config), (u.basicInfo = fe( fe({}, u.basicInfo), {}, "
+  },
+  {
+    "term": "config",
+    "line": 5843,
+    "context": "'privilege-list': Qe.value, unlocked: Ne.value, 'svip-config': Fe.value, 'lock-level': He.value, 'total-num': Ae.value, onDeta"
+  },
+  {
+    "term": "config",
+    "line": 5854,
+    "context": " 'privilege-list', 'unlocked', 'svip-config', 'lock-level', 'total-num', ], )"
+  },
+  {
+    "term": "config",
+    "line": 7192,
+    "context": "ivilege-list': tn.value, unlocked: je.value, 'vip-config': Pe.value, 'lock-level': He.value, 'total-num': Oe.value, "
+  },
+  {
+    "term": "config",
+    "line": 7204,
+    "context": " 'privilege-list', 'unlocked', 'vip-config', 'lock-level', 'total-num', 'vip-mall-entrance', "
+  },
+  {
+    "term": "MicoJSBridge",
+    "line": 705,
+    "context": " query: { from: 'svip', fullPage: '1', statusBarStyle: '1' }, }) : k.A.MicoJSBridge('h5_open', { link: e.link }); })); }, $e = function () { (+ke.value.currentLevel > 0 ? (xe.value = Ze.value[2"
+  },
+  {
+    "term": "MicoJSBridge",
+    "line": 812,
+    "context": "e.searchParams.set('contentTransparent', 'true'), e.searchParams.set('bounces', '0'), k.A.MicoJSBridge('h5_open', { link: e.toString() })); }, ln = (function () { var e = (0, l.A)( i().mark(function e() { "
+  },
+  {
+    "term": "MicoJSBridge",
+    "line": 2319,
+    "context": " query: { from: 'vip', fullPage: '1', statusBarStyle: '1' }, }) : f.A.MicoJSBridge('h5_open', { link: e.link }); })); }, yn = (function () { var e = (0, a.A)( r().mark(func"
+  },
+  {
+    "term": "MicoJSBridge",
+    "line": 3497,
+    "context": "value, }), (e.prev = 2), (u = c.A.MicoJSBridge('h5_open', { link: (0, s.S)() })), v(), (e.next = 3), u "
+  },
+  {
+    "term": "MicoJSBridge",
+    "line": 3674,
+    "context": "e ? [e, n] : [e] ); }), O = function () { d.A.MicoJSBridge('h5_exit'); }, j = function () { n.push({ path: '/record' }); }, R = function"
+  },
+  {
+    "term": "MicoJSBridge",
+    "line": 4552,
+    "context": " handlePage: function (e, n, t) { var u = (0, v.q)({ from: e, source: n, category: t }); p.A.MicoJSBridge('h5_open', { link: u }); }, fetchMall: C, handleScroll: function (e, n, t) { ((_.value = !0), null !== "
+  },
+  {
+    "term": "MicoJSBridge",
+    "line": 4978,
+    "context": " return ( (n.prev = 7), k.A.MicoJSBridge('h5_open', { link: e.link }), n.finish(7) ); case 8: "
+  },
+  {
+    "term": "MicoJSBridge",
+    "line": 4985,
+    "context": " 10; break; case 9: k.A.MicoJSBridge('h5_open', { link: e.link }); case 10: case 'end': return n.stop(); "
+  },
+  {
+    "term": "MicoJSBridge",
+    "line": 5107,
+    "context": "e.searchParams.set('contentTransparent', 'true'), e.searchParams.set('bounces', '0'), k.A.MicoJSBridge('h5_open', { link: e.toString() })); }, mn = (function () { var e = (0, l.A)( i().mark(function e() { "
+  },
+  {
+    "term": "MicoJSBridge",
+    "line": 6642,
+    "context": " query: { from: 'vip', fullPage: '1', statusBarStyle: '1' }, }) : f.A.MicoJSBridge('h5_open', { link: e.link }); })); }, En = (function () { var e = (0, a.A)( r().mark(func"
+  },
+  {
+    "term": "MicoJSBridge",
+    "line": 8280,
+    "context": " ((y.value = 800), o.A.MicoJSBridge( 'h5_previewEffect', "
+  },
+  {
+    "term": "staticImage",
+    "line": 1272,
+    "context": " src: (0, o.unref)(se)( e.staticImage, !0, ), "
+  },
+  {
+    "term": "staticImage",
+    "line": 2545,
+    "context": " src: (0, i.unref)(ke)( e.vipThemeInfo.staticImage, !0, ), "
+  },
+  {
+    "term": "staticImage",
+    "line": 5479,
+    "context": " src: (0, o.unref)(ge)( e.staticImage, !0, ), "
+  },
+  {
+    "term": "staticImage",
+    "line": 7000,
+    "context": " e.vipThemeInfo .staticImage, !0, ), "
+  },
+  {
+    "term": "staticImage",
+    "line": 8137,
+    "context": " } else V(); }, S = function (e) { var n = e.dynamicImage || e.staticImage || e.image || ''; return (0, c.xn)(n); }; return function (e, n) { return ( (0, a.openBlock)(), "
+  },
+  {
+    "term": "staticImage",
+    "line": 8245,
+    "context": " [ n.staticImage || n.image ? ((0, a.openBlock)(), (0, a.c"
+  },
+  {
+    "term": "backgroundCutout",
+    "line": 1066,
+    "context": "t( e ? (0, o.unref)(se)(e.svipTheme.backgroundCutout) : '', ')', ), "
+  },
+  {
+    "term": "backgroundCutout",
+    "line": 2418,
+    "context": "at( e ? (0, i.unref)(ke)(e.vipThemeInfo.backgroundCutout) : '', ')', ), "
+  },
+  {
+    "term": "backgroundCutout",
+    "line": 5336,
+    "context": "t( e ? (0, o.unref)(ge)(e.svipTheme.backgroundCutout) : '', ')', ), "
+  },
+  {
+    "term": "backgroundCutout",
+    "line": 6741,
+    "context": "at( e ? (0, i.unref)(de)(e.vipThemeInfo.backgroundCutout) : '', ')', ), "
+  },
+  {
+    "term": "pageBackground",
+    "line": 669,
+    "context": " null === (e = e.svipTheme) || void 0 === e ? void 0 : e.pageBackgroundColor) || ''; return { position: n ? 'fixed' : 'relative', top: n ? ''.concat(De.value + 44, 'px') : '0', "
+  },
+  {
+    "term": "pageBackground",
+    "line": 1022,
+    "context": " ? { background: ''.concat( ge.value[Ee.value].svipTheme.pageBackgroundColor, ), } : {}, ), }, "
+  },
+  {
+    "term": "pageBackground",
+    "line": 3193,
+    "context": " (null === (e = i.vipConfig[i.curIndex].vipTheme) || void 0 === e ? void 0 : e.pageBackgroundColor) || '' ); }), F = function (e, n) { return (0, r.xn)(e, n); }, b = functio"
+  },
+  {
+    "term": "pageBackground",
+    "line": 4897,
+    "context": "ll === (e = e.svipTheme) || void 0 === e ? void 0 : e.pageBackgroundColor, } ); }), un = function (e) { Ce.value = e; }, an = fu"
+  },
+  {
+    "term": "pageBackground",
+    "line": 5292,
+    "context": " ? { background: ''.concat( Fe.value[Be.value].svipTheme.pageBackgroundColor, ), } : {}, ), }, "
+  },
+  {
+    "term": "pageBackground",
+    "line": 6425,
+    "context": " null === (e = e.vipTheme) || void 0 === e ? void 0 : e.pageBackgroundColor) || '', }; }), ln = !1, rn = function (e) { var n = document.getElementsByClassName('mall-"
+  },
+  {
+    "term": "pageBackground",
+    "line": 7458,
+    "context": " (null === (e = i.svipConfig[i.curIndex].svipTheme) || void 0 === e ? void 0 : e.pageBackgroundColor) || '' ); }); return function (e, n) { return ( (0, a.openBlock)(), (0, a."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "screen": "svip7",
+    "region": [
+      0.58,
+      0.11,
+      0.99,
+      0.33
+    ],
+    "mean_rgb_differences_vs_frame0": [
+      15.942782794080761,
+      21.30136580249447
+    ],
+    "interpretation": "Different rendered pixels in target region; no original asset or full-cycle recovery claim"
+  },
+  {
+    "screen": "store-frame",
+    "region": [
+      0.2,
+      0.4,
+      0.8,
+      0.65
+    ],
+    "mean_rgb_differences_vs_frame0": [
+      43.75626457475994,
+      45.037366255144036
+    ],
+    "interpretation": "Different rendered pixels in target region; no original asset or full-cycle recovery claim"
+  }
+]

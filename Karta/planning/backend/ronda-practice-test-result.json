@@ -1,0 +1,139 @@
+﻿{
+    "status":  "PASS",
+    "date":  "2026-12-02",
+    "scope":  "Local Ronda rules, opening replacement and practice; no server/device/SDK/NUnit claim",
+    "compiler":  "Installed Unity 6000.3.29f1 Roslyn, C#9, no Unity engine references",
+    "runtime":  "Microsoft.NETCore.App 8.0.10",
+    "sdkBuildTested":  false,
+    "netStandard21SdkBuildTested":  false,
+    "nunitDiscoveryTested":  false,
+    "passed":  68,
+    "replayRounds":  500,
+    "replayCommands":  18000,
+    "sources":  [
+                    {
+                        "sha256":  "fe2882afa5849d09187896e7c670b5c99e9f27711697ffa354a784e7bf09d02d",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/AssemblyInfo.cs"
+                    },
+                    {
+                        "sha256":  "d28dc34dd621d84cb34ee000ec827a0a5b6f347c28a06576357e417e05102716",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Cards/SpanishCard.cs"
+                    },
+                    {
+                        "sha256":  "3b5120d0e06dfc5bea890a89cdf6e73c6957fd281899c401de651cf9449f4822",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Practice/RondaPracticeSession.cs"
+                    },
+                    {
+                        "sha256":  "32ab0be332db73b2549638aad1cc18dcfb3f20dd4b4e0301852163e41ac28837",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaOpening.cs"
+                    },
+                    {
+                        "sha256":  "d86a228ee8159ed9187cc630b30a2b5ac8298d3510fc9326151e1d214937f989",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaRound.cs"
+                    },
+                    {
+                        "sha256":  "fe02f7f3b800d401ae13bdc29a8c03b01cfab6d1bf78578c9e846239ab1b8167",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaRules.cs"
+                    },
+                    {
+                        "sha256":  "ea13ce0fd2224152f8d962bc69e74c3e79d3adf6026eac6bc23bfc9ab7f702b7",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaState.cs"
+                    },
+                    {
+                        "sha256":  "1a7391b66a069187df64aec2242ce5f6f1f821d6b6f22f14a68c44788889ee20",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaView.cs"
+                    },
+                    {
+                        "sha256":  "7e5a2bbeda70d27048b5f35127c723b6d18ecd235e8c10d9c849dacb69e2a288",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Sessions/RoomAuthority.cs"
+                    },
+                    {
+                        "sha256":  "de7ed79065e639cc669cadeb9f27053a67ac36375895a52358addc193776263b",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Sessions/RoomChatLog.cs"
+                    },
+                    {
+                        "sha256":  "57f9bec1233345396f1efbf7f8743bf0a6af81f23a1f0183657db166cff387b6",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Sessions/SeatRoster.cs"
+                    },
+                    {
+                        "sha256":  "a7ea0e782bbbc7bda09e8e71c83a8c5bdee1cf9359a14eafd47b15740e7ea59b",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Sessions/TableLobby.cs"
+                    },
+                    {
+                        "sha256":  "6cb040424209b8ce18cde10cd881b2cd2c50245dc5962a9923f9d81e48b78c29",
+                        "path":  "tests/Jalsa.Rules.Tests/Program.cs"
+                    }
+                ],
+    "results":  [
+                    "PASS Cards forty IDs, suits and ranks roundtrip",
+                    "PASS R01 gap after 10",
+                    "PASS R02 no sum",
+                    "PASS R03 chain and sweep",
+                    "PASS R04 no wrap",
+                    "PASS R05 capturing dropped card in a chain is not a hit",
+                    "PASS R06 duplicate opening detected (replacement deferred)",
+                    "PASS R07 opening chain and legal alternative",
+                    "PASS R08 initial 1v1 deal",
+                    "PASS R09 initial 2v2 deal",
+                    "PASS R10 higher pair",
+                    "PASS R11 tringa beats pair",
+                    "PASS R12 higher tringa",
+                    "PASS R13 tied pair",
+                    "PASS R14 odd announcement pool discards fraction",
+                    "PASS R15 four-card hit settles ten and transfers bundle",
+                    "PASS R16 interrupted chain settles five",
+                    "PASS R17 hit sweep follows bundle once",
+                    "PASS R18 deal boundary clears previous drop",
+                    "PASS R19 final dealer card hit has no sweep or plus-five",
+                    "PASS R20 majority 26/14 and 20/20",
+                    "PASS R21 leftover cards go to last collector without sweep",
+                    "PASS R22 forty points cannot win on unsettled hit",
+                    "PASS R23 lone announcement wins before a card is played",
+                    "PASS R24 equal 41 scores continue",
+                    "PASS R25 turn, ownership, revision, ruleset and idempotency",
+                    "PASS R26 allowlist projection hides hands, deck and announcement ranks",
+                    "PASS Invalid decks and internal table corruption rejected",
+                    "PASS Stable hit win stops triggering card and later announcements",
+                    "PASS Opening replacement preserves hands and accepted table; outcomes replay",
+                    "PASS Opening four-card chain replaces only its final card",
+                    "PASS Opening rejects corrupt shuffler and bounds retries without mutating input",
+                    "PASS Local practice plays complete rounds, preserves scores and rotates dealer",
+                    "PASS Four-seat practice advances all three computers and preserves teams across rounds",
+                    "PASS Practice computer capture choice uses an own-hand observation",
+                    "PASS Practice supports a legal ten-card center without losing cards",
+                    "PASS Practice first dealer varies with explicit local entropy and replays",
+                    "PASS Seats owner and member invite, visitor and absent identity cannot",
+                    "PASS Seats target consent, cancellation, decline, expiry and role recheck",
+                    "PASS Seat reservation prevents two accepts for one slot and one person in two slots",
+                    "PASS Replacement waits at round boundary while computer retains active seat",
+                    "PASS Disconnected seat is reserved for thirty seconds and late rejoin fails",
+                    "PASS Mic and game admissions remain separate and require self-join permission",
+                    "PASS Roster ready/start, computer fill and invalid initialization",
+                    "PASS Invitation history is bounded and spectator bot can finish abandoned local turn",
+                    "PASS Lobby mode matrix follows all seven game versions instead of a universal four-player choice",
+                    "PASS Lobby opens empty, selection does not start, and capacity changes preserve people",
+                    "PASS Lobby requires individual consent and rejects double start or post-start mode changes",
+                    "PASS Lobby invalidates accepted proposals after leave, selection, disconnect or presence removal",
+                    "PASS Lobby waits for pending invitations and preserves diagonal identity mapping",
+                    "PASS Lobby rejects impossible game counts and allows documented three-player preview without a fake engine",
+                    "PASS Practice local identity can own seat one or three without exposing another private hand",
+                    "PASS Observer-owned room has only a public projection while all computer seats advance",
+                    "PASS Compact person menu: membership before staff promotion; consent and revocation",
+                    "PASS Room ranks: owner protected, staff hierarchy and no admin role grants",
+                    "PASS Room role capacity is first accepted, not first invited; expired stays terminal",
+                    "PASS Room role consent validates recipient, revoke invalidates issuer, membership survives promotion",
+                    "PASS Registered room membership snapshot excludes pending invitations and removed visitors",
+                    "PASS Room capacity snapshot excludes owner and pending offers; competing offers do not revive",
+                    "PASS Room audit records terminal expiry and cancellation once, bounded and historical actor rank",
+                    "PASS Room authority isolated between rooms and invalid role rejected",
+                    "PASS Voice invitations do not reserve, do not expire, first acceptance wins even locked",
+                    "PASS Voice direct claim cancels competitors, presence and sender rank checked",
+                    "PASS Delegated table control preserves player consent and current staff permission",
+                    "PASS Room chat validates presence, size, rate and duplicate",
+                    "PASS Room chat reply snapshots, exact mentions and room isolation",
+                    "PASS structured mention targets stable identity without quoting",
+                    "DETAIL replay rounds=500 commands=18000; not a performance benchmark",
+                    "PASS 500 complete deterministic rounds conserve cards and replay",
+                    "RESULT passed=68 failed=0"
+                ]
+}

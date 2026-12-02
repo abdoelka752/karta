@@ -1,0 +1,111 @@
+{
+  "scope": "lexical/source checks only; no C# execution",
+  "unity_compile": "NOT RUN",
+  "runtime": "NOT RUN",
+  "android": "NOT RUN",
+  "checks": [
+    {
+      "check": "FloatingRoom.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "JalsaApp.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "ReferenceSocialLists.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "RondaTable.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "RoomIdentity.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "RoomPhotoPicker.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "RoomSeats.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "RoomTools.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "SocialPreviewState.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "SocialWireframe.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "UiCopy.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "UiReviewCapture.cs lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "new admission separated from existing stay",
+      "pass": true
+    },
+    {
+      "check": "closure owner only and restriction check",
+      "pass": true
+    },
+    {
+      "check": "leave never closes or deletes room",
+      "pass": true
+    },
+    {
+      "check": "switch revalidation before release",
+      "pass": true
+    },
+    {
+      "check": "direct route admission guard",
+      "pass": true
+    },
+    {
+      "check": "four new localization keys unique",
+      "pass": true
+    },
+    {
+      "check": "all direct private writes routed through owner command",
+      "pass": true
+    },
+    {
+      "check": "test scenarios present",
+      "pass": true
+    },
+    {
+      "check": "no art or settings changed",
+      "pass": true
+    }
+  ],
+  "files": {
+    "Karta/AGENTS.md": "817785b9a809e75e08d4e3ac33814d8d0935b87a8ad96fb1cd34cdf48aa309ea",
+    "Karta/planning/84-room-lifecycle-10.5.md": "d331005bbfdf57596485e5a6f18276a284184c1d6cfd126dc15f639f6e73d934",
+    "Karta/planning/84-room-lifecycle-static-review.json": "af5aa77d703c4257401d503caa76c1661d22cdb548a08dcccbbb6ebdafa8e834",
+    "Karta/planning/85-independent-room-10.5.1.md": "ee48d6f123e98b0d0bd0af50d9a39a894af693c8a0abc55364567aa730e8cfc8",
+    "Karta/planning/STATUS.md": "a80146d290a5f9db7d41377b054f31871b1fb329ca96d2c8c096ba3b7ea1dc73",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/FloatingRoom.cs": "460c46cafb0bacc31d8a36f321ac0ed43a625d19067a47eb7cfc146dc6bb31a3",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/JalsaApp.cs": "c00e34f989752cd8eda398e5e27ca06660e800a71e9f9c567a096aa2d557c723",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/ReferenceSocialLists.cs": "ad6e31cc2fcf0b5d10b3df4d99c0ce7c192ae54968126dac0aaecbf761b977e6",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RondaTable.cs": "856b0b2636e770d3572d18c2f472628f6761be8ed8d14114fe468c2c03813fc7",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomIdentity.cs": "95d35bac57b36c1e87e311838f046988914e92b4f6d2c1d733a21c6f47417789",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomPhotoPicker.cs": "9e27165da8f60b1245ee18cf5a5ee6913424fa242c0db5abc8a15157aacd51b1",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomSeats.cs": "290b0d31258c775a9e2d29f219d2f29db58a393e3db41573fc69078b245b5f11",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomTools.cs": "31f273044b414603467460606d37b8f166dfa36796c2e55b9bf817b1af39e86c",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/SocialPreviewState.cs": "af5b4a6c73da4f3258b98fe18ab6b6d4ccb025e6eb112107c5178419cc73796e",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/SocialWireframe.cs": "d6ea402e4fb6fe6712e243c2cdeb4bc13518f82af05ed883ebc0eef62bbdc7d5",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiCopy.cs": "bb8f67e3545cf8d3afde4b16a8c64446e2d8cfb762e3c5e48baedc77d9392d24",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiReviewCapture.cs": "00de734393ffe0bb82729d3bd722092b4370150bd460425a1539b75332cd04db"
+  }
+}

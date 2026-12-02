@@ -1,0 +1,300 @@
+{
+    "checkedOn":  "2026-11-30",
+    "status":  "RESEARCH_CANDIDATES_NOT_INSTALLED",
+    "packages":  [
+                     {
+                         "id":  "microsoft.entityframeworkcore",
+                         "latestStable":  "11.0.0",
+                         "candidate":  "10.0.15",
+                         "role":  "server persistence",
+                         "indexSource":  "https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore/index.json",
+                         "metadataSource":  "https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore/10.0.15/microsoft.entityframeworkcore.nuspec",
+                         "license":  "MIT",
+                         "dependencyGroups":  [
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "Microsoft.EntityFrameworkCore.Abstractions",
+                                                                               "version":  "10.0.15"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.EntityFrameworkCore.Analyzers",
+                                                                               "version":  "10.0.15"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.Extensions.Caching.Memory",
+                                                                               "version":  "10.0.15"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.Extensions.Logging",
+                                                                               "version":  "10.0.15"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  "net10.0"
+                                                  }
+                                              ],
+                         "installed":  false,
+                         "restoreVerified":  false
+                     },
+                     {
+                         "id":  "npgsql.entityframeworkcore.postgresql",
+                         "latestStable":  "11.0.0",
+                         "candidate":  "10.0.4",
+                         "role":  "server PostgreSQL provider",
+                         "indexSource":  "https://api.nuget.org/v3-flatcontainer/npgsql.entityframeworkcore.postgresql/index.json",
+                         "metadataSource":  "https://api.nuget.org/v3-flatcontainer/npgsql.entityframeworkcore.postgresql/10.0.4/npgsql.entityframeworkcore.postgresql.nuspec",
+                         "license":  "PostgreSQL",
+                         "dependencyGroups":  [
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "Microsoft.EntityFrameworkCore",
+                                                                               "version":  "[10.0.15, 11.0.0)"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.EntityFrameworkCore.Relational",
+                                                                               "version":  "[10.0.15, 11.0.0)"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Npgsql",
+                                                                               "version":  "10.0.4"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  "net10.0"
+                                                  }
+                                              ],
+                         "installed":  false,
+                         "restoreVerified":  false
+                     },
+                     {
+                         "id":  "npgsql",
+                         "latestStable":  "11.0.0",
+                         "candidate":  "10.0.4",
+                         "role":  "server PostgreSQL driver",
+                         "indexSource":  "https://api.nuget.org/v3-flatcontainer/npgsql/index.json",
+                         "metadataSource":  "https://api.nuget.org/v3-flatcontainer/npgsql/10.0.4/npgsql.nuspec",
+                         "license":  "PostgreSQL",
+                         "dependencyGroups":  [
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "Microsoft.Extensions.Logging.Abstractions",
+                                                                               "version":  "10.0.0"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  "net10.0"
+                                                  },
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "Microsoft.Extensions.Logging.Abstractions",
+                                                                               "version":  "8.0.0"
+                                                                           },
+                                                                           {
+                                                                               "id":  "System.Diagnostics.DiagnosticSource",
+                                                                               "version":  "9.0.11"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  "net8.0"
+                                                  },
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "Microsoft.Extensions.Logging.Abstractions",
+                                                                               "version":  "9.0.0"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  "net9.0"
+                                                  }
+                                              ],
+                         "installed":  false,
+                         "restoreVerified":  false
+                     },
+                     {
+                         "id":  "nunit",
+                         "latestStable":  "5.0.0",
+                         "candidate":  "5.0.0",
+                         "role":  "external domain tests only",
+                         "indexSource":  "https://api.nuget.org/v3-flatcontainer/nunit/index.json",
+                         "metadataSource":  "https://api.nuget.org/v3-flatcontainer/nunit/5.0.0/nunit.nuspec",
+                         "license":  "MIT",
+                         "dependencyGroups":  [
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "System.Threading.Tasks.Extensions",
+                                                                               "version":  "4.6.3"
+                                                                           },
+                                                                           {
+                                                                               "id":  "System.ValueTuple",
+                                                                               "version":  "4.6.2"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  ".NETFramework4.6.2"
+                                                  },
+                                                  {
+                                                      "dependencies":  [
+
+                                                                       ],
+                                                      "targetFramework":  "net8.0"
+                                                  },
+                                                  {
+                                                      "dependencies":  [
+
+                                                                       ],
+                                                      "targetFramework":  "net10.0"
+                                                  }
+                                              ],
+                         "installed":  false,
+                         "restoreVerified":  false
+                     },
+                     {
+                         "id":  "microsoft.net.test.sdk",
+                         "latestStable":  "18.12.0",
+                         "candidate":  "18.12.0",
+                         "role":  "external test host only",
+                         "indexSource":  "https://api.nuget.org/v3-flatcontainer/microsoft.net.test.sdk/index.json",
+                         "metadataSource":  "https://api.nuget.org/v3-flatcontainer/microsoft.net.test.sdk/18.12.0/microsoft.net.test.sdk.nuspec",
+                         "license":  "MIT",
+                         "dependencyGroups":  [
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "Microsoft.CodeCoverage",
+                                                                               "version":  "18.12.0"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  ".NETFramework4.6.2"
+                                                  },
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "Microsoft.CodeCoverage",
+                                                                               "version":  "18.12.0"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.TestPlatform.TestHost",
+                                                                               "version":  "18.12.0"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  "net8.0"
+                                                  }
+                                              ],
+                         "installed":  false,
+                         "restoreVerified":  false
+                     },
+                     {
+                         "id":  "nunit3testadapter",
+                         "latestStable":  "6.3.1",
+                         "candidate":  "6.3.1",
+                         "role":  "external test adapter only",
+                         "indexSource":  "https://api.nuget.org/v3-flatcontainer/nunit3testadapter/index.json",
+                         "metadataSource":  "https://api.nuget.org/v3-flatcontainer/nunit3testadapter/6.3.1/nunit3testadapter.nuspec",
+                         "license":  "MIT",
+                         "dependencyGroups":  [
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "Microsoft.Testing.Extensions.VSTestBridge",
+                                                                               "version":  "2.4.1"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.Testing.Platform.MSBuild",
+                                                                               "version":  "2.4.1"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.TestPlatform.AdapterUtilities",
+                                                                               "version":  "18.10.1"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  ".NETFramework4.6.2"
+                                                  },
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "Microsoft.Testing.Extensions.VSTestBridge",
+                                                                               "version":  "2.4.1"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.Testing.Platform.MSBuild",
+                                                                               "version":  "2.4.1"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.TestPlatform.AdapterUtilities",
+                                                                               "version":  "18.10.1"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.Extensions.DependencyModel",
+                                                                               "version":  "8.0.2"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  "net8.0"
+                                                  }
+                                              ],
+                         "installed":  false,
+                         "restoreVerified":  false
+                     },
+                     {
+                         "id":  "opentelemetry.extensions.hosting",
+                         "latestStable":  "1.21.0",
+                         "candidate":  "1.21.0",
+                         "role":  "optional server observability",
+                         "indexSource":  "https://api.nuget.org/v3-flatcontainer/opentelemetry.extensions.hosting/index.json",
+                         "metadataSource":  "https://api.nuget.org/v3-flatcontainer/opentelemetry.extensions.hosting/1.21.0/opentelemetry.extensions.hosting.nuspec",
+                         "license":  "Apache-2.0",
+                         "dependencyGroups":  [
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "OpenTelemetry",
+                                                                               "version":  "1.21.0"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.Extensions.Hosting.Abstractions",
+                                                                               "version":  "10.0.0"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  "net10.0"
+                                                  },
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "OpenTelemetry",
+                                                                               "version":  "1.21.0"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  "net11.0"
+                                                  },
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "OpenTelemetry",
+                                                                               "version":  "1.21.0"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.Extensions.Hosting.Abstractions",
+                                                                               "version":  "11.0.0"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  ".NETFramework4.6.2"
+                                                  },
+                                                  {
+                                                      "dependencies":  [
+                                                                           {
+                                                                               "id":  "OpenTelemetry",
+                                                                               "version":  "1.21.0"
+                                                                           },
+                                                                           {
+                                                                               "id":  "Microsoft.Extensions.Hosting.Abstractions",
+                                                                               "version":  "11.0.0"
+                                                                           }
+                                                                       ],
+                                                      "targetFramework":  ".NETStandard2.0"
+                                                  }
+                                              ],
+                         "installed":  false,
+                         "restoreVerified":  false
+                     }
+                 ],
+    "note":  "Official NuGet index/nuspec metadata only. Restore, vulnerability audit, discovery and runtime compatibility NOT TESTED."
+}

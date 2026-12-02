@@ -1,0 +1,387 @@
+{
+  "source_art": [
+    {
+      "file": "approved-tier-sheet.png",
+      "sha256": "e5a1a70c13c3708ca3c10dbeeb865da8c90a1ecc0ec0849d80e976cb2901cec1"
+    },
+    {
+      "file": "approved-drawer-sheet.png",
+      "sha256": "325715208d9e43ae1513360246de87242987d652f565f368b6c2a40bc8e3ffb0"
+    },
+    {
+      "file": "approved-royal-crest.png",
+      "sha256": "d3442a294b84a2c25cddc30892b7ec55bc78453ecd6e396926db85b98bb907bf"
+    },
+    {
+      "file": "demo-portrait-source.png",
+      "sha256": "123b0dea6c252e5f53aa1e6aa33df5d9a0872f7a8abc599050bf4acbe1933b53"
+    }
+  ],
+  "method": "Cropped approved raster art, color-key/silhouette alpha isolation, standardized frame canvas 192x192, disjoint registered animation layers; solid crest masks preserve dark interiors. Standalone ornaments additionally cropped. Source raster lacks occluded pixels, so separated layers are visible regions, not reconstructed hidden geometry. No text baked into new runtime art. Preview portraits are fictional local fixtures from generated mockup.",
+  "levels": "1–3, 4–7, 8–11, 12+ (4th tier at 16 and above); null and invalid low values use base. Cosmetics only.",
+  "files": [
+    {
+      "file": "crest-cards.png",
+      "size": [
+        323,
+        74
+      ],
+      "sha256": "77920b27c936641e539c6b7775d7857520cc4e09e3e3f77fb3e3be4b60ac063e"
+    },
+    {
+      "file": "crest-people.png",
+      "size": [
+        323,
+        69
+      ],
+      "sha256": "27ad7bb6b1cdfb9f1e671eaa2829b9b2686dc469a2a63904c39097c31de1e719"
+    },
+    {
+      "file": "crest-royal.png",
+      "size": [
+        887,
+        287
+      ],
+      "sha256": "dfdcc3f67de485c499d83d563de3bfc651329a35d98cb28cf902ef4550baf140"
+    },
+    {
+      "file": "crest-settings.png",
+      "size": [
+        311,
+        72
+      ],
+      "sha256": "3fbd93dee7dddcef9666e22fb691ba8f42d2faf05799f045fac743ad5d68721b"
+    },
+    {
+      "file": "demo-avatar-1.png",
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "5165af65f93496905b52b18c42274e4bc81e59f86b8b358592dabc4e3ec6e21e"
+    },
+    {
+      "file": "demo-avatar-2.png",
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "47fcab34a2c599c4fb6a9a0bf8c4c2d2aaced9079577f25f023288b94af4f209"
+    },
+    {
+      "file": "demo-avatar-3.png",
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "ed3fd6d32bd796866a6754c7dbfa6dae6b6f6c4373930d21ba86b18f4a814eda"
+    },
+    {
+      "file": "demo-avatar-4.png",
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "a74421956b0ef770542352368491566249d6402f149d39fcbea2a32117baee23"
+    },
+    {
+      "file": "part-crown-large.png",
+      "size": [
+        136,
+        66
+      ],
+      "sha256": "15f6e061d3a908bdc1a9366727a9db085780dbe081b9c185e21c4936a7a26fc6"
+    },
+    {
+      "file": "part-crown-medium.png",
+      "size": [
+        112,
+        52
+      ],
+      "sha256": "76b7eac3f98828cebb67e285a978167277ec356fd2d66c601cf20e72fd674142"
+    },
+    {
+      "file": "part-crown-small.png",
+      "size": [
+        99,
+        53
+      ],
+      "sha256": "b1eb16adf6e09b7a341335099354d0d12f12943659acc90c232f0f2bb8e9010f"
+    },
+    {
+      "file": "part-laurel-left.png",
+      "size": [
+        57,
+        89
+      ],
+      "sha256": "b762ff3f327e27731dd4f49dcf56087580ef3eb1442735ba8ea379e112c6f3f0"
+    },
+    {
+      "file": "part-laurel-right.png",
+      "size": [
+        60,
+        92
+      ],
+      "sha256": "1ed913f066c90dedffab48e0a17b46dbfd7be13a2327220091895df97b10ba31"
+    },
+    {
+      "file": "part-purple-wing-left.png",
+      "size": [
+        57,
+        84
+      ],
+      "sha256": "ecaa6f8b53e64e0eb448fccc7ccd818a01826725615c04dc5e9dc377f1a9d62d"
+    },
+    {
+      "file": "part-purple-wing-right.png",
+      "size": [
+        55,
+        84
+      ],
+      "sha256": "437afcb9a6cfa61433f8f89e37fa53614a10e86a4839228ee88648399751e0c3"
+    },
+    {
+      "file": "part-royal-ribbon.png",
+      "size": [
+        166,
+        102
+      ],
+      "sha256": "8fc4c2f8a1912b6e909ac11aec0ecd8051773bbfca8b78a77f8747433500b643"
+    },
+    {
+      "file": "tier1-assembled.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "479c0de89ab5ff9ca7551e86e9da25772a67578cb693ae051e9a8aed3fab3f96"
+    },
+    {
+      "file": "tier1-background.png",
+      "size": [
+        384,
+        192
+      ],
+      "sha256": "16685a03de1201cc275d97d6186ba91b588b7f219da51666899fbd7b847f4c53"
+    },
+    {
+      "file": "tier1-ring.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "479c0de89ab5ff9ca7551e86e9da25772a67578cb693ae051e9a8aed3fab3f96"
+    },
+    {
+      "file": "tier2-assembled.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "25f52b85692fea17f4b1bb47122b463038bc5a73b4aee20ab2744a16af2c29eb"
+    },
+    {
+      "file": "tier2-background.png",
+      "size": [
+        384,
+        192
+      ],
+      "sha256": "e186f74425df7018db60999431540c4fb030d57d0e6e063524fdbf309195e32c"
+    },
+    {
+      "file": "tier2-crown.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "2bb5ec4b5fb2c4595eaa8a03137fd7807329f461537c32acef4aabd4ea54007f"
+    },
+    {
+      "file": "tier2-gem.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "542fc5fa34c8d53992b6235ec61553a137184b7120f10ae6ad7e5c026a368859"
+    },
+    {
+      "file": "tier2-ring.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "b894730fb249cdb35d948f7dda75128c1e4dc8e531a30b18e90908b2514e5ff2"
+    },
+    {
+      "file": "tier2-top.png",
+      "size": [
+        225,
+        37
+      ],
+      "sha256": "3e5aa996ffd50c86590a0baf9d37b4df99f7a1a05f7a3cfc172f47cb5f2e136b"
+    },
+    {
+      "file": "tier2-wing-left.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "9ecfe05a4df9c46ece392e173291dcef6a08754f73c67d878e388940a2009a66"
+    },
+    {
+      "file": "tier2-wing-right.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "d1d923604451f0292417ccc2e31ec0d7a7904b87a07d3bc2c68ae037984a5148"
+    },
+    {
+      "file": "tier3-assembled.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "22b1f68bddfecb68273a628ff466e4bf582348d27547aaddaefb9834463e64e7"
+    },
+    {
+      "file": "tier3-background.png",
+      "size": [
+        384,
+        192
+      ],
+      "sha256": "97401462ec63afa64ae68ee8e61c92e4bd6b56110e9e761853ad53ffad836432"
+    },
+    {
+      "file": "tier3-crown.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "b3c352586698e4e33180117960ec6ac083b609d85eef52e9114850c06f6b7fb8"
+    },
+    {
+      "file": "tier3-gem.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "c615860a1fd8686e40eb50ef700faccca7d288fabf52ab33dbd5b378ead9a8a5"
+    },
+    {
+      "file": "tier3-ring.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "390c860cb95e556975c35d7bebb7fc77acff8499f77511cab85309852f241018"
+    },
+    {
+      "file": "tier3-top.png",
+      "size": [
+        280,
+        44
+      ],
+      "sha256": "7f308bf7c124e88cdea2246f9985faf5d91dbfb234eabe6e5b97adafcd755625"
+    },
+    {
+      "file": "tier3-wing-left.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "5144a64f654103e7734e1482b09df9f64b3dea1320b6d7cfbda91c41d4231bfb"
+    },
+    {
+      "file": "tier3-wing-right.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "8f924284c313908cde0a55375e44a2dcadb11aa15048e8827c49421d426d9668"
+    },
+    {
+      "file": "tier4-assembled.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "8cf9e09c62242235a38247446dec8e585d7ab3e4d07d6b7858b799926c03b034"
+    },
+    {
+      "file": "tier4-background.png",
+      "size": [
+        384,
+        192
+      ],
+      "sha256": "fca71ab6ae62c67cff2109ed09c9bfcabb8f47ba85a398262ee049045315308d"
+    },
+    {
+      "file": "tier4-crown.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "6ba7ee7fc1d174916cd7f03b0b17c32cc5205acb49ee69cfec822988ddd409b4"
+    },
+    {
+      "file": "tier4-gem.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "cc4ae4a1723fbeebed1bf9a59b741cff1790a2a00477c9311a1ad5ba6a0754a3"
+    },
+    {
+      "file": "tier4-ribbon.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "96cf6ca40b4e99b015e35f395b49cc1a66d3c7753f7b4a2c5a053c88719c57f0"
+    },
+    {
+      "file": "tier4-ring.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "646cf5f3de24b46505cd168b8ac25841aedb343593bbf4096a0d73cd978b733b"
+    },
+    {
+      "file": "tier4-top.png",
+      "size": [
+        302,
+        48
+      ],
+      "sha256": "ca06f71c75ceb4e36fb2dd03a76636b9859db0b343f7198e7e24842f5e30ebd0"
+    },
+    {
+      "file": "tier4-wing-left.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "46f57fb18bb10a17d6ff8a0de59446f1513d6c264244bf77f9075c0268f98f30"
+    },
+    {
+      "file": "tier4-wing-right.png",
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "420a482aee6fe332eb22cfa58814071646481ed5bb8b273f874194b70fd5ce23"
+    }
+  ],
+  "checks": {
+    "rgba_and_import_metadata": 44,
+    "tier_1_exact_visible_pixel_reassembly": 1,
+    "tier_2_exact_visible_pixel_reassembly": 5,
+    "tier_3_exact_visible_pixel_reassembly": 5,
+    "tier_4_exact_visible_pixel_reassembly": 6,
+    "lock_switch_callback_preserved": true,
+    "native_review_cases_added_not_run": true,
+    "changed_code_delimiter_check": 10,
+    "new_guids_unique": 46
+  }
+}

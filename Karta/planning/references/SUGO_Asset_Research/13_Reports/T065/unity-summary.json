@@ -1,0 +1,70 @@
+{
+  "sources": 127,
+  "source_formats": {
+    "Unity SerializedFile": 122,
+    "Unity AssetBundle": 5
+  },
+  "objects": 4422,
+  "types": {
+    "Texture2D": 85,
+    "Sprite": 35,
+    "MonoBehaviour": 1664,
+    "AnimationClip": 3,
+    "GameObject": 935,
+    "CanvasRenderer": 579,
+    "RectTransform": 926,
+    "CanvasGroup": 19,
+    "Animator": 2,
+    "Canvas": 10,
+    "Transform": 9,
+    "AnimatorController": 2,
+    "Material": 21,
+    "Shader": 54,
+    "Font": 10,
+    "MonoScript": 18,
+    "AssetBundle": 5,
+    "TextAsset": 3,
+    "PlayerSettings": 1,
+    "InputManager": 1,
+    "TagManager": 1,
+    "AudioManager": 1,
+    "ScriptMapper": 1,
+    "MonoManager": 1,
+    "GraphicsSettings": 1,
+    "TimeManager": 1,
+    "DelayedCallManager": 1,
+    "PhysicsManager": 1,
+    "BuildSettings": 1,
+    "QualitySettings": 1,
+    "ResourceManager": 1,
+    "NavMeshProjectSettings": 1,
+    "Physics2DSettings": 1,
+    "RuntimeInitializeOnLoadManager": 1,
+    "StreamingManager": 1,
+    "VFXManager": 1,
+    "Camera": 1,
+    "AudioListener": 1,
+    "RenderSettings": 1,
+    "LightmapSettings": 1,
+    "NavMeshSettings": 1,
+    "ComputeShader": 6,
+    "Mesh": 13
+  },
+  "exports": {
+    "Texture2D": 75,
+    "Sprite": 35,
+    "Font": 10,
+    "TextAsset": 3
+  },
+  "object_errors": {
+    "MonoBehaviour": 1602
+  },
+  "empty_textures": 10,
+  "component_links": 3199,
+  "transform_parents": 935,
+  "versions": [
+    "2022.3.54f1",
+    "2022.3.62f2"
+  ],
+  "source_errors": 0
+}

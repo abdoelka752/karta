@@ -1,0 +1,103 @@
+{
+  "status": "REVIEWED_WITH_NOTES",
+  "patch": "10.6.1",
+  "scope": "Editor dashboard UI; no game/domain source changes",
+  "native_dashboard": {
+    "status": "PASS",
+    "checks": 20,
+    "errors": [],
+    "layouts": [
+      {
+        "width": 840.0,
+        "height": 640.0,
+        "browserWidth": 508.0,
+        "columns": 3,
+        "visibleCards": 12
+      },
+      {
+        "width": 1280.0,
+        "height": 800.0,
+        "browserWidth": 948.0,
+        "columns": 6,
+        "visibleCards": 30
+      }
+    ]
+  },
+  "native_authoring": {
+    "status": "PASS",
+    "checks": 6
+  },
+  "installed_unity_source_binding": "PASS",
+  "preservation": {
+    "game_runtime_source": {
+      "status": "PASS",
+      "files": 58
+    },
+    "domain_logic": {
+      "status": "PASS",
+      "files": 30
+    },
+    "project_settings": {
+      "status": "PASS",
+      "files": 24
+    },
+    "packages": {
+      "status": "PASS",
+      "files": 2
+    },
+    "existing_guids": {
+      "status": "PASS",
+      "files": 443
+    },
+    "source_fonts": {
+      "status": "PASS",
+      "files": 7
+    },
+    "game_styles_and_markup": {
+      "status": "PASS",
+      "files": 9
+    },
+    "panel_settings": {
+      "status": "PASS",
+      "files": 1
+    },
+    "catalog": {
+      "status": "PASS",
+      "files": 1
+    }
+  },
+  "original_images_vectors": {
+    "status": "PASS",
+    "files": 330
+  },
+  "baseline_changed_files": [
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Editor/UiArtworkEditor.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaArabic.asset",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaNaskhUI.asset"
+  ],
+  "incidental_serialized_font_assets": [
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaArabic.asset",
+      "before_sha256": "d7d9d59eaef0b2d688cb27db7e20292644bd2b8c20e26df7030efb3ad3071541",
+      "after_sha256": "c1ea29fd171d04f1e91137a7fc4d088f9a97c938e61cfcc4e400819c6845f640",
+      "note": "Unity reserialized this FontAsset during native refresh/import. Raw pre-task bytes were not backed up, so exact internal differences cannot be reconstructed. Source font files, font-selection text and runtime/font-routing code are unchanged."
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaNaskhUI.asset",
+      "before_sha256": "798b7b87362a22964a8e07f9f0282803b265cb4591d965f9765c7f1275df905f",
+      "after_sha256": "baa86760b8f7008b935e3734067b0bfb7048e8e332c64965c6e230732c73914a",
+      "note": "Unity reserialized this FontAsset during native refresh/import. Raw pre-task bytes were not backed up, so exact internal differences cannot be reconstructed. Source font files, font-selection text and runtime/font-routing code are unchanged."
+    }
+  ],
+  "restored_exact_baseline": [
+    "JalsaDisplay.asset",
+    "JalsaPanel.asset"
+  ],
+  "new_authoring_stylesheet": "tooling/unity-smoke-test/Assets/JalsaFamily/Editor/UiArtworkEditor.uss",
+  "manual_desktop_file_dialog_visual_review": "NOT RUN",
+  "android": "NOT RUN",
+  "source_sha256": {
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Editor/UiArtworkEditor.cs": "a0cbeb5c931422ebd5349a8811afce0b8879c5ad3d3ff39f72e9ee500a227c0f",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Editor/UiArtworkEditor.uss": "f4262bb441b4327457f8d81fc131d7564e1ff4a52e999cc19a86aef6568091e6"
+  }
+}

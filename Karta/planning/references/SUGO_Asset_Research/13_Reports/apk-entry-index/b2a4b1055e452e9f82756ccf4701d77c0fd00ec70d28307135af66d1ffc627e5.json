@@ -1,0 +1,180 @@
+{
+  "sha256": "b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5",
+  "bytes": 64030929,
+  "entries": [
+    {
+      "path": "AndroidManifest.xml",
+      "bytes": 1184,
+      "compressed_bytes": 505,
+      "crc32": "a56e2f33"
+    },
+    {
+      "path": "lib/arm64-v8a/libZegoLiveRoom.so",
+      "bytes": 25876104,
+      "compressed_bytes": 25876104,
+      "crc32": "0cc3df7e"
+    },
+    {
+      "path": "lib/arm64-v8a/libc++_shared.so",
+      "bytes": 1292896,
+      "compressed_bytes": 1292896,
+      "crc32": "98d71edc"
+    },
+    {
+      "path": "lib/arm64-v8a/libcrashlytics-common.so",
+      "bytes": 755864,
+      "compressed_bytes": 755864,
+      "crc32": "a6db255e"
+    },
+    {
+      "path": "lib/arm64-v8a/libcrashlytics-handler.so",
+      "bytes": 185960,
+      "compressed_bytes": 185960,
+      "crc32": "1d48ad49"
+    },
+    {
+      "path": "lib/arm64-v8a/libcrashlytics-trampoline.so",
+      "bytes": 9584,
+      "compressed_bytes": 9584,
+      "crc32": "3dfd06b7"
+    },
+    {
+      "path": "lib/arm64-v8a/libcrashlytics.so",
+      "bytes": 195568,
+      "compressed_bytes": 195568,
+      "crc32": "6182aa9e"
+    },
+    {
+      "path": "lib/arm64-v8a/libface_detector_v2_jni.so",
+      "bytes": 8520960,
+      "compressed_bytes": 8520960,
+      "crc32": "7a91d6ca"
+    },
+    {
+      "path": "lib/arm64-v8a/libfastlog.so",
+      "bytes": 384872,
+      "compressed_bytes": 384872,
+      "crc32": "a7bebce8"
+    },
+    {
+      "path": "lib/arm64-v8a/libffavc.so",
+      "bytes": 1161456,
+      "compressed_bytes": 1161456,
+      "crc32": "ae1d6391"
+    },
+    {
+      "path": "lib/arm64-v8a/libgifimage.so",
+      "bytes": 318992,
+      "compressed_bytes": 318992,
+      "crc32": "dc8f7846"
+    },
+    {
+      "path": "lib/arm64-v8a/libid_mapping.so",
+      "bytes": 485664,
+      "compressed_bytes": 485664,
+      "crc32": "d6a9ec6e"
+    },
+    {
+      "path": "lib/arm64-v8a/libimage_processing_util_jni.so",
+      "bytes": 32696,
+      "compressed_bytes": 32696,
+      "crc32": "e105b07b"
+    },
+    {
+      "path": "lib/arm64-v8a/libimagepipeline.so",
+      "bytes": 8760,
+      "compressed_bytes": 8760,
+      "crc32": "ba5a5bd2"
+    },
+    {
+      "path": "lib/arm64-v8a/libipdetector.so",
+      "bytes": 9992,
+      "compressed_bytes": 9992,
+      "crc32": "00c47b6f"
+    },
+    {
+      "path": "lib/arm64-v8a/libmessages.so",
+      "bytes": 2421120,
+      "compressed_bytes": 2421120,
+      "crc32": "ed9eecf8"
+    },
+    {
+      "path": "lib/arm64-v8a/libmicoCrypto.so",
+      "bytes": 166136,
+      "compressed_bytes": 166136,
+      "crc32": "9fc4f414"
+    },
+    {
+      "path": "lib/arm64-v8a/libmmkv.so",
+      "bytes": 597000,
+      "compressed_bytes": 597000,
+      "crc32": "223a0aa4"
+    },
+    {
+      "path": "lib/arm64-v8a/libnative-filters.so",
+      "bytes": 23712,
+      "compressed_bytes": 23712,
+      "crc32": "5e99aaab"
+    },
+    {
+      "path": "lib/arm64-v8a/libnative-imagetranscoder.so",
+      "bytes": 585376,
+      "compressed_bytes": 585376,
+      "crc32": "104fb448"
+    },
+    {
+      "path": "lib/arm64-v8a/libpag.so",
+      "bytes": 3380728,
+      "compressed_bytes": 3380728,
+      "crc32": "e2257b18"
+    },
+    {
+      "path": "lib/arm64-v8a/libsec_cryptor.so",
+      "bytes": 1067264,
+      "compressed_bytes": 1067264,
+      "crc32": "fc2295a3"
+    },
+    {
+      "path": "lib/arm64-v8a/libsec_finger.so",
+      "bytes": 297176,
+      "compressed_bytes": 297176,
+      "crc32": "587c4d0b"
+    },
+    {
+      "path": "lib/arm64-v8a/libsobot.so",
+      "bytes": 67472,
+      "compressed_bytes": 67472,
+      "crc32": "c0be26ba"
+    },
+    {
+      "path": "lib/arm64-v8a/libst_mobile.so",
+      "bytes": 15219584,
+      "compressed_bytes": 15219584,
+      "crc32": "1f44ec3a"
+    },
+    {
+      "path": "lib/arm64-v8a/libstatic-webp.so",
+      "bytes": 501856,
+      "compressed_bytes": 501856,
+      "crc32": "4e0f02ff"
+    },
+    {
+      "path": "lib/arm64-v8a/libstmobile_jni.so",
+      "bytes": 218128,
+      "compressed_bytes": 218128,
+      "crc32": "8c15434d"
+    },
+    {
+      "path": "lib/arm64-v8a/libsurface_util_jni.so",
+      "bytes": 4920,
+      "compressed_bytes": 4920,
+      "crc32": "1a64fa05"
+    },
+    {
+      "path": "stamp-cert-sha256",
+      "bytes": 32,
+      "compressed_bytes": 35,
+      "crc32": "62d68276"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "mean_absolute_rgb_error": 19.93072001139323,
+  "region": [
+    0.47,
+    0.382,
+    0.53,
+    0.401
+  ],
+  "comparison_size": [
+    256,
+    256
+  ],
+  "limitation": "Diagnostic only: content, crop, compression, density and animation phase affect this metric"
+}

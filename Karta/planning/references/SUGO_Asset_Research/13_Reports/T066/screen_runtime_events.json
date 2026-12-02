@@ -1,0 +1,167 @@
+{
+  "scope": "Confirmed controlled warm SVIP6 to SVIP7 transition; no first-load claim",
+  "action": {
+    "timestamp_utc": "2026-11-03T14:50:30.885622+00:00",
+    "action": "Observed hero carousel swipe left from confirmed SVIP6 to next tier",
+    "source_state": "SVIP6 visually confirmed",
+    "expected_state": "SVIP7; requires after-image confirmation"
+  },
+  "before_visual": ".expo/qa/T066/swipe-prev-check.png",
+  "after_visual": ".expo/qa/T066/controlled-after.png",
+  "video": {
+    "path": "SUGO_Asset_Research/13_Reports/T066/runtime/controlled6-to7.mp4",
+    "sha256": "cf6982926df660f6c07afce64d7c26ff09618f10e5edb31112f0ffd4237b5f32"
+  },
+  "frames": [
+    {
+      "timestamp": "2026-11-03T14:50:30.469721+00:00",
+      "path": "SUGO_Asset_Research/13_Reports/T066/runtime/controlled6-to7-frame-0.png",
+      "sha256": "88b31f313866dcfbff57b991234f5d52e5ee7765238df6196c60a297df2ab692"
+    },
+    {
+      "timestamp": "2026-11-03T14:50:32.651280+00:00",
+      "path": "SUGO_Asset_Research/13_Reports/T066/runtime/controlled6-to7-frame-1.png",
+      "sha256": "cda2cf13e585099948d20002cf389749a67a59cad215e0f3a22f6669a5931f10"
+    },
+    {
+      "timestamp": "2026-11-03T14:50:34.843871+00:00",
+      "path": "SUGO_Asset_Research/13_Reports/T066/runtime/controlled6-to7-frame-2.png",
+      "sha256": "bf4fa93f1e36a7fafd855e31ed6b7f46bb6c345c008053fc2fcf10cafb4b8b0d"
+    }
+  ],
+  "diagnostic_samples": [
+    {
+      "timestamp_utc": "2026-11-03T14:50:28.143424+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:30.274598+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:32.412122+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:34.518016+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:36.672677+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:38.817930+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:40.959476+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:43.102701+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:45.255924+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:50:47.442528+00:00",
+      "sugo_foreground": true
+    }
+  ],
+  "theme_identifiers": [],
+  "network_samples": [
+    {
+      "timestamp": "2026-11-03T14:50:28.243845+00:00",
+      "connections": [
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "43.159.113.57:80"
+        },
+        {
+          "protocol": "tcp",
+          "state": "CLOSE-WAIT",
+          "peer": "47.254.176.242:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "CLOSE-WAIT",
+          "peer": "47.254.176.242:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "[::ffff:8.209.71.234]:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "[::ffff:47.236.29.187]:443"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-03T14:50:37.221875+00:00",
+      "connections": [
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "43.159.113.57:80"
+        },
+        {
+          "protocol": "tcp",
+          "state": "CLOSE-WAIT",
+          "peer": "47.254.176.242:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "CLOSE-WAIT",
+          "peer": "47.254.176.242:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "[::ffff:8.209.71.234]:443"
+        },
+        {
+          "protocol": "tcp",
+          "state": "ESTAB",
+          "peer": "[::ffff:47.236.29.187]:443"
+        }
+      ]
+    }
+  ],
+  "correlation": [
+    {
+      "event_id": "swipe",
+      "sample_ids": [
+        "frame-0",
+        "frame-1"
+      ],
+      "window_seconds": 2,
+      "status": "Temporal correlation only"
+    }
+  ],
+  "excluded_observation": {
+    "file": "runtime/svip6-to7-event.json",
+    "reason": "Initial manual-timing clip stayed SVIP6; not used as transition proof"
+  },
+  "missing_data": {
+    "asset_url": null,
+    "asset_id": null,
+    "asset_content_type": null,
+    "target_resource_hash": null,
+    "destination_host": null
+  },
+  "limitations": [
+    "No raw log lines persisted",
+    "Only app-UID socket metadata; TLS hosts/content unavailable",
+    "Controlled action timestamp is recorded; initial manual action timing was not",
+    "Current visible state confirmed after capture",
+    "Probe raw-line coverage was not counted; later transport check is separate",
+    "No new API call is established for a warm tier switch; source may preload multiple slide images"
+  ]
+}

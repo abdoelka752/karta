@@ -1,0 +1,19 @@
+# Home lounge refinement
+
+2026-11-30. Confirmed user choices: preserve the logo, center and enlarge Home in the bottom menu, enlarge the other icons, remove individual icon backplates, move Tasks/optional-ad entry to icon-only header controls, use a social sitting background, simplify game objects, and offer3–4 event concepts. This bounded revision implements3 concepts in the existing Unity UI.
+
+## Implementation
+
+- [12 original raster assets, prompts and master registry](artwork/home-v2/README.md): social indoor lounge, seven simplified game discovery banners, three text-free event illustrations and a transparent video/coin icon. Existing V1 logo preserved. Previous assets retained for provenance.
+- Shared native dock has a raised center arch, Home56px, other symbols42px, a small selected indicator and no square colored tab tiles. Localized tooltip/hidden-label strings remain; this is not native screen-reader support.
+- Home header keeps logo between Tasks and optional-ad preview. Tasks opens the same three-task sheet as Account; ad entry explains the future feature without playback, reward actions or wallet mutation. Profile remains in bottom navigation, Settings remains available from Profile.
+- Three event concepts switch using horizontal swipe, previous/next controls or dots. Vertical intent and pointer cancellation preserve the selection; a horizontal swipe suppresses accidental opening. Clicking a banner opens its selected concept description, explicitly a preview. No autoplay, registration, event rewards or fake live data.
+- Native translated headings use Baloo Bhaijaan2, bundled with OFL1.1 license from official Google Fonts; outline/shadow integrate titles with illustration. Sources and compatibility limits in [engineering research](14-engineering-research.md). No new package or service.
+
+## Verification
+
+PASS: source binds to installed Unity6000.3.29f1; [12-asset/import/font provenance verification](artwork/home-v2/verification-result.json); [88 fresh native captures across23 routes and66 local event/state checks](ui-evidence/verification-result.json), with Darija/French/English samples and360/390/430 logical widths. Latest capture marker: `Jalsa Home lounge V2 + center Home dock`. Reviewed the three Darija event concepts, long French/English event title, ad-preview sheet, base Home at360/390/430, and shared dock on Profile in the [comparison](ui-evidence/home-lounge-v2-review.png). All seven Home banners remain visible in the reviewed portrait sizes. [Home](ui-evidence/Darija-Home-390.png), [Parchisi concept](ui-evidence/Darija-Home-EventParchisi-390.png), [friends concept](ui-evidence/Darija-Home-EventFriends-390.png), [English title](ui-evidence/English-Home-EventParchisi-390.png), [ad entry](ui-evidence/Darija-Home-AdPreview-390.png).
+
+Review caught and corrected the variable font's light default weight, a long English heading pushing the old Discover caption outside the banner, and overly strict floating-point icon-size comparisons at360px. Headings now use the author's static Bold700, English sizing fits the copy area, and an explicit native bounds guard catches title overflow. The second caption was removed. Event checks cover arrows/wrapping, dots/localization/font, horizontal swipe without sheet opening, vertical/cancelled gestures and ad-preview limits. Existing social permissions, room following/membership/settings, minimized-room gestures and seven table layouts still pass their local regression checks. Render success does not establish mobile touch or service behavior.
+
+NOT TESTED: real phone touch/system gestures, safe-area cutouts, native screen readers, GPU/RAM/FPS, mobile export, gameplay, real ads or online services. Exact next task: user visual review of the revised Home; no automatic expansion to other screens/services.

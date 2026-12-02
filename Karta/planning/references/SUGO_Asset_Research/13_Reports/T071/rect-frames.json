@@ -1,0 +1,38 @@
+[
+  {
+    "rank": 1,
+    "url": "https://oss-image.voicemaker.media/media/2024/05/08/4520ae9c0d1511ef92510242c0a80003.webp",
+    "sha256": "13e4d084b0b52205b21ff9ccc61d645275c668e1a21c2a8a1a5eca9618ae65f0",
+    "bytes": 796564,
+    "frames": 20,
+    "duration_ms": 0,
+    "dimensions": [
+      320,
+      320
+    ]
+  },
+  {
+    "rank": 2,
+    "url": "https://oss-image.voicemaker.media/media/2024/05/08/614e55f60d1511efadc50242c0a80003.webp",
+    "sha256": "1f2165d3e274761c7b215213fd2ce980e51231d5751173171503861a9f93960f",
+    "bytes": 708850,
+    "frames": 20,
+    "duration_ms": 0,
+    "dimensions": [
+      320,
+      320
+    ]
+  },
+  {
+    "rank": 3,
+    "url": "https://oss-image.voicemaker.media/media/2024/05/08/704694560d1511ef96be0242c0a80003.webp",
+    "sha256": "8b6faeaf2e99e4df349d92d5786a9bf9123aa2f5d9628ed0280774bd79dfbf6f",
+    "bytes": 684224,
+    "frames": 20,
+    "duration_ms": 0,
+    "dimensions": [
+      320,
+      320
+    ]
+  }
+]

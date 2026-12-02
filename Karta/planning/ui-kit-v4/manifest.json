@@ -1,0 +1,497 @@
+{
+  "origin": "Original code-native geometric art; rebuild with tooling/build-v4-ui-kit.py",
+  "assets": [
+    {
+      "file": "Icons/Back.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "47cbbf14e5adc631014d5304778e535e944b9d1cfc4f1daebbe7a3172e3d3577"
+    },
+    {
+      "file": "Icons/Bell.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "3337a93d121dcb875889a0de11e839b30b42b3d0eef9b3f70ebad6e32090815a"
+    },
+    {
+      "file": "Icons/Calendar.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "c77735f31b992e41139506f418986a0225922d10881519c7d499573aafa86dc3"
+    },
+    {
+      "file": "Icons/Cards.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "38dd5900dc87ca0f914740323fac89aeb80a4b360e4559b6743f4b34fb209afa"
+    },
+    {
+      "file": "Icons/Chat.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "3f13190ee1478a3393aed01b25be6676d5afab29e56164f6d6f2c27e7c9d5b1a"
+    },
+    {
+      "file": "Icons/Chess.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "064840d811c26681237fa81d5cced9328db7b0d122c4a81e5b44c4717ba85f2e"
+    },
+    {
+      "file": "Icons/Club.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "4c0a34436fbd83583a373c53b58e1d58549811d07ed9309653a7989f5af7c923"
+    },
+    {
+      "file": "Icons/Coin.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "4ff68aa72198df7acd6e8834a31e993fac0244ef77917dee4ffd66577ce402c1"
+    },
+    {
+      "file": "Icons/Crown.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "ea48cca49c261161c40d0db4e78c6cd79c2c788ac68f59a291df4ef97c86fd84"
+    },
+    {
+      "file": "Icons/Cup.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "c09c6177732e0d5472f7ea323ef71ea93a4bb9c3ac089f9917394f90f1f598a5"
+    },
+    {
+      "file": "Icons/Dice.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "ef70b432aa9e070eabb4cb7f08cb18b3dc19b54a05c3168a22a59886c2d92214"
+    },
+    {
+      "file": "Icons/Draughts.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "5bcd05450047e6563416c950d459b8ec1b3f10780458294937edd9a1b3768b00"
+    },
+    {
+      "file": "Icons/Friends.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "750eecca2b5dad62183734a1710e656442e64d3d1f976893b82ba3ef7bdc77ce"
+    },
+    {
+      "file": "Icons/Heart.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "50b6b53642ed4a710f48760f14ce6a9bad3b950075ddfa8c078d90caf357d2ec"
+    },
+    {
+      "file": "Icons/Home.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "e790c41caaf0967f454d6bada3ed0b5f95eedafe79db94e15b6b0de0c331bfa3"
+    },
+    {
+      "file": "Icons/Level.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "b204b5af22cdfaf8e18f07ab1650ad2ebc197bfabe9995ffc73912cc630dc4e9"
+    },
+    {
+      "file": "Icons/Lock.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "03e4fbd43fb5cfd329209403e3d28db384008aa1c86d54f524bff6b68c005288"
+    },
+    {
+      "file": "Icons/Mic.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "e316417595f08bcab24e57a11a053b13bb9a4fad91a03c044e4275a1776392c8"
+    },
+    {
+      "file": "Icons/Minimize.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "bc7bc3757092d5bc4d12775271a684b9362c8cce5098f73c5e81a1598c90791e"
+    },
+    {
+      "file": "Icons/Music.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "a37ad52320759c1f6adc3b0279630e257133c979ad34828c3bdd513fb890a67e"
+    },
+    {
+      "file": "Icons/People.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "750eecca2b5dad62183734a1710e656442e64d3d1f976893b82ba3ef7bdc77ce"
+    },
+    {
+      "file": "Icons/Plus.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "b99c3e4c64b3c1a80e0fe973059b04f9a8572a73b15c86b58380224ea6f5577c"
+    },
+    {
+      "file": "Icons/Power.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "570dcf3854f99b59938221b5f944e8b3d41ac4018193f4f066ef6ba3b15228ca"
+    },
+    {
+      "file": "Icons/Profile.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "8deba4d4b0010476af502eafcb95d5bcbd66ce325edb7d07407163f76d79db48"
+    },
+    {
+      "file": "Icons/Rooms.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "5405e76672ce7f973b68c59b8fa772f4ca7d58885db921c210c8bfb541c69062"
+    },
+    {
+      "file": "Icons/Settings.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "15bcc4806da8407e38788c0eac10436576a1b0f4420c7f4f67159e4c8673ec96"
+    },
+    {
+      "file": "Icons/Share.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "46afade4b831bc52329314ba27f2a89c389ab75b0f6e870a7f295f050c8d7bd0"
+    },
+    {
+      "file": "Icons/Shop.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "b5a833f3e719d09353c105890e80502c5c78ad4d1c916d1743a01ca648762c62"
+    },
+    {
+      "file": "Icons/Speaker.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "e83956a7fcd4d9f7af8430dfc02e48ce41a3b8d91aa214757b7363c018af6eff"
+    },
+    {
+      "file": "Icons/SpeakerMuted.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "53b8db3c8c90d8512c7017d5ae66378826507afd58fd89c1d26ae533b26868af"
+    },
+    {
+      "file": "Icons/Sword.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "0e664a4f4e507789b6dd9e507b9bd1cebe06343c680a73dee82177a7a6ace024"
+    },
+    {
+      "file": "Icons/Tasks.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "a1a06d0830f81801dc42a12c2d5c1ea7511caa4b420750e669a275d4160253c2"
+    },
+    {
+      "file": "Icons/ToolsGrid.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "8f2fa66f58331b7a422feb0a03c4bbb0b8d29360f88519daaba19b6b8469debd"
+    },
+    {
+      "file": "Icons/Trophy.png",
+      "size": [
+        96,
+        96
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "c09c6177732e0d5472f7ea323ef71ea93a4bb9c3ac089f9917394f90f1f598a5"
+    },
+    {
+      "file": "Surfaces/canvas.png",
+      "size": [
+        512,
+        1024
+      ],
+      "alpha_extrema": [
+        0,
+        55
+      ],
+      "sha256": "f89e18acd6868032f3004ad6d17a22c1d34437bc3f0c7f611a86fa4bba0292e4"
+    },
+    {
+      "file": "Surfaces/coral.png",
+      "size": [
+        192,
+        64
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "2ba031a93f5d20f451b6db1a908713d3b09e7604d4242f853d2a8c59ff4c4514"
+    },
+    {
+      "file": "Surfaces/disabled.png",
+      "size": [
+        192,
+        64
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "3592fce2fb6ab9c807b431cf00554bba08a1067f25ccaa664a23a44bab06dfd1"
+    },
+    {
+      "file": "Surfaces/header.png",
+      "size": [
+        512,
+        100
+      ],
+      "alpha_extrema": [
+        45,
+        255
+      ],
+      "sha256": "30acad7b33dfdf78bb8eff1824172938bedb3f1a8a7c5e2596de68a1be0dacdb"
+    },
+    {
+      "file": "Surfaces/mint.png",
+      "size": [
+        192,
+        64
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "868e9942d7b414754fa4b7047b7a7a77ebfb577d2b1e02fec90784182195c30a"
+    },
+    {
+      "file": "Surfaces/primary.png",
+      "size": [
+        192,
+        64
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "353beef905c03f2100124c901367f42d8f12e213b1496abba750cfff0b054668"
+    },
+    {
+      "file": "Surfaces/secondary.png",
+      "size": [
+        192,
+        64
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "36f7eb6a510feed3e917f6d82b800ac14f85757c074800a36e13f60b9e623724"
+    }
+  ]
+}

@@ -1,0 +1,792 @@
+/* Room-only social reference revision. The Home identity and game controls remain independent. */
+.app.v4.room-social {
+    background-color: #282131;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.room-background-shade { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgba(14,9,23,.2); }
+.app.v4.room-social .preview-ribbon { background-color: rgba(15,11,25,.42); color: #eee7f3; height: 20px; font-size: 9px; }
+.app.v4.room-social .room-identity-toolbar { background-image: none; background-color: rgba(14,11,24,.12); height: 48px; padding: 2px 8px; }
+.app.v4.room-social .room-toolbar-copy { flex-grow: 1; min-width: 0; margin: 0 6px; }
+.app.v4.room-social .room-toolbar-name { font-size: 14px; color: white; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.app.v4.room-social .room-toolbar-id { color: #d2cbdc; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.app.v4.room-social Button.room-picture-button { width: 44px; height: 44px; min-height: 44px; padding: 0; margin: 0; background-image: none; background-color: transparent; border-width: 0; }
+.room-social-cover { width: 38px; height: 38px; border-radius: 10px; background-image: url("../../Resources/JalsaRoomV1/garden.png"); background-size: cover; border-width: 1px; border-color: rgba(255,255,255,.5); align-items: center; justify-content: center; }
+.app.v4.room-social Button.room-line-button, .app.v4.room-social Button.room-toolbar-action {
+    width: 40px; height: 44px; min-width: 40px; min-height: 44px; margin: 0; padding: 0;
+    background-image: none; background-color: transparent; border-width: 0; border-radius: 22px;
+    align-items: center; justify-content: center; flex-shrink: 0;
+}
+.app.v4.room-social Button.room-line-button:hover { background-color: rgba(255,255,255,.12); }
+.app.v4.room-social Button.room-line-button:focus { border-width: 1px; border-color: #d1bcff; }
+.app.v4.room-social Button.room-heart-action { background-color: #8860e6; width: 38px; min-width: 38px; height: 38px; min-height: 38px; margin: 0 2px; }
+.app.v4.room-social Button.room-is-followed { background-color: #b35bb1; }
+.app.v4.room-social .room-table { position: relative; flex-grow: 0; flex-shrink: 0; flex-basis: auto; height: 470px; min-height: 0; background-color: #164e48; border-width: 1px; border-color: #a88451; border-radius: 20px; margin: 0 4px; padding: 8px; }
+.app.v4.room-social .room-table Label, .app.v4.room-social .ronda-title, .app.v4.room-social .ronda-status { color: #fff6df; }
+.app.v4.room-social Button.wire-person { background-color: rgba(20,14,34,.35); color: white; border-color: rgba(255,255,255,.36); }
+.app.v4.room-social Button.wire-mini { background-color: rgba(24,16,39,.4); color: white; }
+.app.v4.room-social Button.card.back { background-color: #44304f; border-color: #aa8bbc; }
+.app.v4.room-social .room-table .card.back .rank { color: #efd68b; }
+.app.v4.room-social.ronda-room .room-table { flex-grow: 0; flex-basis: auto; height: 490px; min-height: 0; background-color: #1a5b54; border-width: 0; border-radius: 30px; padding: 7px 8px; }
+.ronda-drag-ghost { position: absolute; width: 65px; height: 96px; rotate: 0; }
+.ronda-lobby-summary { align-items: center; justify-content: center; }
+.app.v4.room-social .ronda-seat-note { color: #eee8d2; font-size: 8px; white-space: normal; -unity-text-align: middle-center; width: 64px; }
+.ronda-drop-ready { border-width: 2px; border-color: #d6efbc; border-radius: 16px; background-color: rgba(190,240,191,.1); }
+.app.v4.room-social Button.room-audience-row { background-image: none; background-color: transparent; border-width: 0; justify-content: flex-start; padding: 0; }
+.app.v4.room-social Button.ronda-reset { color: #eee7f7; }
+.app.v4.room-social Button.ronda-mode { background-image: none; background-color: rgba(20,14,34,.4); border-color: rgba(255,255,255,.22); }
+.app.v4.room-social .ronda-mode-count { color: white; }
+.app.v4.room-social .ronda-seat-score { background-color: rgba(16,12,30,.72); color: white; }
+.app.v4.room-social .ronda-captured-count { color: white; }
+.app.v4.room-social Button.ronda-seat-turn { border-color: #c7a2ff; }
+.app.v4.room-social Button.ronda-seat-avatar { border-width: 1px; border-color: rgba(255,255,255,.45); }
+.app.v4.room-social Button.ronda-seat-turn { border-width: 2px; border-color: #d1b1ff; }
+.app.v4.room-social .wire-mics { height: 88px; padding: 0 10px; background-color: transparent; }
+.app.v4.room-social .wire-mic-row { height: 44px; align-items: center; }
+.app.v4.room-social .wire-mic-dot { width: 30px; height: 30px; background-color: rgba(255,255,255,.12); border-width: 1px; border-color: rgba(255,255,255,.35); border-radius: 15px; }
+.app.v4.room-social .wire-speaking .wire-mic-dot { background-color: rgba(100,72,166,.3); border-width: 2px; border-left-color: #b778f2; border-top-color: #c99bff; border-right-color: #7bd4e7; border-bottom-color: #8c94f0; }
+.app.v4.room-social .wire-audience { height: 34px; min-height: 34px; flex-direction: row; background-color: rgba(14,10,22,.45); border-width: 0; border-radius: 15px; margin: 2px 8px; padding: 0 5px; }
+.room-audience-faces { flex-grow: 1; flex-basis: 0; min-width: 0; flex-direction: row; align-items: center; }
+.app.v4.room-social Button.wire-audience-person { width: 25px; min-width: 25px; height: 32px; min-height: 32px; background-color: transparent; padding: 0; margin: 0; }
+.app.v4.room-social Label.room-audience-more { background-image: none; background-color: transparent; color: white; width: 33px; min-width: 33px; margin: 0; border-width: 0; font-size: 10px; }
+.app.v4.room-social Button.room-audience-count { width: 38px; min-width: 38px; height: 34px; min-height: 34px; border-left-width: 1px; border-left-color: rgba(255,255,255,.2); border-radius: 0; flex-direction: column; }
+.app.v4.room-social .room-audience-number { font-size: 11px; color: #eee7f3; height: 13px; margin: 0; padding: 0; -unity-text-align: middle-center; }
+.app.v4.room-social .wire-chat { height: auto; min-height: 100px; flex-grow: 1; flex-basis: 0; background-color: transparent; border-width: 0; padding: 2px 8px 4px 8px; }
+.app.v4.room-social .wire-chat-history { margin: 0 0 3px 0; }
+.room-chat-message { flex-direction: row; flex-shrink: 0; padding: 3px 2px; align-items: flex-start; }
+.room-chat-copy { flex-grow: 1; flex-basis: 0; min-width: 0; margin: 0 5px; }
+.room-chat-author { flex-direction: row; align-items: center; }
+.app.v4.room-social .room-chat-name { color: #e7cfff; font-size: 13px; -unity-font-style: normal; margin: 0 2px; }
+.app.v4.room-social .room-chat-preview-tag { color: #ece3ff; background-color: rgba(128,92,185,.65); font-size: 8px; border-radius: 6px; padding: 0 5px; }
+.app.v4.room-social .wire-message { color: #f9f6ff; background-color: transparent; font-size: 14px; min-height: 20px; padding: 0 2px; margin: 0; border-radius: 0; white-space: normal; }
+.app.v4.room-social .chatbar { height: 42px; min-height: 42px; padding: 0; background-color: transparent; flex-direction: row; align-items: center; }
+.app.v4.room-social .chatbar > Button { flex-grow: 0; flex-basis: auto; }
+.room-chat-entry { flex-grow: 1; flex-basis: 0; min-width: 0; height: 38px; flex-direction: row; align-items: center; background-color: rgba(19,14,29,.58); border-radius: 20px; }
+.app.v4.room-social .room-chat-entry > Button { width: 28px; min-width: 28px; height: 36px; min-height: 36px; }
+.app.v4.room-social .room-chat-input { flex-grow: 1; flex-basis: 0; min-width: 0; height: 34px; min-height: 34px; margin: 0; padding: 0; }
+.app.v4.room-social .room-chat-input .unity-text-field__input, .app.v4.room-social .room-chat-input .unity-base-text-field__input, .app.v4.room-social .room-chat-input .unity-text-element { background-color: transparent; color: white; border-width: 0; border-radius: 0; padding: 0 2px; margin: 0; font-size: 14px; -unity-text-align: middle-left; --unity-selection-color: #8560b8; }
+.app.v4.room-social.rtl .room-chat-input .unity-text-field__input { -unity-text-align: middle-right; }
+.app.v4.room-social.rtl .room-chat-input .unity-text-element, .app.v4.room-social.rtl .room-chat-copy .wire-message { -unity-text-align: middle-right; }
+.app.v4.room-social .room-chat-input .unity-base-text-field__input--placeholder { color: #eee6ef; }
+.app.v4.room-social Button.room-gift-button { width: 44px; min-width: 44px; }
+.app.v4.room-social Button.room-voice-active { background-color: rgba(144,91,216,.65); }
+.app.v4.room-social .room-swipe-grip { background-color: rgba(255,255,255,.4); }
+.app.v4.room-social.rtl .room-chat-message, .app.v4.room-social.rtl .room-chat-author, .app.v4.room-social.rtl .chatbar, .app.v4.room-social.rtl .room-chat-entry { flex-direction: row-reverse; }
+.app.v4.room-social .room-exit-sheet .room-exit-choice { background-image: none; }
+
+/* Physical table corners stay fixed in all languages; voice state does not move a player. */
+.table-corner { position: absolute; width: 62px; height: 80px; align-items: center; }
+.table-corner-0 { right: 12px; bottom: 16px; }
+.table-corner-1 { right: 12px; top: 16px; }
+.table-corner-2 { left: 12px; top: 16px; }
+.table-corner-3 { left: 12px; bottom: 16px; }
+.app.v4.room-social Button.table-seat-avatar { position: relative; width: 56px; height: 56px; min-height: 56px; min-width: 56px; padding: 0; margin: 0; background-image: none; background-color: rgba(255,255,255,.1); border-width: 1px; border-color: #b3d0c6; border-radius: 28px; align-items: center; justify-content: center; }
+.table-mic-badge { position: absolute; right: -1px; bottom: 0; width: 15px; height: 15px; border-radius: 8px; background-color: #302940; align-items: center; justify-content: center; }
+.app.v4.room-social .table-seat-note { font-size: 9px; white-space: normal; width: 64px; height: 20px; margin: 0; -unity-text-align: middle-center; }
+.table-lobby-stage { position: absolute; top: 84px; bottom: 84px; left: 12px; right: 12px; min-height: 0; align-items: center; justify-content: center; }
+.app.v4.room-social .table-lobby-title { font-size: 17px; -unity-font-style: bold; margin-bottom: 4px; flex-shrink: 0; }
+.table-game-grid { flex-direction: row; flex-wrap: wrap; justify-content: center; align-content: flex-start; width: 100%; height: 132px; min-height: 132px; max-height: 132px; flex-shrink: 0; }
+.app.v4.room-social.rtl .table-game-grid { flex-direction: row-reverse; }
+.app.v4.room-social Button.table-game-tile { width: 23%; min-width: 0; min-height: 60px; height: 60px; padding: 2px; margin: 3px 1%; background-image: none; background-color: rgba(12,33,35,.45); border-width: 1px; border-color: rgba(238,210,148,.3); border-radius: 12px; align-items: center; justify-content: center; flex-shrink: 0; }
+.app.v4.room-social Button.table-game-selected { border-width: 2px; border-color: #efd18e; background-color: #275a58; }
+.app.v4.room-social .table-game-name { font-size: 9px; white-space: normal; -unity-text-align: middle-center; margin: 0; padding: 0; }
+.app.v4.room-social .table-seat-count { font-size: 13px; height: 20px; min-height: 20px; margin: 2px 0; flex-shrink: 0; }
+.app.v4.room-social .table-lobby-note { white-space: normal; font-size: 10px; -unity-text-align: middle-center; margin-bottom: 4px; flex-shrink: 0; }
+.table-lobby-actions { flex-direction: row; align-items: center; justify-content: center; height: 44px; min-height: 44px; flex-shrink: 0; }
+.table-lobby-actions > Button { width: 140px; min-height: 44px; flex-shrink: 0; }
+.app.v4.room-social .table-lobby-actions .table-seat-count { width: 46px; -unity-text-align: middle-center; }
+.app.v4.room-social .room-table-top { margin: 0 75px; justify-content: center; }
+.app.v4.room-social .room-table-top .wire-title { font-size: 17px; }
+.table-match-note { position: absolute; top: 38px; left: 78px; right: 78px; font-size: 9px; white-space: normal; -unity-text-align: middle-center; }
+.app.v4.room-social .room-table > Button.wire-mini { position: absolute; bottom: 10px; left: 50%; margin-left: -65px; width: 130px; min-height: 44px; }
+.app.v4.room-social .room-stage { margin: 58px 8px 104px 8px; }
+.app.v4.room-social .ronda-seat { width: 66px; margin: 0; translate: 0 0; }
+.ronda-seat-corner-0 { right: 0; bottom: 2px; }
+.ronda-seat-corner-1 { right: 0; top: 2px; }
+.ronda-seat-corner-2 { left: 0; top: 2px; }
+.ronda-seat-corner-3 { left: 0; bottom: 2px; }
+.app.v4.room-social .ronda-board { left: 0; right: 0; top: 104px; bottom: 126px; }
+.app.v4.room-social.ronda-local-top .ronda-board { top: 130px; }
+.app.v4.room-social .ronda-center { top: 30px; bottom: 4px; }
+.app.v4.room-social .ronda-backs { left: 64px; top: 4px; width: 52px; height: 30px; }
+.app.v4.room-social .ronda-seat-corner-0 .ronda-backs, .app.v4.room-social .ronda-seat-corner-1 .ronda-backs { left: auto; right: 64px; }
+.app.v4.room-social .ronda-hand { margin-left: 0; left: auto; right: 58px; bottom: 0; }
+.app.v4.room-social .ronda-hand-corner-1 { top: 0; bottom: auto; }
+.app.v4.room-social .ronda-hand-corner-2 { top: 0; bottom: auto; left: 58px; right: auto; }
+.app.v4.room-social .ronda-hand-corner-3 { left: 58px; right: auto; }
+
+/* Short portrait panels retain the four chair targets and a usable chat footer. */
+.app.v4.room-social.room-compact .table-lobby-stage { top: 72px; bottom: 72px; }
+.app.v4.room-social.room-compact .table-corner-0, .app.v4.room-social.room-compact .table-corner-3 { bottom: 8px; }
+.app.v4.room-social.room-compact .table-corner-1, .app.v4.room-social.room-compact .table-corner-2 { top: 8px; }
+.app.v4.room-social.room-compact .table-seat-note { font-size: 8px; margin: 0; }
+.app.v4.room-social.room-compact .table-lobby-title { font-size: 15px; margin: 0; }
+.app.v4.room-social.room-compact .table-lobby-note { font-size: 9px; margin: 0; }
+.app.v4.room-social.room-compact .table-game-grid { height: 120px; min-height: 120px; max-height: 120px; }
+.app.v4.room-social.room-compact Button.table-game-tile { height: 54px; min-height: 54px; }
+.app.v4.room-social.room-compact .ronda-board { top: 92px; bottom: 126px; }
+.app.v4.room-social.room-compact.ronda-local-top .ronda-board { top: 130px; bottom: 92px; }
+.app.v4.room-social.room-compact .ronda-center { top: 24px; }
+.app.v4.room-social.room-compact .ronda-stats { top: 4px; }
+
+/* Compact portrait continuation: fixed composer, scrollable history, safe board area. */
+.app.v4.room-social.room-compact .wire-chat { min-height: 80px; }
+.app.v4.room-social .room-board-stage { position: absolute; top: 100px; bottom: 100px; left: 8px; right: 8px; margin: 0; }
+.ronda-center-wrap { width: 100%; height: 100%; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; align-content: center; }
+
+/* Guest voice is visible below the table, independent of player corners. */
+.app.v4.room-social .wire-mics { height: 88px; min-height: 88px; flex-shrink: 0; padding: 0 10px; }
+.app.v4.room-social .room-guest-grid { flex-direction: column; flex-shrink: 0; }
+.app.v4.room-social .room-guest-grid .wire-mic-row { flex-direction: row; height: 44px; flex-shrink: 0; width: 100%; justify-content: space-around; }
+.app.v4.room-social Button.wire-mic { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 0; margin: 0; flex-shrink: 0; background-image: none; background-color: transparent; border-width: 0; }
+.app.v4.room-social Button.wire-mic:focus { border-width: 1px; border-color: #d1bcff; border-radius: 22px; }
+.app.v4.room-social .wire-mic-dot { position: relative; }
+.app.v4.room-social.room-compact .wire-mics { height: 44px; min-height: 44px; }
+.app.v4.room-social.room-compact .room-guest-grid { flex-direction: row; }
+.app.v4.room-social.room-compact .room-guest-grid .wire-mic-row { width: 50%; }
+.table-lobby-actions.table-lobby-no-start { height: 24px; min-height: 24px; }
+
+/* Patch 04: compact SUGO-inspired social sheets. Only room management is styled here. */
+.app.v4.room-social .overlay { background-color: rgba(12,8,20,0.62); }
+.app.v4.room-social .overlay.room-manage-overlay { background-color: rgba(12,8,20,0.55); }
+.app.v4.room-social .sheet.room-manage-sheet {
+    background-color: #f5f5f7; border-top-color: #e9e8ed; border-top-left-radius: 20px; border-top-right-radius: 20px;
+    padding: 8px 12px 12px 12px; height: 72%; max-height: 88%; flex-shrink: 0;
+}
+.app.v4.room-social .room-manage-sheet > .heading {
+    color: #24232b; font-size: 19px; -unity-font-style: bold; -unity-text-align: middle-center;
+    height: 44px; min-height: 44px; flex-shrink: 0; margin: 0 44px 3px 44px; padding: 0; white-space: normal;
+}
+.app.v4.room-social .room-manage-scroll { flex-grow: 1; flex-basis: 0; flex-shrink: 1; min-height: 0; margin: 0; padding: 0; }
+.app.v4.room-social .room-manage-group, .app.v4.room-social .room-manage-card {
+    background-color: #ffffff; border-radius: 10px; padding: 0 10px; margin: 0 0 8px 0; flex-shrink: 0;
+}
+.app.v4.room-social .room-manage-card { padding: 8px 10px; }
+.app.v4.room-social .room-manage-person, .app.v4.room-social .room-manage-sheet .room-editor-hero {
+    flex-direction: row; align-items: center; min-height: 64px; height: auto; padding: 8px 10px;
+    margin: 0 0 8px 0; background-color: #ffffff; border-radius: 10px; flex-shrink: 0;
+}
+.app.v4.room-social .room-manage-sheet .room-editor-cover { width: 44px; height: 44px; flex-shrink: 0; }
+.app.v4.room-social .room-manage-copy { flex-grow: 1; flex-shrink: 1; min-width: 0; margin: 0 10px; justify-content: center; }
+.app.v4.room-social .room-manage-name { color: #24232b; font-size: 17px; -unity-font-style: bold; white-space: normal; margin: 0; padding: 0; -unity-text-align: middle-left; }
+.app.v4.room-social .room-manage-note { color: #65616f; font-size: 13px; white-space: normal; margin: 2px 0 0 0; padding: 0; -unity-text-align: middle-left; flex-shrink: 0; }
+.app.v4.room-social .room-manage-disclaimer { font-size: 12px; margin: 0 4px 4px 4px; }
+.app.v4.room-social Button.room-manage-row {
+    flex-direction: row; align-items: center; justify-content: flex-start; min-height: 48px; height: 48px; flex-shrink: 0;
+    margin: 0; padding: 0 2px; border-width: 0; border-bottom-width: 1px; border-bottom-color: #eeedf1;
+    border-radius: 0; background-color: transparent; background-image: none;
+}
+.app.v4.room-social Button.room-manage-row.room-manage-last { border-bottom-width: 0; }
+.app.v4.room-social Button.room-manage-row:hover { background-color: #f4f3f7; }
+.app.v4.room-social Button.room-manage-row:active { background-color: #eae7f2; }
+.app.v4.room-social Button.room-manage-row:focus { border-color: #b6a7e7; }
+.app.v4.room-social Button.room-manage-row:disabled { background-image: none; background-color: transparent; opacity: .48; }
+.app.v4.room-social .room-manage-label {
+    flex-grow: 1; flex-shrink: 1; min-width: 0; color: #292731; font-size: 16px; white-space: normal;
+    margin: 0 8px; padding: 0; -unity-text-align: middle-left;
+}
+.app.v4.room-social .room-manage-value { max-width: 38%; flex-shrink: 1; color: #716d7b; font-size: 14px; margin: 0 4px; padding: 0; overflow: hidden; text-overflow: ellipsis; -unity-text-align: middle-right; }
+.app.v4.room-social .room-manage-danger .room-manage-label { color: #b93543; }
+.app.v4.room-social.rtl .room-manage-row, .app.v4.room-social.rtl .room-manage-person, .app.v4.room-social.rtl .room-manage-sheet .room-editor-hero { flex-direction: row-reverse; }
+.app.v4.room-social.rtl .room-manage-label, .app.v4.room-social.rtl .room-manage-name, .app.v4.room-social.rtl .room-manage-note { -unity-text-align: middle-right; }
+.app.v4.room-social.rtl .room-manage-value { -unity-text-align: middle-left; }
+.app.v4.room-social .sheet.room-manage-confirm { height: auto; }
+.app.v4.room-social Button.room-manage-confirm-button { min-height: 48px; height: 48px; margin-top: 12px; padding: 0 12px; background-image: none; background-color: #b93543; color: white; border-width: 0; border-radius: 24px; font-size: 16px; -unity-font-style: bold; }
+.app.v4.room-social .sheet.room-manage-tools { background-color: #15131e; border-top-color: #353140; }
+.app.v4.room-social .room-manage-tools > .heading { color: #faf9ff; }
+.app.v4.room-social .room-manage-tools .room-manage-note, .app.v4.room-social .room-manage-tools .room-tool-label { color: #d1cdda; }
+.app.v4.room-social .room-manage-tools Button.room-manage-row { background-color: transparent; border-bottom-color: #353140; }
+.app.v4.room-social .room-manage-tools .room-manage-label { color: #f4efff; }
+.app.v4.room-social .room-manage-tools .room-manage-row:hover { background-color: #2a2638; }
+.app.v4.room-social .room-manage-tabs { flex-direction: row; height: 44px; min-height: 44px; flex-shrink: 0; margin: 0 0 4px 0; border-bottom-width: 1px; border-bottom-color: #363140; }
+.app.v4.room-social.rtl .room-manage-tabs { flex-direction: row-reverse; }
+.app.v4.room-social Button.room-manage-tab {
+    flex-grow: 1; flex-basis: 0; min-width: 0; min-height: 44px; height: 44px; font-size: 14px; color: #aaa6b6;
+    background-color: transparent; background-image: none; border-width: 0; border-bottom-width: 2px; border-bottom-color: transparent; border-radius: 0; margin: 0; padding: 0 2px; white-space: normal;
+}
+.app.v4.room-social Button.room-manage-selected { background-color: transparent; border-bottom-color: #b8a1ff; color: white; -unity-font-style: bold; }
+.app.v4.room-social .room-manage-grid { flex-wrap: wrap; justify-content: flex-start; flex-shrink: 0; margin: 4px 0; }
+.app.v4.room-social .room-manage-grid Button.room-tool-tile { width: 25%; min-height: 84px; height: 84px; background-image: none; background-color: transparent; border-width: 0; padding: 4px 2px; margin: 0; }
+.app.v4.room-social .room-manage-grid .room-tool-circle { width: 44px; height: 44px; border-radius: 22px; background-color: #292634; margin-bottom: 3px; }
+.app.v4.room-social .room-manage-grid .room-tool-label { color: #e5e2ed; font-size: 12px; white-space: normal; margin: 0; padding: 0; }
+.app.v4.room-social .room-manage-sheet .room-audience-list { flex-grow: 1; min-height: 0; }
+.app.v4.room-social .room-manage-sheet .room-audience-row { min-height: 48px; height: 48px; background-image: none; background-color: transparent; border-width: 0; border-bottom-width: 1px; border-bottom-color: #e6e4eb; border-radius: 0; margin: 0; padding: 0 6px; }
+.app.v4.room-social.rtl .room-manage-sheet .room-audience-row { flex-direction: row-reverse; }
+.app.v4.room-social .room-manage-sheet .room-audience-row .sub, .app.v4.room-social .room-manage-sheet > .sub { color: #373247; font-size: 15px; }
+/* Retain Patch 03 room chrome, seating and chat settings. */
+.app.v4.room-social .room-forced-mute { background-color: #ae3149; }
+.app.v4.room-social .room-self-seat { border-width: 2px; border-color: #77e7ac; border-radius: 50%; }
+
+/* Patch 05: room drawer gesture handle and compact centered mini profile. */
+.app.v4.room-social .room-drawer-grip { height: 24px; min-height: 24px; flex-shrink: 0; align-items: center; justify-content: center; margin: 0; padding: 0; }
+.app.v4.room-social .room-drawer-bar { width: 34px; height: 4px; border-radius: 2px; background-color: #c6c0ce; }
+.app.v4.room-social .room-manage-tools .room-drawer-bar { background-color: #6e687d; }
+
+
+/* Patch 08: approved reference board. Keep white social surfaces, compact type and original art. */
+
+.app.v4.room-social .room-details-sheet { background-color: #ffffff; }
+.app.v4.room-social Button.room-details-gear { position: absolute; top: 30px; right: 8px; width: 44px; height: 44px; min-width: 44px; min-height: 44px; background-image: none; background-color: transparent; border-width: 0; padding: 0; align-items: center; justify-content: center; }
+.app.v4.room-social .room-details-sheet .room-details-hero { min-height: 86px; padding: 8px 2px; margin-bottom: 8px; }
+.app.v4.room-social .room-details-hero .room-editor-cover { width: 64px; height: 64px; }
+.app.v4.room-social .room-details-level { align-items: center; flex-shrink: 0; width: 62px; }
+.app.v4.room-social .room-details-level-label { color: #73727d; font-size: 11px; margin: 0; padding: 0; }
+.app.v4.room-social .room-details-section { background-color: #f5f5f7; border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; flex-shrink: 0; }
+.app.v4.room-social .room-details-achievements { background-color: #fff3e7; }
+.app.v4.room-social .room-details-section-title { color: #27262d; font-size: 16px; -unity-font-style: bold; margin: 0 0 5px 0; padding: 0; }
+.app.v4.room-social.rtl .room-details-section-title { -unity-text-align: middle-right; }
+.app.v4.room-social .room-details-awards { flex-direction: row; justify-content: space-around; margin: 3px 0 5px 0; }
+.app.v4.room-social .room-details-faces { flex-direction: row; flex-wrap: wrap; align-items: center; padding-top: 4px; }
+.app.v4.room-social Button.room-details-face { width: 40px; height: 40px; min-width: 40px; min-height: 40px; padding: 0; margin: 0 3px 0 0; background-color: transparent; background-image: none; border-width: 0; align-items: center; justify-content: center; }
+.app.v4.room-social .room-details-footer { flex-shrink: 0; padding: 5px 0 0 0; }
+.app.v4.room-social Button.room-details-share { flex-direction: row; height: 46px; min-height: 46px; border-radius: 23px; background-color: #9270df; background-image: none; border-width: 0; align-items: center; justify-content: center; padding: 0; margin: 0; }
+.app.v4.room-social .room-details-share-label { color: white; font-size: 15px; -unity-font-style: bold; margin: 0 6px; }
+.app.v4.room-social .room-settings-sheet .room-manage-group { margin-bottom: 10px; }
+.app.v4.room-social .room-settings-sheet .room-manage-label { font-size: 15px; }
+.app.v4.room-social .room-settings-sheet .room-manage-value { font-size: 13px; color: #85838b; }
+.app.v4.room-social .room-settings-cover-art { width: 36px; height: 36px; flex-shrink: 0; }
+.app.v4.room-social .room-settings-id { font-size: 14px; color: #77747f; height: 48px; -unity-text-align: middle-left; }
+
+
+/* Patch 09.4: Naskh has a smaller apparent glyph body than sans at the same em.
+   Readability candidate at the existing 390x844 design resolution. Do not scale
+   the whole panel or change the fixed table/seat geometry. */
+
+.app.v4.room-social .room-toolbar-name.room-type-arabic { font-size: 17px; }
+.app.v4.room-social.naskh-ui .table-lobby-title { font-size: 21px; }
+.app.v4.room-social.naskh-ui .table-game-name { font-size: 13px; }
+.app.v4.room-social.naskh-ui .table-lobby-note { font-size: 13px; }
+.app.v4.room-social.naskh-ui.room-compact .table-lobby-title { font-size: 18px; }
+.app.v4.room-social.naskh-ui.room-compact .table-game-name { font-size: 12px; }
+.app.v4.room-social.naskh-ui.room-compact .table-lobby-note { font-size: 11px; }
+.app.v4.room-social .wire-message.room-type-arabic { font-size: 17px; }
+.app.v4.room-social .room-chat-name.room-type-arabic { font-size: 16px; }
+
+/* 09.7: room toolbar and social panels mirror, not physical game chairs/mic indexes. */
+.app.v4.room-social.rtl .room-identity-toolbar,
+.app.v4.room-social.rtl .room-details-faces,
+.app.v4.room-social.rtl .room-details-awards,
+.app.v4.room-social.rtl .room-details-footer { flex-direction: row-reverse; }
+.app.v4.room-social.rtl .room-toolbar-name,
+.app.v4.room-social.rtl .room-toolbar-id,
+.app.v4.room-social.rtl .room-editor-note { -unity-text-align: middle-right; }
+.app.v4.room-social.rtl Button.room-details-gear { left: 8px; right: auto; }
+
+/* Mini profile 10.0: single authoritative scoped layout. Reference proportions at 390px. */
+.app.v4.room-social .sheet.room-mini-profile { height: auto; max-height: 88%; flex-shrink: 0; background-color: transparent; border-width: 0; padding: 0 0 2px 0; overflow: visible; }
+.app.v4.room-social .room-mini-profile > .room-drawer-grip { width: 100px; height: 24px; min-height: 24px; align-self: center; }
+.app.v4.room-social .room-mini-profile > .room-drawer-grip .room-drawer-bar { background-color: rgba(255,255,255,.75); }
+.app.v4.room-social .room-mini-surface { position: absolute; top: 68px; bottom: 0; left: 0; right: 0; background-color: #ffffff; border-top-left-radius: 18px; border-top-right-radius: 18px; overflow: hidden; }
+.app.v4.room-social .room-mini-banner { height: 0; background-color: #ffffff; }
+.app.v4.room-social .room-mini-hero { align-items: center; flex-shrink: 0; }
+.app.v4.room-social .room-mini-stage { height: 102px; width: 100%; align-items: center; position: relative; flex-shrink: 0; }
+.app.v4.room-social Button.room-mini-more { position: absolute; left: 10px; right: auto; top: 48px; width: 44px; min-width: 44px; height: 44px; min-height: 44px; margin: 0; padding: 0; border-width: 0; background-image: none; background-color: transparent; align-items: center; justify-content: center; }
+.app.v4.room-social Button.room-mini-avatar { width: 88px; height: 88px; min-width: 88px; min-height: 88px; margin: 0; padding: 0; border-radius: 44px; border-width: 0; background-color: transparent; background-image: none; align-items: center; justify-content: center; flex-shrink: 0; overflow: visible; }
+.app.v4.room-social Button.room-mini-avatar:disabled { opacity: 1; }
+.app.v4.room-social .room-mini-frame { position: absolute; width: 128px; height: 128px; left: -20px; top: -20px; }
+.app.v4.room-social .room-mini-name { font-size: 22px; height: 32px; min-height: 32px; -unity-font-style: bold; color: #22242b; -unity-text-align: middle-center; margin: 0 48px; padding: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 76%; }
+.app.v4.room-social Button.room-mini-id-row { flex-direction: row; justify-content: center; align-items: center; height: 28px; min-height: 28px; margin: 0; padding: 0 5px; border-width: 0; background-image: none; background-color: transparent; }
+.app.v4.room-social .room-mini-id { font-size: 14px; color: #727581; -unity-text-align: middle-center; margin: 0 4px 0 0; padding: 0; }
+.app.v4.room-social .room-mini-metrics { width: 100%; padding: 0 12px; flex-direction: row; align-items: center; justify-content: center; flex-wrap: wrap; margin: 3px 0 9px 0; flex-shrink: 0; }
+.app.v4.room-social.rtl .room-mini-metrics { flex-direction: row-reverse; }
+.app.v4.room-social .room-mini-metric { height: 20px; min-height: 20px; min-width: 42px; border-radius: 10px; padding: 0 6px; margin: 2px; border-width: 0; flex-direction: row; align-items: center; justify-content: center; flex-shrink: 0; }
+.app.v4.room-social.rtl .room-mini-metric { flex-direction: row-reverse; }
+.app.v4.room-social .room-mini-metric-value { color: #ffffff; font-size: 12px; -unity-font-style: bold; -unity-text-align: middle-center; margin: 0 3px; padding: 0; white-space: nowrap; }
+.app.v4.room-social .room-mini-metric-relationships { background-color: #c93576; }
+.app.v4.room-social .room-mini-metric-gifts { background-color: #246bb2; }
+.app.v4.room-social .room-mini-metric-achievements { background-color: #7353bd; }
+.app.v4.room-social .room-mini-metric-level { background-color: #287dad; }
+.app.v4.room-social .room-mini-metric-vip { background-color: #a96a16; }
+.app.v4.room-social .room-mini-relation, .app.v4.room-social .room-mini-bio { color: #737581; font-size: 14px; -unity-text-align: middle-center; white-space: normal; max-height: 44px; overflow: hidden; margin: 1px 16px 5px 16px; padding: 0; }
+.app.v4.room-social .room-mini-tiles { flex-direction: column; width: 100%; height: 70px; min-height: 70px; flex-shrink: 0; padding: 0 12px; margin: 0 0 7px 0; }
+.app.v4.room-social .room-mini-tile { flex-direction: row; flex-grow: 0; flex-shrink: 0; flex-basis: auto; width: 154px; min-width: 154px; height: 64px; margin: 0 4px; border-radius: 9px; padding: 8px; border-width: 0; background-color: transparent; justify-content: flex-start; align-items: center; background-size: 100% 100%; }
+.app.v4.room-social.rtl .room-mini-tile { flex-direction: row-reverse; }
+.app.v4.room-social .room-mini-tile-achievements { background-image: url("../../Resources/JalsaMicArt/social-card-achievements.png"); }
+.app.v4.room-social .room-mini-tile-gifts { background-image: url("../../Resources/JalsaMicArt/social-card-gifts.png"); }
+.app.v4.room-social .room-mini-tile-relationships { background-image: url("../../Resources/JalsaMicArt/social-card-relationships.png"); }
+.app.v4.room-social .room-mini-tile-icon { width: 38px; height: 38px; border-radius: 10px; background-color: rgba(255,255,255,.16); flex-shrink: 0; align-items: center; justify-content: center; }
+.app.v4.room-social .room-mini-tile-copy { flex-grow: 1; min-width: 0; margin: 0 5px; }
+.app.v4.room-social .room-mini-tile-label, .app.v4.room-social .room-mini-tile-value { color: #ffffff; -unity-text-align: middle-left; margin: 0; padding: 0; font-size: 13px; white-space: normal; }
+.app.v4.room-social .room-mini-tile-label { -unity-font-style: bold; }
+.app.v4.room-social.rtl .room-mini-tile-label, .app.v4.room-social.rtl .room-mini-tile-value { -unity-text-align: middle-right; }
+.app.v4.room-social .room-mini-actions { flex-direction: row; width: 100%; padding: 0 8px; margin: 0; flex-shrink: 0; background-color: #ffffff; border-top-width: 1px; border-top-color: #f1f1f3; }
+.app.v4.room-social.rtl .room-mini-actions { flex-direction: row-reverse; }
+.app.v4.room-social Button.room-mini-action { flex-direction: row; flex-grow: 1; flex-basis: 0; flex-shrink: 1; min-width: 0; height: 48px; min-height: 48px; margin: 0; padding: 0 3px; border-width: 0; border-radius: 0; background-image: none; background-color: transparent; align-items: center; justify-content: center; }
+.app.v4.room-social.rtl Button.room-mini-action { flex-direction: row-reverse; }
+.app.v4.room-social Button.room-mini-action .room-mini-action-label { color: #535b6b; font-size: 14px; -unity-font-style: normal; -unity-text-align: middle-center; margin: 0 4px; padding: 0; flex-shrink: 1; min-width: 0; white-space: normal; }
+.app.v4.room-social Button.room-mini-action:disabled { opacity: .45; }
+.app.v4.room-social.naskh-ui .room-mini-name { font-size: 23px; }
+.app.v4.room-social.naskh-ui .room-mini-relation, .app.v4.room-social.naskh-ui .room-mini-bio { font-size: 16px; }
+.app.v4.room-social.naskh-ui .room-mini-tile-label, .app.v4.room-social.naskh-ui Button.room-mini-action .room-mini-action-label { font-size: 16px; }
+
+.app.v4.room-social .room-mini-action-divider { width: 1px; min-width: 1px; height: 25px; align-self: center; flex-shrink: 0; background-color: #eeeeF2; }
+
+/* 10.2: only the active room composer expands, preserving the same TextField. */
+.app.v4.room-social .room-chat-editing .room-chat-entry { flex-grow: 1; flex-basis: 0; }
+.app.v4.room-social .room-incoming-invite { position: absolute; top: 72px; left: 16px; right: 16px; padding: 12px; background-color: white; border-radius: 16px; }
+.app.v4.room-social .room-incoming-invite .ref-invite-actions { margin-left: 0; margin-right: 0; }
+.app.v4.room-social .room-incoming-invite .ref-invite-actions > Button { flex-grow: 1; flex-basis: 0; min-height: 36px; margin-left: 4px; margin-right: 4px; border-radius: 18px; }
+
+
+/* Patch 10.2.1: social microphone settings and spectator picker. Scoped to these two drawers. */
+.app.v4.room-social .sheet.room-mic-settings-sheet, .app.v4.room-social .sheet.room-mic-invite-sheet {
+    background-color: #ffffff; border-top-color: #ede8f6; border-top-left-radius: 24px; border-top-right-radius: 24px;
+    padding: 6px 12px 14px 12px; max-height: 82%;
+}
+.app.v4.room-social .room-mic-settings-sheet > .heading, .app.v4.room-social .room-mic-invite-sheet > .heading {
+    color: #382348; font-size: 21px; -unity-font-style: normal; margin: 0 36px 6px 36px;
+}
+.app.v4.room-social .room-mic-settings-group { background-color: #faf8fe; border-radius: 15px; padding: 2px 10px; flex-shrink: 0; }
+.app.v4.room-social Button.room-mic-setting-row {
+    background-image: none; background-color: transparent; border-width: 0; border-bottom-width: 1px; border-bottom-color: #eee8f4;
+    border-radius: 0; min-height: 49px; height: 49px; margin: 0; padding: 0 4px; flex-shrink: 0; flex-direction: row;
+    align-items: center; justify-content: flex-start;
+}
+.app.v4.room-social Button#mic-open-invite { border-bottom-width: 0; }
+.app.v4.room-social Button.room-mic-setting-row:hover, .app.v4.room-social Button.room-mic-setting-row:active { background-color: #f0e9fa; }
+.app.v4.room-social .room-mic-setting-label { flex-grow: 1; flex-shrink: 1; min-width: 0; color: #392a4a; font-size: 16px; margin: 0 10px; padding: 0; -unity-text-align: middle-left; white-space: normal; }
+.app.v4.room-social .room-mic-switch { width: 43px; height: 24px; flex-shrink: 0; border-radius: 12px; padding: 3px; background-color: #d7d0df; justify-content: center; align-items: flex-start; }
+.app.v4.room-social .room-mic-switch.room-mic-switch-on { background-color: #9a6ae6; align-items: flex-end; }
+.app.v4.room-social .room-mic-switch-knob { background-color: white; width: 18px; height: 18px; border-radius: 9px; flex-shrink: 0; }
+.app.v4.room-social Button.room-mic-invite-back { position: absolute; left: 12px; top: 28px; width: 40px; height: 44px; min-width: 40px; min-height: 44px; margin: 0; padding: 0; border-width: 0; background-image: none; background-color: transparent; align-items: center; justify-content: center; }
+.app.v4.room-social .room-mic-invite-person {
+    flex-direction: row; align-items: center; min-height: 78px; flex-shrink: 0; padding: 8px;
+    margin: 0 0 7px 0; border-width: 1px; border-color: #eee7f4; border-radius: 14px; background-color: #fcfaff;
+}
+.app.v4.room-social .room-mic-invite-avatar { width: 48px; height: 48px; flex-shrink: 0; border-radius: 24px; border-width: 1px; border-color: #e1d4f1; align-items: center; justify-content: center; background-color: #f2eafa; }
+.app.v4.room-social .room-mic-invite-copy { flex-grow: 1; flex-basis: 0; flex-shrink: 1; min-width: 0; margin: 0 9px; justify-content: center; }
+.app.v4.room-social .room-mic-invite-name { color: #342440; font-size: 17px; margin: 0; padding: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; -unity-text-align: middle-left; }
+.app.v4.room-social .room-mic-invite-info { flex-direction: row; flex-wrap: wrap; align-items: center; }
+.app.v4.room-social .room-mic-invite-id { color: #847790; font-size: 11px; margin: 0 3px; padding: 0; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.app.v4.room-social .room-mic-level, .app.v4.room-social .room-mic-vip { font-size: 11px; color: #7443af; background-color: #ede2fc; border-radius: 8px; padding: 1px 5px; margin: 1px 2px; flex-shrink: 0; }
+.app.v4.room-social .room-mic-vip { background-color: #fff0d6; color: #9b631d; }
+.app.v4.room-social .room-mic-viewer-status { color: #92829f; font-size: 12px; margin: 1px 0 0 0; padding: 0; white-space: normal; -unity-text-align: middle-left; }
+.app.v4.room-social Button.room-mic-invite-action { background-image: none; background-color: #9b70e9; color: white; border-width: 0; border-radius: 22px; width: 88px; min-width: 88px; height: 44px; min-height: 44px; margin: 0; padding: 0 4px; flex-shrink: 0; font-size: 14px; -unity-font-style: normal; white-space: normal; -unity-text-align: middle-center; }
+.app.v4.room-social Button.room-mic-invite-action:hover { background-color: #8b5cda; }
+.app.v4.room-social Button.room-mic-invite-action:active { background-color: #7546c3; }
+.app.v4.room-social Button.room-mic-invite-action:disabled { background-color: #eee9f4; color: #9e91ae; opacity: 1; }
+.app.v4.room-social Button.room-mic-invite-action:focus, .app.v4.room-social Button.room-mic-setting-row:focus { border-width: 1px; border-color: #bda0ef; }
+.app.v4.room-social .room-mic-empty, .app.v4.room-social .room-mic-preview-note { color: #8c8197; font-size: 12px; white-space: normal; margin: 5px 2px; padding: 4px; -unity-text-align: middle-center; flex-shrink: 0; }
+.app.v4.room-social .room-mic-empty { font-size: 15px; padding: 20px 6px; }
+.app.v4.room-social.rtl Button.room-mic-setting-row, .app.v4.room-social.rtl .room-mic-invite-person, .app.v4.room-social.rtl .room-mic-invite-info { flex-direction: row-reverse; }
+.app.v4.room-social.rtl .room-mic-setting-label, .app.v4.room-social.rtl .room-mic-invite-name, .app.v4.room-social.rtl .room-mic-viewer-status { -unity-text-align: middle-right; }
+.app.v4.room-social.rtl Button.room-mic-invite-back { left: auto; right: 12px; }
+
+/* Patch 10.2.2 — cropped premium mic artwork. No global social/game overrides. */
+.app.v4.room-social .sheet.room-mic-settings-sheet, .app.v4.room-social .sheet.room-mic-invite-sheet {
+    background-color: #f8f0ff; border-width: 0; border-top-left-radius: 24px; border-top-right-radius: 24px;
+    padding: 6px 12px 12px 12px; max-height: 82%;
+    -unity-slice-left: 64; -unity-slice-right: 64; -unity-slice-top: 58; -unity-slice-bottom: 58; -unity-slice-scale: 0.42px;
+}
+.app.v4.room-social .room-mic-settings-sheet .room-drawer-bar, .app.v4.room-social .room-mic-invite-sheet .room-drawer-bar {
+    width: 48px; height: 10px; background-color: transparent; background-size: 100% 100%;
+}
+.app.v4.room-social .room-mic-crest { width: 220px; height: 64px; flex-shrink: 0; align-self: center; background-size: contain; margin: 0; }
+.app.v4.room-social .room-mic-art-title-row { flex-direction: row; align-items: center; justify-content: center; min-height: 40px; height: 40px; flex-shrink: 0; margin: 0 0 6px 0; }
+.app.v4.room-social .room-mic-wave { width: 29px; height: 26px; background-size: contain; flex-shrink: 0; }
+.app.v4.room-social .sheet .heading.room-mic-art-title { font-size: 23px; color: #38134f; -unity-font-style: normal; -unity-text-align: middle-center; white-space: normal; margin: 0 6px; padding: 0; flex-shrink: 1; min-width: 0; }
+.app.v4.room-social .room-mic-settings-group { background-color: transparent; padding: 0; }
+.app.v4.room-social Button.room-mic-setting-row { height: 57px; min-height: 57px; margin: 0 0 6px 0; padding: 0 13px; border-width: 0; background-color: transparent; background-size: 100% 100%; -unity-slice-left: 64; -unity-slice-right: 64; -unity-slice-top: 58; -unity-slice-bottom: 58; -unity-slice-scale: 0.40px; }
+.app.v4.room-social Button.room-mic-setting-row:hover, .app.v4.room-social Button.room-mic-setting-row:active { background-color: transparent; }
+.app.v4.room-social Button.room-mic-setting-row:active { opacity: 0.84; }
+.app.v4.room-social .room-mic-setting-label { color: #38134f; font-size: 18px; }
+.app.v4.room-social .room-mic-switch, .app.v4.room-social .room-mic-switch.room-mic-switch-on { width: 55px; height: 31px; background-color: transparent; background-size: contain; padding: 4px; }
+.app.v4.room-social .room-mic-ribbon-row { height: 52px; flex-direction: row; align-items: center; justify-content: center; flex-shrink: 0; margin: 2px 0 0 0; }
+.app.v4.room-social .room-mic-ribbon-side { flex-grow: 1; flex-shrink: 1; flex-basis: 0; height: 44px; background-size: 100% 100%; min-width: 12px; }
+.app.v4.room-social Button.room-mic-ribbon-button { width: 174px; min-width: 174px; height: 44px; min-height: 44px; flex-shrink: 0; margin: 0; padding: 0 12px; color: #ffffff; border-width: 0; background-color: transparent; background-size: 100% 100%; -unity-font-style: normal; font-size: 15px; white-space: normal; -unity-text-align: middle-center; }
+.app.v4.room-social Button.room-mic-ribbon-button:active { opacity: 0.84; }
+.app.v4.room-social Button.room-mic-ribbon-button:focus { border-width: 1px; border-color: #e7bf66; }
+.app.v4.room-social Button.room-mic-invite-back { top: 40px; }
+.app.v4.room-social .room-mic-invite-person { min-height: 84px; padding: 9px; margin: 0 0 6px 0; border-width: 0; background-color: transparent; background-size: 100% 100%; -unity-slice-left: 64; -unity-slice-right: 64; -unity-slice-top: 58; -unity-slice-bottom: 58; -unity-slice-scale: 0.42px; }
+.app.v4.room-social .room-mic-invite-avatar { width: 54px; height: 54px; border-width: 0; background-color: transparent; position: relative; }
+.app.v4.room-social .room-mic-avatar-frame { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-size: contain; }
+.app.v4.room-social .room-mic-invite-copy { margin: 0 5px; }
+.app.v4.room-social .room-mic-invite-name { font-size: 18px; color: #38134f; }
+.app.v4.room-social .room-mic-invite-id { color: #755591; }
+.app.v4.room-social .room-mic-level, .app.v4.room-social .room-mic-vip { background-color: transparent; background-size: 100% 100%; padding: 3px 8px; min-height: 20px; color: #482062; }
+.app.v4.room-social .room-mic-vip { color: #694013; }
+.app.v4.room-social .room-mic-status-row { flex-direction: row; align-items: center; min-height: 17px; }
+.app.v4.room-social.rtl .room-mic-status-row { flex-direction: row-reverse; }
+.app.v4.room-social .room-mic-eye { width: 15px; height: 14px; background-size: contain; flex-shrink: 0; margin: 0 3px; }
+.app.v4.room-social .room-mic-viewer-status { color: #755591; flex-shrink: 1; min-width: 0; }
+.app.v4.room-social Button.room-mic-invite-action { width: 88px; min-width: 88px; height: 44px; min-height: 44px; background-color: transparent; background-size: 100% 100%; border-width: 0; color: #ffffff; font-size: 15px; }
+.app.v4.room-social Button.room-mic-invite-action:hover { background-color: transparent; }
+.app.v4.room-social Button.room-mic-invite-action:active { background-color: transparent; opacity: 0.82; }
+.app.v4.room-social Button.room-mic-invite-action:disabled { background-image: none; background-color: #e9e1f2; color: #7d6c8c; opacity: 1; font-size: 13px; }
+
+.app.v4.room-social .room-mic-plus { position: absolute; width: 16px; height: 16px; top: 14px; left: 9px; background-size: contain; }
+.app.v4.room-social.rtl .room-mic-plus { left: auto; right: 9px; }
+.app.v4.room-social Button.room-mic-ribbon-button, .app.v4.room-social Button.room-mic-invite-action { padding-left: 23px; padding-right: 5px; }
+.app.v4.room-social.rtl Button.room-mic-ribbon-button, .app.v4.room-social.rtl Button.room-mic-invite-action { padding-right: 23px; padding-left: 5px; }
+.app.v4.room-social Button.room-mic-invite-action:disabled { padding-left: 4px; padding-right: 4px; }
+
+
+/* Patch 10.2.3: stable switch + one-tap admission + aligned premium header. */
+.app.v4.room-social .sheet.room-mic-settings-sheet, .app.v4.room-social .sheet.room-mic-invite-sheet {
+    background-image: none; background-color: transparent; border-width: 0; padding: 0 12px 12px 12px; overflow: visible;
+}
+.app.v4.room-social .room-mic-drawer-surface {
+    position: absolute; top: 34px; left: 0; right: 0; bottom: 0;
+    background-color: #f8f0ff; border-top-left-radius: 24px; border-top-right-radius: 24px;
+    background-size: 100% 100%; -unity-slice-left: 64; -unity-slice-right: 64; -unity-slice-top: 58; -unity-slice-bottom: 58; -unity-slice-scale: 0.42px;
+}
+.app.v4.room-social .room-mic-crest { width: 232px; max-width: 90%; height: 67px; margin: 0; align-self: center; }
+.app.v4.room-social .room-mic-settings-sheet .room-drawer-grip, .app.v4.room-social .room-mic-invite-sheet .room-drawer-grip { height: 18px; min-height: 18px; width: 96px; align-self: center; }
+.app.v4.room-social .room-mic-art-title-row { height: 40px; min-height: 40px; margin: 0 0 8px 0; }
+.app.v4.room-social .sheet .heading.room-mic-art-title { font-size: 23px; }
+.app.v4.room-social .room-mic-settings-group { padding: 0; }
+.app.v4.room-social Button.room-mic-setting-row { height: 57px; min-height: 57px; margin: 0 0 6px 0; }
+.app.v4.room-social .room-mic-switch.room-mic-switch-fallback { background-color: #d7d0df; }
+.app.v4.room-social .room-mic-switch.room-mic-switch-fallback.room-mic-switch-on { background-color: #9a6ae6; }
+.app.v4.room-social Button.room-mic-invite-back { top: 35px; }
+.app.v4.room-social .room-mic-ribbon-row { height: 52px; margin: 0; }
+.app.v4.room-social Button.room-mic-ribbon-button { width: 190px; min-width: 130px; flex-shrink: 1; }
+.app.v4.room-social .room-mic-ribbon-side { background-size: contain; height: 44px; }
+.app.v4.room-social .room-mic-tool-grid { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+.app.v4.room-social .room-mic-tool-cell { flex-direction: row; align-items: center; margin: 3px; flex-shrink: 0; }
+.app.v4.room-social Button.room-mic-tool-seat, .app.v4.room-social Button.room-mic-tool-settings { background-image: none; background-color: #f1eafa; color: #38134f; border-width: 1px; border-color: #e1d2f2; border-radius: 12px; height: 44px; min-height: 44px; min-width: 44px; margin: 0 2px; padding: 0 6px; font-size: 13px; white-space: normal; }
+.app.v4.room-social Button.room-mic-tool-seat { width: 76px; flex-direction: row; align-items: center; justify-content: center; }
+.app.v4.room-social .room-mic-tool-number { color: #38134f; margin: 0 4px; padding: 0; font-size: 14px; }
+.app.v4.room-social Button.room-mic-tool-settings { width: 44px; align-items: center; justify-content: center; }
+
+
+/* Patch 10.2.4 — shared compact artwork, layered profile tier cosmetics. */
+.app.v4.room-social .room-drawer-bar { display: none; }
+.app.v4.room-social .room-mic-settings-sheet .room-drawer-grip, .app.v4.room-social .room-mic-invite-sheet .room-drawer-grip { height: 5px; min-height: 5px; }
+.app.v4.room-social .room-mic-drawer-surface { top: 49px; }
+.app.v4.room-social .room-mic-crest { height: 67px; }
+.app.v4.room-social Button.room-mic-invite-back { top: 47px; }
+.app.v4.room-social .room-tier-frame, .app.v4.room-social .room-tier-layer { position: absolute; background-size: contain; }
+.app.v4.room-social .room-tier-layer { left: 0; top: 0; right: 0; bottom: 0; }
+.app.v4.room-social .room-mini-banner { width: 100%; flex-shrink: 0; background-color: transparent; background-size: 100% 100%; }
+.app.v4.room-social .room-tier-profile-top { position: absolute; top: 26px; left: 0; right: 0; height: 56px; background-size: contain; }
+.app.v4.room-social .room-mini-profile .room-mini-stage { overflow: visible; }
+.app.v4.room-social .room-mini-profile .room-mini-avatar { overflow: visible; }
+.app.v4.room-social .room-mic-invite-person .room-mic-invite-avatar { overflow: visible; }
+.app.v4.room-social .sheet.room-premium-managed { background-color: transparent; background-image: none; border-width: 0; overflow: visible; }
+.app.v4.room-social .room-premium-managed > .room-drawer-grip { width: 100%; height: 54px; min-height: 54px; }
+.app.v4.room-social .room-premium-crest { width: 218px; max-width: 86%; height: 54px; background-size: contain; flex-shrink: 0; }
+.app.v4.room-social .room-premium-surface { position: absolute; top: 39px; left: 0; right: 0; bottom: 0; background-color: #f8f0ff; border-top-left-radius: 22px; border-top-right-radius: 22px; background-size: 100% 100%; -unity-slice-left: 64; -unity-slice-right: 64; -unity-slice-top: 58; -unity-slice-bottom: 58; -unity-slice-scale: 0.42px; }
+.app.v4.room-social .room-premium-surface.room-premium-dark { background-color: #241333; }
+.app.v4.room-social .room-premium-managed > .heading { color: #38134f; }
+.app.v4.room-social .room-premium-managed.room-manage-tools > .heading { color: #faf9ff; }
+.app.v4.room-social .room-premium-managed.room-details-sheet Button.room-details-gear { top: 65px; }
+
+/* Keep a small safe space between tier ornaments and the username. */
+.app.v4.room-social .room-mini-profile .room-mini-stage { height: 108px; }
+/* Original utility and exit content stays legible on the shared light surface. */
+.app.v4.room-social .room-premium-managed.room-utility-sheet .room-tool-note,
+.app.v4.room-social .room-premium-managed.room-utility-sheet .room-music-empty .room-tool-title { color: #5a3b79; }
+.app.v4.room-social .room-premium-managed .room-drawer-grip { flex-shrink: 0; }
+
+
+/* Patch 10.2.5 — social identity layout and shared drawer component skin. */
+.app.v4.room-social .room-mini-profile .room-mini-banner { height: 190px; opacity: .24; background-size: 100% 100%; }
+.app.v4.room-social .room-mini-profile.room-profile-tier-1 .room-mini-banner { height: 0; }
+.app.v4.room-social .room-mini-profile .room-mini-stage { height: 108px; }
+.app.v4.room-social .room-tier-profile-top { top: 44px; left: 0; right: 0; height: 22px; overflow: visible; }
+.app.v4.room-social .room-tier-edge-line { position: absolute; left: 0; right: 0; top: 0; height: 2px; background-color: #c38cde; }
+.app.v4.room-social .room-tier-edge-3 .room-tier-edge-line, .app.v4.room-social .room-tier-edge-4 .room-tier-edge-line { background-color: #e3b456; }
+.app.v4.room-social .room-tier-edge-ornament { position: absolute; top: -20px; width: 34px; height: 42px; background-size: contain; }
+.app.v4.room-social .room-tier-edge-left { left: 3px; }
+.app.v4.room-social .room-tier-edge-right { right: 3px; }
+.app.v4.room-social .room-tier-edge-4 .room-tier-edge-ornament { width: 43px; height: 45px; }
+.app.v4.room-social .room-mini-profile Button.room-mini-more { left: auto; right: 8px; top: 55px; background-color: transparent; background-image: none; border-width: 0; border-radius: 0; }
+.app.v4.room-social .room-mini-profile Button.room-mini-more:focus { border-width: 1px; border-color: #ae83db; border-radius: 8px; }
+.app.v4.room-social .room-mini-profile .room-mini-name { font-size: 20px; -unity-font-style: normal; height: 29px; min-height: 29px; }
+.app.v4.room-social.naskh-ui .room-mini-profile .room-mini-name { font-size: 22px; }
+.app.v4.room-social .room-mini-profile Button.room-mini-id-row { height: 24px; min-height: 24px; }
+.app.v4.room-social .room-mini-profile .room-mini-metrics { margin: 3px 0 9px 0; }
+
+/* The same approved mic row art for management, people and state controls.
+   Keep primary action, navigation and destructive action semantics distinct. */
+.app.v4.room-social .sheet.room-premium-managed { padding: 8px 12px 12px 12px; }
+.app.v4.room-social .room-premium-managed > .heading,
+.app.v4.room-social .room-premium-managed.room-manage-tools > .heading { color: #38134f; font-size: 23px; -unity-font-style: normal; -unity-text-align: middle-center; height: 40px; min-height: 40px; margin: 0 40px 8px 40px; padding: 0; }
+.app.v4.room-social .room-premium-managed .room-manage-group { background-color: transparent; padding: 0; }
+.app.v4.room-social .room-premium-managed Button.room-manage-row,
+.app.v4.room-social .room-premium-managed .room-manage-person,
+.app.v4.room-social .room-premium-managed .room-manage-card,
+.app.v4.room-social .room-premium-managed Button.room-audience-row,
+.app.v4.room-social .room-premium-managed Button.room-mic-tool-seat,
+.app.v4.room-social .room-premium-managed Button.room-mic-tool-settings {
+    background-color: transparent; background-image: url("../../Resources/JalsaMicArt/row-surface.png"); background-size: 100% 100%;
+    -unity-slice-left: 64; -unity-slice-right: 64; -unity-slice-top: 58; -unity-slice-bottom: 58; -unity-slice-scale: 0.40px;
+    border-width: 0; border-radius: 0;
+}
+.app.v4.room-social .room-premium-managed Button.room-manage-row,
+.app.v4.room-social .room-premium-managed Button.room-audience-row { height: 52px; min-height: 52px; margin: 0 0 5px 0; padding: 0 12px; }
+.app.v4.room-social .room-premium-managed Button.room-manage-row:hover,
+.app.v4.room-social .room-premium-managed Button.room-manage-row:active { background-color: transparent; }
+.app.v4.room-social .room-premium-managed Button.room-manage-row:active { opacity: .84; }
+.app.v4.room-social .room-premium-managed Button.room-manage-row:disabled { opacity: .48; }
+.app.v4.room-social .room-premium-managed .room-manage-label,
+.app.v4.room-social .room-premium-managed.room-manage-tools .room-manage-label { color: #38134f; font-size: 18px; -unity-font-style: normal; }
+.app.v4.room-social .room-premium-managed .room-manage-danger .room-manage-label { color: #b93543; }
+.app.v4.room-social .room-premium-managed .room-manage-name { font-size: 17px; -unity-font-style: normal; color: #342440; }
+.app.v4.room-social .room-premium-managed .room-manage-note,
+.app.v4.room-social .room-premium-managed.room-manage-tools .room-manage-note { color: #71617d; }
+.app.v4.room-social .room-premium-managed .room-manage-tabs { border-bottom-color: #e4d3ee; }
+.app.v4.room-social .room-premium-managed Button.room-manage-tab { color: #78658d; }
+.app.v4.room-social .room-premium-managed Button.room-manage-selected { color: #7543b1; border-bottom-color: #a06be0; }
+.app.v4.room-social .room-premium-managed .room-manage-grid .room-tool-circle { background-color: #8952c7; }
+.app.v4.room-social .room-premium-managed.room-manage-tools .room-tool-label { color: #49305e; }
+.app.v4.room-social .room-premium-managed Button.room-utility-primary,
+.app.v4.room-social .room-premium-managed Button.primary,
+.app.v4.room-social .room-premium-managed Button.secondary {
+    background-image: url("../../Resources/JalsaMicArt/invite-button.png"); background-size: 100% 100%; background-color: transparent;
+    -unity-slice-left: 60; -unity-slice-right: 60; -unity-slice-top: 32; -unity-slice-bottom: 32; -unity-slice-scale: 0.40px;
+    border-width: 0; color: #ffffff; -unity-font-style: normal;
+}
+.app.v4.room-social .room-premium-managed Button.primary:disabled,
+.app.v4.room-social .room-premium-managed Button.secondary:disabled { opacity: .48; }
+.app.v4.room-social .room-premium-managed Button.room-manage-confirm-button { background-image: none; background-color: #b93543; color: white; }
+.app.v4.room-social .room-premium-managed .room-tool-note,
+.app.v4.room-social .room-premium-managed .room-exit-copy { color: #71617d; }
+.app.v4.room-social .room-premium-managed .room-exit-label { color: #49305e; }
+.app.v4.room-social .room-premium-managed Button.room-exit-choice { background-color: #8952c7; }
+.app.v4.room-social .room-premium-managed Button.room-leave-choice { background-color: #b93543; }
+
+
+/* 10.2.6 — one social material family. Derivatives of approved mic art, live labels.
+   Do not style the game table, portal, or legacy social screens. */
+.app.v4.room-social .room-mini-profile .room-mini-banner { opacity: .46; }
+.app.v4.room-social .room-mini-profile .room-mini-metrics { margin: 3px 0 7px 0; }
+.app.v4.room-social .room-mini-metric { background-color: transparent; background-size: 100% 100%; height: 22px; min-height: 22px; padding: 0 7px; border-width: 0; -unity-slice-left: 65; -unity-slice-right: 65; -unity-slice-top: 45; -unity-slice-bottom: 45; -unity-slice-scale: 0.14px; }
+.app.v4.room-social .room-mini-metric-relationships { background-image: url("../../Resources/JalsaMicArt/social-chip-relationships.png"); }
+.app.v4.room-social .room-mini-metric-gifts { background-image: url("../../Resources/JalsaMicArt/social-chip-gifts.png"); }
+.app.v4.room-social .room-mini-metric-achievements { background-image: url("../../Resources/JalsaMicArt/social-chip-achievements.png"); }
+.app.v4.room-social .room-mini-metric-level { background-image: url("../../Resources/JalsaMicArt/social-chip-level.png"); }
+.app.v4.room-social .room-mini-metric-vip { background-image: url("../../Resources/JalsaMicArt/social-chip-vip.png"); }
+
+.app.v4.room-social .room-mini-metric-value { -unity-font-style: normal; }
+.app.v4.room-social .room-mini-tile { height: 60px; background-color: transparent; border-width: 0; -unity-slice-left: 64; -unity-slice-right: 64; -unity-slice-top: 58; -unity-slice-bottom: 58; -unity-slice-scale: 0.36px; }
+.app.v4.room-social .room-mini-tiles { height: 66px; min-height: 66px; }
+.app.v4.room-social .room-mini-tile-icon { width: 36px; height: 36px; background-image: url("../../Resources/JalsaMicArt/invite-button.png"); background-size: 100% 100%; background-color: transparent; }
+.app.v4.room-social .room-mini-tile-achievements .room-mini-tile-icon { background-image: url("../../Resources/JalsaMicArt/social-chip-achievements.png"); }
+.app.v4.room-social .room-mini-tile-gifts .room-mini-tile-icon { background-image: url("../../Resources/JalsaMicArt/social-chip-gifts.png"); }
+.app.v4.room-social .room-mini-tile-relationships .room-mini-tile-icon { background-image: url("../../Resources/JalsaMicArt/social-chip-relationships.png"); }
+.app.v4.room-social .room-mini-tile-label, .app.v4.room-social .room-mini-tile-value { color: #48265c; -unity-font-style: normal; }
+.app.v4.room-social .room-mini-tile-value { color: #73558a; }
+.app.v4.room-social Button.room-mini-action .room-mini-action-label { color: #654a82; }
+/* Two-line picker rows; 44-unit action stays reachable. Native vertical scrolling retained. */
+.app.v4.room-social .room-mic-invite-person { height: 64px; min-height: 64px; padding: 3px 7px; margin: 0 0 3px 0; }
+.app.v4.room-social .room-mic-invite-avatar { width: 48px; height: 48px; }
+.app.v4.room-social .room-mic-invite-copy { margin: 0 5px; }
+.app.v4.room-social .room-mic-invite-name { font-size: 17px; height: 24px; min-height: 24px; }
+.app.v4.room-social .room-mic-invite-info { flex-wrap: nowrap; height: 22px; min-height: 22px; }
+.app.v4.room-social .room-mic-invite-id { flex-shrink: 1; min-width: 0; white-space: nowrap; font-size: 11px; }
+.app.v4.room-social .room-mic-invite-info .room-mini-metric { height: 18px; min-height: 18px; min-width: 34px; margin: 0 2px; padding: 0 3px; }
+.app.v4.room-social .room-mic-invite-info .room-mini-metric-value { font-size: 11px; margin: 0 1px; }
+.app.v4.room-social Button.room-mic-invite-action, .app.v4.room-social.rtl Button.room-mic-invite-action { width: 84px; min-width: 84px; height: 44px; min-height: 44px; padding: 0 4px; }
+.app.v4.room-social .room-mic-invite-sheet .room-manage-scroll, .app.v4.room-social .room-game-invite-sheet .room-manage-scroll { min-height: 0; }
+/* Same material for details, administration, tools and room utility cards. */
+.app.v4.room-social .room-premium-managed .room-details-section,
+.app.v4.room-social .room-premium-managed .room-editor-hero,
+.app.v4.room-social .room-premium-managed .room-share-card,
+.app.v4.room-social .room-premium-managed .room-music-empty {
+    background-image: url("../../Resources/JalsaMicArt/row-surface.png"); background-size: 100% 100%; background-color: transparent;
+    -unity-slice-left: 64; -unity-slice-right: 64; -unity-slice-top: 58; -unity-slice-bottom: 58; -unity-slice-scale: 0.40px;
+    border-width: 0; border-radius: 0; padding: 8px 12px;
+}
+.app.v4.room-social .room-premium-managed .room-details-section { margin-bottom: 6px; }
+.app.v4.room-social .room-premium-managed .room-details-achievements { background-image: url("../../Resources/JalsaMicArt/social-card-achievements.png"); }
+.app.v4.room-social .room-premium-managed .room-details-section-title { color: #48265c; -unity-font-style: normal; }
+.app.v4.room-social .room-premium-managed Button.room-details-share,
+.app.v4.room-social .room-premium-managed .room-manage-grid .room-tool-circle {
+    background-image: url("../../Resources/JalsaMicArt/invite-button.png"); background-size: 100% 100%; background-color: transparent; border-width: 0;
+    -unity-slice-left: 65; -unity-slice-right: 65; -unity-slice-top: 45; -unity-slice-bottom: 45; -unity-slice-scale: 0.25px;
+}
+.app.v4.room-social .room-premium-managed Button.room-details-share { min-width: 116px; padding: 0 12px; }
+.app.v4.room-social .room-premium-managed .room-details-share-label { -unity-font-style: normal; }
+.app.v4.room-social .room-premium-managed .room-tool-title { color: #48265c; }
+.app.v4.room-social .room-premium-managed .room-tool-sub { color: #755591; }
+
+.app.v4.room-social .room-social-medallion { background-color: transparent; background-size: 100% 100%; flex-shrink: 0; align-items: center; justify-content: center; border-width: 0; border-radius: 10px; -unity-slice-left: 65; -unity-slice-right: 65; -unity-slice-top: 45; -unity-slice-bottom: 45; -unity-slice-scale: 0.25px; }
+.app.v4.room-social .room-social-medallion-achievements { background-image: url("../../Resources/JalsaMicArt/social-chip-achievements.png"); }
+.app.v4.room-social .room-social-medallion-gifts { background-image: url("../../Resources/JalsaMicArt/social-chip-gifts.png"); }
+.app.v4.room-social .room-social-medallion-relationships { background-image: url("../../Resources/JalsaMicArt/social-chip-relationships.png"); }
+.app.v4.room-social .room-social-medallion-vip { background-image: url("../../Resources/JalsaMicArt/social-chip-vip.png"); }
+.app.v4.room-social .room-social-medallion-level { background-image: url("../../Resources/JalsaMicArt/social-chip-level.png"); }
+
+.app.v4.room-social .room-mic-invite-sheet Button.room-mic-invite-action { padding-left: 22px; padding-right: 5px; }
+.app.v4.room-social.rtl .room-mic-invite-sheet Button.room-mic-invite-action { padding-right: 22px; padding-left: 5px; }
+.app.v4.room-social .room-mic-invite-sheet Button.room-mic-invite-action:disabled, .app.v4.room-social.rtl .room-mic-invite-sheet Button.room-mic-invite-action:disabled { padding: 0 4px; }
+.app.v4.room-social .room-premium-managed Button.room-details-face { overflow: visible; position: relative; }
+
+/* 10.2.7 — independent details viewport and distinct tier artwork. */
+.app.v4.room-social .sheet.room-details-sheet { height: 68%; max-height: 88%; }
+.app.v4.room-social .sheet.room-member-list-sheet { height: 62%; max-height: 88%; }
+.app.v4.room-social .room-details-sheet .room-details-faces { flex-wrap: nowrap; height: 36px; min-height: 36px; flex-shrink: 0; padding: 0; }
+.app.v4.room-social .room-details-member-face { width: 36px; height: 36px; flex-shrink: 0; margin: 0 3px; align-items: center; justify-content: center; }
+.app.v4.room-social .room-member-list-sheet .room-registered-member { min-height: 48px; margin: 0 0 4px 0; }
+.app.v4.room-social .room-mini-profile .room-mini-banner { opacity: 1; }
+.app.v4.room-social .room-tier-profile-top { top: 13px; height: 64px; }
+.app.v4.room-social .room-tier-edge-art { position: absolute; top: 0; width: 45%; height: 64px; background-size: 100% 100%; }
+.app.v4.room-social .room-tier-edge-art.room-tier-edge-left { left: 0; }
+.app.v4.room-social .room-tier-edge-art.room-tier-edge-right { right: 0; }
+
+/* Patch 10.3: management directory only; independent bounded list viewport. */
+.app.v4.room-social .sheet.room-directory-sheet { height: 78%; max-height: 88%; }
+.app.v4.room-social .room-directory-sheet .room-directory-list { flex-grow: 1; flex-basis: 0; flex-shrink: 1; min-height: 0; margin: 4px 0; }
+.app.v4.room-social .room-directory-sheet .room-directory-filter { height: 40px; min-height: 40px; flex-shrink: 0; }
+.app.v4.room-social .room-directory-sheet #room-directory-search { height: 40px; min-height: 40px; flex-shrink: 0; margin-bottom: 4px; }
+.app.v4.room-social .room-directory-sheet Button.room-directory-row { height: 56px; min-height: 56px; max-height: 56px; margin: 4px 0; }
+.app.v4.room-social .room-directory-sheet .room-directory-line { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.app.v4.room-social .room-directory-sheet .room-audit-row { height: 78px; min-height: 78px; max-height: 78px; margin: 4px 0; }
+
+/* 10.4: compact inline chat controls; existing room art remains unchanged. */
+.app.v4.room-social Button.room-chat-avatar { width: 30px; height: 30px; min-width: 30px; min-height: 30px; padding: 0; margin: 0; border-width: 0; background-color: transparent; align-items: center; justify-content: center; flex-shrink: 0; }
+
+/* 10.4.1: compact four-action footer and one inline mention, no new artwork. */
+.app.v4.room-social Button.room-mini-action, .app.v4.room-social.rtl Button.room-mini-action { flex-direction: column; padding: 1px 2px; }
+.app.v4.room-social Button.room-mini-action .room-mini-action-label, .app.v4.room-social.naskh-ui Button.room-mini-action .room-mini-action-label { font-size: 12px; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.app.v4.room-social.naskh-ui Button.room-mini-action .room-mini-action-label { font-size: 16px; }
+.room-chat-pencil-decoration { margin: 0 3px; }
+.app.v4.room-social .room-chat-mention-prefix { color: #ffd34e; font-size: 14px; max-width: 34%; min-width: 0; flex-shrink: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin: 0 2px; }
+.app.v4.room-social .room-chat-entry > Button#room-chat-mention-clear { width: 22px; min-width: 22px; padding: 0; }
+.room-chat-message-body { flex-direction: row; flex-wrap: wrap; align-items: center; min-width: 0; }
+.app.v4.room-social.rtl .room-chat-message-body { flex-direction: row-reverse; }
+.app.v4.room-social .room-chat-message-body .wire-message { flex-shrink: 1; min-width: 0; max-width: 100%; }
+.app.v4.room-social Button.room-chat-mention-link { background-color: transparent; background-image: none; border-width: 0; border-radius: 0; color: #ffd34e; font-size: 14px; margin: 0; padding: 0 2px; min-height: 24px; min-width: 0; max-width: 100%; flex-shrink: 1; white-space: normal; -unity-text-align: middle-left; }
+.app.v4.room-social Button.room-chat-mention-link.room-type-arabic { font-size: 17px; }
+
+.app.v4.room-social .room-unique-tools-grid Button.room-tool-tile { width: 50%; }
+.app.v4.room-social Label.room-audience-more { -unity-text-align: middle-center; flex-shrink: 0; }
+
+/* 10.4.2: compact, shadow-free room controls; no table/portal geometry changes. */
+.app.v4.room-social .room-premium-managed .room-manage-group { margin: 0 0 4px 0; }
+.app.v4.room-social .room-premium-managed Button.room-manage-row,
+.app.v4.room-social .room-premium-managed Button.room-audience-row { height: 44px; min-height: 44px; margin: 0 0 4px 0; padding: 0 9px; }
+.app.v4.room-social .room-premium-managed .room-manage-person,
+.app.v4.room-social .room-premium-managed .room-manage-card,
+.app.v4.room-social .room-premium-managed .room-details-section { margin: 0 0 6px 0; padding: 6px 8px; }
+.app.v4.room-social .room-premium-managed .room-manage-person { min-height: 52px; }
+.app.v4.room-social .room-premium-managed .room-details-hero { min-height: 68px; padding: 6px 8px; margin-bottom: 6px; }
+.app.v4.room-social .room-premium-managed .room-details-section-title { margin-bottom: 4px; }
+.app.v4.room-social .room-premium-managed .room-manage-label { font-size: 16px; }
+.app.v4.room-social .room-settings-sheet .room-manage-group { margin-bottom: 4px; }
+.app.v4.room-social Button.room-mic-setting-row { height: 48px; min-height: 48px; margin-bottom: 4px; padding: 0 9px; }
+.app.v4.room-social .room-mic-invite-person { height: 56px; min-height: 56px; padding: 2px 6px; margin: 0 0 4px 0; }
+.app.v4.room-social .room-mic-invite-person .room-mic-invite-avatar { width: 44px; height: 44px; }
+.app.v4.room-social .room-mic-invite-name { font-size: 16px; height: 22px; min-height: 22px; }
+.app.v4.room-social .room-mic-invite-info { height: 20px; min-height: 20px; }
+.app.v4.room-social .sheet.room-mic-invite-sheet, .app.v4.room-social .sheet.room-game-invite-sheet { height: 70%; max-height: 88%; }
+.app.v4.room-social .sheet.room-mic-tool-sheet { height: 56%; max-height: 88%; }
+.app.v4.room-social .room-mini-profile .room-mini-metrics { margin: 2px 0 5px 0; }
+.app.v4.room-social .room-mini-profile .room-mini-tile { margin: 0 3px; }
+.app.v4.room-social .room-mic-ribbon-row { height: 48px; margin: 0; }
+.app.v4.room-social .room-identity-sheet .field-label { height: 20px; min-height: 20px; margin: 4px 0 2px 0; padding: 0; }
+.app.v4.room-social .room-identity-sheet .room-editor-hero { height: 64px; min-height: 64px; padding: 6px 8px; margin-bottom: 4px; }
+.app.v4.room-social .room-identity-sheet .room-editor-cover { width: 44px; height: 44px; }
+.app.v4.room-social .room-identity-sheet .room-editor-note { margin: 0 0 4px 0; }
+.app.v4.room-social .room-identity-sheet TextField, .app.v4.room-social .room-directory-sheet TextField { height: 44px; min-height: 44px; margin: 0 0 4px 0; padding: 0; flex-shrink: 0; }
+.app.v4.room-social .room-identity-sheet TextField.room-compact-multiline { height: 88px; min-height: 88px; }
+.app.v4.room-social .sheet TextField .unity-base-text-field__input, .app.v4.room-social .sheet TextField .unity-text-field__input {
+    background-image: none; background-color: #f8f0fc; border-width: 1px; border-color: #e2cfee; border-radius: 12px; padding: 7px 10px; margin: 0; color: #48275c; font-size: 15px;
+    --unity-selection-color: #d9b5f4;
+}
+.app.v4.room-social .sheet TextField .unity-text-element { background-color: transparent; color: #48275c; font-size: 15px; }
+.app.v4.room-social .sheet TextField .unity-base-text-field__input:focus { border-color: #a46cde; background-color: #fcf8ff; }
+.app.v4.room-social .sheet TextField .unity-base-text-field__input--placeholder { color: #94819f; }
+.app.v4.room-social .room-identity-sheet .room-private-toggle { min-height: 44px; margin: 4px 0; padding: 4px 8px; background-color: #f0e5f8; border-radius: 10px; }
+.app.v4.room-social .sheet Toggle .unity-toggle__checkmark { background-image: url("../../Resources/JalsaMicArt/switch-off.png"); background-size: contain; background-color: transparent; border-width: 0; width: 48px; height: 26px; }
+.app.v4.room-social .sheet Toggle:checked .unity-toggle__checkmark { background-image: url("../../Resources/JalsaMicArt/switch-on.png"); background-color: transparent; border-width: 0; }
+.app.v4.room-social .room-identity-sheet Button.room-save-button { height: 44px; min-height: 44px; margin: 4px 0; }
+.app.v4.room-social .room-chat-entry { height: 36px; border-width: 1px; border-color: rgba(193,155,231,.65); border-radius: 15px; background-color: rgba(44,29,62,.88); }
+.app.v4.room-social .room-chat-editing .room-chat-entry { border-color: #b987ed; background-color: #3e2b55; }
+.app.v4.room-social .room-chat-mention-suggestions { max-height: 132px; flex-shrink: 1; min-height: 0; background-color: #382749; border-radius: 10px; padding: 2px 4px; margin: 0 0 4px 0; }
+.app.v4.room-social Button.room-mention-suggestion { flex-direction: row; align-items: center; justify-content: flex-start; min-height: 44px; height: 44px; padding: 2px 8px; margin: 0 0 2px 0; background-image: none; background-color: #48345d; border-width: 0; border-radius: 8px; }
+.app.v4.room-social.rtl Button.room-mention-suggestion { flex-direction: row-reverse; }
+.app.v4.room-social .room-mention-suggestion-name { color: #f4e6ff; font-size: 15px; margin: 0 7px; }
+.app.v4.room-social .room-settings-banner-art { width: 52px; height: 32px; border-radius: 8px; background-color: #e7d7f3; align-items: center; justify-content: center; overflow: hidden; }
+.app.v4.room-social .room-details-banner { height: 100px; min-height: 100px; border-radius: 10px; overflow: hidden; margin-bottom: 6px; }
+.app.v4.room-social .room-photo-preview { width: 100%; height: 168px; min-height: 168px; align-items: center; justify-content: center; margin-bottom: 4px; }
+.app.v4.room-social .room-photo-actions { flex-direction: row; margin-top: 4px; }
+.app.v4.room-social .room-photo-actions Button { flex-grow: 1; flex-basis: 0; min-height: 44px; margin: 0 2px; }
+
+.app.v4.room-social .sheet.room-photo-sheet { height: 370px; max-height: 88%; }
+.app.v4.room-social .room-premium-managed .room-manage-grid Button.room-tool-tile { height: 68px; min-height: 68px; }
+.app.v4.room-social .room-premium-managed .room-manage-grid .room-tool-circle { width: 40px; height: 40px; margin-bottom: 2px; }
+.app.v4.room-social .room-premium-managed .room-share-card, .app.v4.room-social .room-premium-managed .room-music-empty { padding: 6px 8px; margin-bottom: 4px; }
+.app.v4.room-social .room-premium-managed Button.room-utility-primary { margin-top: 4px; }
+.app.v4.room-social .room-settings-sheet .room-settings-cover-art, .app.v4.room-social .room-header-cover, .app.v4.room-social .room-editor-cover { overflow: hidden; }
+.app.v4.room-social .room-premium-managed Button.ref-message-row { margin: 0 0 4px 0; min-height: 52px; background-image: none; background-color: #f0e5f8; border-width: 1px; border-color: #e5d4ef; border-radius: 10px; }
+.app.v4.room-social .room-identity-sheet .room-private-toggle .unity-toggle__text { color: #50345f; }
+
+.app.v4.room-social .sheet.room-messages-sheet { height: 65%; max-height: 88%; }
+
+.app.v4.room-social .room-incoming-invite { padding: 8px; border-radius: 12px; border-width: 1px; border-color: #e5d4ef; background-color: #faf4fd; }
+.app.v4.room-social .room-incoming-invite .ref-invite-actions > Button { background-image: none; min-height: 44px; margin: 0 2px; border-width: 0; }
+.app.v4.room-social .room-incoming-invite .ref-invite-actions > Button.primary { background-color: #9d61dc; color: white; }
+.app.v4.room-social .room-incoming-invite .ref-invite-actions > Button.secondary { background-color: #eee2f8; color: #50345f; }
+.app.v4.room-social .room-photo-preview { flex-shrink: 1; min-height: 0; }
+
+/* 10.4.5 — native Unity 6.3 aspect ratio, flush portrait cards, no geometry callbacks. */
+.app.v4.room-social .room-unique-tools-grid.room-tools-three Button.room-tool-tile { width: 33.333%; }
+.app.v4.room-social .sheet.room-background-picker { height: 86%; max-height: 88%; }
+.app.v4.room-social .room-bg-row { width: 100%; flex-direction: row; flex-shrink: 0; align-items: flex-start; justify-content: space-between; margin-bottom: 4px; }
+.app.v4.room-social.rtl .room-bg-row { flex-direction: row-reverse; }
+.app.v4.room-social .room-background-picker Button.room-bg-card {
+    position: relative; width: 32.5%; min-width: 0; max-width: none;
+    flex-grow: 0; flex-basis: auto; flex-shrink: 0; height: auto; min-height: 0; max-height: none;
+    aspect-ratio: 0.45; align-self: flex-start; overflow: hidden;
+    margin: 0; padding: 0; background-image: none; background-color: transparent;
+    border-width: 0; border-radius: 9px;
+}
+.app.v4.room-social .room-background-picker Button.room-bg-card:disabled { opacity: 1; }
+.app.v4.room-social .room-bg-preview { position: absolute; left: 0; right: 0; top: 0; bottom: 0; margin: 0; padding: 0; background-size: contain; background-position: center; background-repeat: no-repeat; background-color: transparent; border-radius: 9px; overflow: hidden; }
+.app.v4.room-social .room-bg-locked .room-bg-preview { -unity-background-image-tint-color: #92909f; }
+.app.v4.room-social .room-bg-status { position: absolute; right: 5px; top: 5px; width: 26px; height: 26px; border-radius: 13px; background-color: rgba(27,19,39,.78); align-items: center; justify-content: center; }
+.app.v4.room-social .room-bg-status.room-bg-check { background-color: #29a567; }
+
+/* 10.5.2: compact settings + SUGO-inspired tool tabs. All heights are independent of content geometry. */
+.app.v4.room-social .room-settings-sheet .room-settings-hero { height: 54px; min-height: 54px; padding: 4px 8px; margin: 0 0 4px 0; flex-shrink: 0; }
+.app.v4.room-social .room-settings-sheet .room-settings-name { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.app.v4.room-social .room-settings-sheet Button.room-settings-id-copy { flex-direction: row; justify-content: flex-start; align-items: center; align-self: flex-start; height: 24px; min-height: 24px; margin: 0; padding: 0 2px; background-image: none; background-color: transparent; border-width: 0; }
+.app.v4.room-social.rtl .room-settings-sheet Button.room-settings-id-copy { align-self: flex-end; }
+.app.v4.room-social .room-settings-id-text { font-size: 11px; color: #78668b; margin: 0 4px 0 0; padding: 0; }
+.app.v4.room-social .room-settings-photo-group { flex-shrink: 0; margin: 0; padding: 0; }
+.app.v4.room-social .room-settings-sheet TextField.room-compact-multiline { height: 72px; min-height: 72px; }
+.app.v4.room-social .room-identity-sheet TextField.room-compact-input { flex-shrink: 0; margin: 0 0 4px 0; }
+.app.v4.room-social .room-tools-tabs { flex-direction: row; height: 34px; min-height: 34px; flex-shrink: 0; margin: 0 0 4px 0; }
+.app.v4.room-social.rtl .room-tools-tabs { flex-direction: row-reverse; }
+.app.v4.room-social Button.room-tools-tab { flex-grow: 1; flex-basis: 0; min-width: 0; height: 34px; min-height: 34px; margin: 0; padding: 0 2px; background-image: none; background-color: transparent; border-width: 0; border-bottom-width: 2px; border-bottom-color: #e2d3ed; border-radius: 0; color: #806c92; font-size: 15px; -unity-font-style: normal; }
+.app.v4.room-social Button.room-tools-tab.room-tools-tab-selected { border-bottom-width: 2px; border-bottom-color: #9b60d7; color: #593581; }
+.app.v4.room-social .room-premium-managed .room-tools-compact-grid { justify-content: center; }
+.app.v4.room-social .room-premium-managed .room-tools-compact-grid Button.room-tool-tile { width: 33.333%; height: 68px; min-height: 68px; flex-shrink: 0; padding: 2px 2px; margin: 0; justify-content: flex-start; align-items: center; }
+.app.v4.room-social .room-premium-managed .room-tools-compact-grid .room-tool-circle { width: 36px; height: 36px; min-width: 36px; min-height: 36px; border-radius: 18px; background-image: url("../../Resources/JalsaMicArt/invite-button.png"); background-size: 100% 100%; background-color: #8952c7; -unity-background-image-tint-color: #ffffff; border-width: 0; margin: 0 0 2px 0; }
+.app.v4.room-social .room-premium-managed .room-tools-compact-grid .room-tool-circle.room-tool-active { background-color: #7542b0; -unity-background-image-tint-color: #dfc7ff; }
+.app.v4.room-social .room-premium-managed .room-tools-compact-grid .room-tool-label { color: #624b75; font-size: 12px; height: 28px; min-height: 28px; max-width: 100%; white-space: normal; -unity-text-align: upper-center; -unity-font-style: normal; margin: 0; padding: 0; }
+.app.v4.room-social.naskh-ui .room-premium-managed .room-tools-compact-grid .room-tool-label { font-size: 14px; }
+.app.v4.room-social.naskh-ui Button.room-tools-tab { font-size: 17px; }
+
+/* 10.5.3 — compact room chrome; visual size is independent of button hit area. */
+.app.v4.room-social .chatbar > Button.room-line-button { width: 36px; min-width: 36px; height: 40px; min-height: 40px; margin: 0; }
+.app.v4.room-social .chatbar > Button.room-gift-button { width: 36px; min-width: 36px; }
+.app.v4.room-social .room-chat-entry > Button.room-line-button { margin: 0; flex-shrink: 0; }
+.app.v4.room-social .room-premium-managed .room-tools-compact-grid { margin: 2px 0; }
+
+/* 10.5.4 — social typography, restrained motion and compact lobby. No new artwork. */
+.app.v4.room-social .room-identity-toolbar .room-header-cover { width: 30px; height: 30px; overflow: visible; }
+.app.v4.room-social .room-chat-input .unity-text-element.room-type-arabic { font-size: 17px; }
+.app.v4.room-social .room-chat-mention-prefix.room-type-arabic { font-size: 17px; }
+.app.v4.room-social .room-chat-system-note { color: #83e9bd; background-color: rgba(17,13,29,.74); border-radius: 8px; font-size: 13px; white-space: normal; padding: 4px 7px; margin: 2px 0; flex-shrink: 0; -unity-text-align: middle-left; }
+.app.v4.room-social .room-chat-welcome-note { color: #f1deaa; }
+.app.v4.room-social .room-chat-system-note.room-type-arabic { font-size: 16px; }
+.app.v4.room-social.rtl .room-chat-system-note { -unity-text-align: middle-right; }
+.app.v4.room-social Button.room-tool-tile .room-tool-circle { transition-property: -unity-background-image-tint-color; transition-duration: 90ms; transition-timing-function: ease-out; }
+.app.v4.room-social Button.room-tool-tile:active .room-tool-circle { -unity-background-image-tint-color: #d9baf7; }
+.app.v4.room-social Button.room-tools-tab { transition-property: color, border-bottom-color; transition-duration: 140ms; transition-timing-function: ease-out; }
+
+.app.v4.room-social.table-lobby .room-table { height: 420px; }
+.app.v4.room-social Button.room-line-button { transition-property: background-color; transition-duration: 90ms; transition-timing-function: ease-out; }
+.app.v4.room-social Button.room-line-button:active { background-color: rgba(149,97,202,.36); }
+
+/* 10.5.5: fit both identity lines inside the approved 48-unit toolbar.
+   Native Label default margins/font metrics had pushed the Latin ID under the table. */
+.app.v4.room-social .room-toolbar-copy { height: 44px; min-height: 44px; justify-content: center; }
+.app.v4.room-social .room-toolbar-name { height: 26px; min-height: 26px; margin: 0; padding: 0; flex-shrink: 0; -unity-text-align: middle-left; }
+.app.v4.room-social .room-toolbar-id { height: 18px; min-height: 18px; margin: 0; padding: 0; flex-shrink: 0; -unity-text-align: middle-left; }
+.app.v4.room-social.rtl .room-toolbar-name, .app.v4.room-social.rtl .room-toolbar-id { -unity-text-align: middle-right; }

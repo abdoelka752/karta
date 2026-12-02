@@ -1,0 +1,1479 @@
+{
+  "asset_urls": [
+    {
+      "dex": "classes3.dex",
+      "url": "https://activity-h5-test.voicemaker.media/ActivityProjectStatic/image/202505_Anniversary/op_v4.mp4"
+    },
+    {
+      "dex": "classes3.dex",
+      "url": "https://oss-public-resources.micoworld.net/socialgame/ludo/client/2023/01/06/c54e7625466082ddbdd6db01d167db2e.zip"
+    }
+  ],
+  "classes": [
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.android.databinding.ActivityTestPagBinding"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.android.databinding.EnterViewSvipBinding"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.android.databinding.EnterViewVipBinding"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.android.databinding.FragmentPtRoomRankPageBinding"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.android.databinding.LayoutImageDownloadViewBinding"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.android.databinding.LayoutPtroomEmojipanelEmojiPagingBinding"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.android.databinding.LayoutPtroomNewGiftpanelGiftsPagingBinding"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$PaginalAdapter$ViewHolder$a"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$PaginalAdapter$ViewHolder$playPagEffect$1"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$PaginalAdapter$ViewHolder"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$PaginalAdapter"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.main.MainPageDelegate$b"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.main.MainPageDelegate"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.main.equipment.utils.BubbleDownLoadProgressHandler$Result"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.main.equipment.utils.CarDownLoadProgressHandler$Result"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadBubbleKt"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadCarKt"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.main.equipment.utils.PreloadDownloadHandler$Result"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.main.taskfloatview.WidgetPagLoader$load$2"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.main.taskfloatview.WidgetPagLoader"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.protobuf.PbServiceAccount$GetSignUpPageReq$Builder"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.protobuf.PbServiceAccount$GetSignUpPageReq"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.protobuf.PbServiceAccount$GetSignUpPageRsp"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$LoginRegisterPageConfig$Builder"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$LoginRegisterPageConfig"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$AtUserInfo$Builder"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$AtUserInfo"
+    },
+    {
+      "dex": "classes2.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc$SvipServiceStub"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.android.databinding.ActivityTestVerticalPageScrollBinding"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.android.databinding.IncludeLoginNewPageBgBinding"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.android.databinding.SVipTipDialogBinding"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.main.equipment.api.ApiEquipmentService$VipExpCardResult"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.main.equipment.api.ApiEquipmentService$VipExpCardUseResult"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.main.equipment.fragment.EquipmentVipExpCardFragment"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.main.equipment.utils.BubbleDownLoadProgressHandler$Result"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.main.equipment.utils.CarDownLoadProgressHandler$Result"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadBubbleKt"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadCarKt"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.main.equipment.utils.PreloadDownloadHandler$Result"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$SVIPUpgradeRewardNty$Builder"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$SVIPUpgradeRewardNty"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.sys.outpage.InterestSelectionActivity$a"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.sys.outpage.InterestSelectionActivity"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.sys.outpage.OutPageDynamicLinkActivity"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.sys.outpage.TransferActivity$a"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.sys.outpage.TransferActivity$getRoomInfo$1"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.sys.outpage.TransferActivity"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.sys.outpage.api.ApiRoomTransferService$a"
+    },
+    {
+      "dex": "classes3.dex",
+      "class": "com.voicemaker.sys.outpage.api.ApiRoomTransferService"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.DialogSvipUpgradeTipBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.DialogVipExpCardEquippedBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.FragmentFunctionGuardPageBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.FragmentTestVerticalPageScrollBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemEquipmentVipExpCardBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemFamilyGuidePagerBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemGiftWishPagerBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemGiveVipExperienceCardSendBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemLayoutGiveVipExperienceCardRecvBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemLayoutGiveVipExperienceCardSendBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemMeVipAndRechargeAndNobleBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemPagerImageAvatarBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemPagerImageBrowserBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemPagerImageChatBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemPagerImageGreetAnchorBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.ItemSvipOnlineBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.LayoutAvatarWithDecorationBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.LayoutImageDownloadViewBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.LayoutItemRedPacketCoinSendPageBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.LayoutItemRedPacketNumSendPageBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.LayoutLoadingAvatarDecorationBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.LayoutLoadingDiscoverInternalPageBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.LayoutPaginalRoomBaggageBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.LayoutProfileAvatarPagerBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.android.databinding.SvipOnlineDialogBinding"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.anonymousmatching.dialog.AnonyInviteDialog$initViews$1$checkAndPlayPag$1$3"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.anonymousmatching.dialog.AnonyInviteDialog$initViews$1$checkAndPlayPag$1"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.anonymousmatching.dialog.AnonyInviteUnlockDialog$initViews$1$checkAndPlayPag$1$3"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.anonymousmatching.dialog.AnonyInviteUnlockDialog$initViews$1$checkAndPlayPag$1"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$PaginalAdapter$ViewHolder$playPagEffect$1$1"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$PaginalAdapter$ViewHolder$playPagEffect$1"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$PaginalAdapter$ViewHolder"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$PaginalAdapter"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$a"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$b"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.gifts.GiftViewPager"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.gifts.WishGiftViewPager"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.official.vm.OfficialSharedMsgVM$getPageData$1$1"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.official.vm.OfficialSharedMsgVM$getPageData$1"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.chat.official.vm.OfficialSharedMsgVM$getPageDataInternal$2"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.main.conv.FunctionGuardPageFragment"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.main.conv.widget.NonSwipeableViewPager"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.main.equipment.utils.BubbleDownLoadProgressHandler$Result"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadCarKt"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.protobuf.PbServiceFamilyApi$FamilyRedEnvelopesPageReq$Builder"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.protobuf.PbServiceFamilyApi$FamilyRedEnvelopesPageReq"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.protobuf.PbServiceFamilyApi$FamilyRedEnvelopesPageRsp"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$RechargePermitFirstChargeVipRewardInfo"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$SVIPUpgradeRewardNty"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$TopUpOfferVipRewardInfo"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$VipRewardInfo"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.sys.outpage.adapter.InterestRoomTypeAdapter$a$a"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.sys.outpage.adapter.InterestRoomTypeAdapter$a"
+    },
+    {
+      "dex": "classes5.dex",
+      "class": "com.voicemaker.sys.outpage.adapter.InterestRoomTypeAdapter"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.android.databinding.DialogEquipmentVipExpCardBinding"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.android.databinding.ItemChatConsumptionPagerBinding"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.android.databinding.ItemEquipmentVipExpCardBinding"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.android.databinding.ItemLiveBeautyPagerMakeupPartBinding"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.android.databinding.ItemSvipOnlineBinding"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.android.databinding.SvipOnlineItemDialogBinding"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$PaginalAdapter$ViewHolder$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.gifts.GiftPanelPagerAdapter$PaginalAdapter$ViewHolder"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.gifts.WishGiftViewPager"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.ui.RelationshipStatusUiController$playRelationPag$1$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.ui.RelationshipStatusUiController$playRelationPag$1$onImageLoadComplete$3"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.ui.RelationshipStatusUiController$playRelationPag$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.video.beauty.ui.adapter.LiveBeautyPagerAdapter"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.video.beauty.ui.adapter.LiveBeautyPagerMakeupPartAdapter"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.wish.GiftWishChooseFragment$GiftPanelPagerAdapter$PaginalAdapter$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.wish.GiftWishChooseFragment$GiftPanelPagerAdapter$PaginalAdapter"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.wish.GiftWishChooseFragment$GiftPanelPagerAdapter$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.wish.GiftWishChooseFragment$GiftPanelPagerAdapter$b"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.chat.wish.GiftWishChooseFragment$GiftPanelPagerAdapter"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.gift.ui.item.GiftItemViewHolder$playPagEffect$1$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.gift.ui.item.GiftItemViewHolder$playPagEffect$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.MainPageDelegate$DataLoader$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.MainPageDelegate$DataLoader"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.MainPageDelegate$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.MainPageDelegate$b"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.MainPageDelegate"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.conv.ConvSubPage"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.conv.FunctionGuardPageFragment"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.conv.MainConvFragment$startCoinPagAnimation$1$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.conv.MainConvFragment$startCoinPagAnimation$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.conv.widget.NonSwipeableViewPager"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.dialog.BatchLikeUsersDialog$loadPagAnim$1$1$1$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.dialog.BatchLikeUsersDialog$loadPagAnim$1$1$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.dialog.BatchLikeUsersDialog$loadPagAnim$1$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.dialog.SayHiBatchTipsDialog$loadPagAnim$1$1$1$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.dialog.SayHiBatchTipsDialog$loadPagAnim$1$1$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.dialog.SayHiBatchTipsDialog$loadPagAnim$1$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.adapter.EquipmentVipExpCardAdapter$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.adapter.EquipmentVipExpCardAdapter"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.api.ApiEquipmentService$VipExpCardResult"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.api.ApiEquipmentService$VipExpCardUseResult"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.api.ApiEquipmentService$getVipExpCardList$$inlined$grpcHttpCall$default$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.api.ApiEquipmentService$vipExpCardUse$$inlined$grpcHttpCall$default$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.dialog.VipExpCardEquipmentDialog$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.dialog.VipExpCardEquipmentDialog$b"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.dialog.VipExpCardEquipmentDialog"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.dialog.VipExpCardEquippedDialog$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.dialog.VipExpCardEquippedDialog$b"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.dialog.VipExpCardEquippedDialog"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.fragment.EquipmentVipExpCardFragment"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.BubbleDownLoadProgressHandler$Result"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.BubbleDownLoadProgressHandler"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.CarDownLoadProgressHandler$Result"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.CarDownLoadProgressHandler"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadBubbleKt$downloadBubble$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadBubbleKt$getBubbleDrawable$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadBubbleKt$getBubbleDrawable$2$bitmap$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadBubbleKt$getBubbleDrawable$3"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadBubbleKt"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadCarKt$downloadCar$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadCarKt"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadEquipmentGiftKt$downloadEquipmentGift$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.DownloadEquipmentGiftKt"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.EquipmentGiftDownLoadProgressHandler$Result"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.EquipmentGiftDownLoadProgressHandler"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.PreloadDownloadHandler$Result"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.PreloadDownloadHandler"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.equipment.utils.SuperResourcePreloader$perDownLoadSuperEnterResource$$inlined$grpcHttpCall$default$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.me.BaseMeFragment$startSvipRemindIfNeeded$1$imageLoadOk$1$a$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.me.BaseMeFragment$startSvipRemindIfNeeded$1$imageLoadOk$1$a$b"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.me.BaseMeFragment$startSvipRemindIfNeeded$1$imageLoadOk$1$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.me.BaseMeFragment$startSvipRemindIfNeeded$1$imageLoadOk$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.me.BaseMeFragment$startSvipRemindIfNeeded$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.me.SVIPOnlineItemFragment$ItemAdapter$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.me.SVIPOnlineItemFragment$ItemAdapter"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.me.SVIPOnlineItemFragment$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.me.SVIPOnlineItemFragment$b"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.me.SVIPOnlineItemFragment"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.taskfloatview.WidgetPagLoader$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.taskfloatview.WidgetPagLoader$download$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.taskfloatview.WidgetPagLoader$load$2"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.main.taskfloatview.WidgetPagLoader"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.protobuf.PbServiceNoble$NobleSvipDiscount"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipExclusivePrivilege"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc$SvipServiceStub"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.sys.outpage.InterestSelectionActivity$a"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.sys.outpage.InterestSelectionActivity$getRoomInfo$1"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.sys.outpage.InterestSelectionActivity"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.sys.outpage.OutPageDynamicLinkActivity"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.sys.outpage.TransferActivity"
+    },
+    {
+      "dex": "classes6.dex",
+      "class": "com.voicemaker.sys.outpage.adapter.InterestRoomTypeAdapter"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbCommon$ActivityPopUpsPage"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceAccount$GetSignUpPageReq"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceAccount$GetSignUpPageRsp"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceFamilyApi$FamilyRedEnvelopesPageReq$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceFamilyApi$FamilyRedEnvelopesPageReq"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceFamilyApi$FamilyRedEnvelopesPageReqOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceFamilyApi$FamilyRedEnvelopesPageRsp$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceFamilyApi$FamilyRedEnvelopesPageRsp"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceFamilyApi$FamilyRedEnvelopesPageRspOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceInTask$FloatingWidgetPagAssets$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceInTask$FloatingWidgetPagAssets"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceInTask$FloatingWidgetPagAssetsOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceNoble$NobleSvipDiscount$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceNoble$NobleSvipDiscount"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceNoble$NobleSvipDiscountOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$HomePageSkinConfig$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$HomePageSkinConfig"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$HomePageSkinConfigOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$LoginRegisterPageConfig$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$LoginRegisterPageConfig"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$LoginRegisterPageConfigOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$LoginRegisterPageType$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$LoginRegisterPageType$LoginRegisterPageTypeVerifier"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$LoginRegisterPageType"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$NoLocationFrontPage$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$NoLocationFrontPage"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceOpen$NoLocationFrontPageOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceRelation$MessagePageInfoRes$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceRelation$MessagePageInfoRes"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceRelation$MessagePageInfoResOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSettings$SharePageInfo$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSettings$SharePageInfo"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSettings$SharePageInfoOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSettings$SvipRemindInfo$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSettings$SvipRemindInfo"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSettings$SvipRemindInfoOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$AddSvipExperienceEvent$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$AddSvipExperienceEvent"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$AddSvipExperienceEventOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$AtUserInfo$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$AtUserInfo"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$AtUserInfoOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$GetSvipInfoRsp$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$GetSvipInfoRsp"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$GetSvipInfoRspOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$PrivilegeJumpInstruction$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$PrivilegeJumpInstruction"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$PrivilegeJumpInstructionOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SendBarrageReq$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SendBarrageReq"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SendBarrageReqOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SendBarrageRsp$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SendBarrageRsp"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SendBarrageRspOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipConfig$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipConfig"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipConfigInfo$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipConfigInfo"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipConfigInfoOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipConfigOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipConfigRsp$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipConfigRsp"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipConfigRspOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipDetailRsp$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipDetailRsp"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipDetailRspOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipExclusivePrivilege$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipExclusivePrivilege"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipExclusivePrivilegeInfo$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipExclusivePrivilegeInfo"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipExclusivePrivilegeInfoOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipExclusivePrivilegeOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipLevelChangeEvent$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipLevelChangeEvent"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipLevelChangeEventOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipLevelChangeEventType$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipLevelChangeEventType$SvipLevelChangeEventTypeVerifier"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipLevelChangeEventType"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipOnlinePopUpRsp$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipOnlinePopUpRsp"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipOnlinePopUpRspOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipUserBasicInfo$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipUserBasicInfo"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi$SvipUserBasicInfoOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceSvipApi"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionApplyPageRsp$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionApplyPageRsp"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionApplyPageRspOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionAuditPageReq$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionAuditPageReq"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionAuditPageReqOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionAuditPageRsp$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionAuditPageRsp"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionAuditPageRspOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionManagePageRsp$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionManagePageRsp"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceUnion$UnionManagePageRspOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$RechargePermitFirstChargeVipRewardInfo$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$RechargePermitFirstChargeVipRewardInfo"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$RechargePermitFirstChargeVipRewardInfoOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$RelegationPopupSVipStatusType$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$RelegationPopupSVipStatusType$RelegationPopupSVipStatusTypeVerifier"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$RelegationPopupSVipStatusType"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$SVIPUpgradeRewardNty$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$SVIPUpgradeRewardNty"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$SVIPUpgradeRewardNtyOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$TopUpOfferVipRewardInfo$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$TopUpOfferVipRewardInfo"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$TopUpOfferVipRewardInfoOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$VipRewardInfo$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$VipRewardInfo"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbServiceWealth$VipRewardInfoOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$GiftGoodsMsg$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$GiftGoodsMsg"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$GiftGoodsMsgOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$GoldIdRenewalReq$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$GoldIdRenewalReq"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$GoldIdRenewalReqOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$GoldIdRenewalRsp$Builder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$GoldIdRenewalRsp"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$GoldIdRenewalRspOrBuilder"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$SvipGoodsCategory$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$SvipGoodsCategory$SvipGoodsCategoryVerifier"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall$SvipGoodsCategory"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.PbSvipMall"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipMallServiceGrpc$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipMallServiceGrpc$2"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipMallServiceGrpc$3"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipMallServiceGrpc$AsyncService"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipMallServiceGrpc$MethodHandlers"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipMallServiceGrpc$SvipMallServiceBlockingStub"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipMallServiceGrpc$SvipMallServiceFutureStub"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipMallServiceGrpc$SvipMallServiceImplBase"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipMallServiceGrpc$SvipMallServiceStub"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipMallServiceGrpc"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc$2"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc$3"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc$AsyncService"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc$MethodHandlers"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc$SvipServiceBlockingStub"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc$SvipServiceFutureStub"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc$SvipServiceImplBase"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc$SvipServiceStub"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.protobuf.SvipServiceGrpc"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.sys.outpage.InterestSelectionActivity$getRoomInfo$1$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.sys.outpage.InterestSelectionActivity$getRoomInfo$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.sys.outpage.InterestSelectionActivity"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.sys.outpage.OutPageDynamicLinkActivity$a"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.sys.outpage.OutPageDynamicLinkActivity"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.sys.outpage.TransferActivity$getRoomInfo$1$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.sys.outpage.TransferActivity$getRoomInfo$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.sys.outpage.TransferActivity"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.sys.outpage.api.ApiRoomTransferService$a"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.sys.outpage.api.ApiRoomTransferService$getRoomInfo$lambda$0$$inlined$grpcHttpCall$default$1"
+    },
+    {
+      "dex": "classes7.dex",
+      "class": "com.voicemaker.sys.outpage.api.ApiRoomTransferService"
+    },
+    {
+      "dex": "classes8.dex",
+      "class": "com.voicemaker.protobuf.PbCommon$ActivityPopUpsPage$1"
+    },
+    {
+      "dex": "classes8.dex",
+      "class": "com.voicemaker.protobuf.PbCommon$ActivityPopUpsPage$ActivityPopUpsPageVerifier"
+    },
+    {
+      "dex": "classes8.dex",
+      "class": "com.voicemaker.protobuf.PbCommon$ActivityPopUpsPage"
+    },
+    {
+      "dex": "classes8.dex",
+      "class": "com.voicemaker.protobuf.PbServiceFamilyApi$FamilyRedEnvelopesPageReq"
+    },
+    {
+      "dex": "classes8.dex",
+      "class": "com.voicemaker.protobuf.PbServiceFamilyApi$FamilyRedEnvelopesPageRsp"
+    },
+    {
+      "dex": "classes9.dex",
+      "class": "com.voicemaker.protobuf.PbServiceAccount$GetSignUpPageReq$Builder"
+    },
+    {
+      "dex": "classes9.dex",
+      "class": "com.voicemaker.protobuf.PbServiceAccount$GetSignUpPageReq"
+    },
+    {
+      "dex": "classes9.dex",
+      "class": "com.voicemaker.protobuf.PbServiceAccount$GetSignUpPageReqOrBuilder"
+    },
+    {
+      "dex": "classes9.dex",
+      "class": "com.voicemaker.protobuf.PbServiceAccount$GetSignUpPageRsp$Builder"
+    },
+    {
+      "dex": "classes9.dex",
+      "class": "com.voicemaker.protobuf.PbServiceAccount$GetSignUpPageRsp"
+    },
+    {
+      "dex": "classes9.dex",
+      "class": "com.voicemaker.protobuf.PbServiceAccount$GetSignUpPageRspOrBuilder"
+    }
+  ],
+  "resource_paths": []
+}

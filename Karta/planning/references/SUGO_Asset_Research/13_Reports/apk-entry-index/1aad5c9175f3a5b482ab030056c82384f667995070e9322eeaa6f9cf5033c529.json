@@ -1,0 +1,930 @@
+{
+  "sha256": "1aad5c9175f3a5b482ab030056c82384f667995070e9322eeaa6f9cf5033c529",
+  "bytes": 9594964,
+  "entries": [
+    {
+      "path": "AndroidManifest.xml",
+      "bytes": 6496,
+      "compressed_bytes": 1879,
+      "crc32": "9ab8e182"
+    },
+    {
+      "path": "META-INF/com.android.games.engine.build_fingerprint",
+      "bytes": 68,
+      "compressed_bytes": 68,
+      "crc32": "215ab418"
+    },
+    {
+      "path": "assets/aa/AddressablesLink/link.xml",
+      "bytes": 56949,
+      "compressed_bytes": 6079,
+      "crc32": "0fa0e42a"
+    },
+    {
+      "path": "assets/aa/Android/bootmodule_assets_all_7479a63b4994b0d25e1877f8adef212d.bundle",
+      "bytes": 18063,
+      "compressed_bytes": 15876,
+      "crc32": "18a15edb"
+    },
+    {
+      "path": "assets/aa/Android/fontgroup_assets_notosansarabic-semibold_93e3433793cb8bc154c378bb3cde6cb0.bundle",
+      "bytes": 118510,
+      "compressed_bytes": 97306,
+      "crc32": "9dc19ff0"
+    },
+    {
+      "path": "assets/aa/Android/fontgroup_assets_roboto-bold_b60ef715e205bc7558256c86ebd2e854.bundle",
+      "bytes": 82193,
+      "compressed_bytes": 69772,
+      "crc32": "8c09425a"
+    },
+    {
+      "path": "assets/aa/Android/material_assets_assets/game/addressableresource/material_f781a08eaef37f7b2b41f352468f0dd7.bundle",
+      "bytes": 3393,
+      "compressed_bytes": 2746,
+      "crc32": "5dfb2147"
+    },
+    {
+      "path": "assets/aa/catalog.bundle",
+      "bytes": 273273,
+      "compressed_bytes": 273273,
+      "crc32": "3cebef68"
+    },
+    {
+      "path": "assets/aa/settings.json",
+      "bytes": 3920,
+      "compressed_bytes": 871,
+      "crc32": "dbec5bed"
+    },
+    {
+      "path": "assets/bin/Data/0000000000000000f000000000000000",
+      "bytes": 28992,
+      "compressed_bytes": 3288,
+      "crc32": "e1d42f9f"
+    },
+    {
+      "path": "assets/bin/Data/077ab7a9ffd4647aaa6016afcb4f337d",
+      "bytes": 408,
+      "compressed_bytes": 171,
+      "crc32": "b1406cc8"
+    },
+    {
+      "path": "assets/bin/Data/0cfda343a5ba51947ab58f607f5ca9a5",
+      "bytes": 2864,
+      "compressed_bytes": 279,
+      "crc32": "abcc60e9"
+    },
+    {
+      "path": "assets/bin/Data/10a25524b0986f9488b430e2829bbbe8",
+      "bytes": 1728,
+      "compressed_bytes": 693,
+      "crc32": "d2a1e824"
+    },
+    {
+      "path": "assets/bin/Data/127279d577f25ac4ea17dae3782e5074",
+      "bytes": 760,
+      "compressed_bytes": 250,
+      "crc32": "4766ffb9"
+    },
+    {
+      "path": "assets/bin/Data/159fc50f1c2574d4ea143a010597198a",
+      "bytes": 1384,
+      "compressed_bytes": 442,
+      "crc32": "9a6272a8"
+    },
+    {
+      "path": "assets/bin/Data/1c87ab2ce8b8b304d98fbe9a734b1f74",
+      "bytes": 3976,
+      "compressed_bytes": 1300,
+      "crc32": "bf1fc329"
+    },
+    {
+      "path": "assets/bin/Data/20aa0923117a8a449bbe649769f6bd16",
+      "bytes": 5308,
+      "compressed_bytes": 1656,
+      "crc32": "67b0ee67"
+    },
+    {
+      "path": "assets/bin/Data/2187241f9bab99244bfd668e9e056e25",
+      "bytes": 8176,
+      "compressed_bytes": 2622,
+      "crc32": "71c46440"
+    },
+    {
+      "path": "assets/bin/Data/23dfb5d7fc5a2fb4f9a5fc00f697147f",
+      "bytes": 2144,
+      "compressed_bytes": 824,
+      "crc32": "b5abb5d1"
+    },
+    {
+      "path": "assets/bin/Data/298885be62621e042b5946b9c09c039d",
+      "bytes": 2660,
+      "compressed_bytes": 305,
+      "crc32": "94c1afc3"
+    },
+    {
+      "path": "assets/bin/Data/2ac1e31ed7a70544795db2044eb915e1",
+      "bytes": 9680,
+      "compressed_bytes": 2356,
+      "crc32": "6a8a4c67"
+    },
+    {
+      "path": "assets/bin/Data/2ccea1a2a1be59649956a168449bdb9f",
+      "bytes": 2148,
+      "compressed_bytes": 638,
+      "crc32": "27eca72a"
+    },
+    {
+      "path": "assets/bin/Data/2d019437ff89b8d44949727731cd9357",
+      "bytes": 3968,
+      "compressed_bytes": 1304,
+      "crc32": "1f44c7e8"
+    },
+    {
+      "path": "assets/bin/Data/2fd39c3920ff82048ad7b8aac693d224",
+      "bytes": 1504,
+      "compressed_bytes": 384,
+      "crc32": "ee35315a"
+    },
+    {
+      "path": "assets/bin/Data/3024365d197ebaa4abedb991801f0b79",
+      "bytes": 5216,
+      "compressed_bytes": 1648,
+      "crc32": "3afe8c74"
+    },
+    {
+      "path": "assets/bin/Data/307fd4bc23452cc41bdacc036bc9e0b1",
+      "bytes": 19284,
+      "compressed_bytes": 4263,
+      "crc32": "3afaa435"
+    },
+    {
+      "path": "assets/bin/Data/308ca70361d90ed40bcc5c69d973f7ae",
+      "bytes": 4528,
+      "compressed_bytes": 1394,
+      "crc32": "5515e4e6"
+    },
+    {
+      "path": "assets/bin/Data/3234e6770548fe841adb652f4ad4bca6",
+      "bytes": 41660,
+      "compressed_bytes": 7028,
+      "crc32": "6cdc1eb5"
+    },
+    {
+      "path": "assets/bin/Data/326f7c58aed965d41bf7805a782d1e44",
+      "bytes": 6520,
+      "compressed_bytes": 1763,
+      "crc32": "3c4f89fa"
+    },
+    {
+      "path": "assets/bin/Data/3422278a31f39bc4cab9304b78a09d41",
+      "bytes": 2132,
+      "compressed_bytes": 504,
+      "crc32": "bd331149"
+    },
+    {
+      "path": "assets/bin/Data/3484bf178624a77488fdf8a593f2d7a0",
+      "bytes": 25948,
+      "compressed_bytes": 6059,
+      "crc32": "4fc5d44d"
+    },
+    {
+      "path": "assets/bin/Data/35724102027368d4988847df7e923ddc",
+      "bytes": 960,
+      "compressed_bytes": 367,
+      "crc32": "aa049bee"
+    },
+    {
+      "path": "assets/bin/Data/38622dccbe5c7c84782cd2c695aa3521",
+      "bytes": 6100,
+      "compressed_bytes": 1510,
+      "crc32": "7e61872c"
+    },
+    {
+      "path": "assets/bin/Data/38a07789c9e87004dad98c2909f58369",
+      "bytes": 2528,
+      "compressed_bytes": 921,
+      "crc32": "18b02090"
+    },
+    {
+      "path": "assets/bin/Data/3967d34dc919aa04cac871bbf2ebce4b",
+      "bytes": 11136,
+      "compressed_bytes": 3194,
+      "crc32": "59cc0f24"
+    },
+    {
+      "path": "assets/bin/Data/3f5b5dff67a942289a9defa416b206f3",
+      "bytes": 752,
+      "compressed_bytes": 386,
+      "crc32": "335bdc57"
+    },
+    {
+      "path": "assets/bin/Data/408ed745743f47f46ac11b71f96cf1a4",
+      "bytes": 5716,
+      "compressed_bytes": 1767,
+      "crc32": "a04fd66f"
+    },
+    {
+      "path": "assets/bin/Data/449919ad070ed5f428b1698571eee16d",
+      "bytes": 1160,
+      "compressed_bytes": 427,
+      "crc32": "a9803cbe"
+    },
+    {
+      "path": "assets/bin/Data/48ee5588255d30d4e93c3d7627144a7c",
+      "bytes": 2224,
+      "compressed_bytes": 355,
+      "crc32": "d52eac2f"
+    },
+    {
+      "path": "assets/bin/Data/48fb043c850cadc4a883b53785e14c6e",
+      "bytes": 3904,
+      "compressed_bytes": 1065,
+      "crc32": "a331820d"
+    },
+    {
+      "path": "assets/bin/Data/4a8c35e6c2782f145a2598c874369a08",
+      "bytes": 9920,
+      "compressed_bytes": 2372,
+      "crc32": "2345d638"
+    },
+    {
+      "path": "assets/bin/Data/4ab4b12cc27424017a8c183829e23d01",
+      "bytes": 9688,
+      "compressed_bytes": 3341,
+      "crc32": "069990cd"
+    },
+    {
+      "path": "assets/bin/Data/4c110ad198b0a65458270ceac7690ce5",
+      "bytes": 640,
+      "compressed_bytes": 249,
+      "crc32": "811f589e"
+    },
+    {
+      "path": "assets/bin/Data/4e46f78eb6d69074d9b4fe427bb2f1a2",
+      "bytes": 21298,
+      "compressed_bytes": 14796,
+      "crc32": "20f7f05f"
+    },
+    {
+      "path": "assets/bin/Data/4ea5932536416924bab8eb9b5bab3874",
+      "bytes": 3648,
+      "compressed_bytes": 1307,
+      "crc32": "3d907e1f"
+    },
+    {
+      "path": "assets/bin/Data/5088d0220f0c4df439cf06c5c270eacb",
+      "bytes": 2832,
+      "compressed_bytes": 990,
+      "crc32": "234811dd"
+    },
+    {
+      "path": "assets/bin/Data/5165863976d4445e1b75220aad7465d6",
+      "bytes": 492,
+      "compressed_bytes": 193,
+      "crc32": "30383520"
+    },
+    {
+      "path": "assets/bin/Data/534e3ec14cd78434b8676eec8a7fd9ba",
+      "bytes": 5488,
+      "compressed_bytes": 3376,
+      "crc32": "054a05ae"
+    },
+    {
+      "path": "assets/bin/Data/54b8502585d246249bd1f7540a8bf2b9",
+      "bytes": 2932,
+      "compressed_bytes": 901,
+      "crc32": "e0538c26"
+    },
+    {
+      "path": "assets/bin/Data/54dcbf94ddefe604898e059992c2f974",
+      "bytes": 2468,
+      "compressed_bytes": 950,
+      "crc32": "7e67d4b2"
+    },
+    {
+      "path": "assets/bin/Data/677c9fb41b6c7e14199885b0b31740ee",
+      "bytes": 20238,
+      "compressed_bytes": 14522,
+      "crc32": "78ff09f8"
+    },
+    {
+      "path": "assets/bin/Data/68e6db2ebdc24f95958faec2be5558d6",
+      "bytes": 17584,
+      "compressed_bytes": 9831,
+      "crc32": "b0948de1"
+    },
+    {
+      "path": "assets/bin/Data/6fe1234e2b04b2e44b33619147d02408",
+      "bytes": 8840,
+      "compressed_bytes": 1720,
+      "crc32": "b74df0ba"
+    },
+    {
+      "path": "assets/bin/Data/718657b6be420a6498b0f091c199a215",
+      "bytes": 90766,
+      "compressed_bytes": 58340,
+      "crc32": "7d5418c9"
+    },
+    {
+      "path": "assets/bin/Data/72f587d74eb73bb4789dd3f6f10b3600",
+      "bytes": 24188,
+      "compressed_bytes": 3835,
+      "crc32": "99f3f536"
+    },
+    {
+      "path": "assets/bin/Data/74a5091d8707f334b9a5c31ef71a64ba",
+      "bytes": 81898,
+      "compressed_bytes": 25485,
+      "crc32": "5586cd0c"
+    },
+    {
+      "path": "assets/bin/Data/76eac9450dc776147b628586aac2b0d0",
+      "bytes": 3608,
+      "compressed_bytes": 963,
+      "crc32": "92e67afe"
+    },
+    {
+      "path": "assets/bin/Data/77c185820dd1a464eac89cae3abccddf",
+      "bytes": 9448,
+      "compressed_bytes": 2206,
+      "crc32": "ed75adaa"
+    },
+    {
+      "path": "assets/bin/Data/7a0568d5e3330b84687e307992be3030",
+      "bytes": 876,
+      "compressed_bytes": 315,
+      "crc32": "d7f2db17"
+    },
+    {
+      "path": "assets/bin/Data/7c78b588b2e1f7c4a86ca4a985cf6e4a",
+      "bytes": 77344,
+      "compressed_bytes": 10285,
+      "crc32": "6eb86ade"
+    },
+    {
+      "path": "assets/bin/Data/7fc48b80b4a0a4b72a4385cc92473c82",
+      "bytes": 299662,
+      "compressed_bytes": 164625,
+      "crc32": "cafefb91"
+    },
+    {
+      "path": "assets/bin/Data/8778e6b26b51c6a4999b94d7cacd8b5d",
+      "bytes": 1600,
+      "compressed_bytes": 547,
+      "crc32": "cfe3685c"
+    },
+    {
+      "path": "assets/bin/Data/879b44b39edb0fc46897c1a117413e5a",
+      "bytes": 4764,
+      "compressed_bytes": 1436,
+      "crc32": "6c45b323"
+    },
+    {
+      "path": "assets/bin/Data/8b93e13a01362424a89df66b813b3403",
+      "bytes": 1356,
+      "compressed_bytes": 532,
+      "crc32": "eae80b80"
+    },
+    {
+      "path": "assets/bin/Data/8ccc360b0ed61e54ba5d8fa329ca8988",
+      "bytes": 3008,
+      "compressed_bytes": 1169,
+      "crc32": "57a7f02e"
+    },
+    {
+      "path": "assets/bin/Data/94afea5f242d72547979595ba963f335",
+      "bytes": 7748,
+      "compressed_bytes": 1941,
+      "crc32": "c8195eae"
+    },
+    {
+      "path": "assets/bin/Data/9662640d4260c9a4d926c7de03e6609e",
+      "bytes": 2516,
+      "compressed_bytes": 774,
+      "crc32": "a0f257e0"
+    },
+    {
+      "path": "assets/bin/Data/988db55689193434fb0b3b89538f978f",
+      "bytes": 3704,
+      "compressed_bytes": 991,
+      "crc32": "27091f5e"
+    },
+    {
+      "path": "assets/bin/Data/9e09b8950236048448238f4c0963f3ad",
+      "bytes": 440,
+      "compressed_bytes": 211,
+      "crc32": "8ad4de2e"
+    },
+    {
+      "path": "assets/bin/Data/Managed/Metadata/global-metadata.dat",
+      "bytes": 9511360,
+      "compressed_bytes": 2721471,
+      "crc32": "0e7f712c"
+    },
+    {
+      "path": "assets/bin/Data/Managed/Resources/System.Data.dll-resources.dat",
+      "bytes": 93718,
+      "compressed_bytes": 7957,
+      "crc32": "6622a023"
+    },
+    {
+      "path": "assets/bin/Data/Managed/Resources/System.Drawing.dll-resources.dat",
+      "bytes": 25453,
+      "compressed_bytes": 9716,
+      "crc32": "296392f1"
+    },
+    {
+      "path": "assets/bin/Data/Managed/Resources/mscorlib.dll-resources.dat",
+      "bytes": 337563,
+      "compressed_bytes": 126076,
+      "crc32": "d475b854"
+    },
+    {
+      "path": "assets/bin/Data/Resources/unity_builtin_extra",
+      "bytes": 542604,
+      "compressed_bytes": 230217,
+      "crc32": "3f9ce946"
+    },
+    {
+      "path": "assets/bin/Data/RuntimeInitializeOnLoads.json",
+      "bytes": 2241,
+      "compressed_bytes": 523,
+      "crc32": "acf147da"
+    },
+    {
+      "path": "assets/bin/Data/ScriptingAssemblies.json",
+      "bytes": 4028,
+      "compressed_bytes": 964,
+      "crc32": "6d0bc191"
+    },
+    {
+      "path": "assets/bin/Data/a097b58da8de2bf4cb593d05feca1d98",
+      "bytes": 1228,
+      "compressed_bytes": 519,
+      "crc32": "6bf7300f"
+    },
+    {
+      "path": "assets/bin/Data/a0c7ffb7676bd694192d1a9b3f8d20bd",
+      "bytes": 2744,
+      "compressed_bytes": 489,
+      "crc32": "086ac16f"
+    },
+    {
+      "path": "assets/bin/Data/a0d7355cd1bbc6c44b68f572bb8c2722",
+      "bytes": 2736,
+      "compressed_bytes": 358,
+      "crc32": "5da5d7f9"
+    },
+    {
+      "path": "assets/bin/Data/a2148203dd960814ca5db0c293ceda35",
+      "bytes": 1600,
+      "compressed_bytes": 532,
+      "crc32": "107affcd"
+    },
+    {
+      "path": "assets/bin/Data/a674720496c1ed248a5b7ea3e22a11fd",
+      "bytes": 884,
+      "compressed_bytes": 317,
+      "crc32": "133f5631"
+    },
+    {
+      "path": "assets/bin/Data/a87cfaef648f17c41b568e842e068c51",
+      "bytes": 1592,
+      "compressed_bytes": 528,
+      "crc32": "be0338cb"
+    },
+    {
+      "path": "assets/bin/Data/a8d613b67f373cd4285c6d5b0a7f163c",
+      "bytes": 2180,
+      "compressed_bytes": 1047,
+      "crc32": "aeac3b13"
+    },
+    {
+      "path": "assets/bin/Data/abd74791d32aafa4c9ca4f20145cd14c",
+      "bytes": 53752,
+      "compressed_bytes": 10699,
+      "crc32": "36fafaa0"
+    },
+    {
+      "path": "assets/bin/Data/ad83bc56407925d44a77a5bd01cd6783",
+      "bytes": 3712,
+      "compressed_bytes": 993,
+      "crc32": "0010c704"
+    },
+    {
+      "path": "assets/bin/Data/ae00bb75e0cd5b04b8fe7fb4ab662629",
+      "bytes": 5808,
+      "compressed_bytes": 1235,
+      "crc32": "829e112d"
+    },
+    {
+      "path": "assets/bin/Data/b07075cb163d9b8489a1ee90ce068409",
+      "bytes": 3028,
+      "compressed_bytes": 747,
+      "crc32": "0ae8f2b8"
+    },
+    {
+      "path": "assets/bin/Data/b1590655e6ace004e936321c0d535ad7",
+      "bytes": 2488,
+      "compressed_bytes": 751,
+      "crc32": "d8eace24"
+    },
+    {
+      "path": "assets/bin/Data/b1e14a36132e86c4a86149b6ecbe53f4",
+      "bytes": 6092,
+      "compressed_bytes": 2082,
+      "crc32": "60f33f8e"
+    },
+    {
+      "path": "assets/bin/Data/b2da6b27df236b144b3516ed8e7d36ac",
+      "bytes": 1628,
+      "compressed_bytes": 550,
+      "crc32": "4aba414b"
+    },
+    {
+      "path": "assets/bin/Data/b32f9ca33474ad44999aa3570c7f42ee",
+      "bytes": 4052,
+      "compressed_bytes": 1299,
+      "crc32": "b3793aeb"
+    },
+    {
+      "path": "assets/bin/Data/b346b2a2df1d290438be3287b6419408",
+      "bytes": 872,
+      "compressed_bytes": 306,
+      "crc32": "c648d695"
+    },
+    {
+      "path": "assets/bin/Data/b375b5741c9234f4c8e08b2f4c81e15d",
+      "bytes": 8084,
+      "compressed_bytes": 2521,
+      "crc32": "9b40b2d3"
+    },
+    {
+      "path": "assets/bin/Data/b5b46026463fb334bb8a3b95b303b224",
+      "bytes": 3928,
+      "compressed_bytes": 1276,
+      "crc32": "7ec80f3e"
+    },
+    {
+      "path": "assets/bin/Data/b69c9e0b4f478f94a8b015db733dc6f7",
+      "bytes": 2888,
+      "compressed_bytes": 1360,
+      "crc32": "22f767b8"
+    },
+    {
+      "path": "assets/bin/Data/bb4f9efb6ebc3b84cae1ddbccbd53c6f",
+      "bytes": 49424,
+      "compressed_bytes": 10267,
+      "crc32": "5def14de"
+    },
+    {
+      "path": "assets/bin/Data/bf3001d52880d2342a654b878fdae9d5",
+      "bytes": 5668,
+      "compressed_bytes": 1653,
+      "crc32": "3f24e0bc"
+    },
+    {
+      "path": "assets/bin/Data/boot.config",
+      "bytes": 171,
+      "compressed_bytes": 142,
+      "crc32": "30644739"
+    },
+    {
+      "path": "assets/bin/Data/c00f61f0f69828745b7ef9145737e260",
+      "bytes": 5572,
+      "compressed_bytes": 1538,
+      "crc32": "e0f16df5"
+    },
+    {
+      "path": "assets/bin/Data/c3059d02b0eb1694bb1ed7bf533a17c3",
+      "bytes": 2176,
+      "compressed_bytes": 852,
+      "crc32": "31deaea7"
+    },
+    {
+      "path": "assets/bin/Data/c41005c129ba4d66911b75229fd70b45",
+      "bytes": 3720,
+      "compressed_bytes": 978,
+      "crc32": "6a6a67ee"
+    },
+    {
+      "path": "assets/bin/Data/c8c5aa399662c664f81eda4f07e56ad2",
+      "bytes": 33032,
+      "compressed_bytes": 6918,
+      "crc32": "c84112e3"
+    },
+    {
+      "path": "assets/bin/Data/ca27eb96a4f0c4145a479ad3e29790a2",
+      "bytes": 1364,
+      "compressed_bytes": 595,
+      "crc32": "5a0fdffb"
+    },
+    {
+      "path": "assets/bin/Data/ca3e294656861a64b8aeeb9f916da0a9",
+      "bytes": 964,
+      "compressed_bytes": 435,
+      "crc32": "41d1428b"
+    },
+    {
+      "path": "assets/bin/Data/cdfb48dd49c2d7a4d9f8805cd96e0241",
+      "bytes": 8276,
+      "compressed_bytes": 1909,
+      "crc32": "f18dc3af"
+    },
+    {
+      "path": "assets/bin/Data/ce347ad101f41ee4ab5c3fbc0ea447db",
+      "bytes": 2828,
+      "compressed_bytes": 974,
+      "crc32": "8aa0773c"
+    },
+    {
+      "path": "assets/bin/Data/cf6cbdd672089a84796e55a21fed1cbe",
+      "bytes": 6224,
+      "compressed_bytes": 1545,
+      "crc32": "619e62e7"
+    },
+    {
+      "path": "assets/bin/Data/cf81c85f95fe47e1a27f6ae460cf182c",
+      "bytes": 8140,
+      "compressed_bytes": 4283,
+      "crc32": "9dcbc7d9"
+    },
+    {
+      "path": "assets/bin/Data/d1b72323dad76bc4da0da6c26f3dbc2f",
+      "bytes": 2892,
+      "compressed_bytes": 1316,
+      "crc32": "db2441b8"
+    },
+    {
+      "path": "assets/bin/Data/d30366e803724014382b48500f16271c",
+      "bytes": 448,
+      "compressed_bytes": 223,
+      "crc32": "5b9346ac"
+    },
+    {
+      "path": "assets/bin/Data/d3770aaa3bbd8384aabab9ddd383e21e",
+      "bytes": 2376,
+      "compressed_bytes": 802,
+      "crc32": "b2e54c9c"
+    },
+    {
+      "path": "assets/bin/Data/d47f009476100f545971a81ede14c750",
+      "bytes": 9000,
+      "compressed_bytes": 2121,
+      "crc32": "8e3dc86e"
+    },
+    {
+      "path": "assets/bin/Data/d49e78756811bfa4aafb8b6535417991",
+      "bytes": 848,
+      "compressed_bytes": 285,
+      "crc32": "ec83b401"
+    },
+    {
+      "path": "assets/bin/Data/d82c1b31c7e74239bff1220585707d2b",
+      "bytes": 280,
+      "compressed_bytes": 204,
+      "crc32": "f6a303af"
+    },
+    {
+      "path": "assets/bin/Data/d866070c81c4ea749b60d2854567cea1",
+      "bytes": 5024,
+      "compressed_bytes": 1596,
+      "crc32": "3a4c8cc5"
+    },
+    {
+      "path": "assets/bin/Data/d8c744701b43c864b88e7f8144e19bc5",
+      "bytes": 5480,
+      "compressed_bytes": 1175,
+      "crc32": "e68b96fd"
+    },
+    {
+      "path": "assets/bin/Data/da07703fcc09f8d4799221050659bd55",
+      "bytes": 4408,
+      "compressed_bytes": 1770,
+      "crc32": "9527b5d2"
+    },
+    {
+      "path": "assets/bin/Data/da25ac839bf60420da600c54b4350142",
+      "bytes": 1063248,
+      "compressed_bytes": 133863,
+      "crc32": "ef1bc7ee"
+    },
+    {
+      "path": "assets/bin/Data/daa46a58178a6ad41ae1ddc2dc7f856d",
+      "bytes": 12968,
+      "compressed_bytes": 2979,
+      "crc32": "99ae2127"
+    },
+    {
+      "path": "assets/bin/Data/db8aec58b7ce99443a1c4f5cd4d9e408",
+      "bytes": 21158,
+      "compressed_bytes": 15020,
+      "crc32": "159f7673"
+    },
+    {
+      "path": "assets/bin/Data/dc0f88987826e6e48b1fe9c7c2b53a53",
+      "bytes": 1592,
+      "compressed_bytes": 530,
+      "crc32": "82439978"
+    },
+    {
+      "path": "assets/bin/Data/dff6bf51d54250840bdef2ca8260c146",
+      "bytes": 20158,
+      "compressed_bytes": 13723,
+      "crc32": "ca38b45c"
+    },
+    {
+      "path": "assets/bin/Data/e11d486ec67959544b6425209045f6c7",
+      "bytes": 2556,
+      "compressed_bytes": 191,
+      "crc32": "7d5e1cde"
+    },
+    {
+      "path": "assets/bin/Data/e574103baba252a409527f51a20b3a29",
+      "bytes": 300,
+      "compressed_bytes": 124,
+      "crc32": "21e1e725"
+    },
+    {
+      "path": "assets/bin/Data/ec8340b6e7293114da3d567338dc8e9f",
+      "bytes": 196,
+      "compressed_bytes": 86,
+      "crc32": "e79426fd"
+    },
+    {
+      "path": "assets/bin/Data/f22bcc84a5f4a1944b075a2c4ac71493",
+      "bytes": 5804,
+      "compressed_bytes": 1238,
+      "crc32": "8e43bfc9"
+    },
+    {
+      "path": "assets/bin/Data/f38fe2ab9831b6c4c9c90aef8dabcb69",
+      "bytes": 8972,
+      "compressed_bytes": 2738,
+      "crc32": "87405ef3"
+    },
+    {
+      "path": "assets/bin/Data/f6b1a0fe75d5009449cf55ae76220e2b",
+      "bytes": 1896,
+      "compressed_bytes": 806,
+      "crc32": "0bae7b47"
+    },
+    {
+      "path": "assets/bin/Data/f6ce33b91f6ffe54cadacbf4bb112440",
+      "bytes": 2060,
+      "compressed_bytes": 822,
+      "crc32": "a053b7c3"
+    },
+    {
+      "path": "assets/bin/Data/f7f5e36797cf0c1408561665c67b179b",
+      "bytes": 964,
+      "compressed_bytes": 427,
+      "crc32": "f2f9576e"
+    },
+    {
+      "path": "assets/bin/Data/f952c082cb03451daed3ee968ac6c63e",
+      "bytes": 2460,
+      "compressed_bytes": 752,
+      "crc32": "938fc1cd"
+    },
+    {
+      "path": "assets/bin/Data/fa4a3dea13d28344a8bcc77a1a7e2fcf",
+      "bytes": 1104,
+      "compressed_bytes": 319,
+      "crc32": "e0889815"
+    },
+    {
+      "path": "assets/bin/Data/fade42e8bc714b018fac513c043d323b",
+      "bytes": 460,
+      "compressed_bytes": 346,
+      "crc32": "0831c330"
+    },
+    {
+      "path": "assets/bin/Data/fe393ace9b354375a9cb14cdbbc28be4",
+      "bytes": 13444,
+      "compressed_bytes": 7599,
+      "crc32": "d864a82a"
+    },
+    {
+      "path": "assets/bin/Data/fee06248b02544214841be57f5bdcff9",
+      "bytes": 1220,
+      "compressed_bytes": 558,
+      "crc32": "aa12a299"
+    },
+    {
+      "path": "assets/bin/Data/globalgamemanagers",
+      "bytes": 336100,
+      "compressed_bytes": 116687,
+      "crc32": "fe52a782"
+    },
+    {
+      "path": "assets/bin/Data/globalgamemanagers.assets.split0",
+      "bytes": 1048576,
+      "compressed_bytes": 206059,
+      "crc32": "ea69b0b5"
+    },
+    {
+      "path": "assets/bin/Data/globalgamemanagers.assets.split1",
+      "bytes": 1048576,
+      "compressed_bytes": 266863,
+      "crc32": "f021d243"
+    },
+    {
+      "path": "assets/bin/Data/globalgamemanagers.assets.split2",
+      "bytes": 1048576,
+      "compressed_bytes": 334950,
+      "crc32": "d755dd95"
+    },
+    {
+      "path": "assets/bin/Data/globalgamemanagers.assets.split3",
+      "bytes": 1048576,
+      "compressed_bytes": 412074,
+      "crc32": "209a00a7"
+    },
+    {
+      "path": "assets/bin/Data/globalgamemanagers.assets.split4",
+      "bytes": 1048576,
+      "compressed_bytes": 159681,
+      "crc32": "10eb931f"
+    },
+    {
+      "path": "assets/bin/Data/globalgamemanagers.assets.split5",
+      "bytes": 1048576,
+      "compressed_bytes": 471688,
+      "crc32": "66a3a278"
+    },
+    {
+      "path": "assets/bin/Data/globalgamemanagers.assets.split6",
+      "bytes": 1048576,
+      "compressed_bytes": 742887,
+      "crc32": "0724672b"
+    },
+    {
+      "path": "assets/bin/Data/globalgamemanagers.assets.split7",
+      "bytes": 579220,
+      "compressed_bytes": 304179,
+      "crc32": "f41ab5ec"
+    },
+    {
+      "path": "assets/bin/Data/level0",
+      "bytes": 34088,
+      "compressed_bytes": 7763,
+      "crc32": "1d54a7fc"
+    },
+    {
+      "path": "assets/bin/Data/sharedassets0.assets.split0",
+      "bytes": 1048576,
+      "compressed_bytes": 441257,
+      "crc32": "42eaa329"
+    },
+    {
+      "path": "assets/bin/Data/sharedassets0.assets.split1",
+      "bytes": 1048576,
+      "compressed_bytes": 317270,
+      "crc32": "caad1fb4"
+    },
+    {
+      "path": "assets/bin/Data/sharedassets0.assets.split2",
+      "bytes": 1048576,
+      "compressed_bytes": 906146,
+      "crc32": "da32a7ff"
+    },
+    {
+      "path": "assets/bin/Data/sharedassets0.assets.split3",
+      "bytes": 768032,
+      "compressed_bytes": 240257,
+      "crc32": "6a9833d2"
+    },
+    {
+      "path": "assets/bin/Data/unity default resources",
+      "bytes": 1121184,
+      "compressed_bytes": 291714,
+      "crc32": "15bc047b"
+    },
+    {
+      "path": "assets/bin/Data/unity_app_guid",
+      "bytes": 36,
+      "compressed_bytes": 36,
+      "crc32": "a2942156"
+    },
+    {
+      "path": "classes.dex",
+      "bytes": 142252,
+      "compressed_bytes": 142252,
+      "crc32": "0313d34d"
+    },
+    {
+      "path": "resources.arsc",
+      "bytes": 2144,
+      "compressed_bytes": 2144,
+      "crc32": "e5489b5e"
+    },
+    {
+      "path": "stamp-cert-sha256",
+      "bytes": 32,
+      "compressed_bytes": 35,
+      "crc32": "62d68276"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "version": "10.6",
+  "date": "2026-12-02",
+  "direct_project": "C:\\Users\\TAWAB\\Downloads\\Karta-Unity-test-candidate\\Karta",
+  "baseline_changed_files": [
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/AccountReference.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/CardArtwork.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/HomeArtwork.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/JalsaApp.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomBackgrounds.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomGlyph.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomIdentity.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomPremiumArtwork.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomSeats.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomWireframe.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/SocialWireframe.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiArt.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiReviewCapture.cs",
+    "AGENTS.md",
+    "planning/STATUS.md"
+  ],
+  "preservation": {
+    "project_settings": {
+      "status": "PASS",
+      "files": 25
+    },
+    "packages": {
+      "status": "PASS",
+      "files": 2
+    },
+    "domain": {
+      "status": "PASS",
+      "files": 30
+    },
+    "existing_meta_guids": {
+      "status": "PASS",
+      "files": 67
+    },
+    "original_artwork": {
+      "status": "PASS",
+      "files": 330,
+      "drift": []
+    },
+    "prior_68_group_source_match": {
+      "status": "PASS",
+      "rerun_in_this_patch": false,
+      "drift": []
+    },
+    "runtime_source_predates_captures": {
+      "status": "PASS",
+      "later_files": []
+    }
+  },
+  "native_ui": {
+    "status": "PASS",
+    "captures": 340,
+    "checks": 325,
+    "errors": []
+  },
+  "verifier_status": "PASS",
+  "native_editor_checks": 6,
+  "native_editor_status": "PASS",
+  "editor_source_review": "Final editor-only probe identity diagnostic compiled and rerun after native UI run; runtime source unchanged.",
+  "source_sha256": {
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/AccountReference.cs": "ad992f633a63dcd34b687350bb69123f1b9f38c55034b8e3926d498edc0dbd29",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/CardArtwork.cs": "6aba933b3043b34ee944fdff64f4dc8dd342d6d16aa5b3ebdfa2e5c8fada7f33",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/FloatingRoom.cs": "460c46cafb0bacc31d8a36f321ac0ed43a625d19067a47eb7cfc146dc6bb31a3",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/HomeArtwork.cs": "2166624cb0505c61aeb7c3edb5a9b577e6c9aea36e7aef254d7f81d5ce5ad7f1",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/HomeLounge.cs": "0772644a9558eb6ddaf2d6976580284a6f67517ebcd382e5d72d89b2ab64cd97",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/JalsaApp.cs": "c7d70aeb6e8160f984e60d8b85ab0336cf1945560a415f8b760d4a5c71162adc",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/ReferenceSocialLists.cs": "ad6e31cc2fcf0b5d10b3df4d99c0ce7c192ae54968126dac0aaecbf761b977e6",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RondaCardDrag.cs": "f15544eadc7bee229d44c9ff1a558767ef18b3c97040e69ee258b02cc5a88968",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RondaFelt.cs": "ec77054fe2b2d344a63786ba7c38d7a94f12622d956bac9f979e3a5fa6695216",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RondaTable.cs": "469c245cd7acc6f18a8206cd7c3fa0e82ccc18f275ec600cc7e2e097520e4651",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomAdministration.cs": "ea8d6f2a3b8a51884dc5aeb04eac2e374f162ab26d3de5a33aa328a4e8c47a99",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomAudience.cs": "c30cfaefc9ad054e6df2cc4579c07ab91f93789e71852293a504d913ce657927",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomBackgrounds.cs": "c414b24e4accf08607992f52a7be75f4c2476c592ba80fbab07f9058405cf235",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomGlyph.cs": "50c0505f807f62b8f52c8ab55fc38e71add4fbbd3696e90c1d737c406fae1b1a",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomIdentity.cs": "3afd0d1e9626d557265c3c1b55e3a4e17e49171a45d3b2bfcd89351b6d3f2b53",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomManagementCenter.cs": "98ad60574ff70fc8ced0437da1b88bd23b8113ef07aaf85f2866213a312e0789",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomPhotoPicker.cs": "bf18c0d460cbb65dceee18a341da4280a556b0af32ebdc57aa9deba6d8bc70de",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomPremiumArtwork.cs": "a4da33cd3115d70c55407a1429a8c47cd87419ac979f5dea6018c90102e44401",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomSeats.cs": "3b62a49ea38f53fcd2119d62a7f138fc80e2c98685f344b24b1486fe81d102c7",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomSocialChrome.cs": "d10677b0b79bb0c54e2b6f47f158e1840eff8662a0d2647f0f22d01272b4aa85",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomTools.cs": "e3c87c665fe307fbd74b4a4754e6e68a1cebcd521915797bd52a7a8495972b6f",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomWireframe.cs": "ac02379d6f9ce5b3bc65d2c0cbff548446b48e2518071e4d4059e187709e9d78",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/SocialPreviewState.cs": "af5b4a6c73da4f3258b98fe18ab6b6d4ccb025e6eb112107c5178419cc73796e",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/SocialWireframe.cs": "f549e2758c57da977223b8694a83aa1b3eff4b5e21ba9cb639444d45dcad4157",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/TableLobbyUi.cs": "07ec470df864eaa08b4616c47fe1983f0a18b15aa18b8a4992ccb8260c6d7a6c",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiArt.cs": "75c1a7917dcac3ac487c07670d9c42bfe49df19dbbdb5261dfbde9827b226e91",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiArtworkCatalog.cs": "bace796d1dde60e95d60fcda198e22133eee1ba630ae01fc645eb4c614ad38b3",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiCopy.cs": "ce5280d3cf4d01bae9dbc3fef40f4e6eb49efdf1e17cddb4fa5e57977e861729",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiReviewCapture.cs": "9f6bce1baf5ac916a15d5670f4aa5ee114f968525db36cdb2a75c372e9a3094f",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/UI/Jalsa.uss": "a96918ff89699ec28755f87f87be62577cbfcee5e90f81299dfef5b720ab922f",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/UI/Home/HomeArtwork.uss": "4d8ea86c4f7b64a3f86646f86a529016e58c67cc32706c86ab6e3933b15e605e",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/UI/Home/HomeLounge.uss": "6ea92f291595d1f189a709a986cefc99567f014564def9b84183ac231448690e",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/UI/Painted/JalsaPainted.uss": "c87766e8b2f6d8cb91d9c4ae23715a3d33330b5ef00d6c488309de59a0ad48c2",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/UI/Room/RoomSocial.uss": "011b8f76abd5b7f8701c339231fb11c588f675f67455bce258e1f593f8036343",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/UI/V4/JalsaV4.uss": "d264381c7d8d665cac8b6fca5cbea9ddf5c1e4992388336a28fe27b786ed8833",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/UI/JalsaShell.uxml": "08a302344d4425bd67f2cee21dfd81e464fdb1dfadd2d215354c5187a39a38aa",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaUnifiedTheme.uss": "4a9eb0da80066c40c0b211c0b711b195360577e89d1660a99192a74bb59f4453",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Editor/UiArtworkEditor.cs": "a15450523f0857d8ed4d94e807b57c28001aa02b51414b3be88ec127cd49a4a3",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaArtworkCatalog.asset": "528542cf2aae5f55f7022482ac2a80d8eebf973c42adba1516847745abdf3a36",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaArtworkOverrides.uss": "ec3c5e853048c14e0444f3ce4c536ad283240f3349c7eb9b994d3482153b95e9"
+  },
+  "device": "NOT RUN"
+}

@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "purple skin exists in prior patch": true,
+    "common tile painter for initial and active paths": true,
+    "white 18 glyph": true,
+    "purple circle final selector": true,
+    "mic hit target unchanged": true,
+    "no new layout callbacks": true,
+    "three-column layout retained": true,
+    "composer height and text size bounds": true,
+    "no changed assets or settings": true,
+    "owner lock guard preserved": true,
+    "balanced USS braces": true,
+    "native geometry test updated": true
+  },
+  "nominal_layout": [
+    {
+      "panel": 360,
+      "entry_without_mention": 200,
+      "text_without_mention_sending": 148,
+      "tool_column_nominal": 112.0
+    },
+    {
+      "panel": 390,
+      "entry_without_mention": 230,
+      "text_without_mention_sending": 178,
+      "tool_column_nominal": 122.0
+    },
+    {
+      "panel": 430,
+      "entry_without_mention": 270,
+      "text_without_mention_sending": 218,
+      "tool_column_nominal": 135.33333333333334
+    }
+  ],
+  "prior_button_asset_sha256": "07503b93742bd9149b52ef6ab21ee642da3a93959b7675bacaae58f3e0ccd280",
+  "native_tests": "NOT RUN"
+}

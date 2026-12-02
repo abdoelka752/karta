@@ -1,0 +1,3492 @@
+{
+  "schema_version": 1,
+  "scope": "Filtered local asset metadata",
+  "count": 76,
+  "filters": {
+    "search": "",
+    "category": "",
+    "format": "PAG",
+    "source": "",
+    "animation": "",
+    "preview": "",
+    "sort": "category"
+  },
+  "assets": [
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 1125,
+      "height": 630,
+      "duration_ms": 3984.066,
+      "fps": 17.0679931640625,
+      "frame_count": 68,
+      "sha256": "73bd8369919cf6c57c42f4090e1449bc114bb3aed6ba4d1c9550d6100fdf90d6",
+      "filename": "hero_medal_pag.pag",
+      "size": 222647,
+      "category": "05_Chips_And_Medals",
+      "classification_evidence": "Filename badge/medal/achievement hint",
+      "classification_confidence": "filename candidate",
+      "organized_path": "05_Chips_And_Medals/73bd8369919cf6c57c42f4090e1449bc114bb3aed6ba4d1c9550d6100fdf90d6/hero_medal_pag.pag",
+      "thumbnail": "12_Previews/73bd8369919cf6c57c42f4090e1449bc114bb3aed6ba4d1c9550d6100fdf90d6-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/hero_medal_pag.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/hero_medal_pag.pag",
+          "filename": "hero_medal_pag.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/95dfcbb66f1ca4a350cc938075a33c0a55c9433399b2674e9daca68b8ccdf325/hero_medal_pag.pag",
+          "sha256": "73bd8369919cf6c57c42f4090e1449bc114bb3aed6ba4d1c9550d6100fdf90d6",
+          "size": 222647,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 1029,
+      "height": 648,
+      "duration_ms": 3000,
+      "fps": 60,
+      "frame_count": 180,
+      "sha256": "5bb93f3350dc3ebd9a04573bf61a79288a4e7888405aed082855e6eeac341666",
+      "filename": "main_invite_room_bg.pag",
+      "size": 151818,
+      "category": "07_Room_Assets",
+      "classification_evidence": "Filename room/barrage hint",
+      "classification_confidence": "filename candidate",
+      "organized_path": "07_Room_Assets/5bb93f3350dc3ebd9a04573bf61a79288a4e7888405aed082855e6eeac341666/main_invite_room_bg.pag",
+      "thumbnail": "12_Previews/5bb93f3350dc3ebd9a04573bf61a79288a4e7888405aed082855e6eeac341666-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk",
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/main_invite_room_bg.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/main_invite_room_bg.pag",
+          "filename": "main_invite_room_bg.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/d90a17d8b364ff1b0b0f3cef331d6e70a79ce60d0c303b13fd0d1dc0a8ae8066/main_invite_room_bg.pag",
+          "sha256": "5bb93f3350dc3ebd9a04573bf61a79288a4e7888405aed082855e6eeac341666",
+          "size": 151818,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/3/65VI3YWTxgyTw_0oI2PocXZQfy8.cnt",
+          "filename": "65VI3YWTxgyTw_0oI2PocXZQfy8.cnt",
+          "extracted_path": "02_Accessible_Cache/5bb93f3350dc3ebd9a04573bf61a79288a4e7888405aed082855e6eeac341666/65VI3YWTxgyTw_0oI2PocXZQfy8.cnt",
+          "sha256": "5bb93f3350dc3ebd9a04573bf61a79288a4e7888405aed082855e6eeac341666",
+          "size": 151818,
+          "source_mtime": 1793306849,
+          "first_observed_session": "20261029T212016388218Z",
+          "feature_context": "T049-before-cache-clear",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 747,
+      "height": 162,
+      "duration_ms": 2000,
+      "fps": 30,
+      "frame_count": 60,
+      "sha256": "38845a4d5fb2c4c672a526ba60bda682a50f35a55f299d65d22ffa824807961d",
+      "filename": "pag_audio_room_cp_enter_3.pag",
+      "size": 104752,
+      "category": "07_Room_Assets",
+      "classification_evidence": "Filename room/barrage hint",
+      "classification_confidence": "filename candidate",
+      "organized_path": "07_Room_Assets/38845a4d5fb2c4c672a526ba60bda682a50f35a55f299d65d22ffa824807961d/pag_audio_room_cp_enter_3.pag",
+      "thumbnail": "12_Previews/38845a4d5fb2c4c672a526ba60bda682a50f35a55f299d65d22ffa824807961d-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pag_audio_room_cp_enter_3.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pag_audio_room_cp_enter_3.pag",
+          "filename": "pag_audio_room_cp_enter_3.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/a3a32a98ae717b09e258e088057399889100dac6a105497d48f672ca66a86a7b/pag_audio_room_cp_enter_3.pag",
+          "sha256": "38845a4d5fb2c4c672a526ba60bda682a50f35a55f299d65d22ffa824807961d",
+          "size": 104752,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 747,
+      "height": 162,
+      "duration_ms": 2000,
+      "fps": 30,
+      "frame_count": 60,
+      "sha256": "2ba490355d9bb152efcdbcf2969719785565da736c29aebdb8e370e5d119ea38",
+      "filename": "pag_audio_room_cp_enter_4.pag",
+      "size": 207036,
+      "category": "07_Room_Assets",
+      "classification_evidence": "Filename room/barrage hint",
+      "classification_confidence": "filename candidate",
+      "organized_path": "07_Room_Assets/2ba490355d9bb152efcdbcf2969719785565da736c29aebdb8e370e5d119ea38/pag_audio_room_cp_enter_4.pag",
+      "thumbnail": "12_Previews/2ba490355d9bb152efcdbcf2969719785565da736c29aebdb8e370e5d119ea38-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pag_audio_room_cp_enter_4.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pag_audio_room_cp_enter_4.pag",
+          "filename": "pag_audio_room_cp_enter_4.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/be8f6743846baf703ad213da444cd056aad505ae5ab63e1bb4bf11e60def9e99/pag_audio_room_cp_enter_4.pag",
+          "sha256": "2ba490355d9bb152efcdbcf2969719785565da736c29aebdb8e370e5d119ea38",
+          "size": 207036,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 114,
+      "height": 42,
+      "duration_ms": 6000,
+      "fps": 24,
+      "frame_count": 144,
+      "sha256": "8fec692519062c955a27d80f84516e569a892b38d116aabae9573f85b39395d0",
+      "filename": "pag_cross_room_pk_progress.pag",
+      "size": 20444,
+      "category": "07_Room_Assets",
+      "classification_evidence": "Filename room/barrage hint",
+      "classification_confidence": "filename candidate",
+      "organized_path": "07_Room_Assets/8fec692519062c955a27d80f84516e569a892b38d116aabae9573f85b39395d0/pag_cross_room_pk_progress.pag",
+      "thumbnail": "12_Previews/8fec692519062c955a27d80f84516e569a892b38d116aabae9573f85b39395d0-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk",
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pag_cross_room_pk_progress.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pag_cross_room_pk_progress.pag",
+          "filename": "pag_cross_room_pk_progress.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/3adf414fb21f263bca57ac73de2af3c6a77d44241d84a1f1f5283235248b6c10/pag_cross_room_pk_progress.pag",
+          "sha256": "8fec692519062c955a27d80f84516e569a892b38d116aabae9573f85b39395d0",
+          "size": 20444,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/22/OBIppBUnIYTnNwx423-0BsHqstI.cnt",
+          "filename": "OBIppBUnIYTnNwx423-0BsHqstI.cnt",
+          "extracted_path": "02_Accessible_Cache/8fec692519062c955a27d80f84516e569a892b38d116aabae9573f85b39395d0/OBIppBUnIYTnNwx423-0BsHqstI.cnt",
+          "sha256": "8fec692519062c955a27d80f84516e569a892b38d116aabae9573f85b39395d0",
+          "size": 20444,
+          "source_mtime": 1793247079,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 447,
+      "height": 447,
+      "duration_ms": 2000,
+      "fps": 24,
+      "frame_count": 48,
+      "sha256": "51e13c0f9bfde3fa6bb157b002f6222e8355a6b89ffae61edbdb0460cf54483c",
+      "filename": "pt_cross_room_pk_lose_result.pag",
+      "size": 109176,
+      "category": "07_Room_Assets",
+      "classification_evidence": "Filename room/barrage hint",
+      "classification_confidence": "filename candidate",
+      "organized_path": "07_Room_Assets/51e13c0f9bfde3fa6bb157b002f6222e8355a6b89ffae61edbdb0460cf54483c/pt_cross_room_pk_lose_result.pag",
+      "thumbnail": "12_Previews/51e13c0f9bfde3fa6bb157b002f6222e8355a6b89ffae61edbdb0460cf54483c-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pt_cross_room_pk_lose_result.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pt_cross_room_pk_lose_result.pag",
+          "filename": "pt_cross_room_pk_lose_result.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/016a0bb2bba7217735c7cbff6269a3d7d070a2f98189e77a94c3d848e3774c86/pt_cross_room_pk_lose_result.pag",
+          "sha256": "51e13c0f9bfde3fa6bb157b002f6222e8355a6b89ffae61edbdb0460cf54483c",
+          "size": 109176,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 900,
+      "height": 447,
+      "duration_ms": 1583.334,
+      "fps": 24,
+      "frame_count": 38,
+      "sha256": "bbc63e10cdecf7c1dd4b6f9ad91195374f089067a436ac4c2b4b7e84524d6664",
+      "filename": "pt_cross_room_pk_win_result.pag",
+      "size": 167359,
+      "category": "07_Room_Assets",
+      "classification_evidence": "Filename room/barrage hint",
+      "classification_confidence": "filename candidate",
+      "organized_path": "07_Room_Assets/bbc63e10cdecf7c1dd4b6f9ad91195374f089067a436ac4c2b4b7e84524d6664/pt_cross_room_pk_win_result.pag",
+      "thumbnail": "12_Previews/bbc63e10cdecf7c1dd4b6f9ad91195374f089067a436ac4c2b4b7e84524d6664-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pt_cross_room_pk_win_result.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pt_cross_room_pk_win_result.pag",
+          "filename": "pt_cross_room_pk_win_result.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/de1c78cc0ee6798a0b31af79832156b989ded5f75da2f4f454548e7502a73c4f/pt_cross_room_pk_win_result.pag",
+          "sha256": "bbc63e10cdecf7c1dd4b6f9ad91195374f089067a436ac4c2b4b7e84524d6664",
+          "size": 167359,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 600,
+      "height": 600,
+      "duration_ms": 4000,
+      "fps": 60,
+      "frame_count": 240,
+      "sha256": "f1c76db2b8f049f7bc16f076c26301e2893266615f23096b26d0af139449d22a",
+      "filename": "pt_slide_switch_room_guide.pag",
+      "size": 3476,
+      "category": "07_Room_Assets",
+      "classification_evidence": "Filename room/barrage hint",
+      "classification_confidence": "filename candidate",
+      "organized_path": "07_Room_Assets/f1c76db2b8f049f7bc16f076c26301e2893266615f23096b26d0af139449d22a/pt_slide_switch_room_guide.pag",
+      "thumbnail": "12_Previews/f1c76db2b8f049f7bc16f076c26301e2893266615f23096b26d0af139449d22a-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pt_slide_switch_room_guide.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pt_slide_switch_room_guide.pag",
+          "filename": "pt_slide_switch_room_guide.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/550b5ae65cca2ddbab0a01e9432a669301baf270f53744604609e3910080f685/pt_slide_switch_room_guide.pag",
+          "sha256": "f1c76db2b8f049f7bc16f076c26301e2893266615f23096b26d0af139449d22a",
+          "size": 3476,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 360,
+      "height": 360,
+      "duration_ms": 1166.667,
+      "fps": 60,
+      "frame_count": 70,
+      "sha256": "be89f2326c57635db1e3203c85568cee4b6c41cde705c400e1b60d3954ed3c33",
+      "filename": "new_gift_panel_guide.pag",
+      "size": 2755,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/be89f2326c57635db1e3203c85568cee4b6c41cde705c400e1b60d3954ed3c33/new_gift_panel_guide.pag",
+      "thumbnail": "12_Previews/be89f2326c57635db1e3203c85568cee4b6c41cde705c400e1b60d3954ed3c33-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/new_gift_panel_guide.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/new_gift_panel_guide.pag",
+          "filename": "new_gift_panel_guide.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/db4ae5ea16a8741a3fa7a337a18bb07c2001655cd95c2fb76f1ddf964ef7e3fe/new_gift_panel_guide.pag",
+          "sha256": "be89f2326c57635db1e3203c85568cee4b6c41cde705c400e1b60d3954ed3c33",
+          "size": 2755,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 60,
+      "height": 12,
+      "duration_ms": 1200,
+      "fps": 30,
+      "frame_count": 36,
+      "sha256": "df3a54c1465c62f4f8d9de0b5cd644d3283371b53029b51eaaa0ed5515bdd2a1",
+      "filename": "pag_combo_thumb.pag",
+      "size": 4171,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/df3a54c1465c62f4f8d9de0b5cd644d3283371b53029b51eaaa0ed5515bdd2a1/pag_combo_thumb.pag",
+      "thumbnail": "12_Previews/df3a54c1465c62f4f8d9de0b5cd644d3283371b53029b51eaaa0ed5515bdd2a1-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/luckyGift/pag_combo_thumb.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/luckyGift/pag_combo_thumb.pag",
+          "filename": "pag_combo_thumb.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/8b5ad64a892a6ec22aabc88c2bc100805b7aa896668336cbdcc77d2b6ae3c371/pag_combo_thumb.pag",
+          "sha256": "df3a54c1465c62f4f8d9de0b5cd644d3283371b53029b51eaaa0ed5515bdd2a1",
+          "size": 4171,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 750,
+      "height": 1392,
+      "duration_ms": 1233.334,
+      "fps": 30,
+      "frame_count": 37,
+      "sha256": "a2f3955e0f65793aa7478b21349904f8e8f048e6553371e78f6fd5d05f08ec7a",
+      "filename": "pag_fullscreen_light_ring.pag",
+      "size": 5457,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/a2f3955e0f65793aa7478b21349904f8e8f048e6553371e78f6fd5d05f08ec7a/pag_fullscreen_light_ring.pag",
+      "thumbnail": "12_Previews/a2f3955e0f65793aa7478b21349904f8e8f048e6553371e78f6fd5d05f08ec7a-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/luckyGift/pag_fullscreen_light_ring.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/luckyGift/pag_fullscreen_light_ring.pag",
+          "filename": "pag_fullscreen_light_ring.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/2450f17b2eb5deb7949a1d59542de7942bf6e153075d0476d11040810a72e3a3/pag_fullscreen_light_ring.pag",
+          "sha256": "a2f3955e0f65793aa7478b21349904f8e8f048e6553371e78f6fd5d05f08ec7a",
+          "size": 5457,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 192,
+      "height": 270,
+      "duration_ms": 2000,
+      "fps": 30,
+      "frame_count": 60,
+      "sha256": "6c9e5f6a216bf36f5371a3264edb3a1ec0a14f6f3f689b8d55705381c3588a51",
+      "filename": "pag_light_level_2000_upgrade.pag",
+      "size": 62063,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/6c9e5f6a216bf36f5371a3264edb3a1ec0a14f6f3f689b8d55705381c3588a51/pag_light_level_2000_upgrade.pag",
+      "thumbnail": "12_Previews/6c9e5f6a216bf36f5371a3264edb3a1ec0a14f6f3f689b8d55705381c3588a51-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/luckyGift/pag_light_level_2000_upgrade.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/luckyGift/pag_light_level_2000_upgrade.pag",
+          "filename": "pag_light_level_2000_upgrade.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/0583210e20decd903cf563265b5cb1b17efb929f52544d4285defbfc3d7f947e/pag_light_level_2000_upgrade.pag",
+          "sha256": "6c9e5f6a216bf36f5371a3264edb3a1ec0a14f6f3f689b8d55705381c3588a51",
+          "size": 62063,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 160,
+      "height": 160,
+      "duration_ms": 1966.667,
+      "fps": 30,
+      "frame_count": 59,
+      "sha256": "1bde7189ff93ec7be667bed4cac2e6593ec90c7391a28ec0357e5508b13d0fdd",
+      "filename": "pag_light_level_anim.pag",
+      "size": 27382,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/1bde7189ff93ec7be667bed4cac2e6593ec90c7391a28ec0357e5508b13d0fdd/pag_light_level_anim.pag",
+      "thumbnail": "12_Previews/1bde7189ff93ec7be667bed4cac2e6593ec90c7391a28ec0357e5508b13d0fdd-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/luckyGift/pag_light_level_anim.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/luckyGift/pag_light_level_anim.pag",
+          "filename": "pag_light_level_anim.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/1825a663b0a3dd83e766232ddf18fa1fc4e1001955f68475c8714e96772640bc/pag_light_level_anim.pag",
+          "sha256": "1bde7189ff93ec7be667bed4cac2e6593ec90c7391a28ec0357e5508b13d0fdd",
+          "size": 27382,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 750,
+      "height": 240,
+      "duration_ms": 1066.667,
+      "fps": 30,
+      "frame_count": 32,
+      "sha256": "5e60f5000d17d0cf15e61b8f3a3e479db9b084f322a864484139b39120aa424c",
+      "filename": "pag_lucky_gift_bag_win_coin.pag",
+      "size": 69633,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/5e60f5000d17d0cf15e61b8f3a3e479db9b084f322a864484139b39120aa424c/pag_lucky_gift_bag_win_coin.pag",
+      "thumbnail": "12_Previews/5e60f5000d17d0cf15e61b8f3a3e479db9b084f322a864484139b39120aa424c-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/luckyGift/pag_lucky_gift_bag_win_coin.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/luckyGift/pag_lucky_gift_bag_win_coin.pag",
+          "filename": "pag_lucky_gift_bag_win_coin.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/1a77c54ccbe91a34b70a156fb99b2a77be4ef028f160c976b69062da8f86604a/pag_lucky_gift_bag_win_coin.pag",
+          "sha256": "5e60f5000d17d0cf15e61b8f3a3e479db9b084f322a864484139b39120aa424c",
+          "size": 69633,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 148,
+      "height": 148,
+      "duration_ms": 866.667,
+      "fps": 30,
+      "frame_count": 26,
+      "sha256": "ac1f0cf8d50257e31b3789c6fb07bb6b3f37e08e4dce0a00ec6a37b6e23b349b",
+      "filename": "pag_lucky_gift_bag_win_nothing.pag",
+      "size": 13073,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/ac1f0cf8d50257e31b3789c6fb07bb6b3f37e08e4dce0a00ec6a37b6e23b349b/pag_lucky_gift_bag_win_nothing.pag",
+      "thumbnail": "12_Previews/ac1f0cf8d50257e31b3789c6fb07bb6b3f37e08e4dce0a00ec6a37b6e23b349b-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/luckyGift/pag_lucky_gift_bag_win_nothing.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/luckyGift/pag_lucky_gift_bag_win_nothing.pag",
+          "filename": "pag_lucky_gift_bag_win_nothing.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/1c8df8eb3d885489e4ea273d86ddc11f0ad392616ad9bf83c121295ef9941d24/pag_lucky_gift_bag_win_nothing.pag",
+          "sha256": "ac1f0cf8d50257e31b3789c6fb07bb6b3f37e08e4dce0a00ec6a37b6e23b349b",
+          "size": 13073,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 750,
+      "height": 440,
+      "duration_ms": 4500,
+      "fps": 30,
+      "frame_count": 135,
+      "sha256": "93bd05952e1f9b9f736e25fd782cb55366a321ea77c34840813b6ccfb6a3d5df",
+      "filename": "pag_lucky_gift_package_reward.pag",
+      "size": 1253152,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/93bd05952e1f9b9f736e25fd782cb55366a321ea77c34840813b6ccfb6a3d5df/pag_lucky_gift_package_reward.pag",
+      "thumbnail": "12_Previews/93bd05952e1f9b9f736e25fd782cb55366a321ea77c34840813b6ccfb6a3d5df-composition.png",
+      "preview_status": "Original decoded; sampled 35% still is fully transparent. Inspect original playback; native appearance unverified.",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/luckyGift/pag_lucky_gift_package_reward.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/luckyGift/pag_lucky_gift_package_reward.pag",
+          "filename": "pag_lucky_gift_package_reward.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/19b8f486ceddc4df145b7b92fe2a536313910a3678284e2d9dc17ee3d0394a71/pag_lucky_gift_package_reward.pag",
+          "sha256": "93bd05952e1f9b9f736e25fd782cb55366a321ea77c34840813b6ccfb6a3d5df",
+          "size": 1253152,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": false
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 240,
+      "height": 240,
+      "duration_ms": 1533.334,
+      "fps": 30,
+      "frame_count": 46,
+      "sha256": "a891f73e135c41a7cd14683db52895bb629499aab4fa66efb5772d8ed4edf31f",
+      "filename": "pag_tail_light_bigwin.pag",
+      "size": 23088,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/a891f73e135c41a7cd14683db52895bb629499aab4fa66efb5772d8ed4edf31f/pag_tail_light_bigwin.pag",
+      "thumbnail": "12_Previews/a891f73e135c41a7cd14683db52895bb629499aab4fa66efb5772d8ed4edf31f-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/luckyGift/pag_tail_light_bigwin.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/luckyGift/pag_tail_light_bigwin.pag",
+          "filename": "pag_tail_light_bigwin.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/0b7dfd2f7263324504172f6feb7f69a8add981d8f39abc3d7da495fc27358d0b/pag_tail_light_bigwin.pag",
+          "sha256": "a891f73e135c41a7cd14683db52895bb629499aab4fa66efb5772d8ed4edf31f",
+          "size": 23088,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 240,
+      "height": 240,
+      "duration_ms": 1533.334,
+      "fps": 30,
+      "frame_count": 46,
+      "sha256": "51f9019a73a11cdb55f66f6ced5cea8eec24d4e514af1de2dcc24a900f17ce7d",
+      "filename": "pag_tail_light_megawin.pag",
+      "size": 44648,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/51f9019a73a11cdb55f66f6ced5cea8eec24d4e514af1de2dcc24a900f17ce7d/pag_tail_light_megawin.pag",
+      "thumbnail": "12_Previews/51f9019a73a11cdb55f66f6ced5cea8eec24d4e514af1de2dcc24a900f17ce7d-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/luckyGift/pag_tail_light_megawin.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/luckyGift/pag_tail_light_megawin.pag",
+          "filename": "pag_tail_light_megawin.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/0d3c46e7bc8bcb741b480f3d63a85031da1ba00b8d485c919f048c8cbe312a7f/pag_tail_light_megawin.pag",
+          "sha256": "51f9019a73a11cdb55f66f6ced5cea8eec24d4e514af1de2dcc24a900f17ce7d",
+          "size": 44648,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 240,
+      "height": 240,
+      "duration_ms": 2000,
+      "fps": 30,
+      "frame_count": 60,
+      "sha256": "ccd0510a5533f412b4b93ca03e17d121db98cd94b53fff512d284ae5a1b267d4",
+      "filename": "pag_tail_light_rare_backpack.pag",
+      "size": 88419,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/ccd0510a5533f412b4b93ca03e17d121db98cd94b53fff512d284ae5a1b267d4/pag_tail_light_rare_backpack.pag",
+      "thumbnail": "12_Previews/ccd0510a5533f412b4b93ca03e17d121db98cd94b53fff512d284ae5a1b267d4-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/luckyGift/pag_tail_light_rare_backpack.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/luckyGift/pag_tail_light_rare_backpack.pag",
+          "filename": "pag_tail_light_rare_backpack.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/afa0b0d0d2f9353957a6c6713ee0d71a0adfc85a0f9fb5c8ffc6e1d00cb46f02/pag_tail_light_rare_backpack.pag",
+          "sha256": "ccd0510a5533f412b4b93ca03e17d121db98cd94b53fff512d284ae5a1b267d4",
+          "size": 88419,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 240,
+      "height": 240,
+      "duration_ms": 1533.334,
+      "fps": 30,
+      "frame_count": 46,
+      "sha256": "7ee6afc20580ae197277f1e10837cc0d71fc57b741730fa2b0ef71ba21c01d01",
+      "filename": "pag_tail_light_superwin.pag",
+      "size": 43632,
+      "category": "08_Animated_Gifts",
+      "classification_evidence": "Verified animation; filename gift hint, use unverified",
+      "classification_confidence": "filename candidate",
+      "organized_path": "08_Animated_Gifts/7ee6afc20580ae197277f1e10837cc0d71fc57b741730fa2b0ef71ba21c01d01/pag_tail_light_superwin.pag",
+      "thumbnail": "12_Previews/7ee6afc20580ae197277f1e10837cc0d71fc57b741730fa2b0ef71ba21c01d01-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/luckyGift/pag_tail_light_superwin.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/luckyGift/pag_tail_light_superwin.pag",
+          "filename": "pag_tail_light_superwin.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/683a824f10674a33a023b3fdf85c82efaad2c3c709262b5e5f4102016f8d2da9/pag_tail_light_superwin.pag",
+          "sha256": "7ee6afc20580ae197277f1e10837cc0d71fc57b741730fa2b0ef71ba21c01d01",
+          "size": 43632,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 348,
+      "height": 348,
+      "duration_ms": 1000,
+      "fps": 60,
+      "frame_count": 60,
+      "sha256": "34e2d8f1e956e8f18ddcce2a06da8fe746bb34eca4aa41ca602c8dbf13595a69",
+      "filename": "ic_recharge_discount_box.pag",
+      "size": 10786,
+      "category": "09_UI_Icons",
+      "classification_evidence": "Filename icon/button hint",
+      "classification_confidence": "filename candidate",
+      "organized_path": "09_UI_Icons/34e2d8f1e956e8f18ddcce2a06da8fe746bb34eca4aa41ca602c8dbf13595a69/ic_recharge_discount_box.pag",
+      "thumbnail": "12_Previews/34e2d8f1e956e8f18ddcce2a06da8fe746bb34eca4aa41ca602c8dbf13595a69-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/ic_recharge_discount_box.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/ic_recharge_discount_box.pag",
+          "filename": "ic_recharge_discount_box.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/89d56e01ff54476a7ef983ac7a913310577346f822ca782c8c34c486d2c92e92/ic_recharge_discount_box.pag",
+          "sha256": "34e2d8f1e956e8f18ddcce2a06da8fe746bb34eca4aa41ca602c8dbf13595a69",
+          "size": 10786,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 750,
+      "height": 400,
+      "duration_ms": 2280,
+      "fps": 25,
+      "frame_count": 57,
+      "sha256": "ebb63076730ffe7e3e7b20e560edb45a269c1c264facec1a051e0596594d16ce",
+      "filename": "ic_recharge_discount_flower.pag",
+      "size": 50005,
+      "category": "09_UI_Icons",
+      "classification_evidence": "Filename icon/button hint",
+      "classification_confidence": "filename candidate",
+      "organized_path": "09_UI_Icons/ebb63076730ffe7e3e7b20e560edb45a269c1c264facec1a051e0596594d16ce/ic_recharge_discount_flower.pag",
+      "thumbnail": "12_Previews/ebb63076730ffe7e3e7b20e560edb45a269c1c264facec1a051e0596594d16ce-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/ic_recharge_discount_flower.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/ic_recharge_discount_flower.pag",
+          "filename": "ic_recharge_discount_flower.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/1fab4347f0fbefba21c349d089fa69891634131a687de42acc62437787f01009/ic_recharge_discount_flower.pag",
+          "sha256": "ebb63076730ffe7e3e7b20e560edb45a269c1c264facec1a051e0596594d16ce",
+          "size": 50005,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 96,
+      "height": 96,
+      "duration_ms": 4500,
+      "fps": 30,
+      "frame_count": 135,
+      "sha256": "39590317721710d3f6a992f2c37eb0839bc275d0274486779085570c6f8706e0",
+      "filename": "17QuQDV19S589UeCkiCUalH7fN8.cnt",
+      "size": 87855,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/39590317721710d3f6a992f2c37eb0839bc275d0274486779085570c6f8706e0/17QuQDV19S589UeCkiCUalH7fN8.cnt",
+      "thumbnail": "12_Previews/39590317721710d3f6a992f2c37eb0839bc275d0274486779085570c6f8706e0-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/59/17QuQDV19S589UeCkiCUalH7fN8.cnt",
+          "filename": "17QuQDV19S589UeCkiCUalH7fN8.cnt",
+          "extracted_path": "02_Accessible_Cache/39590317721710d3f6a992f2c37eb0839bc275d0274486779085570c6f8706e0/17QuQDV19S589UeCkiCUalH7fN8.cnt",
+          "sha256": "39590317721710d3f6a992f2c37eb0839bc275d0274486779085570c6f8706e0",
+          "size": 87855,
+          "source_mtime": 1793298389,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 1125,
+      "height": 1125,
+      "duration_ms": 2416.667,
+      "fps": 60,
+      "frame_count": 145,
+      "sha256": "13db90de2fdd119f7de57bc2f022d18c326061a1a2e181b98005caf520ef960a",
+      "filename": "27d19b34854811efb8860242c0a80004.pag",
+      "size": 131027,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/13db90de2fdd119f7de57bc2f022d18c326061a1a2e181b98005caf520ef960a/27d19b34854811efb8860242c0a80004.pag",
+      "thumbnail": "12_Previews/13db90de2fdd119f7de57bc2f022d18c326061a1a2e181b98005caf520ef960a-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2024/10/08/27d19b34854811efb8860242c0a80004.pag",
+          "filename": "27d19b34854811efb8860242c0a80004.pag",
+          "extracted_path": "02_Accessible_Cache/13db90de2fdd119f7de57bc2f022d18c326061a1a2e181b98005caf520ef960a/27d19b34854811efb8860242c0a80004.pag",
+          "sha256": "13db90de2fdd119f7de57bc2f022d18c326061a1a2e181b98005caf520ef960a",
+          "size": 131027,
+          "source_mtime": 1793248566,
+          "first_observed_session": "20261029T195741722868Z",
+          "feature_context": "expanded-baseline-no-confirmed-screen-transition",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 1125,
+      "height": 1000,
+      "duration_ms": 3000,
+      "fps": 30,
+      "frame_count": 90,
+      "sha256": "780b9c6d871f446d952a479a3d156a139ec10e316fcb45570eb16e0db1ec0c49",
+      "filename": "2de78b49-35c7-40d8-8a48-9758d9fc9a25.pag",
+      "size": 485684,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/780b9c6d871f446d952a479a3d156a139ec10e316fcb45570eb16e0db1ec0c49/2de78b49-35c7-40d8-8a48-9758d9fc9a25.pag",
+      "thumbnail": "12_Previews/780b9c6d871f446d952a479a3d156a139ec10e316fcb45570eb16e0db1ec0c49-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/01/04/2de78b49-35c7-40d8-8a48-9758d9fc9a25.pag",
+          "filename": "2de78b49-35c7-40d8-8a48-9758d9fc9a25.pag",
+          "extracted_path": "02_Accessible_Cache/780b9c6d871f446d952a479a3d156a139ec10e316fcb45570eb16e0db1ec0c49/2de78b49-35c7-40d8-8a48-9758d9fc9a25.pag",
+          "sha256": "780b9c6d871f446d952a479a3d156a139ec10e316fcb45570eb16e0db1ec0c49",
+          "size": 485684,
+          "source_mtime": 1793043694,
+          "first_observed_session": "20261029T195741722868Z",
+          "feature_context": "expanded-baseline-no-confirmed-screen-transition",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 219,
+      "height": 141,
+      "duration_ms": 1700,
+      "fps": 60,
+      "frame_count": 102,
+      "sha256": "5348960e0cf54eb6439638724e7ec68e2f05a39ddcd139d3d48fe56f1db4f074",
+      "filename": "51ij5XP6A85VlumUtSS7OGrShaM.cnt",
+      "size": 45977,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/5348960e0cf54eb6439638724e7ec68e2f05a39ddcd139d3d48fe56f1db4f074/51ij5XP6A85VlumUtSS7OGrShaM.cnt",
+      "thumbnail": "12_Previews/5348960e0cf54eb6439638724e7ec68e2f05a39ddcd139d3d48fe56f1db4f074-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/65/51ij5XP6A85VlumUtSS7OGrShaM.cnt",
+          "filename": "51ij5XP6A85VlumUtSS7OGrShaM.cnt",
+          "extracted_path": "02_Accessible_Cache/5348960e0cf54eb6439638724e7ec68e2f05a39ddcd139d3d48fe56f1db4f074/51ij5XP6A85VlumUtSS7OGrShaM.cnt",
+          "sha256": "5348960e0cf54eb6439638724e7ec68e2f05a39ddcd139d3d48fe56f1db4f074",
+          "size": 45977,
+          "source_mtime": 1793302473,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 320,
+      "height": 320,
+      "duration_ms": 3000,
+      "fps": 25,
+      "frame_count": 75,
+      "sha256": "7ec21d5dc82571e34f40c468355f36b5fa9b0c764c4ab4cabf097e33d46e90ff",
+      "filename": "Mzd6i9Otzk1o9iTVvw_Ci77mduM.cnt",
+      "size": 363524,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/7ec21d5dc82571e34f40c468355f36b5fa9b0c764c4ab4cabf097e33d46e90ff/Mzd6i9Otzk1o9iTVvw_Ci77mduM.cnt",
+      "thumbnail": "12_Previews/7ec21d5dc82571e34f40c468355f36b5fa9b0c764c4ab4cabf097e33d46e90ff-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/30/Mzd6i9Otzk1o9iTVvw_Ci77mduM.cnt",
+          "filename": "Mzd6i9Otzk1o9iTVvw_Ci77mduM.cnt",
+          "extracted_path": "02_Accessible_Cache/7ec21d5dc82571e34f40c468355f36b5fa9b0c764c4ab4cabf097e33d46e90ff/Mzd6i9Otzk1o9iTVvw_Ci77mduM.cnt",
+          "sha256": "7ec21d5dc82571e34f40c468355f36b5fa9b0c764c4ab4cabf097e33d46e90ff",
+          "size": 363524,
+          "source_mtime": 1793291058,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 96,
+      "height": 96,
+      "duration_ms": 4500,
+      "fps": 30,
+      "frame_count": 135,
+      "sha256": "71c933750e2901004f53b3d6234775fa69ed8e089421cbd034ec6563a3d1b1a3",
+      "filename": "N_1-EpkPC1z9nQRUCWzRrWznkM0.cnt",
+      "size": 75770,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/71c933750e2901004f53b3d6234775fa69ed8e089421cbd034ec6563a3d1b1a3/N_1-EpkPC1z9nQRUCWzRrWznkM0.cnt",
+      "thumbnail": "12_Previews/71c933750e2901004f53b3d6234775fa69ed8e089421cbd034ec6563a3d1b1a3-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/69/N_1-EpkPC1z9nQRUCWzRrWznkM0.cnt",
+          "filename": "N_1-EpkPC1z9nQRUCWzRrWznkM0.cnt",
+          "extracted_path": "02_Accessible_Cache/71c933750e2901004f53b3d6234775fa69ed8e089421cbd034ec6563a3d1b1a3/N_1-EpkPC1z9nQRUCWzRrWznkM0.cnt",
+          "sha256": "71c933750e2901004f53b3d6234775fa69ed8e089421cbd034ec6563a3d1b1a3",
+          "size": 75770,
+          "source_mtime": 1793302496,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 60,
+      "height": 60,
+      "duration_ms": 2000,
+      "fps": 60,
+      "frame_count": 120,
+      "sha256": "1cfd3a8fa492995d99bfaa85607519dcc9415e11562e67f2935d5eaf1261aef6",
+      "filename": "Ov-jL9kW0JzU1KvrL4M6LTJNg8w.cnt",
+      "size": 4408,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/1cfd3a8fa492995d99bfaa85607519dcc9415e11562e67f2935d5eaf1261aef6/Ov-jL9kW0JzU1KvrL4M6LTJNg8w.cnt",
+      "thumbnail": "12_Previews/1cfd3a8fa492995d99bfaa85607519dcc9415e11562e67f2935d5eaf1261aef6-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/61/Ov-jL9kW0JzU1KvrL4M6LTJNg8w.cnt",
+          "filename": "Ov-jL9kW0JzU1KvrL4M6LTJNg8w.cnt",
+          "extracted_path": "02_Accessible_Cache/1cfd3a8fa492995d99bfaa85607519dcc9415e11562e67f2935d5eaf1261aef6/Ov-jL9kW0JzU1KvrL4M6LTJNg8w.cnt",
+          "sha256": "1cfd3a8fa492995d99bfaa85607519dcc9415e11562e67f2935d5eaf1261aef6",
+          "size": 4408,
+          "source_mtime": 1793305314,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 1029,
+      "height": 171,
+      "duration_ms": 5000,
+      "fps": 24,
+      "frame_count": 120,
+      "sha256": "82737849609a960a98e20d6054c402624982c8eeea3af4de62e48ab400bdac4e",
+      "filename": "anony_chat_match.pag",
+      "size": 67203,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/82737849609a960a98e20d6054c402624982c8eeea3af4de62e48ab400bdac4e/anony_chat_match.pag",
+      "thumbnail": "12_Previews/82737849609a960a98e20d6054c402624982c8eeea3af4de62e48ab400bdac4e-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/anony_chat_match.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/anony_chat_match.pag",
+          "filename": "anony_chat_match.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/983d76b9222c615bff2a4701b7a2b3459a7b8af2fee35cf352cb3a1d4f9bee86/anony_chat_match.pag",
+          "sha256": "82737849609a960a98e20d6054c402624982c8eeea3af4de62e48ab400bdac4e",
+          "size": 67203,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 853,
+      "height": 500,
+      "duration_ms": 5000,
+      "fps": 30,
+      "frame_count": 150,
+      "sha256": "342cf83e527d60fbf76a3be0d0c28a29b33153d495a2150cd97877e8fcaddfbc",
+      "filename": "anony_chat_unlock.pag",
+      "size": 249512,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/342cf83e527d60fbf76a3be0d0c28a29b33153d495a2150cd97877e8fcaddfbc/anony_chat_unlock.pag",
+      "thumbnail": "12_Previews/342cf83e527d60fbf76a3be0d0c28a29b33153d495a2150cd97877e8fcaddfbc-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/anony_chat_unlock.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/anony_chat_unlock.pag",
+          "filename": "anony_chat_unlock.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/92ace840b526c20c4c9822943724a68e0e0e1ba4b5ba56de662c63d49e4da83c/anony_chat_unlock.pag",
+          "sha256": "342cf83e527d60fbf76a3be0d0c28a29b33153d495a2150cd97877e8fcaddfbc",
+          "size": 249512,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 540,
+      "height": 126,
+      "duration_ms": 3000,
+      "fps": 30,
+      "frame_count": 90,
+      "sha256": "93f12933255b4256ff8296f9db06253b39b79724c03502c3cbdef2c52c121d6d",
+      "filename": "channel_level_201.pag",
+      "size": 1329,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/93f12933255b4256ff8296f9db06253b39b79724c03502c3cbdef2c52c121d6d/channel_level_201.pag",
+      "thumbnail": "12_Previews/93f12933255b4256ff8296f9db06253b39b79724c03502c3cbdef2c52c121d6d-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/channel_level_201.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/channel_level_201.pag",
+          "filename": "channel_level_201.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/3b7fe8ac603c3673865f29b4d758314f753dd7f98652228616fe4f4a877260b7/channel_level_201.pag",
+          "sha256": "93f12933255b4256ff8296f9db06253b39b79724c03502c3cbdef2c52c121d6d",
+          "size": 1329,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 540,
+      "height": 126,
+      "duration_ms": 2666.667,
+      "fps": 30,
+      "frame_count": 80,
+      "sha256": "672ab8b00cdfcf557f90790ef35b2e952192f8b1195109ab251c9a429b485d28",
+      "filename": "channel_level_202.pag",
+      "size": 1560,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/672ab8b00cdfcf557f90790ef35b2e952192f8b1195109ab251c9a429b485d28/channel_level_202.pag",
+      "thumbnail": "12_Previews/672ab8b00cdfcf557f90790ef35b2e952192f8b1195109ab251c9a429b485d28-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/channel_level_202.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/channel_level_202.pag",
+          "filename": "channel_level_202.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/2cf07b73afb4d6911fb10c2181850d770d31b74544868ce81a402dc0d25b330b/channel_level_202.pag",
+          "sha256": "672ab8b00cdfcf557f90790ef35b2e952192f8b1195109ab251c9a429b485d28",
+          "size": 1560,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 540,
+      "height": 126,
+      "duration_ms": 3000,
+      "fps": 30,
+      "frame_count": 90,
+      "sha256": "4e2898bf660a9a6ed05da27c6f36a7921836d38c978e46e8b566da5b4bd3de42",
+      "filename": "channel_level_3.pag",
+      "size": 28039,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/4e2898bf660a9a6ed05da27c6f36a7921836d38c978e46e8b566da5b4bd3de42/channel_level_3.pag",
+      "thumbnail": "12_Previews/4e2898bf660a9a6ed05da27c6f36a7921836d38c978e46e8b566da5b4bd3de42-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/channel_level_3.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/channel_level_3.pag",
+          "filename": "channel_level_3.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/cd2714ea7ff18e6652f4d60b1fdbf159d7ed8ba393b34772655f9358acdbb5e9/channel_level_3.pag",
+          "sha256": "4e2898bf660a9a6ed05da27c6f36a7921836d38c978e46e8b566da5b4bd3de42",
+          "size": 28039,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 540,
+      "height": 126,
+      "duration_ms": 3000,
+      "fps": 30,
+      "frame_count": 90,
+      "sha256": "e33d3ca10944bbbb4c292cb427be692ac0ae47630de368edfa80d01662b520a4",
+      "filename": "channel_level_4.pag",
+      "size": 30950,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/e33d3ca10944bbbb4c292cb427be692ac0ae47630de368edfa80d01662b520a4/channel_level_4.pag",
+      "thumbnail": "12_Previews/e33d3ca10944bbbb4c292cb427be692ac0ae47630de368edfa80d01662b520a4-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/channel_level_4.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/channel_level_4.pag",
+          "filename": "channel_level_4.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/3ce5a298b837f34d2adbfa26b6250895370c0da9e00e208bbc26bc5fdbb43fda/channel_level_4.pag",
+          "sha256": "e33d3ca10944bbbb4c292cb427be692ac0ae47630de368edfa80d01662b520a4",
+          "size": 30950,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 540,
+      "height": 126,
+      "duration_ms": 3000,
+      "fps": 30,
+      "frame_count": 90,
+      "sha256": "8ccbb9592160645bd5cb1c52caa45696713ff3620a3e8ec5a72cbf88a21a1ed2",
+      "filename": "channel_level_5.pag",
+      "size": 31522,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/8ccbb9592160645bd5cb1c52caa45696713ff3620a3e8ec5a72cbf88a21a1ed2/channel_level_5.pag",
+      "thumbnail": "12_Previews/8ccbb9592160645bd5cb1c52caa45696713ff3620a3e8ec5a72cbf88a21a1ed2-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/channel_level_5.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/channel_level_5.pag",
+          "filename": "channel_level_5.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/542d197728d38ebe317ade9cbbc9832c1fc70fb40d8454a59664cc11b5d2651b/channel_level_5.pag",
+          "sha256": "8ccbb9592160645bd5cb1c52caa45696713ff3620a3e8ec5a72cbf88a21a1ed2",
+          "size": 31522,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 540,
+      "height": 126,
+      "duration_ms": 4000,
+      "fps": 30,
+      "frame_count": 120,
+      "sha256": "a6a0f8967947589f58ccbdb5a642f8bfc79b5ffc8caa071df03558de2d5075d5",
+      "filename": "channel_level_6.pag",
+      "size": 58576,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/a6a0f8967947589f58ccbdb5a642f8bfc79b5ffc8caa071df03558de2d5075d5/channel_level_6.pag",
+      "thumbnail": "12_Previews/a6a0f8967947589f58ccbdb5a642f8bfc79b5ffc8caa071df03558de2d5075d5-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/channel_level_6.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/channel_level_6.pag",
+          "filename": "channel_level_6.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/c2df88372ce4e4c12115822e97b286d1644ab52a83fe749accf6c520050eaa09/channel_level_6.pag",
+          "sha256": "a6a0f8967947589f58ccbdb5a642f8bfc79b5ffc8caa071df03558de2d5075d5",
+          "size": 58576,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 540,
+      "height": 126,
+      "duration_ms": 3966.667,
+      "fps": 30,
+      "frame_count": 119,
+      "sha256": "b253857501bbb6edcf2ac19c8c4b9dc86e5cb1965450283c038d1b1dc1baa278",
+      "filename": "channel_level_7.pag",
+      "size": 70823,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/b253857501bbb6edcf2ac19c8c4b9dc86e5cb1965450283c038d1b1dc1baa278/channel_level_7.pag",
+      "thumbnail": "12_Previews/b253857501bbb6edcf2ac19c8c4b9dc86e5cb1965450283c038d1b1dc1baa278-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/channel_level_7.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/channel_level_7.pag",
+          "filename": "channel_level_7.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/07443f2abb6de49bdc03cce3111d411ee5154236464cbc744f5b81d4ef9a6046/channel_level_7.pag",
+          "sha256": "b253857501bbb6edcf2ac19c8c4b9dc86e5cb1965450283c038d1b1dc1baa278",
+          "size": 70823,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 180,
+      "height": 180,
+      "duration_ms": 666.667,
+      "fps": 60,
+      "frame_count": 40,
+      "sha256": "8a73fdb1aa7cc82a766487354d0932a84cb8ce3edaefbd76ec568d7a43288edb",
+      "filename": "channel_send_effect1.pag",
+      "size": 17668,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/8a73fdb1aa7cc82a766487354d0932a84cb8ce3edaefbd76ec568d7a43288edb/channel_send_effect1.pag",
+      "thumbnail": "12_Previews/8a73fdb1aa7cc82a766487354d0932a84cb8ce3edaefbd76ec568d7a43288edb-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/channel_send_effect1.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/channel_send_effect1.pag",
+          "filename": "channel_send_effect1.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/53b23d19eb869b018ae82a0aee8e3f1730b853db9126eee0b68ad85f3b0a9d16/channel_send_effect1.pag",
+          "sha256": "8a73fdb1aa7cc82a766487354d0932a84cb8ce3edaefbd76ec568d7a43288edb",
+          "size": 17668,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 180,
+      "height": 180,
+      "duration_ms": 666.667,
+      "fps": 60,
+      "frame_count": 40,
+      "sha256": "2508336b29acf961ae2600a0af66e54a1b5d1fddb393e9a43515a750a26ab682",
+      "filename": "channel_send_effect2.pag",
+      "size": 16982,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/2508336b29acf961ae2600a0af66e54a1b5d1fddb393e9a43515a750a26ab682/channel_send_effect2.pag",
+      "thumbnail": "12_Previews/2508336b29acf961ae2600a0af66e54a1b5d1fddb393e9a43515a750a26ab682-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/channel_send_effect2.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/channel_send_effect2.pag",
+          "filename": "channel_send_effect2.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/5e655390e15050f398f77e362d5d8590f15ec6d1869c823c30ffb49a4650ac8d/channel_send_effect2.pag",
+          "sha256": "2508336b29acf961ae2600a0af66e54a1b5d1fddb393e9a43515a750a26ab682",
+          "size": 16982,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 180,
+      "height": 180,
+      "duration_ms": 833.334,
+      "fps": 60,
+      "frame_count": 50,
+      "sha256": "1dc72c814014baca96569b24e252c0c77b9b85bdedc5332e02a96c66af517df9",
+      "filename": "channel_send_effect3.pag",
+      "size": 23171,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/1dc72c814014baca96569b24e252c0c77b9b85bdedc5332e02a96c66af517df9/channel_send_effect3.pag",
+      "thumbnail": "12_Previews/1dc72c814014baca96569b24e252c0c77b9b85bdedc5332e02a96c66af517df9-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/channel_send_effect3.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/channel_send_effect3.pag",
+          "filename": "channel_send_effect3.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/b03ddeec59c1b358a2f571a339da372dd3564673d105b8bd7a0cec8b71d72741/channel_send_effect3.pag",
+          "sha256": "1dc72c814014baca96569b24e252c0c77b9b85bdedc5332e02a96c66af517df9",
+          "size": 23171,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 128,
+      "height": 128,
+      "duration_ms": 3000,
+      "fps": 24,
+      "frame_count": 72,
+      "sha256": "5d8221c29dc2db4152eb8baf862ae25a593af69d6a57c7bb546298647a13003b",
+      "filename": "chat_birthday_cake.pag",
+      "size": 79815,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/5d8221c29dc2db4152eb8baf862ae25a593af69d6a57c7bb546298647a13003b/chat_birthday_cake.pag",
+      "thumbnail": "12_Previews/5d8221c29dc2db4152eb8baf862ae25a593af69d6a57c7bb546298647a13003b-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/chat_birthday_cake.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/chat_birthday_cake.pag",
+          "filename": "chat_birthday_cake.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/58a17271b1881f2520250396009ed45e0db56eb9682b562d3845e78c22e9569f/chat_birthday_cake.pag",
+          "sha256": "5d8221c29dc2db4152eb8baf862ae25a593af69d6a57c7bb546298647a13003b",
+          "size": 79815,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 630,
+      "height": 216,
+      "duration_ms": 2000,
+      "fps": 24,
+      "frame_count": 48,
+      "sha256": "bb76853d5446d11cc6c73145a8a6a971a1b04fa0dddf87674d184d94dcce7cfe",
+      "filename": "chat_birthday_cards.pag",
+      "size": 51988,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/bb76853d5446d11cc6c73145a8a6a971a1b04fa0dddf87674d184d94dcce7cfe/chat_birthday_cards.pag",
+      "thumbnail": "12_Previews/bb76853d5446d11cc6c73145a8a6a971a1b04fa0dddf87674d184d94dcce7cfe-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/chat_birthday_cards.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/chat_birthday_cards.pag",
+          "filename": "chat_birthday_cards.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/3249d07f5b37e866175ce44f5d45c8ab70f5a9dfc39767fa46101e7606c8cfa2/chat_birthday_cards.pag",
+          "sha256": "bb76853d5446d11cc6c73145a8a6a971a1b04fa0dddf87674d184d94dcce7cfe",
+          "size": 51988,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 501,
+      "height": 501,
+      "duration_ms": 1500,
+      "fps": 60,
+      "frame_count": 90,
+      "sha256": "a59e76a3ca1cc0b23ccb83356cd6c81cf407747d07ec7dd5f5c4b0fb1a308604",
+      "filename": "combo_light_bg2.pag",
+      "size": 70451,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/a59e76a3ca1cc0b23ccb83356cd6c81cf407747d07ec7dd5f5c4b0fb1a308604/combo_light_bg2.pag",
+      "thumbnail": "12_Previews/a59e76a3ca1cc0b23ccb83356cd6c81cf407747d07ec7dd5f5c4b0fb1a308604-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/combo_light_bg2.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/combo_light_bg2.pag",
+          "filename": "combo_light_bg2.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/a791734614658413ce26fb00eb3f18176fac2475a6df90d43ee9838f510fe602/combo_light_bg2.pag",
+          "sha256": "a59e76a3ca1cc0b23ccb83356cd6c81cf407747d07ec7dd5f5c4b0fb1a308604",
+          "size": 70451,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 156,
+      "height": 156,
+      "duration_ms": 333.334,
+      "fps": 60,
+      "frame_count": 20,
+      "sha256": "efd6c7dea7a55411e9abe2b7f643e2845a72993ec7ac3b024e7c4b5fee361329",
+      "filename": "cp_disable.pag",
+      "size": 11007,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/efd6c7dea7a55411e9abe2b7f643e2845a72993ec7ac3b024e7c4b5fee361329/cp_disable.pag",
+      "thumbnail": "12_Previews/efd6c7dea7a55411e9abe2b7f643e2845a72993ec7ac3b024e7c4b5fee361329-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/cp_disable.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/cp_disable.pag",
+          "filename": "cp_disable.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/5f4aaa2c9fc8bb7cfbfc41101738112da4efa4a3297cfcfb64c979c624c3554a/cp_disable.pag",
+          "sha256": "efd6c7dea7a55411e9abe2b7f643e2845a72993ec7ac3b024e7c4b5fee361329",
+          "size": 11007,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 156,
+      "height": 156,
+      "duration_ms": 833.334,
+      "fps": 30,
+      "frame_count": 25,
+      "sha256": "800d09c1d14c7e1fbcb2648641aaf53d71766a47daa1e4025e29c5a5a3319523",
+      "filename": "cp_enable.pag",
+      "size": 24771,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/800d09c1d14c7e1fbcb2648641aaf53d71766a47daa1e4025e29c5a5a3319523/cp_enable.pag",
+      "thumbnail": "12_Previews/800d09c1d14c7e1fbcb2648641aaf53d71766a47daa1e4025e29c5a5a3319523-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/cp_enable.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/cp_enable.pag",
+          "filename": "cp_enable.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/9b87dd344236b5ec97b384fd7cd96ab1a3df7ccce941f2901bea940088fa6613/cp_enable.pag",
+          "sha256": "800d09c1d14c7e1fbcb2648641aaf53d71766a47daa1e4025e29c5a5a3319523",
+          "size": 24771,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 270,
+      "height": 240,
+      "duration_ms": 3000,
+      "fps": 60,
+      "frame_count": 180,
+      "sha256": "76fb28bdb7fbd9b0a7f81666ba53a65351bce03154123c1db8801dcf9f215540",
+      "filename": "emoji_reply_balloon.pag",
+      "size": 73796,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/76fb28bdb7fbd9b0a7f81666ba53a65351bce03154123c1db8801dcf9f215540/emoji_reply_balloon.pag",
+      "thumbnail": "12_Previews/76fb28bdb7fbd9b0a7f81666ba53a65351bce03154123c1db8801dcf9f215540-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/emoji_reply_balloon.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/emoji_reply_balloon.pag",
+          "filename": "emoji_reply_balloon.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/10e050e01d145b2452c72197c23b5eccd249622f9fe3d7a0bcf7be66b2994921/emoji_reply_balloon.pag",
+          "sha256": "76fb28bdb7fbd9b0a7f81666ba53a65351bce03154123c1db8801dcf9f215540",
+          "size": 73796,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 270,
+      "height": 240,
+      "duration_ms": 3000,
+      "fps": 60,
+      "frame_count": 180,
+      "sha256": "aa7f21a48062cfba9985d2b957ebe9516b3cb68fa37aaa91ea826e55813686b4",
+      "filename": "emoji_reply_heart.pag",
+      "size": 48074,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/aa7f21a48062cfba9985d2b957ebe9516b3cb68fa37aaa91ea826e55813686b4/emoji_reply_heart.pag",
+      "thumbnail": "12_Previews/aa7f21a48062cfba9985d2b957ebe9516b3cb68fa37aaa91ea826e55813686b4-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/emoji_reply_heart.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/emoji_reply_heart.pag",
+          "filename": "emoji_reply_heart.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/7f1d962557df865d3473b59d4dd26e05560fcb94173a1435a411a27c582500ba/emoji_reply_heart.pag",
+          "sha256": "aa7f21a48062cfba9985d2b957ebe9516b3cb68fa37aaa91ea826e55813686b4",
+          "size": 48074,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 270,
+      "height": 240,
+      "duration_ms": 3000,
+      "fps": 60,
+      "frame_count": 180,
+      "sha256": "fb31ae462a25a68088e28adcfe328c65d963f29cb02b400f2c8a81e257bc3139",
+      "filename": "emoji_reply_ribbon.pag",
+      "size": 119043,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/fb31ae462a25a68088e28adcfe328c65d963f29cb02b400f2c8a81e257bc3139/emoji_reply_ribbon.pag",
+      "thumbnail": "12_Previews/fb31ae462a25a68088e28adcfe328c65d963f29cb02b400f2c8a81e257bc3139-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/emoji_reply_ribbon.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/emoji_reply_ribbon.pag",
+          "filename": "emoji_reply_ribbon.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/1c4e9f450b82697d85a1c69f0f752f4b0c4066fb93e5dedf51e3fde962f552e7/emoji_reply_ribbon.pag",
+          "sha256": "fb31ae462a25a68088e28adcfe328c65d963f29cb02b400f2c8a81e257bc3139",
+          "size": 119043,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 96,
+      "height": 96,
+      "duration_ms": 4500,
+      "fps": 30,
+      "frame_count": 135,
+      "sha256": "d47caf7b2d10a44aad796b6106e3379cf608843b4d795a9fcf63cd11486e5ef0",
+      "filename": "ep5yac5zxm12E0Aj1I2KINSlgxI.cnt",
+      "size": 83690,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/d47caf7b2d10a44aad796b6106e3379cf608843b4d795a9fcf63cd11486e5ef0/ep5yac5zxm12E0Aj1I2KINSlgxI.cnt",
+      "thumbnail": "12_Previews/d47caf7b2d10a44aad796b6106e3379cf608843b4d795a9fcf63cd11486e5ef0-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/25/ep5yac5zxm12E0Aj1I2KINSlgxI.cnt",
+          "filename": "ep5yac5zxm12E0Aj1I2KINSlgxI.cnt",
+          "extracted_path": "02_Accessible_Cache/d47caf7b2d10a44aad796b6106e3379cf608843b4d795a9fcf63cd11486e5ef0/ep5yac5zxm12E0Aj1I2KINSlgxI.cnt",
+          "sha256": "d47caf7b2d10a44aad796b6106e3379cf608843b4d795a9fcf63cd11486e5ef0",
+          "size": 83690,
+          "source_mtime": 1793298533,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 144,
+      "height": 144,
+      "duration_ms": 2250,
+      "fps": 60,
+      "frame_count": 135,
+      "sha256": "45a9191a7bec31a233a86a510fc51e328cfc6610656d334191ed80d3e49ed42b",
+      "filename": "family_bean_animator.pag",
+      "size": 84881,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/45a9191a7bec31a233a86a510fc51e328cfc6610656d334191ed80d3e49ed42b/family_bean_animator.pag",
+      "thumbnail": "12_Previews/45a9191a7bec31a233a86a510fc51e328cfc6610656d334191ed80d3e49ed42b-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/family_bean_animator.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/family_bean_animator.pag",
+          "filename": "family_bean_animator.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/1af1b41bf183fe73835defc9630a849a96d12d7aef9bafdfa3c7b35a02b8fc19/family_bean_animator.pag",
+          "sha256": "45a9191a7bec31a233a86a510fc51e328cfc6610656d334191ed80d3e49ed42b",
+          "size": 84881,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 144,
+      "height": 144,
+      "duration_ms": 2291.667,
+      "fps": 24,
+      "frame_count": 55,
+      "sha256": "04b50e0862acfee2f151d186e3883121ceac7f23cea7134b966c07d64ea85ff8",
+      "filename": "family_coin_animator.pag",
+      "size": 57897,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/04b50e0862acfee2f151d186e3883121ceac7f23cea7134b966c07d64ea85ff8/family_coin_animator.pag",
+      "thumbnail": "12_Previews/04b50e0862acfee2f151d186e3883121ceac7f23cea7134b966c07d64ea85ff8-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/family_coin_animator.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/family_coin_animator.pag",
+          "filename": "family_coin_animator.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/e0f98018f44a5ac492b688b2d7fc2de8c6adcd3761d88a38954928e89bdca2c5/family_coin_animator.pag",
+          "sha256": "04b50e0862acfee2f151d186e3883121ceac7f23cea7134b966c07d64ea85ff8",
+          "size": 57897,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 360,
+      "height": 360,
+      "duration_ms": 1333.334,
+      "fps": 60,
+      "frame_count": 80,
+      "sha256": "02515d0784678a0aba9acbeefc12e459e5753f9dc3ab16c58487db98b679f92c",
+      "filename": "feed_guide_say_hi_hand.pag",
+      "size": 3059,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/02515d0784678a0aba9acbeefc12e459e5753f9dc3ab16c58487db98b679f92c/feed_guide_say_hi_hand.pag",
+      "thumbnail": "12_Previews/02515d0784678a0aba9acbeefc12e459e5753f9dc3ab16c58487db98b679f92c-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk",
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/feed_guide_say_hi_hand.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/feed_guide_say_hi_hand.pag",
+          "filename": "feed_guide_say_hi_hand.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/54a39e52d2b3a3d7cb82437ef3a8a7fda030b91ddaf7da2740b508be78c8c154/feed_guide_say_hi_hand.pag",
+          "sha256": "02515d0784678a0aba9acbeefc12e459e5753f9dc3ab16c58487db98b679f92c",
+          "size": 3059,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/78/pJYsASY4mdKColt8s8SQfWKGXho.cnt",
+          "filename": "pJYsASY4mdKColt8s8SQfWKGXho.cnt",
+          "extracted_path": "02_Accessible_Cache/02515d0784678a0aba9acbeefc12e459e5753f9dc3ab16c58487db98b679f92c/pJYsASY4mdKColt8s8SQfWKGXho.cnt",
+          "sha256": "02515d0784678a0aba9acbeefc12e459e5753f9dc3ab16c58487db98b679f92c",
+          "size": 3059,
+          "source_mtime": 1793247785,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 156,
+      "height": 156,
+      "duration_ms": 333.334,
+      "fps": 60,
+      "frame_count": 20,
+      "sha256": "0187019413cc934681a96c154213cc772f9a6e40dcebcff44566bdb70eb8ac9e",
+      "filename": "good_friend_disable.pag",
+      "size": 10564,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/0187019413cc934681a96c154213cc772f9a6e40dcebcff44566bdb70eb8ac9e/good_friend_disable.pag",
+      "thumbnail": "12_Previews/0187019413cc934681a96c154213cc772f9a6e40dcebcff44566bdb70eb8ac9e-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/good_friend_disable.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/good_friend_disable.pag",
+          "filename": "good_friend_disable.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/e4b1393ff4730f383107a13306761a7732db5ea531168f8c5fc2883ebf19ef44/good_friend_disable.pag",
+          "sha256": "0187019413cc934681a96c154213cc772f9a6e40dcebcff44566bdb70eb8ac9e",
+          "size": 10564,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 156,
+      "height": 156,
+      "duration_ms": 833.334,
+      "fps": 30,
+      "frame_count": 25,
+      "sha256": "c9d646bf68ffdb1164c03a51e77137f47e783d16ce926847e6f03b0e41d7e706",
+      "filename": "good_friend_enable.pag",
+      "size": 26185,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/c9d646bf68ffdb1164c03a51e77137f47e783d16ce926847e6f03b0e41d7e706/good_friend_enable.pag",
+      "thumbnail": "12_Previews/c9d646bf68ffdb1164c03a51e77137f47e783d16ce926847e6f03b0e41d7e706-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/good_friend_enable.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/good_friend_enable.pag",
+          "filename": "good_friend_enable.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/a0a602153ad75841416181b9c657c33318146adc086f600070aa443f84a6b789/good_friend_enable.pag",
+          "sha256": "c9d646bf68ffdb1164c03a51e77137f47e783d16ce926847e6f03b0e41d7e706",
+          "size": 26185,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 320,
+      "height": 320,
+      "duration_ms": 3000,
+      "fps": 25,
+      "frame_count": 75,
+      "sha256": "2e5a08107424d7b723b23195e144b2e2795db92595bc229774cec6f808c4b3ee",
+      "filename": "gxlYgBsBgCZguNaLPHK3woXR2PI.cnt",
+      "size": 273629,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/2e5a08107424d7b723b23195e144b2e2795db92595bc229774cec6f808c4b3ee/gxlYgBsBgCZguNaLPHK3woXR2PI.cnt",
+      "thumbnail": "12_Previews/2e5a08107424d7b723b23195e144b2e2795db92595bc229774cec6f808c4b3ee-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/44/gxlYgBsBgCZguNaLPHK3woXR2PI.cnt",
+          "filename": "gxlYgBsBgCZguNaLPHK3woXR2PI.cnt",
+          "extracted_path": "02_Accessible_Cache/2e5a08107424d7b723b23195e144b2e2795db92595bc229774cec6f808c4b3ee/gxlYgBsBgCZguNaLPHK3woXR2PI.cnt",
+          "sha256": "2e5a08107424d7b723b23195e144b2e2795db92595bc229774cec6f808c4b3ee",
+          "size": 273629,
+          "source_mtime": 1793247248,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 96,
+      "height": 96,
+      "duration_ms": 4500,
+      "fps": 30,
+      "frame_count": 135,
+      "sha256": "741a59d92cc3ba7b2f6c4c10f5f947b30058ce1bfd1e9ca2d069af42d3c1bfba",
+      "filename": "idRTMupoF3FbmAv-qnraUgAbkh4.cnt",
+      "size": 76323,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/741a59d92cc3ba7b2f6c4c10f5f947b30058ce1bfd1e9ca2d069af42d3c1bfba/idRTMupoF3FbmAv-qnraUgAbkh4.cnt",
+      "thumbnail": "12_Previews/741a59d92cc3ba7b2f6c4c10f5f947b30058ce1bfd1e9ca2d069af42d3c1bfba-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/32/idRTMupoF3FbmAv-qnraUgAbkh4.cnt",
+          "filename": "idRTMupoF3FbmAv-qnraUgAbkh4.cnt",
+          "extracted_path": "02_Accessible_Cache/741a59d92cc3ba7b2f6c4c10f5f947b30058ce1bfd1e9ca2d069af42d3c1bfba/idRTMupoF3FbmAv-qnraUgAbkh4.cnt",
+          "sha256": "741a59d92cc3ba7b2f6c4c10f5f947b30058ce1bfd1e9ca2d069af42d3c1bfba",
+          "size": 76323,
+          "source_mtime": 1793301535,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 300,
+      "height": 193,
+      "duration_ms": 1700,
+      "fps": 60,
+      "frame_count": 102,
+      "sha256": "42e7269eb2530a9546072bdcef0d19d6c3682155504337e65533add050bb6df7",
+      "filename": "lzzFRq7Tq2hg-9157pXImkbFhac.cnt",
+      "size": 66206,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/42e7269eb2530a9546072bdcef0d19d6c3682155504337e65533add050bb6df7/lzzFRq7Tq2hg-9157pXImkbFhac.cnt",
+      "thumbnail": "12_Previews/42e7269eb2530a9546072bdcef0d19d6c3682155504337e65533add050bb6df7-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/20/lzzFRq7Tq2hg-9157pXImkbFhac.cnt",
+          "filename": "lzzFRq7Tq2hg-9157pXImkbFhac.cnt",
+          "extracted_path": "02_Accessible_Cache/42e7269eb2530a9546072bdcef0d19d6c3682155504337e65533add050bb6df7/lzzFRq7Tq2hg-9157pXImkbFhac.cnt",
+          "sha256": "42e7269eb2530a9546072bdcef0d19d6c3682155504337e65533add050bb6df7",
+          "size": 66206,
+          "source_mtime": 1793285900,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 360,
+      "height": 360,
+      "duration_ms": 1333.334,
+      "fps": 60,
+      "frame_count": 80,
+      "sha256": "73a784d790e3096b9748c0b866857b1edd39f94a3690c2cffabb3d11996311b8",
+      "filename": "main_chat_guide_anim.pag",
+      "size": 3309,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/73a784d790e3096b9748c0b866857b1edd39f94a3690c2cffabb3d11996311b8/main_chat_guide_anim.pag",
+      "thumbnail": "12_Previews/73a784d790e3096b9748c0b866857b1edd39f94a3690c2cffabb3d11996311b8-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/main_chat_guide_anim.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/main_chat_guide_anim.pag",
+          "filename": "main_chat_guide_anim.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/b124f5ba17c0863a07e5edccdd6754e62b9f9782c556198acb90d901a1714945/main_chat_guide_anim.pag",
+          "sha256": "73a784d790e3096b9748c0b866857b1edd39f94a3690c2cffabb3d11996311b8",
+          "size": 3309,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 933,
+      "height": 538,
+      "duration_ms": 1000,
+      "fps": 30,
+      "frame_count": 30,
+      "sha256": "d9994603f79d3c52bc7c3679fded6727f735d9b8f48ef6dfeff45d928da02d30",
+      "filename": "pag_anony_invite.pag",
+      "size": 9160,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/d9994603f79d3c52bc7c3679fded6727f735d9b8f48ef6dfeff45d928da02d30/pag_anony_invite.pag",
+      "thumbnail": "12_Previews/d9994603f79d3c52bc7c3679fded6727f735d9b8f48ef6dfeff45d928da02d30-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pag_anony_invite.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pag_anony_invite.pag",
+          "filename": "pag_anony_invite.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/d46000bd1d70cc54b73df39078ffe621fc85e6815af0fbe84fb51aaa6811a353/pag_anony_invite.pag",
+          "sha256": "d9994603f79d3c52bc7c3679fded6727f735d9b8f48ef6dfeff45d928da02d30",
+          "size": 9160,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 108,
+      "height": 108,
+      "duration_ms": 4000,
+      "fps": 24,
+      "frame_count": 96,
+      "sha256": "1f49d26868be85bcaaf731cfaae4d5d968dfa2d5a416a085ef23170c606e9dac",
+      "filename": "pag_pk_bottom_bar.pag",
+      "size": 11278,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/1f49d26868be85bcaaf731cfaae4d5d968dfa2d5a416a085ef23170c606e9dac/pag_pk_bottom_bar.pag",
+      "thumbnail": "12_Previews/1f49d26868be85bcaaf731cfaae4d5d968dfa2d5a416a085ef23170c606e9dac-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pag_pk_bottom_bar.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pag_pk_bottom_bar.pag",
+          "filename": "pag_pk_bottom_bar.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/53842249c0c1b57bd7ef0d3a5ed8f1eb551e921bf6a77c437cb98b6d3a18411d/pag_pk_bottom_bar.pag",
+          "sha256": "1f49d26868be85bcaaf731cfaae4d5d968dfa2d5a416a085ef23170c606e9dac",
+          "size": 11278,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 330,
+      "height": 153,
+      "duration_ms": 2000,
+      "fps": 24,
+      "frame_count": 48,
+      "sha256": "6ee40a4a2b3399cea753ca71bd6bd4d125eb2893c3e752ebeee0f9b20b53029e",
+      "filename": "pag_pk_in_progress_left.pag",
+      "size": 37823,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/6ee40a4a2b3399cea753ca71bd6bd4d125eb2893c3e752ebeee0f9b20b53029e/pag_pk_in_progress_left.pag",
+      "thumbnail": "12_Previews/6ee40a4a2b3399cea753ca71bd6bd4d125eb2893c3e752ebeee0f9b20b53029e-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pag_pk_in_progress_left.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pag_pk_in_progress_left.pag",
+          "filename": "pag_pk_in_progress_left.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/6c170bc835ac071a5bb3a957d469ed172d8e2f7a7aa1f7733b97e6a6f5b90536/pag_pk_in_progress_left.pag",
+          "sha256": "6ee40a4a2b3399cea753ca71bd6bd4d125eb2893c3e752ebeee0f9b20b53029e",
+          "size": 37823,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 330,
+      "height": 153,
+      "duration_ms": 2000,
+      "fps": 24,
+      "frame_count": 48,
+      "sha256": "2d482f3da9c5cb915e63e17418629fa72ff26628ccc21b132dfa1483997bf568",
+      "filename": "pag_pk_in_progress_right.pag",
+      "size": 38398,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/2d482f3da9c5cb915e63e17418629fa72ff26628ccc21b132dfa1483997bf568/pag_pk_in_progress_right.pag",
+      "thumbnail": "12_Previews/2d482f3da9c5cb915e63e17418629fa72ff26628ccc21b132dfa1483997bf568-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pag_pk_in_progress_right.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pag_pk_in_progress_right.pag",
+          "filename": "pag_pk_in_progress_right.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/356635176a1d3e86db053e997397810bee45001802fa9a9b9208a5d531ff22f1/pag_pk_in_progress_right.pag",
+          "sha256": "2d482f3da9c5cb915e63e17418629fa72ff26628ccc21b132dfa1483997bf568",
+          "size": 38398,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 600,
+      "height": 600,
+      "duration_ms": 5000,
+      "fps": 30,
+      "frame_count": 150,
+      "sha256": "f6126e986ab8362d188a4bc3ef1ee0973439c76d03e8ecdaf6f6c47eb02aca54",
+      "filename": "pt_clear_screen_guide.pag",
+      "size": 6023,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/f6126e986ab8362d188a4bc3ef1ee0973439c76d03e8ecdaf6f6c47eb02aca54/pt_clear_screen_guide.pag",
+      "thumbnail": "12_Previews/f6126e986ab8362d188a4bc3ef1ee0973439c76d03e8ecdaf6f6c47eb02aca54-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pt_clear_screen_guide.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pt_clear_screen_guide.pag",
+          "filename": "pt_clear_screen_guide.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/728f68bc0ab6dc62439e3be15c45d921ef6ea79b975126861a9b61a5c7cec4a9/pt_clear_screen_guide.pag",
+          "sha256": "f6126e986ab8362d188a4bc3ef1ee0973439c76d03e8ecdaf6f6c47eb02aca54",
+          "size": 6023,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 600,
+      "height": 600,
+      "duration_ms": 5000,
+      "fps": 30,
+      "frame_count": 150,
+      "sha256": "93c2d257ed64a776efa3debea57133d403e4409602b62a22421247d32268aa0c",
+      "filename": "pt_clear_screen_guide_ar.pag",
+      "size": 6106,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/93c2d257ed64a776efa3debea57133d403e4409602b62a22421247d32268aa0c/pt_clear_screen_guide_ar.pag",
+      "thumbnail": "12_Previews/93c2d257ed64a776efa3debea57133d403e4409602b62a22421247d32268aa0c-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/pt_clear_screen_guide_ar.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/pt_clear_screen_guide_ar.pag",
+          "filename": "pt_clear_screen_guide_ar.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/c41197222dac99dfd5ed572489e69d735112952569e07ccc3d57de6acbed697a/pt_clear_screen_guide_ar.pag",
+          "sha256": "93c2d257ed64a776efa3debea57133d403e4409602b62a22421247d32268aa0c",
+          "size": 6106,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 1125,
+      "height": 1125,
+      "duration_ms": 1333.334,
+      "fps": 30,
+      "frame_count": 40,
+      "sha256": "0b6a34f6ef6e10b9ec037a316b8b1236afaf9ac060a65904fe379d42397cf417",
+      "filename": "recharge_award_flower_show.pag",
+      "size": 3862,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/0b6a34f6ef6e10b9ec037a316b8b1236afaf9ac060a65904fe379d42397cf417/recharge_award_flower_show.pag",
+      "thumbnail": "12_Previews/0b6a34f6ef6e10b9ec037a316b8b1236afaf9ac060a65904fe379d42397cf417-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/recharge_award_flower_show.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/recharge_award_flower_show.pag",
+          "filename": "recharge_award_flower_show.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/54e84a23b81896600ba0a3c053b56b363f80d8523dd43c6919e407e28964d14d/recharge_award_flower_show.pag",
+          "sha256": "0b6a34f6ef6e10b9ec037a316b8b1236afaf9ac060a65904fe379d42397cf417",
+          "size": 3862,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 237,
+      "height": 117,
+      "duration_ms": 983.334,
+      "fps": 60,
+      "frame_count": 59,
+      "sha256": "678f02da5b5fa7684dd27bbf5304da5774fafcc53310c8534893488ccb6fe6bf",
+      "filename": "recharge_tip_percent.pag",
+      "size": 5172,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/678f02da5b5fa7684dd27bbf5304da5774fafcc53310c8534893488ccb6fe6bf/recharge_tip_percent.pag",
+      "thumbnail": "12_Previews/678f02da5b5fa7684dd27bbf5304da5774fafcc53310c8534893488ccb6fe6bf-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/recharge_tip_percent.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/recharge_tip_percent.pag",
+          "filename": "recharge_tip_percent.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/87915bda48101d16c090a0038c98fc02516ac8e4d5f87dd4ce80c2e76e26e9e2/recharge_tip_percent.pag",
+          "sha256": "678f02da5b5fa7684dd27bbf5304da5774fafcc53310c8534893488ccb6fe6bf",
+          "size": 5172,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 789,
+      "height": 144,
+      "duration_ms": 1500,
+      "fps": 30,
+      "frame_count": 45,
+      "sha256": "c9d3a1aa90c147b5fd1497e0c2ac1d715414a0df9292ef7341f5b227e80ee4c4",
+      "filename": "rocket_box_open.pag",
+      "size": 35113,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/c9d3a1aa90c147b5fd1497e0c2ac1d715414a0df9292ef7341f5b227e80ee4c4/rocket_box_open.pag",
+      "thumbnail": "12_Previews/c9d3a1aa90c147b5fd1497e0c2ac1d715414a0df9292ef7341f5b227e80ee4c4-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk",
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/rocket_box_open.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/rocket_box_open.pag",
+          "filename": "rocket_box_open.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/b5be531b1e0b937b43bdfa11bb69f0c1d3b8b38fa7ce9836650dd744a874218c/rocket_box_open.pag",
+          "sha256": "c9d3a1aa90c147b5fd1497e0c2ac1d715414a0df9292ef7341f5b227e80ee4c4",
+          "size": 35113,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/22/AblwVjytyKTP63-XI2XZwLHJ1eE.cnt",
+          "filename": "AblwVjytyKTP63-XI2XZwLHJ1eE.cnt",
+          "extracted_path": "02_Accessible_Cache/c9d3a1aa90c147b5fd1497e0c2ac1d715414a0df9292ef7341f5b227e80ee4c4/AblwVjytyKTP63-XI2XZwLHJ1eE.cnt",
+          "sha256": "c9d3a1aa90c147b5fd1497e0c2ac1d715414a0df9292ef7341f5b227e80ee4c4",
+          "size": 35113,
+          "source_mtime": 1793242447,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 600,
+      "height": 600,
+      "duration_ms": 720,
+      "fps": 25,
+      "frame_count": 18,
+      "sha256": "8bc411e89ff7572d5c02ad50058a1ee77ce331680855ac11d7eecc7725a90d7d",
+      "filename": "super_combo1_bomb.pag",
+      "size": 119816,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/8bc411e89ff7572d5c02ad50058a1ee77ce331680855ac11d7eecc7725a90d7d/super_combo1_bomb.pag",
+      "thumbnail": "12_Previews/8bc411e89ff7572d5c02ad50058a1ee77ce331680855ac11d7eecc7725a90d7d-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/super_combo1_bomb.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/super_combo1_bomb.pag",
+          "filename": "super_combo1_bomb.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/dcaceb8d428a399c39f9a9f34c8caf323e0a051c46a224be2e42d7d3f5f7a1ab/super_combo1_bomb.pag",
+          "sha256": "8bc411e89ff7572d5c02ad50058a1ee77ce331680855ac11d7eecc7725a90d7d",
+          "size": 119816,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 600,
+      "height": 600,
+      "duration_ms": 720,
+      "fps": 25,
+      "frame_count": 18,
+      "sha256": "ae8dae0153adc20211b996b4a989a435413c209066da48516e29c4ac71d8a5b3",
+      "filename": "super_combo1_bomb_rl.pag",
+      "size": 120225,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/ae8dae0153adc20211b996b4a989a435413c209066da48516e29c4ac71d8a5b3/super_combo1_bomb_rl.pag",
+      "thumbnail": "12_Previews/ae8dae0153adc20211b996b4a989a435413c209066da48516e29c4ac71d8a5b3-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/super_combo1_bomb_rl.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/super_combo1_bomb_rl.pag",
+          "filename": "super_combo1_bomb_rl.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/e5bde9d700b9ba2feac49dccced4c0d219120f4501d8dc952188614955ededb5/super_combo1_bomb_rl.pag",
+          "sha256": "ae8dae0153adc20211b996b4a989a435413c209066da48516e29c4ac71d8a5b3",
+          "size": 120225,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 600,
+      "height": 600,
+      "duration_ms": 720,
+      "fps": 25,
+      "frame_count": 18,
+      "sha256": "0b4d29d69860f3475b6510f8ed873122b70bceeaeef00a3144f7511ca4d13a8b",
+      "filename": "super_combo2_bomb.pag",
+      "size": 134975,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/0b4d29d69860f3475b6510f8ed873122b70bceeaeef00a3144f7511ca4d13a8b/super_combo2_bomb.pag",
+      "thumbnail": "12_Previews/0b4d29d69860f3475b6510f8ed873122b70bceeaeef00a3144f7511ca4d13a8b-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/super_combo2_bomb.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/super_combo2_bomb.pag",
+          "filename": "super_combo2_bomb.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/103002e7eff089eafc700e4a6436c8ba297011d98e05e91d4611f287ccdb07df/super_combo2_bomb.pag",
+          "sha256": "0b4d29d69860f3475b6510f8ed873122b70bceeaeef00a3144f7511ca4d13a8b",
+          "size": 134975,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 600,
+      "height": 600,
+      "duration_ms": 720,
+      "fps": 25,
+      "frame_count": 18,
+      "sha256": "c7a5fe1bb3b4acefe746b8032112cddb84518ead26eaae23de11f74d80894ef1",
+      "filename": "super_combo2_bomb_rl.pag",
+      "size": 134904,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/c7a5fe1bb3b4acefe746b8032112cddb84518ead26eaae23de11f74d80894ef1/super_combo2_bomb_rl.pag",
+      "thumbnail": "12_Previews/c7a5fe1bb3b4acefe746b8032112cddb84518ead26eaae23de11f74d80894ef1-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/super_combo2_bomb_rl.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/super_combo2_bomb_rl.pag",
+          "filename": "super_combo2_bomb_rl.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/f7e0236f3ab0001cc8bea3e09aacfb2df7df4989b760806744bd0653b4190444/super_combo2_bomb_rl.pag",
+          "sha256": "c7a5fe1bb3b4acefe746b8032112cddb84518ead26eaae23de11f74d80894ef1",
+          "size": 134904,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 600,
+      "height": 600,
+      "duration_ms": 720,
+      "fps": 25,
+      "frame_count": 18,
+      "sha256": "ead32f88b8d26128b463d7da93d0520cdcee94a657588196da4bb5a78fe96591",
+      "filename": "super_combo3_bomb.pag",
+      "size": 168573,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/ead32f88b8d26128b463d7da93d0520cdcee94a657588196da4bb5a78fe96591/super_combo3_bomb.pag",
+      "thumbnail": "12_Previews/ead32f88b8d26128b463d7da93d0520cdcee94a657588196da4bb5a78fe96591-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/super_combo3_bomb.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/super_combo3_bomb.pag",
+          "filename": "super_combo3_bomb.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/3bf8c2298179fb0f3f3e569b9d029e01da450955085c443a1a0a83fd03d7515c/super_combo3_bomb.pag",
+          "sha256": "ead32f88b8d26128b463d7da93d0520cdcee94a657588196da4bb5a78fe96591",
+          "size": 168573,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 600,
+      "height": 600,
+      "duration_ms": 720,
+      "fps": 25,
+      "frame_count": 18,
+      "sha256": "e10612f3ca11535ec2847be4f04bba9b155b837424f454ab858321048142e4fe",
+      "filename": "super_combo3_bomb_rl.pag",
+      "size": 168667,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/e10612f3ca11535ec2847be4f04bba9b155b837424f454ab858321048142e4fe/super_combo3_bomb_rl.pag",
+      "thumbnail": "12_Previews/e10612f3ca11535ec2847be4f04bba9b155b837424f454ab858321048142e4fe-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/super_combo3_bomb_rl.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/super_combo3_bomb_rl.pag",
+          "filename": "super_combo3_bomb_rl.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/2300cb8367bbe926a741aaf19b10bb28ca02d9d452d9c93e4b3e855555489965/super_combo3_bomb_rl.pag",
+          "sha256": "e10612f3ca11535ec2847be4f04bba9b155b837424f454ab858321048142e4fe",
+          "size": 168667,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 240,
+      "height": 360,
+      "duration_ms": 1166.667,
+      "fps": 60,
+      "frame_count": 70,
+      "sha256": "0ee1eb8a2e388ddaab3515f24d9d5282bb1b00c7efb1d9bbcde9988ce957b43e",
+      "filename": "video_more_seat_guide.pag",
+      "size": 3083,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/0ee1eb8a2e388ddaab3515f24d9d5282bb1b00c7efb1d9bbcde9988ce957b43e/video_more_seat_guide.pag",
+      "thumbnail": "12_Previews/0ee1eb8a2e388ddaab3515f24d9d5282bb1b00c7efb1d9bbcde9988ce957b43e-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "apk"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "apk",
+          "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!assets/video_more_seat_guide.pag",
+          "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "archive_path": "assets/video_more_seat_guide.pag",
+          "filename": "video_more_seat_guide.pag",
+          "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/4b0f10404cc5c1942e1facf3fed5328aa9f52434802aa8168c194e8cfaae4d93/video_more_seat_guide.pag",
+          "sha256": "0ee1eb8a2e388ddaab3515f24d9d5282bb1b00c7efb1d9bbcde9988ce957b43e",
+          "size": 3083,
+          "source_mtime": [
+            1981,
+            1,
+            1,
+            1,
+            1,
+            2
+          ]
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    },
+    {
+      "format": "PAG",
+      "mime_type": "application/x-pag",
+      "animated": true,
+      "detection": "PAG header; native decoder needed for composition metadata",
+      "width": 96,
+      "height": 96,
+      "duration_ms": 4500,
+      "fps": 30,
+      "frame_count": 135,
+      "sha256": "f8eb399b699ef2eaed6eef7e69109329a2ccf8bad774601227a1bfba96b0f591",
+      "filename": "wsYEg55eH4LzcZlh8Avz0NVu8fY.cnt",
+      "size": 68816,
+      "category": "11_Unclassified",
+      "classification_evidence": "Visual format verified; semantic use unverified",
+      "classification_confidence": "unclassified",
+      "organized_path": "11_Unclassified/f8eb399b699ef2eaed6eef7e69109329a2ccf8bad774601227a1bfba96b0f591/wsYEg55eH4LzcZlh8Avz0NVu8fY.cnt",
+      "thumbnail": "12_Previews/f8eb399b699ef2eaed6eef7e69109329a2ccf8bad774601227a1bfba96b0f591-composition.png",
+      "preview_status": "Official composition decoder rendered a separate 35% still; original composition playback available",
+      "source_kinds": [
+        "cache"
+      ],
+      "occurrences": [
+        {
+          "source_kind": "cache",
+          "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/70/wsYEg55eH4LzcZlh8Avz0NVu8fY.cnt",
+          "filename": "wsYEg55eH4LzcZlh8Avz0NVu8fY.cnt",
+          "extracted_path": "02_Accessible_Cache/f8eb399b699ef2eaed6eef7e69109329a2ccf8bad774601227a1bfba96b0f591/wsYEg55eH4LzcZlh8Avz0NVu8fY.cnt",
+          "sha256": "f8eb399b699ef2eaed6eef7e69109329a2ccf8bad774601227a1bfba96b0f591",
+          "size": 68816,
+          "source_mtime": 1793302566,
+          "first_observed_session": "20261029T202157426443Z",
+          "feature_context": "user-reported-preview-pass-expanded-PAG-signature-sweep",
+          "feature_association": "user-reported browsing context; causal association unverified"
+        }
+      ],
+      "frame_count_basis": "rounded duration × nominal frame rate",
+      "decoder": "libpag 4.3.33",
+      "sampled_still_has_visible_pixels": true
+    }
+  ]
+}

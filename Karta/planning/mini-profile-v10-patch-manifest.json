@@ -1,0 +1,210 @@
+{
+  "patch": "10.0",
+  "prerequisite": "09.10 (or 09.11)",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "87c5115e536a1217123f74a2b1beb1eb460837ded3e373825310441e97aae5e4"
+    },
+    {
+      "path": "planning/14-engineering-research.md",
+      "sha256": "aa0bc6902cbef011ce366b4640b59ec273be20d4cb4978329cc09e79c6c594a1"
+    },
+    {
+      "path": "planning/60-mini-profile-stat-chips-reintroduced.md",
+      "sha256": "f8c6ca68b95283a56b07900e41201e84e93fffbecbb5bb2c11fb9c18d74a0dc3"
+    },
+    {
+      "path": "planning/61-mini-profile-consolidated-v10.md",
+      "sha256": "6a00961e3c3f05227d0df46252650287afdb7c338ee65b058a93fc022d5d18ae"
+    },
+    {
+      "path": "planning/STATUS.md",
+      "sha256": "5e5c1acd64befd0a3f7bccd99269a393a3eaba817c741388d697228fe72bc61f"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/achievements.svg",
+      "sha256": "1b466c2fcb8210820a32cbd1a636856ec5f66667620f23008a422b582b2663cf"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/award.svg",
+      "sha256": "b424c06c36b50e65e6f9d0bf7289e9c5a914bc6aeed4dfb4ceee17a8d020823a"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/chat.svg",
+      "sha256": "e8f0c11ac274e82cd532fc0295bc4cf99241dec97bf3f4fadde529e38ccc6551"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/check.svg",
+      "sha256": "f53dc9adc027357c286d28610404b3f3357d4305287284676fbefd0b3fd910f4"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/copy.svg",
+      "sha256": "5d9452fd3f1951fc7c85165978279967254fd52d218c26a075d66bbaab71a62f"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/crown.svg",
+      "sha256": "66d8c09eebf6cb328c103c30a9f90de7596b22c7388adcf024921061b096fbe5"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/game.svg",
+      "sha256": "733643cadd5c45eb6007dc6e854a33d070e1b17471bc25b2a3f7977d6d56167f"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/gift.svg",
+      "sha256": "39aed5dd5e29d36dcb464bda8413bbf078d20be30b2b8249f4ccc6e365d18e57"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/gifts.svg",
+      "sha256": "e92c9d7d3503b9656cf0a042a31f91832722b0d4fe4bc1266660d90361ce332f"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/heart.svg",
+      "sha256": "2a51e91a64b53564fd5b79d5d89f0735f6ca5b492f45d6b092590946293f8731"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/level.svg",
+      "sha256": "cb400803b0a4182dbd1cd98655f255988acfbd8d904b73efbdce82e558bd93dd"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/more.svg",
+      "sha256": "b864cfa28bcaa1a78690c8cbd00e370d59614003dfba6c1f220b979d48bcdf82"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/plus.svg",
+      "sha256": "ad1b1c03c8d3e83b0562974b4c5701ad5064fef221e997cf7365d440cce55d6f"
+    },
+    {
+      "path": "planning/artwork/room-v1/mini-profile-v10/relationships.svg",
+      "sha256": "8243d956bc86382715b90dddfd6039b748f7da2077addca840fb5d7fc9e2aaeb"
+    },
+    {
+      "path": "planning/mini-profile-v10-static-review.json",
+      "sha256": "8313e82c0abe8a61bcd64eb2f6929cf7dcb0ab8947fc3cd57f220f0684c100e1"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-award.png",
+      "sha256": "2f63df7b348368f3f5f5a4b7b450cb8971b2ccb682a2874c8b9bc0292b49d1eb"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-award.png.meta",
+      "sha256": "2290f029f120199a3a46c101318482c708ad95cf5482fa045fe69d3fbe1b1d0f"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-achievements.png",
+      "sha256": "0ccc0e916eb20cd2a2bd4caeb85c3ebf72aeecad3d87967528134714ef131aed"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-achievements.png.meta",
+      "sha256": "bb11b96613107f32d1adc1bb9631b09f2324b0924daf57e92513f3c3bba38182"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-gifts.png",
+      "sha256": "32b0095e219cd3ab6573f79a5933e2b1242eca0b7bc22d321fcc34eb7cbc10c8"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-gifts.png.meta",
+      "sha256": "61798bdfc1536d0bebf225f7554d77e4060179e8ce437914435e0fb2e1826d19"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-relationships.png",
+      "sha256": "1e67e118a6a3b64d8a3c8b84457b1e216413efd28b40ff1c3552d946db3d38f7"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-card-relationships.png.meta",
+      "sha256": "8b86c75affe3e6063d87ff9c5a6ad63c4ac3f99ea879775037b2ed93d389eac2"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-chat.png",
+      "sha256": "22085aff8f3f76ea887886061041612a7a55978bbae135af03317219466d55ee"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-chat.png.meta",
+      "sha256": "9f28aebc5e7e3f3ad9ca1af8a0c7682272dfc20d0983905c2219f05dff972483"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-check.png",
+      "sha256": "6a881d1f7192ab76f32897eae402a9bc2457e6a5c6a772ade539aef5d5d58f7a"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-check.png.meta",
+      "sha256": "59f07ba51226c57fff2b4e6dad43d2d61c2e8443f1ca9679fd2ac43b2e4ab1b0"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-copy.png",
+      "sha256": "1edf6acbf1f8f2d08afd97624ccb573efae3eb7d7ec8a9d227afa4b0fa674351"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-copy.png.meta",
+      "sha256": "e983857be6529c3e87ec00ddbed7705ee8262efdc69b797ad4760b02e47b6cbf"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-crown.png",
+      "sha256": "aa3c304a44a3062b2b5ca34a1813a8f85604c397dcfc0e68f96b0d0a92c71c2a"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-crown.png.meta",
+      "sha256": "ff643aee3127faae1c9110dd2f36039f2ddc97606b77a2be1a6f0fdfbcc476ce"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-game.png",
+      "sha256": "72c5b7b590fd71f57cb15263d98f23c993ee2ddfe7b96b164a2110f5c6f52b48"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-game.png.meta",
+      "sha256": "e028bfe6ab84dc685887ffc4a870b9a70230e0083f213e77065d0bf85e999818"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-gift.png",
+      "sha256": "4eb0917f3a25daff0cc4aa4e65c16e0961eeb8cae065aa3852b7ac5dc803336b"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-gift.png.meta",
+      "sha256": "506bfa67561c10f76d9c53f73efa146836cc5088138b757d9544879831890f86"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-heart.png",
+      "sha256": "72809c8965119fde6da9ee3f298c02fc0d56b74ae5ff9d14a9f54405cae18e74"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-heart.png.meta",
+      "sha256": "f3d75a63e73a2e56200e8f28f3c5e33f75d7b1bd6765c9088121fd2653f68da7"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-level.png",
+      "sha256": "a6ac28ea88576302817d07f12b668ba2e8d4ce573b3d27afb355fea8394ad3b7"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-level.png.meta",
+      "sha256": "84d516a93a8472d45776123265692ab91181e79599c104f87fc7e62ea3965e5e"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-more.png",
+      "sha256": "2504b9dafef2b515750169f46266bf4d0451218dcdb5fd6df9b899440b945f14"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-more.png.meta",
+      "sha256": "b0b0d899b68e2f8b3ec7da15d31d693e2441140b77e8054344dcfda86a2892d0"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-plus.png",
+      "sha256": "745df0ecfc2b94d71579a96d4c65c0f55675e84b31ac542a72f4ba93fe18ec59"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaRoomV1/mini10-plus.png.meta",
+      "sha256": "fd03eaf7d7e7e3122884461e54a92ed59f2c9b2949710e7ef9bf7b5b2ceab80a"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomSeats.cs",
+      "sha256": "1c0ed453a95c1a7e554709d3db55e682f5db0954d6e424411be418732b17dffe"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiReviewCapture.cs",
+      "sha256": "50e3fd9666599fd4c159da0395371a1a5e882cfe1d71c1e8ad6d50cd90ce0a3d"
+    },
+    {
+      "path": "tooling/unity-smoke-test/Assets/JalsaFamily/UI/Room/RoomSocial.uss",
+      "sha256": "b4d43369cda7026ea670e035aa2c068ba990c80e5577450fd87c511b49b54bb1"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "m_Name": "0a6c62295d42bf37d862d95142705281.bundle",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -9176779981146110767
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -132718125073599749
+    }
+  ],
+  "m_Container": [
+    [
+      "Assets/MainProgress/AddreaableResource/SOAssets/TableSO.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -132718125073599749
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "0a6c62295d42bf37d862d95142705281.bundle",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 1,
+  "m_PathFlags": 0,
+  "m_SceneHashes": []
+}

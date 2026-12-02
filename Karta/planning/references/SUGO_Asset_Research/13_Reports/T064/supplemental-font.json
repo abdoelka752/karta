@@ -1,0 +1,27 @@
+{
+  "records": [
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/673.f0f7829d.css#inline-c239fbd2387ceff073b22f05559eb6a3a9425ccde003eccb22a998429465302f",
+      "filename": "inline-c239fbd2387c.woff",
+      "extracted_path": "02_Public_Web_Assets/c239fbd2387ceff073b22f05559eb6a3a9425ccde003eccb22a998429465302f/inline-c239fbd2387c.woff",
+      "sha256": "c239fbd2387ceff073b22f05559eb6a3a9425ccde003eccb22a998429465302f",
+      "size": 1632,
+      "source_mtime": null,
+      "first_observed_session": "20261102T214608670141Z",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/673.f0f7829d.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/673.f0f7829d.css": "f07716104f41251287ee99794b9723091458177e5fc383442c8be9467c5f6434"
+      },
+      "feature_association": "Literal static-source use; channel/state mapping requires review"
+    }
+  ],
+  "new_hashes": [
+    "c239fbd2387ceff073b22f05559eb6a3a9425ccde003eccb22a998429465302f"
+  ],
+  "failures": []
+}

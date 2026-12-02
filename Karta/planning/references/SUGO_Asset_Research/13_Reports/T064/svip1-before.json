@@ -1,0 +1,683 @@
+{
+  "screen": "svip1-before",
+  "association": "Temporal observation only, not proof of screen use",
+  "records": [
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/cache/files/1.bin",
+      "filename": "1.bin",
+      "extracted_path": "02_Accessible_Cache/afd4abf4e7fe2a379db6b380e0d674e70371f324220dcc3aebafe3bae9663dc2/1.bin",
+      "sha256": "afd4abf4e7fe2a379db6b380e0d674e70371f324220dcc3aebafe3bae9663dc2",
+      "size": 11921,
+      "source_mtime": 1793570078,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_firework_v1",
+      "filename": "android_ludo_anim_firework_v1",
+      "extracted_path": "02_Accessible_Cache/59e20f6c93d54e707a17a2e1aa0f538d11711f866551789a4bff2ab107c71b53/android_ludo_anim_firework_v1",
+      "sha256": "59e20f6c93d54e707a17a2e1aa0f538d11711f866551789a4bff2ab107c71b53",
+      "size": 1025980,
+      "source_mtime": 1793539250,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_game_over_v1",
+      "filename": "android_ludo_anim_game_over_v1",
+      "extracted_path": "02_Accessible_Cache/ea8e245c0629e9130fdd8e36f4f8d0d08be9fcefb82e2cbff7f0385d057d936e/android_ludo_anim_game_over_v1",
+      "sha256": "ea8e245c0629e9130fdd8e36f4f8d0d08be9fcefb82e2cbff7f0385d057d936e",
+      "size": 2814576,
+      "source_mtime": 1793539251,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_loss_v1",
+      "filename": "android_ludo_anim_loss_v1",
+      "extracted_path": "02_Accessible_Cache/e4fe648ff9b0f3c54980e48d1b8b3906e0b1bbff706918a4760951a0ddcf27fa/android_ludo_anim_loss_v1",
+      "sha256": "e4fe648ff9b0f3c54980e48d1b8b3906e0b1bbff706918a4760951a0ddcf27fa",
+      "size": 2649214,
+      "source_mtime": 1793539251,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_prop_frozen_v1",
+      "filename": "android_ludo_anim_prop_frozen_v1",
+      "extracted_path": "02_Accessible_Cache/7a8435079219e13741e215f660c9e6e1b8058a759e05a40eba5e79564c90afa8/android_ludo_anim_prop_frozen_v1",
+      "sha256": "7a8435079219e13741e215f660c9e6e1b8058a759e05a40eba5e79564c90afa8",
+      "size": 1135478,
+      "source_mtime": 1793539246,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_ready_v1",
+      "filename": "android_ludo_anim_ready_v1",
+      "extracted_path": "02_Accessible_Cache/2ede10213945bc9e0fd129f3b45bbf003593c5ff0b409bb3dca8327afca8ad85/android_ludo_anim_ready_v1",
+      "sha256": "2ede10213945bc9e0fd129f3b45bbf003593c5ff0b409bb3dca8327afca8ad85",
+      "size": 2859628,
+      "source_mtime": 1793539249,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_upgrade_light_v1",
+      "filename": "android_ludo_anim_upgrade_light_v1",
+      "extracted_path": "02_Accessible_Cache/77807e099350565d12511553c0eada9aa2a2c3f652ac7c4a5d58c720bef9f25a/android_ludo_anim_upgrade_light_v1",
+      "sha256": "77807e099350565d12511553c0eada9aa2a2c3f652ac7c4a5d58c720bef9f25a",
+      "size": 2705364,
+      "source_mtime": 1793539248,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_win_v1",
+      "filename": "android_ludo_anim_win_v1",
+      "extracted_path": "02_Accessible_Cache/d90f46958fbd9094cea75616a44db2974cb04d63adbad96b1e513f783c6e6f3a/android_ludo_anim_win_v1",
+      "sha256": "d90f46958fbd9094cea75616a44db2974cb04d63adbad96b1e513f783c6e6f3a",
+      "size": 2729450,
+      "source_mtime": 1793539246,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_anim_home_4players1019",
+      "filename": "ludo_anim_home_4players1019",
+      "extracted_path": "02_Accessible_Cache/01a447d6e0b2e4ef6957d7b0a39b4912be13d4a55e51b9ee87e6b7ee7e4ddb6a/ludo_anim_home_4players1019",
+      "sha256": "01a447d6e0b2e4ef6957d7b0a39b4912be13d4a55e51b9ee87e6b7ee7e4ddb6a",
+      "size": 473992,
+      "source_mtime": 1793539246,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_anim_home_lobby1019",
+      "filename": "ludo_anim_home_lobby1019",
+      "extracted_path": "02_Accessible_Cache/ca311d41cf21b3d0252c9f8a38e97e0bbccb77c1b383acccdaba906d2efeff03/ludo_anim_home_lobby1019",
+      "sha256": "ca311d41cf21b3d0252c9f8a38e97e0bbccb77c1b383acccdaba906d2efeff03",
+      "size": 599530,
+      "source_mtime": 1793539248,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_anim_home_shop",
+      "filename": "ludo_anim_home_shop",
+      "extracted_path": "02_Accessible_Cache/ee4cb7161d0ca669c5cb411a74f338d86e221eabfa4e7bfbbe1adb126af62eba/ludo_anim_home_shop",
+      "sha256": "ee4cb7161d0ca669c5cb411a74f338d86e221eabfa4e7bfbbe1adb126af62eba",
+      "size": 199424,
+      "source_mtime": 1793539247,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_anim_home_teampk1019",
+      "filename": "ludo_anim_home_teampk1019",
+      "extracted_path": "02_Accessible_Cache/ca2ad36ad6719cc32c32d17eb335d9f1016e4b5fff45a2a7936b02241c294601/ludo_anim_home_teampk1019",
+      "sha256": "ca2ad36ad6719cc32c32d17eb335d9f1016e4b5fff45a2a7936b02241c294601",
+      "size": 462844,
+      "source_mtime": 1793539248,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_anim_match_search",
+      "filename": "ludo_anim_match_search",
+      "extracted_path": "02_Accessible_Cache/50a41329eadfc0557f13f3ed68c6bb230e47397e3242760e9fa6de36e3ca2c97/ludo_anim_match_search",
+      "sha256": "50a41329eadfc0557f13f3ed68c6bb230e47397e3242760e9fa6de36e3ca2c97",
+      "size": 293370,
+      "source_mtime": 1793539246,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_match_vs",
+      "filename": "ludo_match_vs",
+      "extracted_path": "02_Accessible_Cache/118833534d9b21c21bbaf244d01b14e9667a9f352cd346683770965fde7ced77/ludo_match_vs",
+      "sha256": "118833534d9b21c21bbaf244d01b14e9667a9f352cd346683770965fde7ced77",
+      "size": 3762050,
+      "source_mtime": 1793539248,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2025/07/22/8c3683de-cb84-4268-80e2-5533c398230e.png",
+      "filename": "8c3683de-cb84-4268-80e2-5533c398230e.png",
+      "extracted_path": "02_Accessible_Cache/e3220e508bea0b7ca90d22072f6a877204f76359d0c008cb543d2d87c763d6a7/8c3683de-cb84-4268-80e2-5533c398230e.png",
+      "sha256": "e3220e508bea0b7ca90d22072f6a877204f76359d0c008cb543d2d87c763d6a7",
+      "size": 31539,
+      "source_mtime": 1793565142,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/14/977225a6-de14-4329-877f-5309b96e695f.png",
+      "filename": "977225a6-de14-4329-877f-5309b96e695f.png",
+      "extracted_path": "02_Accessible_Cache/016673f4527228ed80620d734f205fe43668236c7cb384bb15de9c86049edb35/977225a6-de14-4329-877f-5309b96e695f.png",
+      "sha256": "016673f4527228ed80620d734f205fe43668236c7cb384bb15de9c86049edb35",
+      "size": 8928,
+      "source_mtime": 1793565270,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/14/ae70164f-2665-48ad-8042-47f6b9acc8fe.png",
+      "filename": "ae70164f-2665-48ad-8042-47f6b9acc8fe.png",
+      "extracted_path": "02_Accessible_Cache/715676aaa3e819eea1620ef97779bf56b95d85e0de809febf6b252a2e59fbbf4/ae70164f-2665-48ad-8042-47f6b9acc8fe.png",
+      "sha256": "715676aaa3e819eea1620ef97779bf56b95d85e0de809febf6b252a2e59fbbf4",
+      "size": 10470,
+      "source_mtime": 1793565145,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/24/087bee80-8030-4185-abea-6ab0c4f38b49.webp",
+      "filename": "087bee80-8030-4185-abea-6ab0c4f38b49.webp",
+      "extracted_path": "02_Accessible_Cache/e8a045373093e081b130af2192b7e586b4d07963671ec94c39893529179ff2f2/087bee80-8030-4185-abea-6ab0c4f38b49.webp",
+      "sha256": "e8a045373093e081b130af2192b7e586b4d07963671ec94c39893529179ff2f2",
+      "size": 335822,
+      "source_mtime": 1793565145,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/24/1a332ba3-47ba-4d8d-afd7-2e30ff7216b2.webp",
+      "filename": "1a332ba3-47ba-4d8d-afd7-2e30ff7216b2.webp",
+      "extracted_path": "02_Accessible_Cache/db57fae74e231477e4b5cb6cbc10c504cddfc3614f8f93267b637f625c480f05/1a332ba3-47ba-4d8d-afd7-2e30ff7216b2.webp",
+      "sha256": "db57fae74e231477e4b5cb6cbc10c504cddfc3614f8f93267b637f625c480f05",
+      "size": 762898,
+      "source_mtime": 1793565145,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/24/984024b4-55cc-45b6-9193-36457862c891.webp",
+      "filename": "984024b4-55cc-45b6-9193-36457862c891.webp",
+      "extracted_path": "02_Accessible_Cache/724daa674826eeaeeb77ae3da889015c919d95604a7dda79a5bc18dd2ec42dc4/984024b4-55cc-45b6-9193-36457862c891.webp",
+      "sha256": "724daa674826eeaeeb77ae3da889015c919d95604a7dda79a5bc18dd2ec42dc4",
+      "size": 616658,
+      "source_mtime": 1793565145,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/24/ee2d81a9-1381-48d3-89b0-f8868c6b2f26.webp",
+      "filename": "ee2d81a9-1381-48d3-89b0-f8868c6b2f26.webp",
+      "extracted_path": "02_Accessible_Cache/8f20dbc0dba49f15a09c87018f1bffb9fef0739eefee7d2aa1ff777f33602134/ee2d81a9-1381-48d3-89b0-f8868c6b2f26.webp",
+      "sha256": "8f20dbc0dba49f15a09c87018f1bffb9fef0739eefee7d2aa1ff777f33602134",
+      "size": 494116,
+      "source_mtime": 1793565145,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_barrage_luckygift_bg.webp",
+      "filename": "chat_room_barrage_luckygift_bg.webp",
+      "extracted_path": "02_Accessible_Cache/446d84717ff20686584b4c1ffc52e5a86cefc7cba3218deba2003b7c7c1e4c99/chat_room_barrage_luckygift_bg.webp",
+      "sha256": "446d84717ff20686584b4c1ffc52e5a86cefc7cba3218deba2003b7c7c1e4c99",
+      "size": 499184,
+      "source_mtime": 1793565141,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_barrage_luckygift_bg_a.webp",
+      "filename": "chat_room_barrage_luckygift_bg_a.webp",
+      "extracted_path": "02_Accessible_Cache/c7edb5f11c2c9dc89ff1a03c3794fe66f477955f2041eedccc782980edac6c12/chat_room_barrage_luckygift_bg_a.webp",
+      "sha256": "c7edb5f11c2c9dc89ff1a03c3794fe66f477955f2041eedccc782980edac6c12",
+      "size": 498980,
+      "source_mtime": 1793565141,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_barrage_luckygift_reward_big.webp",
+      "filename": "chat_room_barrage_luckygift_reward_big.webp",
+      "extracted_path": "02_Accessible_Cache/8286b0614163d3c990ff2ec551e4a2996dec44c94ad749af68e194f026d2c2e1/chat_room_barrage_luckygift_reward_big.webp",
+      "sha256": "8286b0614163d3c990ff2ec551e4a2996dec44c94ad749af68e194f026d2c2e1",
+      "size": 482570,
+      "source_mtime": 1793565142,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_barrage_luckygift_reward_max.webp",
+      "filename": "chat_room_barrage_luckygift_reward_max.webp",
+      "extracted_path": "02_Accessible_Cache/0f77c2c9abb01e68c2a980be6ecff5bb84b434f3f33d88885f88d09e731fc3fe/chat_room_barrage_luckygift_reward_max.webp",
+      "sha256": "0f77c2c9abb01e68c2a980be6ecff5bb84b434f3f33d88885f88d09e731fc3fe",
+      "size": 606070,
+      "source_mtime": 1793565142,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_gift_channel_bg.webp",
+      "filename": "chat_room_gift_channel_bg.webp",
+      "extracted_path": "02_Accessible_Cache/94cfdfc9de684187a35cda1b6517a51641dfe802b8a9e97f2ce94c208cbfc4d0/chat_room_gift_channel_bg.webp",
+      "sha256": "94cfdfc9de684187a35cda1b6517a51641dfe802b8a9e97f2ce94c208cbfc4d0",
+      "size": 287162,
+      "source_mtime": 1793569936,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_rank_top_bg_1.webp",
+      "filename": "chat_room_rank_top_bg_1.webp",
+      "extracted_path": "02_Accessible_Cache/60d0a30fd1656620e629fc9b2e48e31eb5b94afa558386d928b762e713abed32/chat_room_rank_top_bg_1.webp",
+      "sha256": "60d0a30fd1656620e629fc9b2e48e31eb5b94afa558386d928b762e713abed32",
+      "size": 476914,
+      "source_mtime": 1793565142,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_rank_top_bg_ar_1.webp",
+      "filename": "chat_room_rank_top_bg_ar_1.webp",
+      "extracted_path": "02_Accessible_Cache/c8aae5a31b3a4abadbf8b89decd7cd0e9922dbda656892f960bd2545ef293346/chat_room_rank_top_bg_ar_1.webp",
+      "sha256": "c8aae5a31b3a4abadbf8b89decd7cd0e9922dbda656892f960bd2545ef293346",
+      "size": 476934,
+      "source_mtime": 1793565142,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_rank_top_prize_1.webp",
+      "filename": "chat_room_rank_top_prize_1.webp",
+      "extracted_path": "02_Accessible_Cache/86b3784b512444c24609ab004300eb23c0dcd95d656b32281e85aa8df73df9ea/chat_room_rank_top_prize_1.webp",
+      "sha256": "86b3784b512444c24609ab004300eb23c0dcd95d656b32281e85aa8df73df9ea",
+      "size": 140966,
+      "source_mtime": 1793565141,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/32/idRTMupoF3FbmAv-qnraUgAbkh4.cnt",
+      "filename": "idRTMupoF3FbmAv-qnraUgAbkh4.cnt",
+      "extracted_path": "02_Accessible_Cache/741a59d92cc3ba7b2f6c4c10f5f947b30058ce1bfd1e9ca2d069af42d3c1bfba/idRTMupoF3FbmAv-qnraUgAbkh4.cnt",
+      "sha256": "741a59d92cc3ba7b2f6c4c10f5f947b30058ce1bfd1e9ca2d069af42d3c1bfba",
+      "size": 76323,
+      "source_mtime": 1793569893,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/65/51ij5XP6A85VlumUtSS7OGrShaM.cnt",
+      "filename": "51ij5XP6A85VlumUtSS7OGrShaM.cnt",
+      "extracted_path": "02_Accessible_Cache/5348960e0cf54eb6439638724e7ec68e2f05a39ddcd139d3d48fe56f1db4f074/51ij5XP6A85VlumUtSS7OGrShaM.cnt",
+      "sha256": "5348960e0cf54eb6439638724e7ec68e2f05a39ddcd139d3d48fe56f1db4f074",
+      "size": 45977,
+      "source_mtime": 1793569961,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/69/N_1-EpkPC1z9nQRUCWzRrWznkM0.cnt",
+      "filename": "N_1-EpkPC1z9nQRUCWzRrWznkM0.cnt",
+      "extracted_path": "02_Accessible_Cache/71c933750e2901004f53b3d6234775fa69ed8e089421cbd034ec6563a3d1b1a3/N_1-EpkPC1z9nQRUCWzRrWznkM0.cnt",
+      "sha256": "71c933750e2901004f53b3d6234775fa69ed8e089421cbd034ec6563a3d1b1a3",
+      "size": 75770,
+      "source_mtime": 1793569932,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/70/wsYEg55eH4LzcZlh8Avz0NVu8fY.cnt",
+      "filename": "wsYEg55eH4LzcZlh8Avz0NVu8fY.cnt",
+      "extracted_path": "02_Accessible_Cache/f8eb399b699ef2eaed6eef7e69109329a2ccf8bad774601227a1bfba96b0f591/wsYEg55eH4LzcZlh8Avz0NVu8fY.cnt",
+      "sha256": "f8eb399b699ef2eaed6eef7e69109329a2ccf8bad774601227a1bfba96b0f591",
+      "size": 68816,
+      "source_mtime": 1793570037,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    },
+    {
+      "source_kind": "cache",
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/73/j23AHNaglljPBq1KlWlWiG4p9K4.cnt",
+      "filename": "j23AHNaglljPBq1KlWlWiG4p9K4.cnt",
+      "extracted_path": "02_Accessible_Cache/f6126e986ab8362d188a4bc3ef1ee0973439c76d03e8ecdaf6f6c47eb02aca54/j23AHNaglljPBq1KlWlWiG4p9K4.cnt",
+      "sha256": "f6126e986ab8362d188a4bc3ef1ee0973439c76d03e8ecdaf6f6c47eb02aca54",
+      "size": 6023,
+      "source_mtime": 1793565142,
+      "first_observed_session": "20261102T214422168505Z",
+      "feature_context": "svip1-before",
+      "feature_association": "user-reported browsing context; causal association unverified"
+    }
+  ],
+  "inventory": [
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/cache/files/1.bin",
+      "size": 11921,
+      "mtime": 1793570078,
+      "sha256": "afd4abf4e7fe2a379db6b380e0d674e70371f324220dcc3aebafe3bae9663dc2",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/cache/files/13.bin",
+      "size": 2909073,
+      "mtime": 1793569940,
+      "sha256": "f8c22f44ebd5543ab94e3490a0cc49dbb13adc89450a310fae30705855f147e0",
+      "status": "unsupported signature; not copied"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/cache/files/14.bin",
+      "size": 81474,
+      "mtime": 1793569998,
+      "sha256": "e1c320de11ede7111c58fbfb528174d397ed0be5fe18d45af4725da10d692fc5",
+      "status": "unsupported signature; not copied"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/cache/files/15.bin",
+      "size": 19581,
+      "mtime": 1793569970,
+      "sha256": "5169e33d7e44ab49125b67c52c29b244bb3746e83e002a162b7f9920d0393842",
+      "status": "unsupported signature; not copied"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/cache/files/2.bin",
+      "size": 2005603,
+      "mtime": 1793570079,
+      "sha256": "ee921d9c6dcd30d266199061d933811b25b6e92fe81f9b5df753f049812541e9",
+      "status": "unsupported signature; not copied"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_firework_v1",
+      "size": 1025980,
+      "mtime": 1793539250,
+      "sha256": "59e20f6c93d54e707a17a2e1aa0f538d11711f866551789a4bff2ab107c71b53",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_game_over_v1",
+      "size": 2814576,
+      "mtime": 1793539251,
+      "sha256": "ea8e245c0629e9130fdd8e36f4f8d0d08be9fcefb82e2cbff7f0385d057d936e",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_loss_v1",
+      "size": 2649214,
+      "mtime": 1793539251,
+      "sha256": "e4fe648ff9b0f3c54980e48d1b8b3906e0b1bbff706918a4760951a0ddcf27fa",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_prop_frozen_v1",
+      "size": 1135478,
+      "mtime": 1793539246,
+      "sha256": "7a8435079219e13741e215f660c9e6e1b8058a759e05a40eba5e79564c90afa8",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_ready_v1",
+      "size": 2859628,
+      "mtime": 1793539249,
+      "sha256": "2ede10213945bc9e0fd129f3b45bbf003593c5ff0b409bb3dca8327afca8ad85",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_upgrade_light_v1",
+      "size": 2705364,
+      "mtime": 1793539248,
+      "sha256": "77807e099350565d12511553c0eada9aa2a2c3f652ac7c4a5d58c720bef9f25a",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/android_ludo_anim_win_v1",
+      "size": 2729450,
+      "mtime": 1793539246,
+      "sha256": "d90f46958fbd9094cea75616a44db2974cb04d63adbad96b1e513f783c6e6f3a",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_anim_home_4players1019",
+      "size": 473992,
+      "mtime": 1793539246,
+      "sha256": "01a447d6e0b2e4ef6957d7b0a39b4912be13d4a55e51b9ee87e6b7ee7e4ddb6a",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_anim_home_lobby1019",
+      "size": 599530,
+      "mtime": 1793539248,
+      "sha256": "ca311d41cf21b3d0252c9f8a38e97e0bbccb77c1b383acccdaba906d2efeff03",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_anim_home_shop",
+      "size": 199424,
+      "mtime": 1793539247,
+      "sha256": "ee4cb7161d0ca669c5cb411a74f338d86e221eabfa4e7bfbbe1adb126af62eba",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_anim_home_teampk1019",
+      "size": 462844,
+      "mtime": 1793539248,
+      "sha256": "ca2ad36ad6719cc32c32d17eb335d9f1016e4b5fff45a2a7936b02241c294601",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_anim_match_search",
+      "size": 293370,
+      "mtime": 1793539246,
+      "sha256": "50a41329eadfc0557f13f3ed68c6bb230e47397e3242760e9fa6de36e3ca2c97",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/ludo_match_vs",
+      "size": 3762050,
+      "mtime": 1793539248,
+      "sha256": "118833534d9b21c21bbaf244d01b14e9667a9f352cd346683770965fde7ced77",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2025/07/22/8c3683de-cb84-4268-80e2-5533c398230e.png",
+      "size": 31539,
+      "mtime": 1793565142,
+      "sha256": "e3220e508bea0b7ca90d22072f6a877204f76359d0c008cb543d2d87c763d6a7",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/14/977225a6-de14-4329-877f-5309b96e695f.png",
+      "size": 8928,
+      "mtime": 1793565270,
+      "sha256": "016673f4527228ed80620d734f205fe43668236c7cb384bb15de9c86049edb35",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/14/ae70164f-2665-48ad-8042-47f6b9acc8fe.png",
+      "size": 10470,
+      "mtime": 1793565145,
+      "sha256": "715676aaa3e819eea1620ef97779bf56b95d85e0de809febf6b252a2e59fbbf4",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/24/087bee80-8030-4185-abea-6ab0c4f38b49.webp",
+      "size": 335822,
+      "mtime": 1793565145,
+      "sha256": "e8a045373093e081b130af2192b7e586b4d07963671ec94c39893529179ff2f2",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/24/1a332ba3-47ba-4d8d-afd7-2e30ff7216b2.webp",
+      "size": 762898,
+      "mtime": 1793565145,
+      "sha256": "db57fae74e231477e4b5cb6cbc10c504cddfc3614f8f93267b637f625c480f05",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/24/984024b4-55cc-45b6-9193-36457862c891.webp",
+      "size": 616658,
+      "mtime": 1793565145,
+      "sha256": "724daa674826eeaeeb77ae3da889015c919d95604a7dda79a5bc18dd2ec42dc4",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media/2026/04/24/ee2d81a9-1381-48d3-89b0-f8868c6b2f26.webp",
+      "size": 494116,
+      "mtime": 1793565145,
+      "sha256": "8f20dbc0dba49f15a09c87018f1bffb9fef0739eefee7d2aa1ff777f33602134",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_barrage_luckygift_bg.webp",
+      "size": 499184,
+      "mtime": 1793565141,
+      "sha256": "446d84717ff20686584b4c1ffc52e5a86cefc7cba3218deba2003b7c7c1e4c99",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_barrage_luckygift_bg_a.webp",
+      "size": 498980,
+      "mtime": 1793565141,
+      "sha256": "c7edb5f11c2c9dc89ff1a03c3794fe66f477955f2041eedccc782980edac6c12",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_barrage_luckygift_reward_big.webp",
+      "size": 482570,
+      "mtime": 1793565142,
+      "sha256": "8286b0614163d3c990ff2ec551e4a2996dec44c94ad749af68e194f026d2c2e1",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_barrage_luckygift_reward_max.webp",
+      "size": 606070,
+      "mtime": 1793565142,
+      "sha256": "0f77c2c9abb01e68c2a980be6ecff5bb84b434f3f33d88885f88d09e731fc3fe",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_gift_channel_bg.webp",
+      "size": 287162,
+      "mtime": 1793569936,
+      "sha256": "94cfdfc9de684187a35cda1b6517a51641dfe802b8a9e97f2ce94c208cbfc4d0",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_rank_top_bg_1.webp",
+      "size": 476914,
+      "mtime": 1793565142,
+      "sha256": "60d0a30fd1656620e629fc9b2e48e31eb5b94afa558386d928b762e713abed32",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_rank_top_bg_ar_1.webp",
+      "size": 476934,
+      "mtime": 1793565142,
+      "sha256": "c8aae5a31b3a4abadbf8b89decd7cd0e9922dbda656892f960bd2545ef293346",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource/chat_room_rank_top_prize_1.webp",
+      "size": 140966,
+      "mtime": 1793565141,
+      "sha256": "86b3784b512444c24609ab004300eb23c0dcd95d656b32281e85aa8df73df9ea",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/32/idRTMupoF3FbmAv-qnraUgAbkh4.cnt",
+      "size": 76323,
+      "mtime": 1793569893,
+      "sha256": "741a59d92cc3ba7b2f6c4c10f5f947b30058ce1bfd1e9ca2d069af42d3c1bfba",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/65/51ij5XP6A85VlumUtSS7OGrShaM.cnt",
+      "size": 45977,
+      "mtime": 1793569961,
+      "sha256": "5348960e0cf54eb6439638724e7ec68e2f05a39ddcd139d3d48fe56f1db4f074",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/69/N_1-EpkPC1z9nQRUCWzRrWznkM0.cnt",
+      "size": 75770,
+      "mtime": 1793569932,
+      "sha256": "71c933750e2901004f53b3d6234775fa69ed8e089421cbd034ec6563a3d1b1a3",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/70/wsYEg55eH4LzcZlh8Avz0NVu8fY.cnt",
+      "size": 68816,
+      "mtime": 1793570037,
+      "sha256": "f8eb399b699ef2eaed6eef7e69109329a2ccf8bad774601227a1bfba96b0f591",
+      "status": "preserved"
+    },
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/73/j23AHNaglljPBq1KlWlWiG4p9K4.cnt",
+      "size": 6023,
+      "mtime": 1793565142,
+      "sha256": "f6126e986ab8362d188a4bc3ef1ee0973439c76d03e8ecdaf6f6c47eb02aca54",
+      "status": "preserved"
+    }
+  ],
+  "new_hashes": []
+}

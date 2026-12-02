@@ -1,0 +1,41 @@
+/* Generated Home artwork; text stays native, navigation stays interactive. */
+.app.v4.home-art {
+    background-color: #352177;
+    background-image: url("../../Resources/JalsaHomeV1/background.png");
+    -unity-background-scale-mode: scale-and-crop;
+}
+.app.v4.home-art .preview-ribbon { background-color: rgba(27, 17, 66, 0.84); color: #d5c9ed; height: 20px; }
+.app.v4.home-art .header { background-color: transparent; background-image: none; height: 108px; flex-shrink: 0; padding: 0 12px; }
+.app.v4.home-art .home-logo { flex-grow: 1; flex-shrink: 1; min-width: 0; height: 104px; margin: 0 8px; }
+.app.v4.home-art .header Button.icon-button { width: 40px; height: 44px; min-height: 44px; padding: 7px; background-color: rgba(30, 18, 72, 0.65); border-radius: 14px; }
+.app.v4.home-art .page { padding: 4px 14px 12px; }
+.app.v4.home-art .home-utility-bar { height: 34px; min-height: 34px; margin-bottom: 8px; background-color: rgba(30, 18, 65, 0.65); border-radius: 12px; padding: 0 5px; }
+.app.v4.home-art .home-toolbar-copy { color: #eee4ff; font-size: 10px; }
+.app.v4.home-art Button.home-daily-shortcut { background-color: rgba(29, 19, 70, 0.88); border-width: 1px; border-color: #a996d2; min-height: 32px; padding: 3px 8px; }
+.app.v4.home-art .home-daily-label { color: #fff1c9; font-size: 10px; }
+.app.v4.home-art Button.home-event-banner { height: 80px; min-height: 80px; padding: 8px 12px; margin-bottom: 10px; border-width: 1px; border-color: #a383cd; border-radius: 13px; overflow: visible; background-color: #38185e; -unity-background-scale-mode: scale-and-crop; flex-direction: column; align-items: flex-start; justify-content: center; }
+.app.v4.home-art .home-event-copy { width: 58%; flex-grow: 0; }
+.app.v4.home-art .home-event-title { color: #fff3d5; font-size: 17px; }
+.app.v4.home-art .home-event-subtitle { display: none; }
+.app.v4.home-art .home-banner-link { color: #e7d8ff; font-size: 10px; margin-top: 0; }
+.app.v4.home-art .home-section-title { color: #fff0cd; font-size: 15px; margin-bottom: 6px; }
+.app.v4.home-art Button.social-game, .app.v4.home-art #game-hez2, .app.v4.home-art #game-quinza, .app.v4.home-art #game-touti, .app.v4.home-art #game-draughts, .app.v4.home-art #game-parchisi, .app.v4.home-art #game-chess {
+    height: 100px; min-height: 100px; padding: 0; background-color: #382158;
+    -unity-background-scale-mode: scale-and-crop; -unity-background-image-tint-color: white;
+    border-width: 1px; border-color: #b49bd7; border-radius: 13px; overflow: visible;
+    justify-content: flex-end; align-items: stretch; flex-direction: column;
+}
+.app.v4.home-art Button.social-game:hover { -unity-background-image-tint-color: #eae1ff; }
+.app.v4.home-art Button.social-game:active { -unity-background-image-tint-color: #c6b9df; }
+.app.v4.home-art Button.social-game:focus { border-width: 2px; border-color: #ffe59a; }
+.app.v4.home-art .grid { justify-content: center; }
+.app.v4.home-art #game-chess { width: 47%; height: 100px; }
+.app.v4.home-art .social-game-name { color: #fff2d1; background-color: rgba(25, 13, 54, 0.76); height: 28px; min-height: 28px; margin: 0; font-size: 15px; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px; -unity-text-align: middle-center; -unity-font-style: bold; }
+.app.v4.home-art .home-preview-note { display: none; }
+/* All main tabs use larger artwork and keep their localized names as tooltips
+   and hidden labels. This is not a native screen-reader integration. */
+.app.v4 .bottom-nav { height: 68px; padding: 5px 6px; }
+.app.v4 .bottom-nav > Button { min-height: 56px; height: 56px; align-items: center; justify-content: center; padding: 6px; }
+.app.v4 .bottom-nav .nav-label { display: none; }
+.app.v4.home-art .bottom-nav { background-color: rgba(30, 18, 65, 0.94); border-top-color: #a187c4; }
+.app.v4.home-art .bottom-nav > Button.active { background-color: rgba(236, 192, 104, 0.22); border-bottom-width: 3px; border-bottom-color: #f4d186; }

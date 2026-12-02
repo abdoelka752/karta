@@ -1,0 +1,72 @@
+[
+  {
+    "path": "/sdcard/Android/data/com.voicemaker.android",
+    "accessible": true,
+    "result": "readable metadata"
+  },
+  {
+    "path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/resource",
+    "accessible": false,
+    "result": "ls: /sdcard/Android/data/com.voicemaker.android/files/netImage/resource: No such file or directory"
+  },
+  {
+    "path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media",
+    "accessible": false,
+    "result": "ls: /sdcard/Android/data/com.voicemaker.android/files/netImage/media: No such file or directory"
+  },
+  {
+    "path": "/sdcard/Android/data/com.voicemaker.android/files/decoration",
+    "accessible": false,
+    "result": "ls: /sdcard/Android/data/com.voicemaker.android/files/decoration: No such file or directory"
+  },
+  {
+    "path": "/sdcard/Android/data/com.voicemaker.android/files/pag",
+    "accessible": true,
+    "result": "readable metadata"
+  },
+  {
+    "path": "/sdcard/Android/data/com.voicemaker.android/cache/files",
+    "accessible": true,
+    "result": "readable metadata"
+  },
+  {
+    "path": "/sdcard/Android/media/com.voicemaker.android",
+    "accessible": false,
+    "result": "ls: /sdcard/Android/media/com.voicemaker.android: No such file or directory"
+  },
+  {
+    "path": "/sdcard/Android/obb/com.voicemaker.android",
+    "accessible": false,
+    "result": "ls: /sdcard/Android/obb/com.voicemaker.android: No such file or directory"
+  },
+  {
+    "path": "/data/user/0/com.voicemaker.android/cache",
+    "accessible": false,
+    "result": "ls: /data/user/0/com.voicemaker.android/cache: Permission denied"
+  },
+  {
+    "path": "run-as",
+    "accessible": false,
+    "result": "run-as: package not debuggable: com.voicemaker.android"
+  },
+  {
+    "path": "/sdcard/Android/data/com.voicemaker.android/files/{Uid-*,tempImg,tempVideo,audioIntro,netImage/image,zdc,zreporter,zegomonitor,logs,databases}",
+    "accessible": null,
+    "result": "EXCLUDED: personal or mixed content; not copied or hashed"
+  },
+  {
+    "path": "/sdcard/Android/data/com.voicemaker.android/files/netImage/media",
+    "accessible": false,
+    "result": "Selected asset-like animation/transparent artwork only; opaque still images excluded. Directory semantics inferred, not confirmed UI associations."
+  },
+  {
+    "path": "/sdcard/Android/data/com.voicemaker.android/files/pag",
+    "accessible": true,
+    "result": "PAG signatures found inside .cnt files during initial research; originals collected with their .cnt extension when signatures match, decoder verification recorded separately."
+  },
+  {
+    "path": "/sdcard/Android/data/com.voicemaker.android/cache/files",
+    "accessible": true,
+    "result": "Probe signatures; only PAG/SVGA originals may be retained. Opaque 01010202 runtime records remain excluded, never called images."
+  }
+]

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'"
+  />
+  <title>Original animation preview</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 15px system-ui;
+      background: #141824;
+      color: #f0f3fc;
+    }
+    body {
+      max-width: 1000px;
+      margin: 24px auto;
+      padding: 0 18px;
+    }
+    a {
+      color: #b4caff;
+    }
+    #stage {
+      margin-top: 20px;
+      min-height: 300px;
+      max-height: 75vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: repeating-conic-gradient(#34394a 0% 25%, #272c3c 0% 50%) 50%/20px 20px;
+    }
+    #stage canvas,
+    #stage svg {
+      max-width: 100%;
+      max-height: 75vh;
+    }
+    #stage > div {
+      width: 100%;
+      height: 65vh;
+    }
+    button {
+      padding: 10px;
+      margin: 14px 8px 0 0;
+      background: #29334a;
+      color: white;
+      border: 1px solid #7284af;
+      border-radius: 8px;
+    }
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    p {
+      line-height: 1.6;
+    }
+    html.embedded body {
+      margin: 0;
+      padding: 12px;
+    }
+    html.embedded body > p:first-of-type,
+    html.embedded h1,
+    html.embedded #metadata {
+      display: none;
+    }
+    html.embedded #stage {
+      margin-top: 0;
+      min-height: 180px;
+    }
+    html.embedded #stage > div {
+      height: 42vh;
+    }
+    html.embedded #stage canvas,
+    html.embedded #stage svg {
+      max-height: 45vh;
+    }
+    html.embedded #status {
+      font-size: 12px;
+    }
+  </style>
+  <p><a href="../gallery.html">← Asset gallery</a></p>
+  <h1 id="title">Original animation preview</h1>
+  <p id="status" role="status">Loading…</p>
+  <div id="stage"></div>
+  <button id="toggle" hidden>Pause / resume</button>
+  <pre id="metadata"></pre>
+  <script src="../tools/players/lottie-web/build/player/lottie_light.min.js"></script>
+  <script src="../tools/players/libpag/lib/libpag.min.js"></script>
+  <script>
+    if (new URLSearchParams(location.search).get('embed') === '1') {
+      document.documentElement.classList.add('embedded');
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') parent.postMessage('close-asset-preview', location.origin);
+      });
+    }
+    const stage = document.getElementById('stage');
+    let current = null,
+      pagFile = null,
+      pagModule = null,
+      lottieInstance = null,
+      assetManifest = null;
+    async function loadAsset(hash, autoplay = true) {
+      window.previewImageData = null;
+      if (current) {
+        current.destroy();
+        current = null;
+      }
+      if (pagFile) {
+        pagFile.destroy();
+        pagFile = null;
+      }
+      if (lottieInstance) {
+        lottieInstance.destroy();
+        lottieInstance = null;
+      }
+      stage.replaceChildren();
+      assetManifest ??= await fetch('../manifest.json').then((r) => r.json());
+      const asset = assetManifest.assets.find((a) => a.sha256 === hash);
+      if (!asset) throw Error('Asset hash not found');
+      document.getElementById('title').textContent = asset.filename;
+      const source = '../' + asset.organized_path.split('/').map(encodeURIComponent).join('/');
+      let metadata = {
+        format: asset.format,
+        sha256: hash,
+        original_path: asset.occurrences[0].original_path,
+      };
+      if (asset.format === 'PAG') {
+        pagModule ??= await libpag.PAGInit({
+          locateFile: () => new URL('../tools/players/libpag/lib/libpag.wasm', location.href).href,
+        });
+        const bytes = await fetch(source).then((r) => r.arrayBuffer());
+        pagFile = await pagModule.PAGFile.load(bytes);
+        if (!pagFile) throw Error('PAG decoder rejected original');
+        const canvas = document.createElement('canvas');
+        canvas.width = pagFile.width();
+        canvas.height = pagFile.height();
+        stage.append(canvas);
+        metadata = {
+          ...metadata,
+          width: pagFile.width(),
+          height: pagFile.height(),
+          duration_ms: pagFile.duration() / 1000,
+          fps: pagFile.frameRate(),
+          frame_count: Math.round((pagFile.duration() / 1e6) * pagFile.frameRate()),
+          frame_count_basis: 'rounded duration × nominal frame rate',
+        };
+        current = await pagModule.PAGView.init(pagFile, canvas);
+        if (!current) throw Error('WebGL PAGView unavailable');
+        current.setRepeatCount(0);
+        current.setProgress(autoplay ? 0 : 0.35);
+        await current.flush();
+        // Capture before Chrome presents and clears its WebGL drawing buffer.
+        if (!autoplay) window.previewImageData = canvas.toDataURL('image/png');
+        if (autoplay) await current.play();
+        document.getElementById('toggle').hidden = false;
+        document.getElementById('toggle').onclick = () =>
+          current.isPlaying ? current.pause() : current.play();
+      } else if (asset.format === 'Lottie') {
+        const data = await fetch(source).then((r) => r.json());
+        const external = (data.assets ?? []).filter((a) => a.p && !a.p.startsWith('data:'));
+        for (const bitmap of external) {
+          const occurrence = asset.occurrences.find(
+            (o) => o.source_kind === 'apk' && o.archive_path,
+          );
+          if (!occurrence || /^\w+:/.test(bitmap.p) || /^\w+:/.test(bitmap.u ?? ''))
+            throw Error('External bitmap reference cannot be resolved to an original APK entry');
+          const member = new URL(
+            (bitmap.u ?? '') + bitmap.p,
+            'https://archive.invalid/' + occurrence.archive_path,
+          ).pathname.slice(1);
+          const imageAsset = assetManifest.assets.find((a) =>
+            a.occurrences.some(
+              (o) => o.apk_sha256 === occurrence.apk_sha256 && o.archive_path === member,
+            ),
+          );
+          const original = imageAsset?.occurrences.find(
+            (o) => o.apk_sha256 === occurrence.apk_sha256 && o.archive_path === member,
+          );
+          if (!original) throw Error('Referenced original APK bitmap missing: ' + member);
+          bitmap.u = '';
+          bitmap.p = new URL(
+            '../' + original.extracted_path.split('/').map(encodeURIComponent).join('/'),
+            location.href,
+          ).href;
+          bitmap.e = 0;
+        }
+        const container = document.createElement('div');
+        stage.append(container);
+        lottieInstance = lottie.loadAnimation({
+          container,
+          renderer: 'svg',
+          loop: true,
+          autoplay,
+          animationData: data,
+        });
+        await new Promise((resolve, reject) => {
+          lottieInstance.addEventListener('DOMLoaded', resolve);
+          lottieInstance.addEventListener('data_failed', () => reject(Error('Lottie failed')));
+        });
+        if (!autoplay) lottieInstance.goToAndStop(Math.floor(asset.frame_count * 0.35), true);
+        metadata = {
+          ...metadata,
+          width: asset.width,
+          height: asset.height,
+          duration_ms: asset.duration_ms,
+          fps: asset.fps,
+          frame_count: asset.frame_count,
+        };
+        document.getElementById('toggle').hidden = false;
+        document.getElementById('toggle').onclick = () => lottieInstance.togglePause();
+      } else throw Error('Dedicated player supports PAG and Lottie only.');
+      document.getElementById('metadata').textContent = JSON.stringify(metadata, null, 2);
+      document.getElementById('status').textContent =
+        'Rendering original composition with the official preview library. Browser/font/decoder differences remain possible.';
+      window.assetMetadata = metadata;
+      return metadata;
+    }
+    window.loadAsset = loadAsset;
+    const hash = new URLSearchParams(location.search).get('asset');
+    if (hash)
+      loadAsset(hash).catch((e) => {
+        document.getElementById('status').textContent = 'Preview unavailable: ' + e.message;
+        window.previewError = e.message;
+      });
+    else
+      document.getElementById('status').textContent =
+        'Choose an animation from the gallery. Serve this folder locally for WASM/JSON access.';
+  </script>
+</html>

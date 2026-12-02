@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-02",
+  "blocking_missing_assets": 0,
+  "generated_in_this_patch": 0,
+  "existing_reusable_assets": 330,
+  "optional_items": [
+    {
+      "id": "room-background-moon",
+      "status": "optional_later",
+      "target": "JalsaRoomBackgrounds/moon",
+      "canvas": [
+        1080,
+        2400
+      ],
+      "alpha": false,
+      "requirements": "Original calm social lounge/garden, quiet center for game/chat overlays, no text, no people, same9:20 proportion as existing previews."
+    },
+    {
+      "id": "room-background-oasis",
+      "status": "optional_later",
+      "target": "JalsaRoomBackgrounds/oasis",
+      "canvas": [
+        1080,
+        2400
+      ],
+      "alpha": false,
+      "requirements": "Original calm social lounge/garden, quiet center for game/chat overlays, no text, no people, same9:20 proportion as existing previews."
+    },
+    {
+      "id": "room-background-ocean",
+      "status": "optional_later",
+      "target": "JalsaRoomBackgrounds/ocean",
+      "canvas": [
+        1080,
+        2400
+      ],
+      "alpha": false,
+      "requirements": "Original calm social lounge/garden, quiet center for game/chat overlays, no text, no people, same9:20 proportion as existing previews."
+    },
+    {
+      "id": "room-background-rose",
+      "status": "optional_later",
+      "target": "JalsaRoomBackgrounds/rose",
+      "canvas": [
+        1080,
+        2400
+      ],
+      "alpha": false,
+      "requirements": "Original calm social lounge/garden, quiet center for game/chat overlays, no text, no people, same9:20 proportion as existing previews."
+    },
+    {
+      "id": "room-background-royal",
+      "status": "optional_later",
+      "target": "JalsaRoomBackgrounds/royal",
+      "canvas": [
+        1080,
+        2400
+      ],
+      "alpha": false,
+      "requirements": "Original calm social lounge/garden, quiet center for game/chat overlays, no text, no people, same9:20 proportion as existing previews."
+    },
+    {
+      "id": "ranking-season-banner",
+      "status": "optional_after_visual_review",
+      "canvas": [
+        1400,
+        500
+      ],
+      "alpha": false,
+      "requirements": "Match approved purple/cream social material and existing original icon shapes. Isolated layers, no baked title, amount, identity or entitlement."
+    },
+    {
+      "id": "shop-category-banner",
+      "status": "optional_after_visual_review",
+      "canvas": [
+        1400,
+        500
+      ],
+      "alpha": false,
+      "requirements": "Match approved purple/cream social material and existing original icon shapes. Isolated layers, no baked title, amount, identity or entitlement."
+    },
+    {
+      "id": "friends-empty-illustration",
+      "status": "optional_after_visual_review",
+      "canvas": [
+        512,
+        512
+      ],
+      "alpha": true,
+      "requirements": "Match approved purple/cream social material and existing original icon shapes. Isolated layers, no baked title, amount, identity or entitlement."
+    },
+    {
+      "id": "messages-empty-illustration",
+      "status": "optional_after_visual_review",
+      "canvas": [
+        512,
+        512
+      ],
+      "alpha": true,
+      "requirements": "Match approved purple/cream social material and existing original icon shapes. Isolated layers, no baked title, amount, identity or entitlement."
+    },
+    {
+      "id": "daily-reward-celebration",
+      "status": "optional_after_visual_review",
+      "canvas": [
+        512,
+        512
+      ],
+      "alpha": true,
+      "requirements": "Match approved purple/cream social material and existing original icon shapes. Isolated layers, no baked title, amount, identity or entitlement."
+    }
+  ],
+  "decision": "Reuse existing approved artwork for unified application; optional art stays ungenerated."
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://web-app.voicemaker.media/vip-center.html",
+  "sha256": "57531dc93e2457692f160898cfcc78b5ed64fa41530336e793aad55815bbc5dc",
+  "bytes": 5669,
+  "literal_script_style_paths": [
+    "js/mico-base-common.3d3213aa.js",
+    "js/673.61f87a45.js",
+    "js/main.8134c12d.js",
+    "css/673.f0f7829d.css",
+    "css/main.13b0f6e8.css"
+  ],
+  "purpose": "Fresh public entry-reference check, not complete extraction or proof of phone WebView build"
+}

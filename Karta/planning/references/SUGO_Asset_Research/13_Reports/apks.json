@@ -1,0 +1,32 @@
+[
+  {
+    "source": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk",
+    "path": "00_Original_APKs/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/base.apk",
+    "sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+    "bytes": 138618667
+  },
+  {
+    "source": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/split_config.arm64_v8a.apk",
+    "path": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "sha256": "b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5",
+    "bytes": 64030929
+  },
+  {
+    "source": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/split_config.xxhdpi.apk",
+    "path": "00_Original_APKs/d8d20d9e4b367e0dd75b4f57fd42369f97b4695dc83ca0ec033a23565dd7d081/split_config.xxhdpi.apk",
+    "sha256": "d8d20d9e4b367e0dd75b4f57fd42369f97b4695dc83ca0ec033a23565dd7d081",
+    "bytes": 198718
+  },
+  {
+    "source": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/split_unity_feature.apk",
+    "path": "00_Original_APKs/1aad5c9175f3a5b482ab030056c82384f667995070e9322eeaa6f9cf5033c529/split_unity_feature.apk",
+    "sha256": "1aad5c9175f3a5b482ab030056c82384f667995070e9322eeaa6f9cf5033c529",
+    "bytes": 9594964
+  },
+  {
+    "source": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/split_unity_feature.config.arm64_v8a.apk",
+    "path": "00_Original_APKs/82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8/split_unity_feature.config.arm64_v8a.apk",
+    "sha256": "82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8",
+    "bytes": 60097252
+  }
+]

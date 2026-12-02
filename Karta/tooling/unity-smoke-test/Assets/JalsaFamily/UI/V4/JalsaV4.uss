@@ -1,0 +1,238 @@
+/* Approved V4 social direction. Shared components; localized text stays live. */
+.app.v4 {
+    --v4-primary: #6961d8;
+    --v4-ink: #252644;
+    --v4-muted: #66627e;
+    --v4-line: #ddd8ef;
+    background-color: #f3f0fc;
+    background-image: url("../../Resources/JalsaV4/Surfaces/canvas.png");
+    color: var(--v4-ink);
+}
+.app.v4 Label { color: var(--v4-ink); }
+.app.v4 .preview-ribbon { height: 22px; background-color: #ebe7f5; color: #655f7c; font-size: 9px; }
+.app.v4 .header, .app.v4 .room-identity-toolbar {
+    background-color: var(--v4-primary); background-image: url("../../Resources/JalsaV4/Surfaces/header.png");
+    border-bottom-width: 0; height: 52px; padding-left: 12px; padding-right: 12px;
+}
+.app.v4 .header Label, .app.v4 .room-identity-toolbar Label { color: #ffffff; }
+.app.v4 .header .heading { font-size: 18px; margin: 0; }
+.app.v4 .header Button.icon-button { background-color: transparent; border-width: 0; width: 36px; height: 36px; min-height: 36px; padding: 6px; }
+.app.v4 .page { padding: 12px 14px; }
+.app.v4 .sub, .app.v4 .muted, .app.v4 .legal, .app.v4 .social-note, .app.v4 .ref-sub, .app.v4 .account-muted, .app.v4 .account-footnote, .app.v4 .ref-footnote, .app.v4 .home-preview-note, .app.v4 .tasks-disclaimer { color: var(--v4-muted); }
+.app.v4 Button { background-color: #eae5fc; color: #5149b1; border-width: 1px; border-color: #dcd5f1; border-radius: 10px; }
+.app.v4 Button:hover { background-color: #e0d9fa; }
+.app.v4 Button:active { background-color: #d6ccf6; }
+.app.v4 Button:focus { border-width: 2px; border-color: #5142ca; }
+.app.v4 Button.selected { background-color: #6961d8; color: #ffffff; border-color: #6961d8; }
+.app.v4 Button.primary, .app.v4 Button.ref-accept { background-color: var(--v4-primary); color: #ffffff; border-color: var(--v4-primary); }
+.app.v4 Button.primary:hover, .app.v4 Button.ref-accept:hover { background-color: #5951c4; }
+.app.v4 Button.primary Label { color: #ffffff; }
+.app.v4 Button:disabled { background-color: #e6e3ec; color: #827d92; border-color: #e6e3ec; opacity: 0.7; }
+.app.v4 .panel, .app.v4 .hero, .app.v4 .social-panel, .app.v4 .account-card { background-color: #ffffff; border-width: 1px; border-color: #e2ddef; border-radius: 14px; padding: 12px; }
+.app.v4 .title { font-size: 23px; }
+.app.v4 .heading, .app.v4 .social-title { color: var(--v4-ink); }
+.app.v4 .badge { background-color: #eae5fc; color: #5c51b7; }
+.app.v4 .coin { background-color: #fff0d7; color: #795624; }
+.app.v4 TextField .unity-text-field__input { background-color: #ffffff; color: var(--v4-ink); border-color: #d5cdea; border-radius: 9px; }
+.app.v4 .bottom-nav { background-color: #ffffff; border-top-width: 1px; border-top-color: #e0d9ed; height: 62px; padding: 3px 4px; }
+.app.v4 .bottom-nav > Button { background-color: transparent; border-width: 0; border-radius: 12px; padding: 4px 2px; min-height: 52px; }
+.app.v4 .bottom-nav > Button.active { background-color: #eae3fd; }
+.app.v4 .nav-label { color: #625d78; font-size: 10px; }
+.app.v4 .active .nav-label { color: #594ccb; }
+
+/* Home remains seven games, compact daily shortcut and one event banner. */
+.app.v4.home-star { background-color: #f3f0fc; }
+.app.v4 .home-toolbar-copy { color: #655d80; }
+.app.v4 Button.home-daily-shortcut { background-color: #e5dcfb; color: #5146af; border-width: 0; min-height: 34px; padding: 4px 8px; }
+.app.v4 .home-daily-label { color: #5146af; }
+.app.v4 Button.home-event-banner { background-color: #e6dffc; border-width: 1px; border-color: #d4c8f5; min-height: 72px; border-radius: 12px; }
+.app.v4 .home-event-emblem { background-color: #d7ccf8; width: 38px; height: 38px; }
+.app.v4 .home-event-title { color: #47377c; font-size: 16px; }
+.app.v4 .home-event-subtitle { color: #655a83; }
+.app.v4 .home-banner-link { color: #5545a7; }
+.app.v4 .home-section-title { color: #353050; font-size: 15px; }
+.app.v4 Button.social-game { background-color: #ffffff; border-width: 1px; border-color: #dcd3ef; border-bottom-width: 1px; border-radius: 13px; height: 76px; padding: 6px; }
+.app.v4 Button.social-game:hover { background-color: #eee8fd; }
+.app.v4 #game-hez2 { background-color: #fff0eb; border-color: #efdbd4; }
+.app.v4 #game-quinza { background-color: #e7f6f3; border-color: #d1e9e2; }
+.app.v4 #game-touti { background-color: #f0e8fc; border-color: #ded3ef; }
+.app.v4 #game-draughts { background-color: #e3f6ef; border-color: #cee7dd; }
+.app.v4 #game-parchisi { background-color: #fff4de; border-color: #eee0c6; }
+.app.v4 #game-chess { background-color: #e7edff; border-color: #d3dbf0; height: 64px; }
+.app.v4 .social-game-name { color: #39304e; }
+.app.v4 .home-game-icon { background-color: #eee8fc; border-radius: 10px; }
+.app.v4 .home-game-icon.green { background-color: #d2efe5; }
+.app.v4 .home-game-icon.warm { background-color: #ffebc3; }
+
+/* Social lists: calm content surfaces, small color accents and readable tabs. */
+.app.v4 .ref-own-room, .app.v4 Button.ref-own-room { background-color: #eee8fc; border-radius: 12px; min-height: 70px; margin-bottom: 12px; }
+.app.v4 .ref-cover { width: 48px; height: 48px; border-radius: 12px; background-color: #ddd2f8; color: #5e51a6; }
+.app.v4 .ref-person-avatar, .app.v4 .contact-avatar { background-color: #e5dcfc; color: #594ab2; border-color: #b9a6ea; }
+.app.v4 .ref-tabs { margin-top: 12px; margin-bottom: 10px; }
+.app.v4 Button.ref-pill { background-color: #eae6f3; color: #6a617e; border-width: 0; }
+.app.v4 Button.ref-pill.active { background-color: #6961d8; color: #ffffff; }
+.app.v4 .ref-room-card { background-color: #ffffff; border-width: 1px; border-color: #e6dff2; border-radius: 12px; padding: 8px; margin-bottom: 8px; }
+.app.v4 Button.ref-room-entry { background-color: transparent; border-width: 0; min-height: 62px; }
+.app.v4 .ref-title { color: #2d2847; }
+.app.v4 .ref-tag { background-color: #e9e2fc; color: #6152af; }
+.app.v4 .ref-section-title { color: #504765; font-size: 12px; }
+.app.v4 .ref-tools > Button { color: #6250bd; background-color: transparent; border-width: 0; }
+.app.v4 Button.ref-follow { background-color: #ede7fa; color: #6951b0; border-width: 0; }
+.app.v4 Button.ref-message-row { background-color: transparent; border-width: 0; border-bottom-width: 1px; border-bottom-color: #e8e2f2; }
+.app.v4 .ref-system-avatar { background-color: #8271da; }
+.app.v4 Button.ref-tab-label { background-color: transparent; color: #79708b; border-width: 0; }
+.app.v4 Button.ref-tab-label.active { color: #5142b5; border-bottom-width: 2px; border-bottom-color: #6961d8; }
+.app.v4 .ref-notification { border-bottom-color: #dfd7ee; }
+.app.v4 .ref-count { background-color: #d75a65; color: #ffffff; }
+.app.v4 .ref-processed { background-color: #e5e0ef; color: #736980; }
+.app.v4 Button.ref-decline { background-color: #ffe6e1; color: #a54845; }
+.app.v4 .message-bubble { background-color: #e4dcfc; color: #373051; border-radius: 12px; }
+.app.v4 Button.conversation-item { background-color: #ffffff; border-color: #e2d9ef; border-radius: 12px; }
+
+/* Compact account; preserve local counters, wallet neutrality and seven-game results. */
+.app.v4 Button.account-identity { background-color: transparent; border-width: 0; height: 92px; min-height: 92px; padding: 4px; }
+.app.v4 .account-avatar { width: 50px; height: 50px; background-color: #e5dbfc; border-radius: 28px; }
+.app.v4 .account-name { font-size: 18px; }
+.app.v4 .account-identity-copy { height: 84px; }
+.app.v4 .account-badge { background-color: #e4dcfa; color: #5a4b9a; }
+.app.v4 .account-vip-badge { background-color: #ffe4b9; color: #795023; }
+.app.v4 .account-stats { height: 54px; margin-bottom: 10px; }
+.app.v4 .account-stat-number { font-size: 20px; height: 28px; }
+.app.v4 .account-stat-label { color: #756c87; }
+.app.v4 Button.account-room-card { height: 76px; padding: 9px; margin-bottom: 10px; background-color: #ece5fc; border-width: 1px; border-color: #ddd3f2; border-radius: 12px; }
+.app.v4 .account-room-cover { width: 50px; height: 50px; }
+.app.v4 .account-room-name { font-size: 15px; height: 25px; }
+.app.v4 .account-room-eyebrow { display: none; }
+.app.v4 .account-card { padding: 10px; margin-bottom: 10px; }
+.app.v4 .account-card-title { font-size: 13px; height: 23px; margin-bottom: 5px; }
+.app.v4 Button.account-wallet-row { background-color: transparent; border-width: 0; }
+.app.v4 Button.account-feature { height: 58px; min-height: 58px; border-width: 0; padding: 6px 9px; border-radius: 10px; }
+.app.v4 Button.account-vip { background-color: #fff0d5; }
+.app.v4 Button.account-level { background-color: #e9e3fc; }
+.app.v4 .account-feature-title { font-size: 13px; height: 24px; }
+.app.v4 .account-feature > SymbolElement { top: 15px; right: 8px; }
+.app.v4 Button.account-tool { height: 74px; min-height: 74px; background-color: transparent; border-width: 0; }
+.app.v4 .account-tool-icon { width: 38px; height: 38px; background-color: #e8dffc; border-radius: 20px; margin-bottom: 5px; }
+.app.v4 #profile-shop .account-tool-icon { background-color: #d8f5ea; }
+.app.v4 #profile-friends .account-tool-icon { background-color: #ffe8dc; }
+.app.v4 #profile-ranking .account-tool-icon { background-color: #fff0cc; }
+.app.v4 .account-tool-label { color: #514663; font-size: 10px; }
+.app.v4 Button.account-row { min-height: 44px; background-color: transparent; border-width: 0; border-bottom-width: 1px; border-bottom-color: #f0eaf7; }
+
+/* All seven games retain the shared table/audience/mic/chat geometry. */
+.app.v4 .room-info { background-color: #eee9f9; }
+.app.v4 .room-toolbar-name { color: #ffffff; }
+.app.v4 .room-toolbar-id { color: #eeeaff; }
+.app.v4 .room-cover { background-color: #9b83e7; border-radius: 11px; }
+.app.v4 .room-cover-1 { background-color: #65cbb8; }
+.app.v4 .room-cover-2 { background-color: #e9a68d; }
+.app.v4 Button.room-toolbar-action { background-color: #8478e2; border-width: 0; }
+.app.v4 .room-table { background-color: #ffffff; border-width: 1px; border-color: #dcd3ed; border-radius: 14px; }
+.app.v4 .wire-title { color: #36304d; }
+.app.v4 Button.wire-mini { background-color: #e9e2fa; color: #574895; border-width: 0; }
+.app.v4 Button.wire-person { background-color: #e5dcfa; color: #594c85; border-color: #baa7df; border-radius: 18px; }
+.app.v4 .wire-audience { background-color: transparent; border-bottom-color: #dfd4f0; }
+.app.v4 Button.wire-audience-person, .app.v4 Button.wire-mic { background-color: transparent; border-width: 0; }
+.app.v4 .wire-audience-dot { background-color: #e7dff9; color: #65518d; border-color: #bfaadc; }
+.app.v4 .wire-mics { background-color: #f0ebfa; }
+.app.v4 .wire-mic-dot { background-color: #ffffff; border-color: #c4b7e4; color: #655582; }
+.app.v4 .wire-speaking .wire-mic-dot { border-color: #239c80; background-color: #def7ee; color: #207d69; }
+.app.v4 .wire-chat { background-color: #eae3f8; border-top-color: #d6cae9; }
+.app.v4 .wire-message { background-color: #ffffff; color: #423553; }
+.app.v4 .chatbar { background-color: transparent; }
+.app.v4 .chatbar .wire-compose { background-color: #ffffff; border-color: #cfc2e6; color: #736282; border-radius: 12px; }
+.app.v4 .chatbar Button.room-tools-button { background-color: #e3d9f9; }
+.app.v4 .room-swipe-grip { background-color: #b3a1d4; }
+
+/* Shared sheets and previews also inherit the approved social kit. */
+.app.v4 .sheet, .app.v4 .sheet.reference-sheet, .app.v4 .sheet.room-identity-sheet, .app.v4 .sheet.room-utility-sheet, .app.v4 .sheet.tasks-reference { background-color: #faf8ff; border-top-color: #c9bde9; }
+.app.v4 .sheet .heading { color: #332747; }
+.app.v4 .sheet #sheet-close { background-color: #eae1f8; color: #625078; border-width: 0; }
+.app.v4 .sheet .room-editor-name, .app.v4 .sheet .room-field-title, .app.v4 .sheet .room-editor-note, .app.v4 .sheet .room-stat-value { color: #554366; }
+.app.v4 .sheet .room-tool-name, .app.v4 .sheet .room-tool-copy, .app.v4 .sheet .room-tools-caption { color: #574567; }
+.app.v4 .room-utility-tabs, .app.v4 .room-tool-section { border-color: #ddd1ee; }
+.app.v4 Button.room-tool-game, .app.v4 Button.room-basic-tool { background-color: #ede4fa; border-color: #d9caed; }
+.app.v4 .room-tool-icon { background-color: #ddcef3; }
+.app.v4 Button.room-tool-tile { background-color: transparent; border-width: 0; }
+.app.v4 .room-tool-circle { background-color: #e4dafa; }
+.app.v4 #room-tool-share .room-tool-circle { background-color: #d5f1e8; }
+.app.v4 #room-tool-music .room-tool-circle { background-color: #ffe5d9; }
+.app.v4 .room-share-code, .app.v4 .room-music-empty { background-color: #ece2f8; }
+.app.v4 .tasks-paper { border-top-color: #c5b9ec; background-color: #ffffff; }
+.app.v4 .tasks-reset { background-color: #e9e1fc; }
+.app.v4 .tasks-icon { background-color: #e8e0fd; }
+.app.v4 .tasks-coins { color: #297e77; }
+.app.v4 .sheet.room-exit-sheet { background-color: #f4effb; }
+.app.v4 .room-exit-sheet .room-exit-copy { color: #756482; }
+.app.v4 .room-exit-sheet .room-exit-label { color: #433250; }
+.app.v4 Button.room-keep-choice { background-color: #28ad84; border-width: 0; }
+.app.v4 Button.room-leave-choice { background-color: #dd6871; border-width: 0; }
+.app.v4 Button.room-exit-choice { border-radius: 40px; }
+.app.v4 Button.mini-room-restore { background-color: #e9dffa; border-color: #bdace0; }
+.app.v4 .mini-room-name { color: #514067; }
+.app.v4 .mini-room-status { color: #756086; }
+.app.v4 Button.mini-room-close { background-color: #ffffff; color: #675178; border-color: #cbb9e4; border-radius: 18px; }
+.app.v4.ronda-room .room-table { flex-grow: 1; flex-basis: 0; height: auto; min-height: 360px; padding: 4px; background-color: #f5f2fc; border-width: 0; }
+.ronda-heading { height: 24px; flex-shrink: 0; flex-direction: row; justify-content: space-between; align-items: center; }
+.ronda-title { font-size: 15px; color: #31264c; -unity-font-style: bold; }
+.app.v4.ronda-room Button.ronda-reset { background-image: none; background-color: transparent; border-width: 0; color: #695394; font-size: 10px; min-height: 24px; padding: 0 5px; }
+.ronda-opponent { height: 34px; flex-shrink: 0; flex-direction: row; justify-content: space-between; align-items: center; }
+.ronda-player-name { color: #564866; font-size: 11px; }
+.ronda-score, .ronda-own-score { color: #56436b; background-color: #e8dff7; border-radius: 10px; padding: 2px 8px; font-size: 12px; -unity-font-style: bold; }
+.ronda-backs { position: absolute; left: 62px; top: 4px; width: 64px; height: 34px; }
+.ronda-back { width: 20px; height: 27px; border-radius: 4px; border-width: 1px; border-color: #cfb06f; background-color: #5a438d; margin-left: -3px; align-items: center; justify-content: center; rotate: -7deg; }
+.ronda-back-mark { font-size: 7px; color: #f2d591; -unity-font-style: bold; }
+.ronda-arena { position: relative; flex-grow: 1; flex-basis: 0; min-height: 0; }
+.ronda-board { position: absolute; left: 42px; right: 42px; top: 16px; bottom: 120px; padding: 0; }
+.ronda-stats { position: absolute; left: 14px; right: 14px; top: 18px; height: 20px; flex-direction: row; justify-content: space-between; align-items: center; }
+.ronda-counter { flex-direction: row; align-items: center; }
+.ronda-number { margin-left: 4px; }
+.app.v4.ronda-room .ronda-stat { color: #d2e1cd; font-size: 10px; margin: 0; }
+.ronda-center { position: absolute; left: 12px; right: 12px; top: 72px; bottom: 16px; flex-direction: column; justify-content: center; align-items: center; padding: 0; }
+.ronda-center-row { flex-direction: row; flex-shrink: 0; justify-content: center; align-items: center; }
+.app.v4.ronda-room Button.ronda-card { background-image: none; background-color: transparent; border-width: 1px; border-color: transparent; border-radius: 5px; width: 50px; height: 77px; min-height: 0; min-width: 0; padding: 0; margin: 2px; flex-shrink: 0; }
+.ronda-card > Image { width: 100%; height: 100%; }
+.app.v4.ronda-room Button.ronda-capture-target { border-color: #ffe18a; border-width: 2px; background-color: #c79d3b; }
+.ronda-hand { position: absolute; left: 50%; margin-left: -95px; bottom: 0; width: 190px; height: 126px; padding: 0; }
+.app.v4.ronda-room Button.ronda-own-card { width: 65px; height: 96px; margin: 0; }
+.app.v4.ronda-room Button.ronda-selected { translate: 0 -8px; border-width: 2px; border-color: #ffe18a; background-color: #c79d3b; }
+.app.v4.ronda-room Button.ronda-own-card:disabled { opacity: .78; }
+.app.v4.ronda-room .ronda-empty { font-size: 12px; color: #c3d9c4; -unity-text-align: middle-center; }
+.ronda-actions { height: 48px; flex-shrink: 0; flex-direction: row; justify-content: space-between; align-items: center; }
+.ronda-status { flex-grow: 1; flex-basis: 0; min-width: 0; margin: 0 5px; font-size: 10px; color: #675676; white-space: normal; -unity-text-align: middle-center; }
+.app.v4.ronda-room Button.ronda-play { min-height: 44px; height: 44px; min-width: 91px; max-width: 125px; font-size: 11px; padding: 2px 9px; }
+.app.v4 .wire-chat { flex-grow: 0; flex-basis: auto; height: 110px; min-height: 110px; }
+.app.v4.ronda-room .wire-chat-history { flex-grow: 1; }
+.rtl .ronda-heading, .rtl .ronda-opponent, .rtl .ronda-actions { flex-direction: row-reverse; }
+.rtl .ronda-counter { flex-direction: row-reverse; }
+
+/* Seats and cards surround the playing surface, leaving its centre clear. */
+.ronda-heading-tools { flex-direction: row; align-items: center; }
+.app.v4.ronda-room Button.ronda-mode { flex-direction: row; align-items: center; justify-content: space-around; width: 44px; height: 28px; min-height: 28px; padding: 0 3px; font-size: 11px; }
+.app.v4.ronda-room .ronda-mode-count { width: 12px; margin: 0; padding: 0; color: #5149b1; font-size: 11px; -unity-text-align: middle-center; }
+.ronda-seat { position: absolute; width: 64px; height: 90px; align-items: center; }
+.ronda-seat-top { left: 50%; margin-left: -32px; top: 0; }
+.ronda-seat-bottom { left: 0; bottom: 12px; }
+.ronda-seat-left { left: 0; top: 44%; translate: 0 -50%; }
+.ronda-seat-right { right: 0; top: 44%; translate: 0 -50%; }
+.app.v4.ronda-room Button.ronda-seat-avatar { width: 48px; height: 48px; min-height: 48px; padding: 0; background-image: none; background-color: transparent; border-width: 2px; border-color: transparent; border-radius: 25px; align-items: center; justify-content: center; }
+.app.v4.ronda-room Button.ronda-seat-turn { border-color: #d6ad48; }
+.ronda-seat-score { font-size: 10px; color: #4f4262; background-color: #e6def4; border-radius: 8px; width: 54px; height: 17px; margin: 2px 0; padding: 0; -unity-text-align: middle-center; }
+.ronda-seat-captured { height: 16px; flex-direction: row; align-items: center; }
+.ronda-captured-pile { width: 16px; height: 15px; position: relative; }
+.ronda-captured-back, .ronda-captured-front { position: absolute; width: 9px; height: 13px; border-width: 1px; border-color: #cfb06f; background-color: #5a438d; border-radius: 2px; }
+.ronda-captured-back { left: 1px; top: 0; rotate: -12deg; }
+.ronda-captured-front { left: 5px; top: 1px; rotate: 9deg; }
+.ronda-captured-count { color: #665479; font-size: 10px; margin: 0 3px; }
+.ronda-seat-left .ronda-backs, .ronda-seat-right .ronda-backs { left: 10px; top: 84px; width: 34px; height: 58px; }
+.app.v4 .wire-audience { height: 36px; min-height: 36px; padding: 0 4px; justify-content: center; align-items: center; }
+.app.v4.room-wire Button.wire-audience-person { width: 26px; min-width: 26px; height: 36px; min-height: 36px; padding: 0; flex-shrink: 0; }
+.app.v4 Button.room-audience-more { width: 38px; min-width: 38px; height: 32px; min-height: 32px; padding: 0; margin-left: 4px; font-size: 11px; flex-shrink: 0; }
+.app.v4 .room-audience-sheet { max-height: 70%; }
+.room-audience-list { flex-grow: 1; min-height: 0; }
+.room-audience-row { height: 44px; flex-shrink: 0; flex-direction: row; align-items: center; }
+.room-audience-row > Label { margin: 0 10px; }
+.app.v4 .wire-mics { height: 96px; padding: 0 10px; }
+.app.v4 .wire-mic-row { height: 48px; }
+.app.v4.room-wire Button.wire-mic { width: 44px; height: 44px; min-height: 44px; padding: 0; }
+.app.v4 .wire-mic-dot { width: 40px; height: 40px; border-radius: 21px; align-items: center; justify-content: center; }

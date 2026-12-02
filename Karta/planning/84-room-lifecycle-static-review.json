@@ -1,0 +1,108 @@
+{
+  "scope": "lexical delimiters, exact source assertions and packaging only; not compiler or behavior tests",
+  "unity_compile": "NOT RUN",
+  "runtime": "NOT RUN",
+  "android": "NOT RUN",
+  "checks": [
+    {
+      "check": "FloatingRoom.cs balanced lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "FloatingRoom.cs changed bytes",
+      "pass": true
+    },
+    {
+      "check": "JalsaApp.cs balanced lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "JalsaApp.cs changed bytes",
+      "pass": true
+    },
+    {
+      "check": "RondaTable.cs balanced lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "RondaTable.cs changed bytes",
+      "pass": true
+    },
+    {
+      "check": "RoomPhotoPicker.cs balanced lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "RoomPhotoPicker.cs changed bytes",
+      "pass": true
+    },
+    {
+      "check": "RoomSeats.cs balanced lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "RoomSeats.cs changed bytes",
+      "pass": true
+    },
+    {
+      "check": "SocialWireframe.cs balanced lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "SocialWireframe.cs changed bytes",
+      "pass": true
+    },
+    {
+      "check": "UiReviewCapture.cs balanced lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "UiReviewCapture.cs changed bytes",
+      "pass": true
+    },
+    {
+      "check": "leaving uses explicit room provisioning",
+      "pass": true
+    },
+    {
+      "check": "all three roster paths release local presence",
+      "pass": true
+    },
+    {
+      "check": "role offers not cancelled by leave",
+      "pass": true
+    },
+    {
+      "check": "switch revalidates before leave",
+      "pass": true
+    },
+    {
+      "check": "no direct matchmaking game-route bypass",
+      "pass": true
+    },
+    {
+      "check": "root callback unregistered; no card self geometry callback",
+      "pass": true
+    },
+    {
+      "check": "pause lifecycle and stale bot guards",
+      "pass": true
+    },
+    {
+      "check": "review cases included",
+      "pass": true
+    }
+  ],
+  "files": {
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/FloatingRoom.cs": "61ffde872af970b8c90d6a68072b9053f33e30eeb5e54b78552821d23dfb8222",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/JalsaApp.cs": "5d85d8feb4b5288d1c85691e8702ef992fc5f5162b5889c0b345a40205e9228d",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RondaTable.cs": "856b0b2636e770d3572d18c2f472628f6761be8ed8d14114fe468c2c03813fc7",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomPhotoPicker.cs": "9e27165da8f60b1245ee18cf5a5ee6913424fa242c0db5abc8a15157aacd51b1",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomSeats.cs": "290b0d31258c775a9e2d29f219d2f29db58a393e3db41573fc69078b245b5f11",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/SocialWireframe.cs": "5b96a22805e6bf64548da0283486d4b2295b4aa60cbb4fb32674029ea93cea1a",
+    "Karta/tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiReviewCapture.cs": "fa48bface35dd48a7c1a1efe5bcfde7987f369228b2928df440f99d142511036",
+    "Karta/AGENTS.md": "c7fb84fb3c1d43a95b24096ba33dc6f40d98dba1ae9a3b70f21f66abed4d76fd",
+    "Karta/planning/STATUS.md": "56b58334becce6385a1bbe23752b8452cdae92931c2e5d201f49448514179feb",
+    "Karta/planning/84-room-lifecycle-10.5.md": "99fd8e4242ab38168e5287b2ecf00dae4b05405f78ec8bc5abfa876acbad4e09"
+  }
+}

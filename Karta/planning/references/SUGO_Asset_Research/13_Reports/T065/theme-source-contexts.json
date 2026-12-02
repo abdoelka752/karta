@@ -1,0 +1,82 @@
+[
+  {
+    "file": "118.b30e2d45.js",
+    "term": "svip/config",
+    "context": "function(){return r},yH:function(){return y}});var a=\"/api/currency/records/userviplevels\",o=\"/api/svip/detail\",r=\"/api/svip/config\",i=\"/api/svip/club_contact\",c=\"/api/points_mall/home_page\",l=\"/api/points_mall/list_goods\",u=\"/api/points_mall/category_gift\",s=\"/api/points_mall/buy_goods\",f=\"/api/points_mall/gift_goods\","
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "svipConfig",
+    "context": "\",null,null,-1)});n.A=(0,a.defineComponent)({__name:\"SvipPrivilege\",props:{privilegeList:{default:function(){return{}}},svipConfig:{default:function(){return{}}},lockLevel:{default:function(){return{}}},curIndex:{default:0},unlocked:{default:0},totalNum:{default:0},svipMallEntrance:{type:Boolean,default:!0}},emits:[\"de"
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "svipConfig",
+    "context": "=function(e,n){return(0,r.xn)(e,n)},F=function(){y.value=!y.value},b=(0,a.computed)(function(){var e;return(null===(e=i.svipConfig[i.curIndex].svipTheme)||void 0===e?void 0:e.pageBackgroundColor)||\"\"});return function(e,n){return(0,a.openBlock)(),(0,a.createElementBlock)(\"div\",c,[(0,a.createElementVNode)(\"div\",s,[v,(0,"
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "svipConfig",
+    "context": "disable:n.lockedState}]),\"data-id\":n.id,style:(0,a.normalizeStyle)(n.lockedState?{}:{\"background-image\":\"url(\".concat(e.svipConfig[e.curIndex].svipTheme?B(e.svipConfig[e.curIndex].svipTheme.rewardBottom):\"\")}),\"data-skeleton-block\":\"\",onClick:function(e){return function(e){if(!e.lockedState){var n=e.id;o(\"detail\",n)}}("
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "svipConfig",
+    "context": "id,style:(0,a.normalizeStyle)(n.lockedState?{}:{\"background-image\":\"url(\".concat(e.svipConfig[e.curIndex].svipTheme?B(e.svipConfig[e.curIndex].svipTheme.rewardBottom):\"\")}),\"data-skeleton-block\":\"\",onClick:function(e){return function(e){if(!e.lockedState){var n=e.id;o(\"detail\",n)}}(n)}},[(0,a.createElementVNode)(\"img\","
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "svipTheme",
+    "context": "y:e<0?0:e}}),Ye=(0,o.computed)(function(){var e,n=ze.value<=0,t=(null===(e=ge.value[Ee.value])||void 0===e||null===(e=e.svipTheme)||void 0===e?void 0:e.pageBackgroundColor)||\"\";return{position:n?\"fixed\":\"relative\",top:n?\"\".concat(De.value+44,\"px\"):\"0\",backgroundColor:t}}),Xe=function(e){pe.value=e},We=function(){V(\"sv"
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "svipTheme",
+    "context": "createElementBlock)(\"div\",{class:\"page-con home-svip\",style:(0,o.normalizeStyle)(ge.value[Ee.value]&&ge.value[Ee.value].svipTheme?{background:\"\".concat(ge.value[Ee.value].svipTheme.pageBackgroundColor)}:{})},[(0,o.createElementVNode)(\"div\",{class:\"home-svip__head\",\"data-skeleton-ignore\":\"\",style:(0,o.normalizeStyle)({"
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "svipTheme",
+    "context": "p\",style:(0,o.normalizeStyle)(ge.value[Ee.value]&&ge.value[Ee.value].svipTheme?{background:\"\".concat(ge.value[Ee.value].svipTheme.pageBackgroundColor)}:{})},[(0,o.createElementVNode)(\"div\",{class:\"home-svip__head\",\"data-skeleton-ignore\":\"\",style:(0,o.normalizeStyle)({height:\"\".concat(De.value+44,\"px\")})},[(0,o.createE"
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "svipTheme",
+    "context": "ip__head_img_bg\",{active:n===Ee.value}]),style:(0,o.normalizeStyle)(\"background-image: url(\".concat(e?(0,o.unref)(se)(e.svipTheme.backgroundCutout):\"\",\")\"))},null,6)}),128))],6)],4),(0,o.createElementVNode)(\"div\",{class:\"home-svip__con\",style:(0,o.normalizeStyle)({\"overflow-y\":Oe.value?\"hidden\":\"auto\"}),onTouchstart:c"
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "svipTheme",
+    "context": "penBlock)(),(0,o.createBlock)((0,o.unref)(d.qr),{key:t,style:(0,o.normalizeStyle)({backgroundImage:null!=e&&null!==(u=e.svipTheme)&&void 0!==u&&u.medalBottom?\"url(\".concat((0,o.unref)(se)(null==e||null===(a=e.svipTheme)||void 0===a?void 0:a.medalBottom),\")\"):\"\"})},{default:(0,o.withCtx)(function(){return[(0,o.createEl"
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "pageBackgroundColor",
+    "context": "unction(){var e,n=ze.value<=0,t=(null===(e=ge.value[Ee.value])||void 0===e||null===(e=e.svipTheme)||void 0===e?void 0:e.pageBackgroundColor)||\"\";return{position:n?\"fixed\":\"relative\",top:n?\"\".concat(De.value+44,\"px\"):\"0\",backgroundColor:t}}),Xe=function(e){pe.value=e},We=function(){V(\"svip\",79)},Qe=function(e){var n;null!==(n=we"
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "pageBackgroundColor",
+    "context": "0,o.normalizeStyle)(ge.value[Ee.value]&&ge.value[Ee.value].svipTheme?{background:\"\".concat(ge.value[Ee.value].svipTheme.pageBackgroundColor)}:{})},[(0,o.createElementVNode)(\"div\",{class:\"home-svip__head\",\"data-skeleton-ignore\":\"\",style:(0,o.normalizeStyle)({height:\"\".concat(De.value+44,\"px\")})},[(0,o.createElementVNode)(\"div\",{"
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "pageBackgroundColor",
+    "context": "oid 0===t||t),B=(0,a.computed)(function(){var e;return(null===(e=i.vipConfig[i.curIndex].vipTheme)||void 0===e?void 0:e.pageBackgroundColor)||\"\"}),F=function(e,n){return(0,r.xn)(e,n)},b=function(){y.value=!y.value};return function(e,n){return(0,a.openBlock)(),(0,a.createElementBlock)(\"div\",c,[(0,a.createElementVNode)(\"div\",s,[v"
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "pageBackgroundColor",
+    "context": ".5)),{opacity:n<0?0:n,background:null===(e=Fe.value[Be.value])||void 0===e||null===(e=e.svipTheme)||void 0===e?void 0:e.pageBackgroundColor}}),un=function(e){Ce.value=e},an=function(e){return e.svipTheme?{backgroundColor:e.svipTheme.copywritingBackgroundColor,color:e.svipTheme.levelColor}:{}},ln=function(){S(\"svip\",79)},rn=func"
+  },
+  {
+    "file": "126.f7fc3eb1.js",
+    "term": "pageBackgroundColor",
+    "context": "0,o.normalizeStyle)(Fe.value[Be.value]&&Fe.value[Be.value].svipTheme?{background:\"\".concat(Fe.value[Be.value].svipTheme.pageBackgroundColor)}:{})},[(0,o.createElementVNode)(\"div\",{class:\"home-svip__head\",\"data-skeleton-ignore\":\"\",style:(0,o.normalizeStyle)({height:\"\".concat(_e.value+44,\"px\")})},[(0,o.createElementVNode)(\"div\",{"
+  },
+  {
+    "file": "24.ba18bd91.js",
+    "term": "svip/config",
+    "context": "function(){return o},yH:function(){return $}});var r=\"/api/currency/records/userviplevels\",i=\"/api/svip/detail\",o=\"/api/svip/config\",a=\"/api/svip/club_contact\",u=\"/api/points_mall/home_page\",s=\"/api/points_mall/list_goods\",c=\"/api/points_mall/category_gift\",l=\"/api/points_mall/buy_goods\",d=\"/api/points_mall/gift_goods\","
+  }
+]

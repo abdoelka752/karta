@@ -1,0 +1,71 @@
+{
+  "m_Name": "786dbf8e59159a0951a644e1bb10caef.bundle",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -9141686143609782599
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 189809921906982585
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 539167299131948729
+    },
+    {
+      "m_FileID": 1,
+      "m_PathID": 10101
+    }
+  ],
+  "m_Container": [
+    [
+      "Assets/Game/AddressableResource/Fonts/NotoSans/NotoSansArabic-SemiBold.ttf",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 4,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -9141686143609782599
+        }
+      }
+    ],
+    [
+      "Assets/Game/AddressableResource/Fonts/NotoSans/NotoSansArabic-SemiBold.ttf",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 4,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 189809921906982585
+        }
+      }
+    ],
+    [
+      "Assets/Game/AddressableResource/Fonts/NotoSans/NotoSansArabic-SemiBold.ttf",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 4,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 539167299131948729
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "786dbf8e59159a0951a644e1bb10caef.bundle",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 1,
+  "m_PathFlags": 0,
+  "m_SceneHashes": []
+}

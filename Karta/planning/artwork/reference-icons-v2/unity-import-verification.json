@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "assets": 42,
+  "checks": "Runtime/source SHA256 and actual imported metadata: native NPOT, no mipmaps, alpha, uncompressed, max256.",
+  "errors": [],
+  "limits": "Import configuration is not mobile performance evidence."
+}

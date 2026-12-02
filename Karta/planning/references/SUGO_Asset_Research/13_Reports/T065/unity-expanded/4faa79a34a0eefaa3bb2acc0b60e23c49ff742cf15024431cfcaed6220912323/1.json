@@ -1,0 +1,71 @@
+{
+  "m_Name": "218c45f3f2480907c481d16de9b98718.bundle",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1271337162814607525
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4898911066945204059
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4957990845824675675
+    },
+    {
+      "m_FileID": 1,
+      "m_PathID": 10101
+    }
+  ],
+  "m_Container": [
+    [
+      "Assets/Game/AddressableResource/Fonts/ToptopFont/ROBOTO-BOLD.TTF",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 4,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1271337162814607525
+        }
+      }
+    ],
+    [
+      "Assets/Game/AddressableResource/Fonts/ToptopFont/ROBOTO-BOLD.TTF",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 4,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4898911066945204059
+        }
+      }
+    ],
+    [
+      "Assets/Game/AddressableResource/Fonts/ToptopFont/ROBOTO-BOLD.TTF",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 4,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4957990845824675675
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "218c45f3f2480907c481d16de9b98718.bundle",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 1,
+  "m_PathFlags": 0,
+  "m_SceneHashes": []
+}

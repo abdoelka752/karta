@@ -1,0 +1,206 @@
+{
+  "task": "T066",
+  "assets": [
+    {
+      "priority": 1,
+      "asset": "SVIP7 hero and pedestal",
+      "status": "Source contract identified with documented runtime-value access limit",
+      "resource_fields": [
+        "dynamicImage",
+        "svipTheme.backgroundCutout",
+        "svipTheme.medalBottom"
+      ],
+      "actual_resource_id": null,
+      "actual_url": null,
+      "hypotheses": [
+        {
+          "id": "remote_layers",
+          "prior": 0.75,
+          "description": "Server-selected background/pedestal plus animated foreground image",
+          "evidence_likelihood": 0.95,
+          "posterior": 0.9576612903225806,
+          "probability_basis": "Explicit engineering judgment, not empirical probability"
+        },
+        {
+          "id": "single_composition",
+          "prior": 0.2,
+          "description": "One baked animation supplies almost the whole hero",
+          "evidence_likelihood": 0.15,
+          "posterior": 0.040322580645161296,
+          "probability_basis": "Explicit engineering judgment, not empirical probability"
+        },
+        {
+          "id": "native_gpu",
+          "prior": 0.05,
+          "description": "Native PAG/Unity/custom GPU effect supplies the hero",
+          "evidence_likelihood": 0.03,
+          "posterior": 0.002016129032258065,
+          "probability_basis": "Explicit engineering judgment, not empirical probability"
+        }
+      ],
+      "tests": [
+        {
+          "id": "resolve_source_aliases",
+          "cost_units": 1,
+          "expected_uncertainty_reduction": 0.8,
+          "observation": "detail endpoint + dynamic/static fields + origin constructor resolved",
+          "priority_value": 0.8
+        },
+        {
+          "id": "partial_layer_and_motion",
+          "cost_units": 2,
+          "expected_uncertainty_reduction": 0.4,
+          "observation": "16 frames,6 candidates; no independent geometry/source confirmation",
+          "priority_value": 0.2
+        },
+        {
+          "id": "synchronized_theme_log",
+          "cost_units": 2,
+          "expected_uncertainty_reduction": 0.15,
+          "observation": "Controlled transition confirmed,0theme identifier observations",
+          "priority_value": 0.075
+        }
+      ],
+      "practical_limit": "Source contract/browser component known, but no runtime field values in permitted diagnostics. No private config/cache or release debugging bypass.",
+      "independent_reconstruction_spec": "graphics_pipeline_findings.md#independent-reconstruction-specification"
+    },
+    {
+      "priority": 2,
+      "asset": "active_membership_shelf",
+      "status": "Not newly investigated; prior evidence retained",
+      "known_input": "svipTheme.rewardBottom",
+      "actual_resource_id": null,
+      "hypotheses": [
+        {
+          "origin": "Server-selected per-item remote resource",
+          "subjective_prior": 0.7
+        },
+        {
+          "origin": "Composite of existing artwork and overlays",
+          "subjective_prior": 0.2
+        },
+        {
+          "origin": "Bundled/locally generated visual",
+          "subjective_prior": 0.1
+        }
+      ],
+      "evidence": "T065 report; scope limited to first hero investigation",
+      "next_test": "Obtain actual input identifier through an authorized source before new extraction"
+    },
+    {
+      "priority": 3,
+      "asset": "store_frame",
+      "status": "Not newly investigated; prior evidence retained",
+      "known_input": "PreviewAvatarDialog fid/dynamicFid",
+      "actual_resource_id": null,
+      "hypotheses": [
+        {
+          "origin": "Server-selected per-item remote resource",
+          "subjective_prior": 0.7
+        },
+        {
+          "origin": "Composite of existing artwork and overlays",
+          "subjective_prior": 0.2
+        },
+        {
+          "origin": "Bundled/locally generated visual",
+          "subjective_prior": 0.1
+        }
+      ],
+      "evidence": "T065 report; scope limited to first hero investigation",
+      "next_test": "Obtain actual input identifier through an authorized source before new extraction"
+    },
+    {
+      "priority": 4,
+      "asset": "badges_and_entrance",
+      "status": "Not newly investigated; prior evidence retained",
+      "known_input": "Per-item dynamicImage/fid or packaged filePath/MD5",
+      "actual_resource_id": null,
+      "hypotheses": [
+        {
+          "origin": "Server-selected per-item remote resource",
+          "subjective_prior": 0.7
+        },
+        {
+          "origin": "Composite of existing artwork and overlays",
+          "subjective_prior": 0.2
+        },
+        {
+          "origin": "Bundled/locally generated visual",
+          "subjective_prior": 0.1
+        }
+      ],
+      "evidence": "T065 report; scope limited to first hero investigation",
+      "next_test": "Obtain actual input identifier through an authorized source before new extraction"
+    },
+    {
+      "priority": 5,
+      "asset": "vehicles_and_gifts",
+      "status": "Not newly investigated; prior evidence retained",
+      "known_input": "EffectCarShowDialog/EffectAnimPlay resource input",
+      "actual_resource_id": null,
+      "hypotheses": [
+        {
+          "origin": "Server-selected per-item remote resource",
+          "subjective_prior": 0.7
+        },
+        {
+          "origin": "Composite of existing artwork and overlays",
+          "subjective_prior": 0.2
+        },
+        {
+          "origin": "Bundled/locally generated visual",
+          "subjective_prior": 0.1
+        }
+      ],
+      "evidence": "T065 report; scope limited to first hero investigation",
+      "next_test": "Obtain actual input identifier through an authorized source before new extraction"
+    },
+    {
+      "priority": 6,
+      "asset": "profile_borders_and_chat_bubbles",
+      "status": "Not newly investigated; prior evidence retained",
+      "known_input": "Native image resource input, item-specific",
+      "actual_resource_id": null,
+      "hypotheses": [
+        {
+          "origin": "Server-selected per-item remote resource",
+          "subjective_prior": 0.7
+        },
+        {
+          "origin": "Composite of existing artwork and overlays",
+          "subjective_prior": 0.2
+        },
+        {
+          "origin": "Bundled/locally generated visual",
+          "subjective_prior": 0.1
+        }
+      ],
+      "evidence": "T065 report; scope limited to first hero investigation",
+      "next_test": "Obtain actual input identifier through an authorized source before new extraction"
+    },
+    {
+      "priority": 7,
+      "asset": "fonts",
+      "status": "Not newly investigated; prior evidence retained",
+      "known_input": "Actual computed CSS font and permitted original font file",
+      "actual_resource_id": null,
+      "hypotheses": [
+        {
+          "origin": "Server-selected per-item remote resource",
+          "subjective_prior": 0.7
+        },
+        {
+          "origin": "Composite of existing artwork and overlays",
+          "subjective_prior": 0.2
+        },
+        {
+          "origin": "Bundled/locally generated visual",
+          "subjective_prior": 0.1
+        }
+      ],
+      "evidence": "T065 report; scope limited to first hero investigation",
+      "next_test": "Obtain actual input identifier through an authorized source before new extraction"
+    }
+  ]
+}

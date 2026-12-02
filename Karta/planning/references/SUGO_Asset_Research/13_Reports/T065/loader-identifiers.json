@@ -1,0 +1,106 @@
+[
+  {
+    "dex": "classes.dex",
+    "value": "Landroidx/media3/datasource/cache/CacheKeyFactory;"
+  },
+  {
+    "dex": "classes.dex",
+    "value": "getCacheKeyFactory"
+  },
+  {
+    "dex": "classes.dex",
+    "value": "setCacheKeyFactory"
+  },
+  {
+    "dex": "classes2.dex",
+    "value": "Lcom/biz/audio/gift/effect/EffectAnimPlay;"
+  },
+  {
+    "dex": "classes2.dex",
+    "value": "Lcom/opensource/svgaplayer/SVGACache;"
+  },
+  {
+    "dex": "classes3.dex",
+    "value": "()Lcom/facebook/imagepipeline/cache/CacheKeyFactory;"
+  },
+  {
+    "dex": "classes3.dex",
+    "value": "(Lcom/facebook/cache/common/SimpleCacheKey;Ljava/nio/ByteBuffer;)Ljava/lang/String;"
+  },
+  {
+    "dex": "classes3.dex",
+    "value": "(Lcom/facebook/cache/common/SimpleCacheKey;[B)Ljava/lang/String;"
+  },
+  {
+    "dex": "classes3.dex",
+    "value": "(Lcom/facebook/imagepipeline/cache/MemoryCache;Lcom/facebook/imagepipeline/cache/CacheKeyFactory;Lcom/facebook/imagepipeline/producers/Producer;)V"
+  },
+  {
+    "dex": "classes3.dex",
+    "value": "Lcom/facebook/cache/common/SimpleCacheKey;"
+  },
+  {
+    "dex": "classes3.dex",
+    "value": "Lcom/facebook/imagepipeline/cache/CacheKeyFactory;"
+  },
+  {
+    "dex": "classes3.dex",
+    "value": "Lcom/facebook/imagepipeline/cache/DefaultCacheKeyFactory;"
+  },
+  {
+    "dex": "classes3.dex",
+    "value": "Lludo/baseapp/base/effectanim/EffectAnimPlay;"
+  },
+  {
+    "dex": "classes3.dex",
+    "value": "getCacheKeyFactory"
+  },
+  {
+    "dex": "classes3.dex",
+    "value": "mCacheKeyFactory"
+  },
+  {
+    "dex": "classes3.dex",
+    "value": "setCacheKeyFactory"
+  },
+  {
+    "dex": "classes5.dex",
+    "value": "(Landroid/content/Context;Lcom/opensource/svgaplayer/SVGACache$Type;)V"
+  },
+  {
+    "dex": "classes5.dex",
+    "value": "AppWebViewJsBridge h5_previewEffect json:"
+  },
+  {
+    "dex": "classes5.dex",
+    "value": "Lcom/opensource/svgaplayer/SVGACache$Type;"
+  },
+  {
+    "dex": "classes5.dex",
+    "value": "Lcom/opensource/svgaplayer/SVGACache;"
+  },
+  {
+    "dex": "classes5.dex",
+    "value": "SVGACache"
+  },
+  {
+    "dex": "classes5.dex",
+    "value": "[Lcom/opensource/svgaplayer/SVGACache$Type;"
+  },
+  {
+    "dex": "classes5.dex",
+    "value": "h5_previewEffect"
+  },
+  {
+    "dex": "classes8.dex",
+    "value": "Lcom/facebook/cache/common/SimpleCacheKey;"
+  },
+  {
+    "dex": "classes8.dex",
+    "value": "Lludo/baseapp/base/effectanim/EffectAnimPlay;"
+  },
+  {
+    "dex": "classes8.dex",
+    "value": "Lorg/libpag/PAGDiskCache;"
+  }
+]

@@ -1,0 +1,6 @@
+PASS: shared icon resolves replacement
+PASS: shared action resolves replacement
+PASS: USS consumers retain selectors and replacement
+PASS: Undo restores original catalog state
+PASS: Redo restores shared replacements
+PASS: review restores persistent production artwork (actual=Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Trophy.png, expected=Assets/JalsaFamily/Resources/JalsaReferenceV2/Icons/Trophy.png)

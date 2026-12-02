@@ -1,0 +1,142 @@
+[
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libZegoLiveRoom.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libc++_shared.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libcrashlytics-common.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libcrashlytics-handler.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libcrashlytics-trampoline.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libcrashlytics.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libface_detector_v2_jni.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libfastlog.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libffavc.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libgifimage.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libid_mapping.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libimage_processing_util_jni.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libimagepipeline.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libipdetector.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libmessages.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libmicoCrypto.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libmmkv.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libnative-filters.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libnative-imagetranscoder.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libpag.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libsec_cryptor.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libsec_finger.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libsobot.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libst_mobile.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libstatic-webp.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libstmobile_jni.so"
+  },
+  {
+    "apk": "00_Original_APKs/b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5/split_config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libsurface_util_jni.so"
+  },
+  {
+    "apk": "00_Original_APKs/82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8/split_unity_feature.config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/lib_burst_generated.so"
+  },
+  {
+    "apk": "00_Original_APKs/82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8/split_unity_feature.config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libil2cpp.so"
+  },
+  {
+    "apk": "00_Original_APKs/82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8/split_unity_feature.config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libmain.so"
+  },
+  {
+    "apk": "00_Original_APKs/82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8/split_unity_feature.config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libunity.so"
+  },
+  {
+    "apk": "00_Original_APKs/82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8/split_unity_feature.config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libwebp.so"
+  },
+  {
+    "apk": "00_Original_APKs/82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8/split_unity_feature.config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libwebpdecoder.so"
+  },
+  {
+    "apk": "00_Original_APKs/82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8/split_unity_feature.config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libwebpdemux.so"
+  },
+  {
+    "apk": "00_Original_APKs/82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8/split_unity_feature.config.arm64_v8a.apk",
+    "entry": "lib/arm64-v8a/libwebpmux.so"
+  }
+]

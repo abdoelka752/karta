@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "assets": 12,
+  "source_and_runtime_hashes": "checked",
+  "import_metadata": "checked",
+  "fonts": [
+    {
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Fonts/BalooBhaijaan2.ttf",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/baloobhaijaan2/BalooBhaijaan2%5Bwght%5D.ttf",
+      "sha256": "3e9f07fbc796c0ddcb3e6e0aa26f9c86741d9f5b7f5cb72f4ed3c06e55a19336",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Fonts/BalooBhaijaan2Bold.ttf",
+      "source": "https://raw.githubusercontent.com/EkType/Baloo2-Variable/master/fonts/ttf/BalooBhaijaan2/BalooBhaijaan2-Bold.ttf",
+      "sha256": "4e3a7abda1272be6543649cfb91d24bce62f3fdee01d455643080e1ac0dd1dea",
+      "downloaded": "2026-11-30"
+    },
+    {
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Fonts/BalooBhaijaan2-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/baloobhaijaan2/OFL.txt",
+      "sha256": "ad09b05dc8bc678c9daf7c4c5f7ef1f55e5726127f4330b2e98e40b9dffcb860",
+      "downloaded": "2026-11-30"
+    }
+  ],
+  "errors": [],
+  "device_performance": "NOT TESTED"
+}

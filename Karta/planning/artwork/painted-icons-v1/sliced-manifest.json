@@ -1,0 +1,1022 @@
+{
+  "status": "PASS",
+  "icons": 36,
+  "buttons": 6,
+  "master_sha256": "59db4948b10b23ad83d5288da30431009330bac636422abd8580ff292d37da2c",
+  "method": "Alpha128 connected components group discovery; rectangular crops expanded4px. Export keeps all source RGBA pixels within each crop unchanged. No alpha threshold applied to exports.",
+  "errors": [],
+  "assets": [
+    {
+      "name": "Home",
+      "kind": "icons",
+      "row": 1,
+      "column": 1,
+      "file": "sliced/icons/Home.png",
+      "master_crop": [
+        26,
+        43,
+        223,
+        238
+      ],
+      "paste_offset": [
+        29,
+        30
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "7c6f2ae37422458f19407fd495cd5fb97023a4c721e640d251b2eedb065124da",
+      "sha256": "9994757ae6afbd699834e5e29b89e8e6ca2baa32e3e49a0aad862551b9cead64"
+    },
+    {
+      "name": "Rooms",
+      "kind": "icons",
+      "row": 1,
+      "column": 2,
+      "file": "sliced/icons/Rooms.png",
+      "master_crop": [
+        231,
+        36,
+        406,
+        243
+      ],
+      "paste_offset": [
+        40,
+        24
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "0f4315b7e9f105361465147017402dbe4372d24ef9c34e2f60d547a2649c7256",
+      "sha256": "71e9e1c5212fe9d98f656e68ad0fe21f32ce2730c846055a90a96096d45837ee"
+    },
+    {
+      "name": "Chat",
+      "kind": "icons",
+      "row": 1,
+      "column": 3,
+      "file": "sliced/icons/Chat.png",
+      "master_crop": [
+        412,
+        62,
+        591,
+        235
+      ],
+      "paste_offset": [
+        38,
+        41
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "10a581d9308806ba50fe1d483c0f27f601c34015cd7cd5ce4cab74993e1f2dc8",
+      "sha256": "23837cd33c5f6d32ffb5eac8ef03d88d68da00af0fb31ee331db6e9ee461ceb1"
+    },
+    {
+      "name": "Friends",
+      "kind": "icons",
+      "row": 1,
+      "column": 4,
+      "file": "sliced/icons/Friends.png",
+      "master_crop": [
+        591,
+        67,
+        761,
+        236
+      ],
+      "paste_offset": [
+        43,
+        43
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "ca19bb52f5f4c03c8d84e9eee48766658f894e4ad7fbe1ee15dea72a41e6b39b",
+      "sha256": "6574a0d40b953819c0c36d5bea0e886090caac74fd1b59fb196cc7c03fbe98f4"
+    },
+    {
+      "name": "Profile",
+      "kind": "icons",
+      "row": 1,
+      "column": 5,
+      "file": "sliced/icons/Profile.png",
+      "master_crop": [
+        780,
+        61,
+        929,
+        239
+      ],
+      "paste_offset": [
+        53,
+        39
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "5f012b35c6390a0ae728b136b3a81297bf50d9b690d42ad92280fff68775624c",
+      "sha256": "2e0b5af2593a856a89ce615a3dcb72ed35194964fcdd8a36a28bf6c9c80eff26"
+    },
+    {
+      "name": "Settings",
+      "kind": "icons",
+      "row": 1,
+      "column": 6,
+      "file": "sliced/icons/Settings.png",
+      "master_crop": [
+        942,
+        53,
+        1135,
+        241
+      ],
+      "paste_offset": [
+        31,
+        34
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "f2d8cb7b2f9cd732633cdf7bb43ffe0c593815c111f818d99140d869c1850da9",
+      "sha256": "046a56f6ee8e40ccb856473ea376b4ff12a121a1691c027488f7078339a660a4"
+    },
+    {
+      "name": "Back",
+      "kind": "icons",
+      "row": 2,
+      "column": 1,
+      "file": "sliced/icons/Back.png",
+      "master_crop": [
+        34,
+        278,
+        209,
+        438
+      ],
+      "paste_offset": [
+        40,
+        48
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "3312745cceb583f8ccf25c4ff984e74485e5d96bd7397f4a46f7025c616445c9",
+      "sha256": "38a5724ec5e2b54ca3770fe2a94d0598b8338f83a16d4791cd3058de63c227c2"
+    },
+    {
+      "name": "Cards",
+      "kind": "icons",
+      "row": 2,
+      "column": 2,
+      "file": "sliced/icons/Cards.png",
+      "master_crop": [
+        219,
+        266,
+        399,
+        449
+      ],
+      "paste_offset": [
+        38,
+        36
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "f9f1abc708b0ad49a5b7b4577c088be8800a329fa86974f0c06de168f4738520",
+      "sha256": "b5f1aae8e2263d89c38204c748fde9df6dcf3f51525225899903cdafeab50ed0"
+    },
+    {
+      "name": "Dice",
+      "kind": "icons",
+      "row": 2,
+      "column": 3,
+      "file": "sliced/icons/Dice.png",
+      "master_crop": [
+        412,
+        271,
+        568,
+        443
+      ],
+      "paste_offset": [
+        50,
+        42
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "f7274695dea190511d2a1b4357fc09f1055b509eae4984e663bb0f9a4e0ecb37",
+      "sha256": "82120c4e4e184b0610d4acd7d9bcdfbe7358b206a6b94f3f732bb49b036f7187"
+    },
+    {
+      "name": "Draughts",
+      "kind": "icons",
+      "row": 2,
+      "column": 4,
+      "file": "sliced/icons/Draughts.png",
+      "master_crop": [
+        576,
+        274,
+        752,
+        445
+      ],
+      "paste_offset": [
+        40,
+        42
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "5210287ac7eb80c5eeeb460de6d5351f8f92a3fe638032d66c24f3616a7c058c",
+      "sha256": "5760e0107c38f9ef2a08ed361080dcf5cb55737d63ce9a80564a9f899ce009cc"
+    },
+    {
+      "name": "Chess",
+      "kind": "icons",
+      "row": 2,
+      "column": 5,
+      "file": "sliced/icons/Chess.png",
+      "master_crop": [
+        778,
+        262,
+        929,
+        447
+      ],
+      "paste_offset": [
+        52,
+        35
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "f334d613381d42ed30af5ec7b6237fbaf913925e8eccb9459517bb89127cedf5",
+      "sha256": "904dd62c03efd1b11eff2e3ed876d19aa69c02a9be0ad9c88cb69b031955b77c"
+    },
+    {
+      "name": "Mic",
+      "kind": "icons",
+      "row": 2,
+      "column": 6,
+      "file": "sliced/icons/Mic.png",
+      "master_crop": [
+        965,
+        265,
+        1105,
+        455
+      ],
+      "paste_offset": [
+        58,
+        33
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "7b5a7c6c774f83b5f64fe0e1f087afcce7774dbd3d5ab070c2f4a0d9ef1ed8b7",
+      "sha256": "cb6e06f1cc61cedefcf4c4ce4b6b94bb0fa816597cf1fb86a9cecad27e8e8292"
+    },
+    {
+      "name": "Coin",
+      "kind": "icons",
+      "row": 3,
+      "column": 1,
+      "file": "sliced/icons/Coin.png",
+      "master_crop": [
+        33,
+        475,
+        201,
+        645
+      ],
+      "paste_offset": [
+        44,
+        43
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "3aafbccf732f871624f6f0a727da4319e06efe03e3666352d6d9612a6ad0040f",
+      "sha256": "437f78485db5e728fd4a4252cc11aaea0a988cccd6abec40c3375757836bd08a"
+    },
+    {
+      "name": "Trophy",
+      "kind": "icons",
+      "row": 3,
+      "column": 2,
+      "file": "sliced/icons/Trophy.png",
+      "master_crop": [
+        208,
+        470,
+        408,
+        645
+      ],
+      "paste_offset": [
+        28,
+        40
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "1de718fc896458763eb33ff0656fdc57808f36ee97429c95fde548c6577634c0",
+      "sha256": "d683212deecfb644543f8ecb8bf28a79a6b3585e15b7a71e395da2d9e0e7a9df"
+    },
+    {
+      "name": "Sword",
+      "kind": "icons",
+      "row": 3,
+      "column": 3,
+      "file": "sliced/icons/Sword.png",
+      "master_crop": [
+        408,
+        466,
+        568,
+        644
+      ],
+      "paste_offset": [
+        48,
+        39
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "84b82904b2f7730a440fdab60a97d1103e7641be1bf6339074096b03954a1828",
+      "sha256": "d49b21e68f9c1ea116c1540229eb9adaf0bb8b60f84789f906457696887f692e"
+    },
+    {
+      "name": "Club",
+      "kind": "icons",
+      "row": 3,
+      "column": 4,
+      "file": "sliced/icons/Club.png",
+      "master_crop": [
+        594,
+        467,
+        744,
+        648
+      ],
+      "paste_offset": [
+        53,
+        37
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "eecd19e4852374058aeb5341e713f59040aed254727f8197c0f3626d85288d4f",
+      "sha256": "1a67057d8e376e8619b3ab9aec9ba9760269c8eb547b1932e8bb1c9d10a32584"
+    },
+    {
+      "name": "Plus",
+      "kind": "icons",
+      "row": 3,
+      "column": 5,
+      "file": "sliced/icons/Plus.png",
+      "master_crop": [
+        762,
+        479,
+        930,
+        641
+      ],
+      "paste_offset": [
+        44,
+        47
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "6309bf31f428d8eaa2ab0f2237d2add80491a5ac45c2cc7beac9cf5733147e4e",
+      "sha256": "4f3054668ca09604080f72ef6c8d509c1f55397ebca5914dc816d05ba1a2534a"
+    },
+    {
+      "name": "Lock",
+      "kind": "icons",
+      "row": 3,
+      "column": 6,
+      "file": "sliced/icons/Lock.png",
+      "master_crop": [
+        960,
+        468,
+        1114,
+        648
+      ],
+      "paste_offset": [
+        51,
+        38
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "05710664eca854a90207b534e4813eeffc4dfbed9ba8abf48c18bdb451325cde",
+      "sha256": "7c96338a4b6de0f22754ba1d07cb3b9bc975a84f882679cc018e8e017218f147"
+    },
+    {
+      "name": "Bell",
+      "kind": "icons",
+      "row": 4,
+      "column": 1,
+      "file": "sliced/icons/Bell.png",
+      "master_crop": [
+        30,
+        655,
+        187,
+        829
+      ],
+      "paste_offset": [
+        49,
+        41
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "0aff3cd55ce650c268c94ad059f9e5871efd018172c29d72a16288fb51930666",
+      "sha256": "3697a2bf462f92d37227f28db8b4a031ed58867f67e61044a65921ed9eff2d57"
+    },
+    {
+      "name": "Heart",
+      "kind": "icons",
+      "row": 4,
+      "column": 2,
+      "file": "sliced/icons/Heart.png",
+      "master_crop": [
+        213,
+        675,
+        387,
+        826
+      ],
+      "paste_offset": [
+        41,
+        52
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "ed0fa994a9e408e4c18ac264c371a92d1b3eb9eb7f7989b1acffb9711e2b65b5",
+      "sha256": "fa1e6c1ec25c51c281ab906aa64ff15255bf8a603314e158acc0c6b4c07c0655"
+    },
+    {
+      "name": "ToolsGrid",
+      "kind": "icons",
+      "row": 4,
+      "column": 3,
+      "file": "sliced/icons/ToolsGrid.png",
+      "master_crop": [
+        407,
+        667,
+        563,
+        822
+      ],
+      "paste_offset": [
+        50,
+        50
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "13139f6ca849a067155f5dc1a77a191004b3d8220ea11a2496aaedbb814fa0ef",
+      "sha256": "52394c1dddbc53cebdcaa798bf32f5dd0037c13494ae949363cf67b61f4255f9"
+    },
+    {
+      "name": "Share",
+      "kind": "icons",
+      "row": 4,
+      "column": 4,
+      "file": "sliced/icons/Share.png",
+      "master_crop": [
+        576,
+        657,
+        736,
+        826
+      ],
+      "paste_offset": [
+        48,
+        43
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "437f043e271d2aa6bb749d469213af1433511cd0fc4012d17fc5d01185cdec76",
+      "sha256": "f09c8f1b185cfc82fe4f6543b8db152abb88e47593f940ce4a649ae89af9a1a4"
+    },
+    {
+      "name": "Speaker",
+      "kind": "icons",
+      "row": 4,
+      "column": 5,
+      "file": "sliced/icons/Speaker.png",
+      "master_crop": [
+        756,
+        672,
+        936,
+        816
+      ],
+      "paste_offset": [
+        38,
+        56
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 2,
+      "crop_rgba_sha256": "6434b7036e19d9280454391de5c70f190a27bcb0131445d7349cbf4fb5c5539d",
+      "sha256": "0e67552bbc983ab8849c1d3ccfb20f9178308340ee969fcf32e18c5ecb438740"
+    },
+    {
+      "name": "SpeakerMuted",
+      "kind": "icons",
+      "row": 4,
+      "column": 6,
+      "file": "sliced/icons/SpeakerMuted.png",
+      "master_crop": [
+        948,
+        672,
+        1114,
+        824
+      ],
+      "paste_offset": [
+        45,
+        52
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "09909a734e490e902babc278f49f481714d6f4e031035fab54e532f10688ede5",
+      "sha256": "2cb139b458e74aff13a93e300699c3ac2cde4b2cd71c58cf38cef8475cad72eb"
+    },
+    {
+      "name": "Music",
+      "kind": "icons",
+      "row": 5,
+      "column": 1,
+      "file": "sliced/icons/Music.png",
+      "master_crop": [
+        22,
+        841,
+        206,
+        1007
+      ],
+      "paste_offset": [
+        36,
+        45
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "5fab195f870610c7ed08bef73428dce97daad74d49d243bded539a5063c69357",
+      "sha256": "4ce9a727dc105df399fcf855ef041149120ef36b8b36087f9812304d204ad416"
+    },
+    {
+      "name": "Minimize",
+      "kind": "icons",
+      "row": 5,
+      "column": 2,
+      "file": "sliced/icons/Minimize.png",
+      "master_crop": [
+        221,
+        851,
+        375,
+        1009
+      ],
+      "paste_offset": [
+        51,
+        49
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "cfd73f254212f5bb876f7ba1a7b30e32161f56c6516504631ed66b21f97bf7dc",
+      "sha256": "20782cc3252338b4e6fbf220ce840c387b3dc636bf57c992333d0f9610b2b8c3"
+    },
+    {
+      "name": "Power",
+      "kind": "icons",
+      "row": 5,
+      "column": 3,
+      "file": "sliced/icons/Power.png",
+      "master_crop": [
+        394,
+        844,
+        560,
+        1014
+      ],
+      "paste_offset": [
+        45,
+        43
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "2ef5d12b97d5111bb448622818aba192947c343663e2b5ef5ca46a5bf5a54abd",
+      "sha256": "849576a2aa4abe46cc57706e3e74aac58c392d5845ee0cb1ab90cd5f5fdd0c3a"
+    },
+    {
+      "name": "Tasks",
+      "kind": "icons",
+      "row": 5,
+      "column": 4,
+      "file": "sliced/icons/Tasks.png",
+      "master_crop": [
+        569,
+        828,
+        739,
+        1016
+      ],
+      "paste_offset": [
+        43,
+        34
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "8d9d3d75048b3947b9a8f6c5f004c1d613ef5145ff470f7bc0bdff3b7dd5afc0",
+      "sha256": "f08ed45e64abc57e4a60c22d878a65a4f1c1635759ca90abb31fcc618722d090"
+    },
+    {
+      "name": "Calendar",
+      "kind": "icons",
+      "row": 5,
+      "column": 5,
+      "file": "sliced/icons/Calendar.png",
+      "master_crop": [
+        744,
+        835,
+        936,
+        1012
+      ],
+      "paste_offset": [
+        32,
+        39
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "7725021acdf37b4edcd5b184de995fba43533a1d7d9642877161707af79bb176",
+      "sha256": "a524fc26c63ba6d92bc7531745170935ad648896ec50c047d3b05e974b7faa8c"
+    },
+    {
+      "name": "Crown",
+      "kind": "icons",
+      "row": 5,
+      "column": 6,
+      "file": "sliced/icons/Crown.png",
+      "master_crop": [
+        944,
+        850,
+        1131,
+        996
+      ],
+      "paste_offset": [
+        34,
+        55
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "7f316208d0f74540db7f9267ffaa604574a3baca1e70af4dbdd13ec3dd8303b7",
+      "sha256": "8a676cbd6170ec46b186efd9c40d5fbcd6900c0dd0541636bf51e601c2b8b2a1"
+    },
+    {
+      "name": "Level",
+      "kind": "icons",
+      "row": 6,
+      "column": 1,
+      "file": "sliced/icons/Level.png",
+      "master_crop": [
+        29,
+        1015,
+        191,
+        1197
+      ],
+      "paste_offset": [
+        47,
+        37
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "ff31f1db16ebf4c8b9699472a618d0065c4a56110805320350393541ece163bf",
+      "sha256": "1e45416eb993c52b9cd7018a68ab91a9a68eaee5abcadfa802fc501e3ec57fbf"
+    },
+    {
+      "name": "People",
+      "kind": "icons",
+      "row": 6,
+      "column": 2,
+      "file": "sliced/icons/People.png",
+      "master_crop": [
+        202,
+        1039,
+        399,
+        1184
+      ],
+      "paste_offset": [
+        29,
+        55
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "164ca3f1aeb9f4a86eb06a5c409e87543dfd7539420a95194e0a32863dd8a887",
+      "sha256": "900c27e4eb088ba37c199e6b5752e382ab9fcb582cac471338b44a8e617a493f"
+    },
+    {
+      "name": "Check",
+      "kind": "icons",
+      "row": 6,
+      "column": 3,
+      "file": "sliced/icons/Check.png",
+      "master_crop": [
+        402,
+        1037,
+        566,
+        1184
+      ],
+      "paste_offset": [
+        46,
+        54
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "86152960e56cccf2033fd7321d274030bc43a1885d49d191e1603600a60c308d",
+      "sha256": "6e410054279544876b0b57478c72a48693be2c9e447f95448d4c77c3d8561aed"
+    },
+    {
+      "name": "Close",
+      "kind": "icons",
+      "row": 6,
+      "column": 4,
+      "file": "sliced/icons/Close.png",
+      "master_crop": [
+        582,
+        1034,
+        736,
+        1189
+      ],
+      "paste_offset": [
+        51,
+        50
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "0413939aaebab2e360647dad561b485c351859c589c99322b02f680eaac4bbad",
+      "sha256": "6a49d4baa242a23757cef441f9d13609bc9f0ba15e94a2ca9eb66520bae139eb"
+    },
+    {
+      "name": "Play",
+      "kind": "icons",
+      "row": 6,
+      "column": 5,
+      "file": "sliced/icons/Play.png",
+      "master_crop": [
+        775,
+        1039,
+        907,
+        1184
+      ],
+      "paste_offset": [
+        62,
+        55
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "d379f089231807a30f0ea68fd4f5cb67570b6c3988df3384c6d5fe8068431309",
+      "sha256": "951b0319355471829d26ae73aa3ce5e506e054c58fd920e8017df075012091b6"
+    },
+    {
+      "name": "Shop",
+      "kind": "icons",
+      "row": 6,
+      "column": 6,
+      "file": "sliced/icons/Shop.png",
+      "master_crop": [
+        932,
+        1015,
+        1131,
+        1190
+      ],
+      "paste_offset": [
+        28,
+        40
+      ],
+      "size": [
+        256,
+        256
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "0bafaeff70404ccade20e7146d4bd54f8c9701012db167dfeb7938554daf250a",
+      "sha256": "8da85ee430d18f59c65e27ad91bcbe61fa2b9b6507be213bcef8cd218aceb66d"
+    },
+    {
+      "name": "PrimaryPurple",
+      "kind": "buttons",
+      "row": 7,
+      "column": 1,
+      "file": "sliced/buttons/PrimaryPurple.png",
+      "master_crop": [
+        27,
+        1229,
+        212,
+        1321
+      ],
+      "paste_offset": [
+        35,
+        18
+      ],
+      "size": [
+        256,
+        128
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "ca023d725250ac8db171c21fed9cbfd0a131d68af7449a5255299cbb4f5c7fe4",
+      "sha256": "ac1f0f4ad3c22cb05f5c14875b8058151fab74e8a33c2ffe99e64e1858847442"
+    },
+    {
+      "name": "SecondaryCyan",
+      "kind": "buttons",
+      "row": 7,
+      "column": 2,
+      "file": "sliced/buttons/SecondaryCyan.png",
+      "master_crop": [
+        215,
+        1229,
+        399,
+        1321
+      ],
+      "paste_offset": [
+        36,
+        18
+      ],
+      "size": [
+        256,
+        128
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "35e6d11dba80690eaebc19f7f60c6d8de2997cd913df4d3c433dd29035812080",
+      "sha256": "be6ea39d5f09d6f12cc7c931aef6c43d614de9d1dc19d6d9f0a367e5efc60f8c"
+    },
+    {
+      "name": "AcceptGreen",
+      "kind": "buttons",
+      "row": 7,
+      "column": 3,
+      "file": "sliced/buttons/AcceptGreen.png",
+      "master_crop": [
+        401,
+        1229,
+        580,
+        1321
+      ],
+      "paste_offset": [
+        38,
+        18
+      ],
+      "size": [
+        256,
+        128
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "9363788013a65fc5ceaa15f9d8ef4150ec3e02680acb777e7fce403ba66ab791",
+      "sha256": "dfa2b3148fe0f2d70d44ec15eccbf96618daa8aa28d5a28b10a98188cdc79ed5"
+    },
+    {
+      "name": "DeclineCoral",
+      "kind": "buttons",
+      "row": 7,
+      "column": 4,
+      "file": "sliced/buttons/DeclineCoral.png",
+      "master_crop": [
+        582,
+        1229,
+        764,
+        1321
+      ],
+      "paste_offset": [
+        37,
+        18
+      ],
+      "size": [
+        256,
+        128
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "4cefb5feed9e5b53a3097a48229b1ec2b829da21021b74853a70b079b65e0f21",
+      "sha256": "61e2c07746acab00665b414e3eeee37db935eb740e3bb590af645ff1048285a8"
+    },
+    {
+      "name": "RewardYellow",
+      "kind": "buttons",
+      "row": 7,
+      "column": 5,
+      "file": "sliced/buttons/RewardYellow.png",
+      "master_crop": [
+        767,
+        1229,
+        948,
+        1321
+      ],
+      "paste_offset": [
+        37,
+        18
+      ],
+      "size": [
+        256,
+        128
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "190815a2476c893f4228fcd64f5f8766984ed8e0144b9fe58e9efa69ce970965",
+      "sha256": "f01062c2476666c233caaf6c14430f634467b59c16a7638e44e2d8ec1d3865df"
+    },
+    {
+      "name": "DisabledGray",
+      "kind": "buttons",
+      "row": 7,
+      "column": 6,
+      "file": "sliced/buttons/DisabledGray.png",
+      "master_crop": [
+        951,
+        1229,
+        1135,
+        1321
+      ],
+      "paste_offset": [
+        36,
+        18
+      ],
+      "size": [
+        256,
+        128
+      ],
+      "component_parts": 1,
+      "crop_rgba_sha256": "7bc97dab7f0601776634b147a4db0093bab59afc18dac32996639c7720813d3d",
+      "sha256": "7c29ece374dc12708482cc38cde771acb35874ed07db21bad5fa596eaca366e1"
+    }
+  ],
+  "aliases_for_future_import": {
+    "Cup": "Trophy"
+  },
+  "limits": "Not integrated in Unity. No runtime, nine-slice, touch or device test. Existing fringe pixels remain; review at small sizes before production."
+}

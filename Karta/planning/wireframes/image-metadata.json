@@ -1,0 +1,29 @@
+{
+  "created_on": "2026-11-29",
+  "tool": "built-in image_gen",
+  "style": "grayscale concept wireframes",
+  "screens": 12,
+  "images": [
+    {
+      "file": "01-social-v1.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1408126,
+      "sha256": "e20246b244da18e8683185ea85fc5bd66f12376f9d97d5b5ffb0ac9c8d7d88ee"
+    },
+    {
+      "file": "02-card-games-v1.png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 1725046,
+      "sha256": "7fe48ce4ab0210971c4044c18af330911b94e01dd2a79c1c5c789219663978df"
+    },
+    {
+      "file": "03-board-games-v1.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1752481,
+      "sha256": "117d40d3b209838b48d12ce0988719c8aa6e329aae7fd0829b7ffd0645da1693"
+    }
+  ]
+}

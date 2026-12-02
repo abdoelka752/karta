@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-03T14:01:30.790532+00:00",
+  "screen": "Confirmed SVIP7 hero and active shelf",
+  "action": "Observe already-loaded page, 8-second video and three frames",
+  "confidence": "Confirmed visible state; no first-load/network identity inference",
+  "frames": [
+    {
+      "path": "SUGO_Asset_Research/13_Reports/T065/runtime/svip7-frame-0.png",
+      "sha256": "290d1d032147da8c77078dd0c190350a33a84704166e42da736797e480526536",
+      "timestamp": "2026-11-03T14:01:33.025526+00:00"
+    },
+    {
+      "path": "SUGO_Asset_Research/13_Reports/T065/runtime/svip7-frame-1.png",
+      "sha256": "be5b4cd5308d3a0077bddbcfb1879ff40c7c7f08781330ac9651d14b11086eed",
+      "timestamp": "2026-11-03T14:01:35.122030+00:00"
+    },
+    {
+      "path": "SUGO_Asset_Research/13_Reports/T065/runtime/svip7-frame-2.png",
+      "sha256": "6ce5d3cbbe46b0bb3d56141e61c4ee489c74b4f8c0a8e7edc70bc24f30f7c371",
+      "timestamp": "2026-11-03T14:01:37.272004+00:00"
+    }
+  ],
+  "video": {
+    "path": "SUGO_Asset_Research/13_Reports/T065/runtime/svip7.mp4",
+    "sha256": "f946ce14852b14a8454e093bdb34ea69d5e4d8f2376c2a4c32082085669ce562"
+  },
+  "candidate_renderer": "WebView membership page; native preview renderer not inferred"
+}

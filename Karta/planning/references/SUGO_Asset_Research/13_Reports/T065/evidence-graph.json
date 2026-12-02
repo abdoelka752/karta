@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "target": "svip7-hero",
+      "timestamp": "2026-11-03T14:01:30.790532+00:00",
+      "action": "Observe confirmed, already-open SVIP7 page",
+      "destination_host": null,
+      "resource_url_or_identifier": null,
+      "content_type": null,
+      "resource_size": null,
+      "resource_sha256": null,
+      "candidate_renderer": "WebView image/CSS contract confirmed statically; exact animation renderer unresolved",
+      "confidence": "Confirmed visible state; original not recovered",
+      "capture_evidence": {
+        "path": "SUGO_Asset_Research/13_Reports/T065/runtime/svip7.mp4",
+        "sha256": "f946ce14852b14a8454e093bdb34ea69d5e4d8f2376c2a4c32082085669ce562"
+      },
+      "first_load": "Not measured; warm state"
+    },
+    {
+      "target": "active-svip7-shelf",
+      "timestamp": "2026-11-03T14:01:30.790532+00:00",
+      "action": "Observe confirmed, already-open SVIP7 page",
+      "destination_host": null,
+      "resource_url_or_identifier": null,
+      "content_type": null,
+      "resource_size": null,
+      "resource_sha256": null,
+      "candidate_renderer": "WebView image/CSS contract confirmed statically; exact animation renderer unresolved",
+      "confidence": "Confirmed visible state; original not recovered",
+      "capture_evidence": {
+        "path": "SUGO_Asset_Research/13_Reports/T065/runtime/svip7.mp4",
+        "sha256": "f946ce14852b14a8454e093bdb34ea69d5e4d8f2376c2a4c32082085669ce562"
+      },
+      "first_load": "Not measured; warm state"
+    },
+    {
+      "target": "current-store-frame",
+      "timestamp": "2026-11-03T14:09:58.597387+00:00",
+      "action": "Observe already-open preview",
+      "destination_host": null,
+      "resource_url_or_identifier": null,
+      "content_type": null,
+      "resource_size": null,
+      "resource_sha256": null,
+      "candidate_renderer": "Native preview mechanism exists; exact observed-frame call chain unresolved",
+      "confidence": "Confirmed current black/gold two-dragon preview; not asserted identical to T064 frame",
+      "capture_evidence": {
+        "path": "SUGO_Asset_Research/13_Reports/T065/runtime/store-frame.mp4",
+        "sha256": "ce3643c705c116c80b651af66892046884da17b3bed65c32b24bdf0bb094f772"
+      },
+      "first_load": "Not measured; warm state"
+    }
+  ],
+  "edges": [
+    {
+      "from": "svipTheme.rewardBottom",
+      "to": "active privilege CSS background",
+      "status": "Confirmed static contract",
+      "source": "h5-loading-contexts.json"
+    },
+    {
+      "from": "mp4 + mp4Md5",
+      "to": "h5_previewEffect(type4)",
+      "status": "Confirmed static contract",
+      "source": "classes/AppWebViewJsBridge.java"
+    },
+    {
+      "from": "h5_previewEffect(type4)",
+      "to": "EffectCarShowDialog",
+      "status": "Confirmed static contract",
+      "source": "classes/AppWebViewJsBridge.java"
+    },
+    {
+      "from": "Store frame sockets",
+      "to": "specific original artwork",
+      "status": "Unresolved; timing/peer metadata insufficient"
+    },
+    {
+      "from": "Unity exported debug textures",
+      "to": "missing SVIP7 hero",
+      "status": "Rejected visual association"
+    }
+  ]
+}

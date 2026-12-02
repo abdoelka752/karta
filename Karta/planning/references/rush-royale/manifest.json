@@ -1,0 +1,67 @@
+[
+  {
+    "file": "01-boards-units.jpg",
+    "source_page": "https://dprofile.ru/case/177959/rush-royale-art-ui",
+    "image_url": "https://cdn.dprofile.ru/files/101/100979/CASE_IMAGE/3cf95b08-1abc-468b-aaf1-250e69525f3c_1541292448.jpg",
+    "retrieved_date": "2026-11-30",
+    "dimensions": [
+      1400,
+      5935
+    ],
+    "sha256": "b9bbd3b112eb4840e59f43f31b09c08767a62328e1625420bff434be8273b451",
+    "corresponding_user_panel": 1,
+    "usage": "Visual reference only; no runtime inclusion. Public portfolio copy, not a byte-for-byte chat attachment extraction."
+  },
+  {
+    "file": "02-avatars-emoji.jpg",
+    "source_page": "https://dprofile.ru/case/177959/rush-royale-art-ui",
+    "image_url": "https://cdn.dprofile.ru/files/101/100979/CASE_IMAGE/85cef266-327f-4706-8759-91b361a7b3ca_1196067963.jpg",
+    "retrieved_date": "2026-11-30",
+    "dimensions": [
+      1400,
+      1841
+    ],
+    "sha256": "37c9dd196edd8816c6473f9cdad41dc07a42e2b31b6a83d0b84bf32c2bccfbee",
+    "corresponding_user_panel": 2,
+    "usage": "Visual reference only; no runtime inclusion. Public portfolio copy, not a byte-for-byte chat attachment extraction."
+  },
+  {
+    "file": "03-frames-cards.jpg",
+    "source_page": "https://dprofile.ru/case/177959/rush-royale-art-ui",
+    "image_url": "https://cdn.dprofile.ru/files/101/100979/CASE_IMAGE/94b41882-3e60-4daf-bfb0-0d37527c6f32_291020136.jpg",
+    "retrieved_date": "2026-11-30",
+    "dimensions": [
+      1400,
+      2745
+    ],
+    "sha256": "625dc59014d901017f6c5efac2a8a0232b10379a8b54f2ea07f0e4ee504a3995",
+    "corresponding_user_panel": 3,
+    "usage": "Visual reference only; no runtime inclusion. Public portfolio copy, not a byte-for-byte chat attachment extraction."
+  },
+  {
+    "file": "04-interface.jpg",
+    "source_page": "https://dprofile.ru/case/177959/rush-royale-art-ui",
+    "image_url": "https://cdn.dprofile.ru/files/101/100979/CASE_IMAGE/0aa65885-061c-45b5-944d-0b6bde71194d_2005479146.jpg",
+    "retrieved_date": "2026-11-30",
+    "dimensions": [
+      1400,
+      2980
+    ],
+    "sha256": "cfc738dcf60689a7b61b726be7cb5be85be5a247dbf38ba015b42a2f5250099a",
+    "corresponding_user_panel": 4,
+    "usage": "Visual reference only; no runtime inclusion. Public portfolio copy, not a byte-for-byte chat attachment extraction."
+  },
+  {
+    "file": "05-supplemental-ingame.jpg",
+    "source_page": "https://dprofile.ru/case/177959/rush-royale-art-ui",
+    "image_url": "https://cdn.dprofile.ru/files/101/100979/CASE_IMAGE/bd56c84e-7f19-4b07-a4ff-3a3572fc20c6_205123663.jpg",
+    "retrieved_date": "2026-11-30",
+    "dimensions": [
+      1400,
+      2526
+    ],
+    "sha256": "f107986434f1c33340f61eda2135bbfe5cc0b890b16750cf9fb9bc3ad5058199",
+    "corresponding_user_panel": null,
+    "usage": "Visual reference only; no runtime inclusion. Public portfolio copy, not a byte-for-byte chat attachment extraction."
+  }
+]

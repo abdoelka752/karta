@@ -1,0 +1,7 @@
+{
+  "convention_evidence": "SVGACache.c/d: MD5 of full URL.toString UTF-8, private svga directory; not presumed to apply to PAG/cache files",
+  "observed_cache_basenames": 90,
+  "known_static_urls": 103,
+  "matches": [],
+  "limitation": "No target URL/cache-key pair; negative candidate set is not proof of absence or encryption"
+}

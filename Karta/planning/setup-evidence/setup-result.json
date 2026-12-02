@@ -1,0 +1,27 @@
+{
+  "editor_installation": "PASS",
+  "editor_version": "6000.3.29f1_96d2fe17529c",
+  "installer_exit_code": 0,
+  "hub_installation": "PASS",
+  "hub_version": "4.0.2.65535",
+  "headless_startup": "FAILED with exit 198 on retry; retained as a separate unsuccessful check",
+  "headless_exit_code": 198,
+  "visual_editor_review": "NOT TESTED: no screenshot or in-editor interaction review",
+  "performance_benchmark": "LIMITED: idle responsiveness and main-process memory only; no FPS, Play Mode, 2D workload or Android build measurement",
+  "android_export": "NOT TESTED",
+  "gameplay_implementation": "NOT STARTED",
+  "next_step": "Complete remaining planning and later run a bounded 2D workload test before claiming full project suitability",
+  "personal_activation": "PASS in interactive editor; entitlement details resolved",
+  "interactive_startup": "PASS: responsive isolated project window with Direct3D 11",
+  "interactive_pid": 9276,
+  "graphics": "Direct3D 11.0 feature level 11.1, Intel HD Graphics 620",
+  "project_version": "6000.3.29f1 (96d2fe17529c)",
+  "idle_observation": {
+    "samples": 4,
+    "nominal_duration_seconds": 30,
+    "all_responding": true,
+    "editor_working_set_mb_min": 671.6,
+    "editor_working_set_mb_max": 672.5,
+    "scope": "Main Unity editor process only; empty project; excludes Hub and child processes"
+  }
+}

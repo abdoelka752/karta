@@ -1,0 +1,223 @@
+{
+  "patch": "10.5.4",
+  "checks": [
+    {
+      "check": "baseline and changed file: RoomWireframe.cs",
+      "pass": true
+    },
+    {
+      "check": "lexical delimiters: RoomWireframe.cs",
+      "pass": true
+    },
+    {
+      "check": "baseline and changed file: RoomAudience.cs",
+      "pass": true
+    },
+    {
+      "check": "lexical delimiters: RoomAudience.cs",
+      "pass": true
+    },
+    {
+      "check": "baseline and changed file: RoomSocialChrome.cs",
+      "pass": true
+    },
+    {
+      "check": "lexical delimiters: RoomSocialChrome.cs",
+      "pass": true
+    },
+    {
+      "check": "baseline and changed file: UiCopy.cs",
+      "pass": true
+    },
+    {
+      "check": "lexical delimiters: UiCopy.cs",
+      "pass": true
+    },
+    {
+      "check": "baseline and changed file: RoomIdentity.cs",
+      "pass": true
+    },
+    {
+      "check": "lexical delimiters: RoomIdentity.cs",
+      "pass": true
+    },
+    {
+      "check": "baseline and changed file: JalsaApp.cs",
+      "pass": true
+    },
+    {
+      "check": "lexical delimiters: JalsaApp.cs",
+      "pass": true
+    },
+    {
+      "check": "baseline and changed file: RoomTools.cs",
+      "pass": true
+    },
+    {
+      "check": "lexical delimiters: RoomTools.cs",
+      "pass": true
+    },
+    {
+      "check": "baseline and changed file: RoomSocial.uss",
+      "pass": true
+    },
+    {
+      "check": "baseline and changed file: UiReviewCapture.cs",
+      "pass": true
+    },
+    {
+      "check": "lexical delimiters: UiReviewCapture.cs",
+      "pass": true
+    },
+    {
+      "check": "baseline and changed file: RoomPremiumArtwork.cs",
+      "pass": true
+    },
+    {
+      "check": "lexical delimiters: RoomPremiumArtwork.cs",
+      "pass": true
+    },
+    {
+      "check": "baseline and changed file: RoomAdministration.cs",
+      "pass": true
+    },
+    {
+      "check": "lexical delimiters: RoomAdministration.cs",
+      "pass": true
+    },
+    {
+      "check": "USS top-level parse",
+      "pass": true
+    },
+    {
+      "check": "USS declaration parse",
+      "pass": true
+    },
+    {
+      "check": "one base name size",
+      "pass": true
+    },
+    {
+      "check": "one base ID size",
+      "pass": true
+    },
+    {
+      "check": "one base chat message size",
+      "pass": true
+    },
+    {
+      "check": "one base chat author size",
+      "pass": true
+    },
+    {
+      "check": "no unitless 9-slice values",
+      "pass": true
+    },
+    {
+      "check": "purple artwork remains",
+      "pass": true
+    },
+    {
+      "check": "no new image assets or engine settings",
+      "pass": true
+    },
+    {
+      "check": "same active game height caps",
+      "pass": true
+    },
+    {
+      "check": "mic hit targets kept",
+      "pass": true
+    },
+    {
+      "check": "two system rows separate from capacity",
+      "pass": true
+    },
+    {
+      "check": "existing role checks preserved",
+      "pass": true
+    },
+    {
+      "check": "same room composer and mention binding",
+      "pass": true
+    },
+    {
+      "check": "new translation key once",
+      "pass": true
+    },
+    {
+      "check": "motion detach cleanup and no layout animation",
+      "pass": true
+    },
+    {
+      "check": "switch, tab and incoming visual feedback",
+      "pass": true
+    },
+    {
+      "check": "nominal room geometry 360x800",
+      "pass": true
+    },
+    {
+      "check": "nominal room geometry 390x844",
+      "pass": true
+    },
+    {
+      "check": "nominal room geometry 430x932",
+      "pass": true
+    },
+    {
+      "check": "nominal room geometry 360x740",
+      "pass": true
+    }
+  ],
+  "nominal_viewports": [
+    {
+      "width": 360,
+      "height": 800,
+      "compact": false,
+      "old_lobby_cap": 450,
+      "new_lobby_cap": 420,
+      "reclaimed": 30,
+      "nominal_stage_height": 252,
+      "room_title_width_budget": 126,
+      "composer_width_before_mention": 178
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "compact": false,
+      "old_lobby_cap": 450,
+      "new_lobby_cap": 420,
+      "reclaimed": 30,
+      "nominal_stage_height": 252,
+      "room_title_width_budget": 156,
+      "composer_width_before_mention": 208
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "compact": false,
+      "old_lobby_cap": 450,
+      "new_lobby_cap": 420,
+      "reclaimed": 30,
+      "nominal_stage_height": 252,
+      "room_title_width_budget": 196,
+      "composer_width_before_mention": 248
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "compact": true,
+      "old_lobby_cap": 450,
+      "new_lobby_cap": 420,
+      "reclaimed": 30,
+      "nominal_stage_height": 276,
+      "room_title_width_budget": 126,
+      "composer_width_before_mention": 178
+    }
+  ],
+  "native_compile": "NOT RUN",
+  "native_uss_import": "NOT RUN",
+  "native_capture": "NOT RUN",
+  "android": "NOT RUN"
+}

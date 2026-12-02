@@ -1,0 +1,77 @@
+﻿{
+    "status":  "PASS",
+    "date":  "2026-11-30",
+    "scope":  "L01 local deterministic rules; no server/device/SDK/NUnit claim",
+    "compiler":  "Installed Unity 6000.3.29f1 Roslyn, C#9, no Unity engine references",
+    "runtime":  "Microsoft.NETCore.App 8.0.10",
+    "sdkBuildTested":  false,
+    "netStandard21SdkBuildTested":  false,
+    "nunitDiscoveryTested":  false,
+    "passed":  30,
+    "replayRounds":  500,
+    "replayCommands":  18000,
+    "sources":  [
+                    {
+                        "sha256":  "fe2882afa5849d09187896e7c670b5c99e9f27711697ffa354a784e7bf09d02d",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/AssemblyInfo.cs"
+                    },
+                    {
+                        "sha256":  "d28dc34dd621d84cb34ee000ec827a0a5b6f347c28a06576357e417e05102716",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Cards/SpanishCard.cs"
+                    },
+                    {
+                        "sha256":  "d86a228ee8159ed9187cc630b30a2b5ac8298d3510fc9326151e1d214937f989",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaRound.cs"
+                    },
+                    {
+                        "sha256":  "fe02f7f3b800d401ae13bdc29a8c03b01cfab6d1bf78578c9e846239ab1b8167",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaRules.cs"
+                    },
+                    {
+                        "sha256":  "ea13ce0fd2224152f8d962bc69e74c3e79d3adf6026eac6bc23bfc9ab7f702b7",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaState.cs"
+                    },
+                    {
+                        "sha256":  "1a7391b66a069187df64aec2242ce5f6f1f821d6b6f22f14a68c44788889ee20",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaView.cs"
+                    },
+                    {
+                        "sha256":  "544ccf53c7d58541bb127d0cfb6098e2735ca48f86bca031021f579463ee46fe",
+                        "path":  "tests/Jalsa.Rules.Tests/Program.cs"
+                    }
+                ],
+    "results":  [
+                    "PASS Cards forty IDs, suits and ranks roundtrip",
+                    "PASS R01 gap after 10",
+                    "PASS R02 no sum",
+                    "PASS R03 chain and sweep",
+                    "PASS R04 no wrap",
+                    "PASS R05 capturing dropped card in a chain is not a hit",
+                    "PASS R06 duplicate opening detected (replacement deferred)",
+                    "PASS R07 opening chain and legal alternative",
+                    "PASS R08 initial 1v1 deal",
+                    "PASS R09 initial 2v2 deal",
+                    "PASS R10 higher pair",
+                    "PASS R11 tringa beats pair",
+                    "PASS R12 higher tringa",
+                    "PASS R13 tied pair",
+                    "PASS R14 odd announcement pool discards fraction",
+                    "PASS R15 four-card hit settles ten and transfers bundle",
+                    "PASS R16 interrupted chain settles five",
+                    "PASS R17 hit sweep follows bundle once",
+                    "PASS R18 deal boundary clears previous drop",
+                    "PASS R19 final dealer card hit has no sweep or plus-five",
+                    "PASS R20 majority 26/14 and 20/20",
+                    "PASS R21 leftover cards go to last collector without sweep",
+                    "PASS R22 forty points cannot win on unsettled hit",
+                    "PASS R23 lone announcement wins before a card is played",
+                    "PASS R24 equal 41 scores continue",
+                    "PASS R25 turn, ownership, revision, ruleset and idempotency",
+                    "PASS R26 allowlist projection hides hands, deck and announcement ranks",
+                    "PASS Invalid decks and internal table corruption rejected",
+                    "PASS Stable hit win stops triggering card and later announcements",
+                    "DETAIL replay rounds=500 commands=18000; not a performance benchmark",
+                    "PASS 500 complete deterministic rounds conserve cards and replay",
+                    "RESULT passed=30 failed=0"
+                ]
+}

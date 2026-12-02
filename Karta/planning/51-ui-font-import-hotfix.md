@@ -1,0 +1,7 @@
+# Patch 09.1 — font import hotfix (2026-12-01)
+
+Prerequisite: Patch 09. User screenshot shows Unity imported `Assets/JalsaFamily/Fonts/NotoNaskhArabic-Regular.ttf`, but Install selected UI fonts expects `NotoNaskhArabicUI-Regular.ttf`. The missing-source dialog is observed; rendering of the selected font has not been verified.
+
+- `UiProjectSetup.cs`: prefer UI Regular; if absent, detect standard Regular and ask for explicit approval (the variants differ). Separate missing-original-asset message, guard conflicting generated assets, and show selected source on successful generation. No source fonts renamed, copied, deleted or distributed. Existing runtime resource names and original fallback unchanged.
+- Extract above Karta, stop Play Mode, allow recompilation, run `Jalsa Family > Install selected UI fonts`, approve `Use imported font` if prompted, then enter Play Mode. No need to rename the existing TTF. If original asset missing, run `Prepare UI scene` first. If switching an already installed optional source, move only the conflicting generated asset with its metadata outside Resources before retrying.
+- PASS: targeted source diff, archive integrity. NOT RUN: Unity compilation, TextCore generation, visual or device testing. Font licenses and local files remain the developer's responsibility. No icon/layout/gameplay changes. Next: actual user screenshot with selected font, then the pending icon redesign when requested.

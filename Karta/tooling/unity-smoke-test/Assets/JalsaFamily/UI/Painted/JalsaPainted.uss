@@ -1,0 +1,27 @@
+/* Reference V2 icons and button skins over the existing compact social layout. */
+.app.v4 Button.primary, .app.v4 Button.secondary, .app.v4 Button.ref-accept, .app.v4 Button.ref-decline {
+    background-color: transparent;
+    border-width: 0;
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: white;
+    -unity-slice-left: 30;
+    -unity-slice-right: 30;
+    -unity-slice-top: 24;
+    -unity-slice-bottom: 24;
+    -unity-slice-scale: 0.5px;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+.app.v4 Button.primary { background-image: url("../../Resources/JalsaReferenceV2/Buttons/PrimaryPurple.png"); color: white; }
+.app.v4 Button.secondary { background-image: url("../../Resources/JalsaReferenceV2/Buttons/SecondaryCyan.png"); color: #18324b; }
+.app.v4 Button.ref-accept { background-image: url("../../Resources/JalsaReferenceV2/Buttons/AcceptGreen.png"); color: #203912; }
+.app.v4 Button.ref-decline { background-image: url("../../Resources/JalsaReferenceV2/Buttons/DeclineCoral.png"); color: #481c2c; }
+.app.v4 Button.primary Label { color: white; }
+.app.v4 Button.primary:hover, .app.v4 Button.secondary:hover, .app.v4 Button.ref-accept:hover, .app.v4 Button.ref-decline:hover { background-color: transparent; -unity-background-image-tint-color: #f0eaff; }
+.app.v4 Button.primary:active, .app.v4 Button.secondary:active, .app.v4 Button.ref-accept:active, .app.v4 Button.ref-decline:active { background-color: transparent; -unity-background-image-tint-color: #d8cbe9; }
+.app.v4 Button.primary:disabled, .app.v4 Button.secondary:disabled, .app.v4 Button.ref-accept:disabled, .app.v4 Button.ref-decline:disabled { background-image: url("../../Resources/JalsaReferenceV2/Buttons/DisabledGray.png"); background-color: transparent; color: #3c374c; -unity-background-image-tint-color: white; opacity: 0.8; }
+/* Keep compact interaction targets and all live labels; art alone carries its color. */
+.app.v4 .home-game-icon { background-color: transparent; }
+.app.v4 .home-game-icon.green, .app.v4 .home-game-icon.warm { background-color: transparent; }
+.app.v4 .home-game-icon > SymbolElement { width: 30px; height: 30px; }
+.app.v4 .account-tool-icon > SymbolElement { width: 30px; height: 30px; }

@@ -1,0 +1,140 @@
+{
+  "scope": "Static source/package/asset checks only; manual asset montage reviewed, not native Unity render.",
+  "native_compile": "NOT RUN",
+  "native_render": "NOT RUN",
+  "mobile_touch": "NOT RUN",
+  "checks": [
+    {
+      "check": "All 216 non-mini USS selector declarations remain identical",
+      "pass": true
+    },
+    {
+      "check": "Unrelated room methods unchanged",
+      "pass": true
+    },
+    {
+      "check": "Game invitation validation unchanged",
+      "pass": true
+    },
+    {
+      "check": "USS balanced delimiters",
+      "pass": true
+    },
+    {
+      "check": "RoomSeats.cs: lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "UiReviewCapture.cs: lexical delimiters",
+      "pass": true
+    },
+    {
+      "check": "Five compact metrics, no obsolete status or badge builder in mini profile",
+      "pass": true
+    },
+    {
+      "check": "Unique metric prefix separate from tile prefix",
+      "pass": true
+    },
+    {
+      "check": "One RTL mirror for metrics",
+      "pass": true
+    },
+    {
+      "check": "Three actions preserve callbacks and availability",
+      "pass": true
+    },
+    {
+      "check": "Carousel content explicit width and input paths",
+      "pass": true
+    },
+    {
+      "check": "Predicted horizontal range positive at width 320 (source geometry only)",
+      "pass": true
+    },
+    {
+      "check": "Predicted horizontal range positive at width 360 (source geometry only)",
+      "pass": true
+    },
+    {
+      "check": "Predicted horizontal range positive at width 390 (source geometry only)",
+      "pass": true
+    },
+    {
+      "check": "Predicted horizontal range positive at width 430 (source geometry only)",
+      "pass": true
+    },
+    {
+      "check": "PNG plus",
+      "pass": true
+    },
+    {
+      "check": "PNG check",
+      "pass": true
+    },
+    {
+      "check": "PNG chat",
+      "pass": true
+    },
+    {
+      "check": "PNG game",
+      "pass": true
+    },
+    {
+      "check": "PNG gift",
+      "pass": true
+    },
+    {
+      "check": "PNG heart",
+      "pass": true
+    },
+    {
+      "check": "PNG award",
+      "pass": true
+    },
+    {
+      "check": "PNG level",
+      "pass": true
+    },
+    {
+      "check": "PNG crown",
+      "pass": true
+    },
+    {
+      "check": "PNG copy",
+      "pass": true
+    },
+    {
+      "check": "PNG more",
+      "pass": true
+    },
+    {
+      "check": "PNG card-achievements",
+      "pass": true
+    },
+    {
+      "check": "PNG card-gifts",
+      "pass": true
+    },
+    {
+      "check": "PNG card-relationships",
+      "pass": true
+    },
+    {
+      "check": "New texture GUIDs unique in Assets/JalsaFamily",
+      "pass": true
+    },
+    {
+      "check": "USS background path achievements",
+      "pass": true
+    },
+    {
+      "check": "USS background path gifts",
+      "pass": true
+    },
+    {
+      "check": "USS background path relationships",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "timestamp": "2026-11-03T14:03:25.539281+00:00",
+  "app_uid": 10780,
+  "screen": "SVIP7 already loaded",
+  "connections": [
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "43.159.113.57:80",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "CLOSE-WAIT",
+      "peer": "47.254.176.242:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "43.174.178.28:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "CLOSE-WAIT",
+      "peer": "47.84.95.102:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "CLOSE-WAIT",
+      "peer": "47.84.202.46:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "CLOSE-WAIT",
+      "peer": "47.254.176.242:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "CLOSE-WAIT",
+      "peer": "47.84.95.102:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "43.174.178.28:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "[::ffff:8.209.71.234]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "[::ffff:43.174.178.28]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "CLOSE-WAIT",
+      "peer": "[::ffff:49.213.95.154]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "[::ffff:37.19.215.163]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "[::ffff:43.169.32.69]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "[::ffff:43.174.178.28]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "[::ffff:172.217.115.4]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "[::ffff:43.169.32.69]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "[::ffff:35.190.43.134]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "CLOSE-WAIT",
+      "peer": "[::ffff:157.240.212.16]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "CLOSE-WAIT",
+      "peer": "[::ffff:157.240.212.16]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "[::ffff:172.217.116.4]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "[::ffff:43.174.178.28]:443",
+      "uid": 10780
+    },
+    {
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "peer": "[::ffff:47.236.29.187]:443",
+      "uid": 10780
+    }
+  ],
+  "limitation": "IP/port only; no hostname, URL, payload or asset identity. Process details unavailable. Other UIDs discarded in memory."
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "name": "80 initial cards and no desktop overflow",
+    "pass": true
+  },
+  {
+    "name": "Pagination adds 80",
+    "pass": true
+  },
+  {
+    "name": "Animation shortcut selects all 226",
+    "pass": true
+  },
+  {
+    "name": "Combined source, animation and player filters",
+    "pass": true
+  },
+  {
+    "name": "Category combines with other filters",
+    "pass": true
+  },
+  {
+    "name": "SHA-256 search",
+    "pass": true
+  },
+  {
+    "name": "Empty state",
+    "pass": true
+  },
+  {
+    "name": "Size sort",
+    "pass": true
+  },
+  {
+    "name": "Original image and full metadata in modal",
+    "pass": true
+  },
+  {
+    "name": "Downloaded original hash and metadata verified",
+    "pass": true
+  },
+  {
+    "name": "Escape closes, restores focus and preserves filters",
+    "pass": true
+  },
+  {
+    "name": "PAG embedded without leaving gallery",
+    "pass": true
+  },
+  {
+    "name": "PAG playing",
+    "pass": true
+  },
+  {
+    "name": "PAG pauses",
+    "pass": true
+  },
+  {
+    "name": "Lottie embedded without leaving gallery",
+    "pass": true
+  },
+  {
+    "name": "Lottie playing",
+    "pass": true
+  },
+  {
+    "name": "Lottie pauses",
+    "pass": true
+  },
+  {
+    "name": "Escape inside composition player closes and removes iframe",
+    "pass": true
+  },
+  {
+    "name": "Animated WebP original loads inline",
+    "pass": true
+  },
+  {
+    "name": "MP4 time advances inside modal",
+    "pass": true
+  },
+  {
+    "name": "Unsupported composition explained honestly",
+    "pass": true
+  },
+  {
+    "name": "Filtered metadata JSON downloaded with correct selection",
+    "pass": true
+  },
+  {
+    "name": "Mobile grid no horizontal overflow",
+    "pass": true
+  },
+  {
+    "name": "Mobile modal no horizontal overflow",
+    "pass": true
+  }
+]

@@ -1,0 +1,401 @@
+{
+  "task": "T066",
+  "scope": "One SVIP7 hero lifecycle",
+  "source_documents": [
+    {
+      "url": "https://web-app.voicemaker.media/js/main.8134c12d.js",
+      "sha256": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5",
+      "bytes": 484746,
+      "path": "SUGO_Asset_Research/13_Reports/T062/documents/55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5.js"
+    },
+    {
+      "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+      "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+      "bytes": 187013,
+      "path": "SUGO_Asset_Research/13_Reports/T062/documents/331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642.css"
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/118.b30e2d45.js",
+      "sha256": "6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6",
+      "bytes": 94563,
+      "path": "SUGO_Asset_Research/13_Reports/T062/documents/6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6.js"
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/126.f7fc3eb1.js",
+      "sha256": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37",
+      "bytes": 136761,
+      "path": "SUGO_Asset_Research/13_Reports/T062/documents/c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37.js"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ui_svip7",
+      "kind": "Screen",
+      "label": "Observed SVIP7 hero, ordinary carousel selection",
+      "status": "Confirmed"
+    },
+    {
+      "id": "selected_entry",
+      "kind": "UI state",
+      "label": "Selected membership entry with visible SVIP7",
+      "status": "Confirmed"
+    },
+    {
+      "id": "request_detail",
+      "kind": "Request contract",
+      "label": "36828.sJ = GET /api/svip/detail via79282.b and proxyMaker",
+      "status": "Confirmed static contract; not queried"
+    },
+    {
+      "id": "config",
+      "kind": "Configuration",
+      "label": "requestResult.data.value.config entries",
+      "status": "Confirmed static field path; runtime contents unavailable"
+    },
+    {
+      "id": "backgroundCutout",
+      "kind": "Resource identifier",
+      "label": "selectedEntry.svipTheme.backgroundCutout",
+      "actual_value": null,
+      "status": "Unresolved value"
+    },
+    {
+      "id": "medalBottom",
+      "kind": "Resource identifier",
+      "label": "selectedEntry.svipTheme.medalBottom, modern branch",
+      "actual_value": null,
+      "status": "Unresolved value"
+    },
+    {
+      "id": "dynamicImage",
+      "kind": "Resource identifier",
+      "label": "selectedEntry.dynamicImage, Android/normal branch",
+      "actual_value": null,
+      "status": "Unresolved value"
+    },
+    {
+      "id": "staticImage",
+      "kind": "Resource identifier",
+      "label": "selectedEntry.staticImage, old-iOS fallback",
+      "actual_value": null,
+      "status": "Unresolved value"
+    },
+    {
+      "id": "url_helper",
+      "kind": "Loader",
+      "label": "39430.xn; HTTPS passthrough or origin/path + x-oss-process transform",
+      "status": "Confirmed static contract"
+    },
+    {
+      "id": "origin",
+      "kind": "URL origin",
+      "label": "__SG_DYNAMIC_DOMAIN__.config.imageOrigin override; otherwise host-derived oss-image suffix",
+      "actual_value": null,
+      "status": "Unresolved current runtime override"
+    },
+    {
+      "id": "hero_url",
+      "kind": "URL",
+      "label": "Actual hero resource URL",
+      "actual_value": null,
+      "status": "Unresolved"
+    },
+    {
+      "id": "browser_decoder",
+      "kind": "Decoder",
+      "label": "WebView HTML image/CSS decoder; actual encoding unknown",
+      "status": "Probable runtime path backed by static component"
+    },
+    {
+      "id": "css_layers",
+      "kind": "Renderer",
+      "label": "CSS background + pedestal image + dynamic foreground + native HTML text/control overlays",
+      "status": "Confirmed static composition; exact runtime branch uninspected"
+    },
+    {
+      "id": "pixels",
+      "kind": "Final pixels",
+      "label": "Recorded SVIP7 animated dragon/arch/pedestal",
+      "status": "Confirmed"
+    },
+    {
+      "id": "svga_key",
+      "kind": "Cache key",
+      "label": "MD5 of Java URL.toString UTF8",
+      "actual_value": null,
+      "status": "Confirmed library contract, not assigned to hero"
+    },
+    {
+      "id": "all_slide_sources",
+      "kind": "DOM resource assignments",
+      "label": "renderList config assigns img/background sources for multiple slides; no explicit lazy attr in inspected markup",
+      "status": "Confirmed static; actual preload/cache timing not captured"
+    }
+  ],
+  "edges": [
+    {
+      "from": "ui_svip7",
+      "to": "selected_entry",
+      "status": "Confirmed",
+      "evidence": "controlled-after.png and selected label"
+    },
+    {
+      "from": "request_detail",
+      "to": "config",
+      "status": "Confirmed static",
+      "evidence": "hero-field-contexts.json; module36828.sJ"
+    },
+    {
+      "from": "config",
+      "to": "selected_entry",
+      "status": "Confirmed static",
+      "evidence": "selected-index render list; runtime config values unavailable"
+    },
+    {
+      "from": "selected_entry",
+      "to": "backgroundCutout",
+      "status": "Confirmed static",
+      "evidence": "H5 background-image source"
+    },
+    {
+      "from": "selected_entry",
+      "to": "dynamicImage",
+      "status": "Confirmed static",
+      "evidence": "H5 Android img branch"
+    },
+    {
+      "from": "selected_entry",
+      "to": "staticImage",
+      "status": "Confirmed static",
+      "evidence": "H5 old-iOS fallback"
+    },
+    {
+      "from": "selected_entry",
+      "to": "medalBottom",
+      "status": "Confirmed static",
+      "evidence": "H5 module63709 modern pedestal branch"
+    },
+    {
+      "from": "backgroundCutout",
+      "to": "url_helper",
+      "status": "Confirmed static",
+      "evidence": "39430.xn via se/ge alias"
+    },
+    {
+      "from": "medalBottom",
+      "to": "url_helper",
+      "status": "Confirmed static",
+      "evidence": "modern pedestal img src"
+    },
+    {
+      "from": "dynamicImage",
+      "to": "url_helper",
+      "status": "Confirmed static",
+      "evidence": "Android img src"
+    },
+    {
+      "from": "staticImage",
+      "to": "url_helper",
+      "status": "Confirmed static",
+      "evidence": "old iOS img src with resize=true"
+    },
+    {
+      "from": "origin",
+      "to": "url_helper",
+      "status": "Confirmed static",
+      "evidence": "19669.G override or96169.YY suffix"
+    },
+    {
+      "from": "url_helper",
+      "to": "hero_url",
+      "status": "Unresolved",
+      "evidence": "Field values/current origin missing"
+    },
+    {
+      "from": "hero_url",
+      "to": "browser_decoder",
+      "status": "Unresolved",
+      "evidence": "No actual URL or encoding recovered"
+    },
+    {
+      "from": "browser_decoder",
+      "to": "css_layers",
+      "status": "Probable",
+      "evidence": "H5 DOM/style pipeline and actual WebView activity"
+    },
+    {
+      "from": "css_layers",
+      "to": "pixels",
+      "status": "Probable",
+      "evidence": "Static contract/geometry aligns; no live DOM/computed-style inspection"
+    },
+    {
+      "from": "config",
+      "to": "all_slide_sources",
+      "status": "Confirmed static",
+      "evidence": "renderList ge.value/Fe.value creates image-bearing slides and backgrounds"
+    },
+    {
+      "from": "all_slide_sources",
+      "to": "selected_entry",
+      "status": "Confirmed static",
+      "evidence": "onSlideChange Ue/Xe updates activeIndex; no request call in inspected handler"
+    }
+  ],
+  "traversal": [
+    [
+      {
+        "from": "selected_entry",
+        "to": "backgroundCutout",
+        "status": "Confirmed static",
+        "evidence": "H5 background-image source"
+      },
+      {
+        "from": "backgroundCutout",
+        "to": "url_helper",
+        "status": "Confirmed static",
+        "evidence": "39430.xn via se/ge alias"
+      },
+      {
+        "from": "url_helper",
+        "to": "hero_url",
+        "status": "Unresolved",
+        "evidence": "Field values/current origin missing"
+      },
+      {
+        "from": "hero_url",
+        "to": "browser_decoder",
+        "status": "Unresolved",
+        "evidence": "No actual URL or encoding recovered"
+      },
+      {
+        "from": "browser_decoder",
+        "to": "css_layers",
+        "status": "Probable",
+        "evidence": "H5 DOM/style pipeline and actual WebView activity"
+      },
+      {
+        "from": "css_layers",
+        "to": "pixels",
+        "status": "Probable",
+        "evidence": "Static contract/geometry aligns; no live DOM/computed-style inspection"
+      }
+    ],
+    [
+      {
+        "from": "selected_entry",
+        "to": "dynamicImage",
+        "status": "Confirmed static",
+        "evidence": "H5 Android img branch"
+      },
+      {
+        "from": "dynamicImage",
+        "to": "url_helper",
+        "status": "Confirmed static",
+        "evidence": "Android img src"
+      },
+      {
+        "from": "url_helper",
+        "to": "hero_url",
+        "status": "Unresolved",
+        "evidence": "Field values/current origin missing"
+      },
+      {
+        "from": "hero_url",
+        "to": "browser_decoder",
+        "status": "Unresolved",
+        "evidence": "No actual URL or encoding recovered"
+      },
+      {
+        "from": "browser_decoder",
+        "to": "css_layers",
+        "status": "Probable",
+        "evidence": "H5 DOM/style pipeline and actual WebView activity"
+      },
+      {
+        "from": "css_layers",
+        "to": "pixels",
+        "status": "Probable",
+        "evidence": "Static contract/geometry aligns; no live DOM/computed-style inspection"
+      }
+    ],
+    [
+      {
+        "from": "selected_entry",
+        "to": "staticImage",
+        "status": "Confirmed static",
+        "evidence": "H5 old-iOS fallback"
+      },
+      {
+        "from": "staticImage",
+        "to": "url_helper",
+        "status": "Confirmed static",
+        "evidence": "old iOS img src with resize=true"
+      },
+      {
+        "from": "url_helper",
+        "to": "hero_url",
+        "status": "Unresolved",
+        "evidence": "Field values/current origin missing"
+      },
+      {
+        "from": "hero_url",
+        "to": "browser_decoder",
+        "status": "Unresolved",
+        "evidence": "No actual URL or encoding recovered"
+      },
+      {
+        "from": "browser_decoder",
+        "to": "css_layers",
+        "status": "Probable",
+        "evidence": "H5 DOM/style pipeline and actual WebView activity"
+      },
+      {
+        "from": "css_layers",
+        "to": "pixels",
+        "status": "Probable",
+        "evidence": "Static contract/geometry aligns; no live DOM/computed-style inspection"
+      }
+    ],
+    [
+      {
+        "from": "selected_entry",
+        "to": "medalBottom",
+        "status": "Confirmed static",
+        "evidence": "H5 module63709 modern pedestal branch"
+      },
+      {
+        "from": "medalBottom",
+        "to": "url_helper",
+        "status": "Confirmed static",
+        "evidence": "modern pedestal img src"
+      },
+      {
+        "from": "url_helper",
+        "to": "hero_url",
+        "status": "Unresolved",
+        "evidence": "Field values/current origin missing"
+      },
+      {
+        "from": "hero_url",
+        "to": "browser_decoder",
+        "status": "Unresolved",
+        "evidence": "No actual URL or encoding recovered"
+      },
+      {
+        "from": "browser_decoder",
+        "to": "css_layers",
+        "status": "Probable",
+        "evidence": "H5 DOM/style pipeline and actual WebView activity"
+      },
+      {
+        "from": "css_layers",
+        "to": "pixels",
+        "status": "Probable",
+        "evidence": "Static contract/geometry aligns; no live DOM/computed-style inspection"
+      }
+    ]
+  ],
+  "critical_gap": "Actual field values/URL and exact codec remain unknown. Static contracts are not runtime call traces.",
+  "warm_transition_explanation": "Images may already be instantiated before tier selection; no-new-peer/no-new-cache is not evidence of missing artwork."
+}

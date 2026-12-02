@@ -1,0 +1,183 @@
+{
+  "status": "PASS",
+  "assets": [
+    {
+      "name": "background",
+      "source": "masters/background.png",
+      "master_sha256": "59f14c37d2eadb4d5428ae7319005c42303dcac82573bcf82c4564f59951f6b9",
+      "source_size": [
+        941,
+        1672
+      ],
+      "crop": null,
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/background.png",
+      "size": [
+        576,
+        1023
+      ],
+      "sha256": "c6678798bc2ff837ffb1ad827b9a5e717ffef96a334b58cb1ab914098278ee63",
+      "prompt": "prompts/background.txt"
+    },
+    {
+      "name": "logo",
+      "source": "masters/logo.png",
+      "master_sha256": "f601fa36334bd07758a754c86885a8d152336d1646f7d306f683b8e7c79a59f1",
+      "source_size": [
+        1433,
+        1098
+      ],
+      "crop": [
+        0,
+        21,
+        1373,
+        1098
+      ],
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/logo.png",
+      "size": [
+        512,
+        402
+      ],
+      "sha256": "c5cec1b73528371f24d6b2a010ffb72fbdd49dced7a7abe1d1496a436065f5bc",
+      "prompt": "prompts/logo.txt"
+    },
+    {
+      "name": "event",
+      "source": "masters/event.png",
+      "master_sha256": "0dafdbdac875e58ca3fb17864345b6fa6496885f92411df3c4ada0e5850a9bf5",
+      "source_size": [
+        2172,
+        724
+      ],
+      "crop": null,
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/event.png",
+      "size": [
+        768,
+        256
+      ],
+      "sha256": "5cf4bd2b8513f9682d1375fd07e76582f8b68c1f411eb50730cc511deebbf0c2",
+      "prompt": "prompts/event.txt"
+    },
+    {
+      "name": "ronda",
+      "source": "masters/ronda.png",
+      "master_sha256": "10e6b9a4e02d537f0c43aed0d70f7ea1f2adb4e2acb2e6a932199a02fc67c442",
+      "source_size": [
+        1635,
+        962
+      ],
+      "crop": null,
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/ronda.png",
+      "size": [
+        512,
+        301
+      ],
+      "sha256": "1cbc4fc8772323d882b4922cc02412aef61303c5ac354fc8514011965da8e2b1",
+      "prompt": "prompts/ronda.txt"
+    },
+    {
+      "name": "hez2",
+      "source": "masters/hez2.png",
+      "master_sha256": "87cadd0a22f5d57f287469624bdebc1ec6de54840fb573971285639cbe75d9c0",
+      "source_size": [
+        1635,
+        962
+      ],
+      "crop": null,
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/hez2.png",
+      "size": [
+        512,
+        301
+      ],
+      "sha256": "7ce73249bcbd5251051a27b93fbac44177aff4490aba97e5f02c54fc3fa2161a",
+      "prompt": "prompts/hez2.txt"
+    },
+    {
+      "name": "quinza",
+      "source": "masters/quinza.png",
+      "master_sha256": "28808ce15e9bc2b3ffc8369723bb545d5fcf9143a4e87bbf49184344c984d2b9",
+      "source_size": [
+        1635,
+        962
+      ],
+      "crop": null,
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/quinza.png",
+      "size": [
+        512,
+        301
+      ],
+      "sha256": "7da28491b82eaafd9e2abff351e55dfee84823f1cc6cedf8c1ebf448c0fcb7ab",
+      "prompt": "prompts/quinza.txt"
+    },
+    {
+      "name": "touti",
+      "source": "masters/touti.png",
+      "master_sha256": "42d94b45fadd06a8539d6abddce59b230444f42a15d8cc5423519d690c86010f",
+      "source_size": [
+        1635,
+        962
+      ],
+      "crop": null,
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/touti.png",
+      "size": [
+        512,
+        301
+      ],
+      "sha256": "74f522ec5afe914bd180c2f8eb6c357354ce492f267df767a0b2045af7e300ca",
+      "prompt": "prompts/touti.txt"
+    },
+    {
+      "name": "parchisi",
+      "source": "masters/parchisi.png",
+      "master_sha256": "f0aaa5a328b4b7741d2f72ac00e0cd91f8033be65b70b1e4acc6c25379aa94f2",
+      "source_size": [
+        1634,
+        962
+      ],
+      "crop": null,
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/parchisi.png",
+      "size": [
+        512,
+        301
+      ],
+      "sha256": "95c0fcb47c358537bdbb24b82aab5c7d20e0b985e84fb6c684af0399447d22f8",
+      "prompt": "prompts/parchisi.txt"
+    },
+    {
+      "name": "draughts",
+      "source": "masters/draughts.png",
+      "master_sha256": "55641fba675d06371930c0360a4e2d31dcff00a5a14249ae55b57677536f956f",
+      "source_size": [
+        1635,
+        962
+      ],
+      "crop": null,
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/draughts.png",
+      "size": [
+        512,
+        301
+      ],
+      "sha256": "2cc5268c60c0de09e6d1737811d2a6bfebc464df7c7ca863349c88c1b82a39ad",
+      "prompt": "prompts/draughts.txt"
+    },
+    {
+      "name": "chess",
+      "source": "masters/chess.png",
+      "master_sha256": "e914ef3c997bdfb623507ad7eebe26d15696b19adcfc6e0619efffdcdf33063b",
+      "source_size": [
+        1635,
+        962
+      ],
+      "crop": null,
+      "file": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaHomeV1/chess.png",
+      "size": [
+        512,
+        301
+      ],
+      "sha256": "bf15d00991ac7edeea2bbbfcaab717def413cb7bec23a69e81b9dd8215492e83",
+      "prompt": "prompts/chess.txt"
+    }
+  ],
+  "runtime_rgba_bytes": 8281856,
+  "method": "Each asset generated separately with built-in image_gen; masters preserved; proportional offline Lanczos downsample, logo alpha-bound crop. No runtime generation.",
+  "limits": "Illustrative banners are not playable card faces or authoritative rule diagrams. Texture byte estimate is not measured app/device memory."
+}

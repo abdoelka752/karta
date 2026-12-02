@@ -1,0 +1,24 @@
+{
+  "checked_on": "2026-11-29",
+  "status": "PASS",
+  "scope": "document registry and arithmetic only",
+  "rulebooks": 7,
+  "unique_planned_cases": 94,
+  "checks": [
+    "Exactly the seven confirmed game ids are present",
+    "Every registry specification path exists",
+    "Case ids match registry prefixes, counts and ordered ranges",
+    "All 94 planned case ids are unique",
+    "Three-card dealing conserves 40 cards for two and four players",
+    "Candidate Quinza scoring totals 100 when all cards count",
+    "Touti cards total 120, last trick adds 10, theoretical Ghna maximum gives 230",
+    "Selected contract success and failure arithmetic is consistent"
+  ],
+  "gameplay_execution": "NOT TESTED",
+  "rules_frozen_for_implementation": false,
+  "remaining_gates": [
+    "Quinza candidate rule confirmation",
+    "Parchisi board map and behavior review",
+    "Shared clocks, disconnection and settlement policy decisions"
+  ]
+}

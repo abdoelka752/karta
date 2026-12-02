@@ -1,0 +1,44 @@
+{
+  "format": "PNG",
+  "mime_type": "image/png",
+  "animated": false,
+  "width": 504,
+  "height": 120,
+  "frame_count": 1,
+  "duration_ms": null,
+  "frame_durations_ms": [],
+  "fps": null,
+  "transparency": true,
+  "sha256": "22e7a4dc5dd9e4846e1e5dc9a6a72597c9adbb4d4ab5515741fe15df9212f702",
+  "filename": "ic_chat_room_entrance_svip1_bg.9.png",
+  "size": 44786,
+  "category": "03_VIP/Entry_Effects",
+  "classification_evidence": "Filename contains VIP/SVIP; tier/use unverified",
+  "classification_confidence": "filename candidate",
+  "organized_path": "03_VIP/Entry_Effects/22e7a4dc5dd9e4846e1e5dc9a6a72597c9adbb4d4ab5515741fe15df9212f702/ic_chat_room_entrance_svip1_bg.9.png",
+  "thumbnail": "12_Previews/22e7a4dc5dd9e4846e1e5dc9a6a72597c9adbb4d4ab5515741fe15df9212f702.png",
+  "preview_status": "First frame / still thumbnail",
+  "source_kinds": [
+    "apk"
+  ],
+  "occurrences": [
+    {
+      "source_kind": "apk",
+      "original_path": "/data/app/~~bAA2DRuGsEec1ZrZ8AIYdA==/com.voicemaker.android-IZBfEm5dYMo67vZCcyaX2g==/base.apk!res/drawable-ldrtl-xxhdpi-v4/ic_chat_room_entrance_svip1_bg.9.png",
+      "apk_sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+      "archive_path": "res/drawable-ldrtl-xxhdpi-v4/ic_chat_room_entrance_svip1_bg.9.png",
+      "filename": "ic_chat_room_entrance_svip1_bg.9.png",
+      "extracted_path": "01_APK_Resources/original/b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91/1cd2b98f4bc2cf69507f36f12cc58d98480acb4bfe9174d4643e36767300dec5/ic_chat_room_entrance_svip1_bg.9.png",
+      "sha256": "22e7a4dc5dd9e4846e1e5dc9a6a72597c9adbb4d4ab5515741fe15df9212f702",
+      "size": 44786,
+      "source_mtime": [
+        1981,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    }
+  ]
+}

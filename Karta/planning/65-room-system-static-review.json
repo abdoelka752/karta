@@ -1,0 +1,221 @@
+{
+  "scope": "Static source/packaging checks only; not compilation or runtime test",
+  "checks": [
+    {
+      "name": "balanced C# lexical delimiters: RoomAuthority.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: SeatRoster.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: TableLobby.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: Program.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: FloatingRoom.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: JalsaApp.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: ReferenceSocialLists.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: RondaTable.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: RoomAdministration.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: RoomAudience.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: RoomGlyph.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: RoomIdentity.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: RoomSeats.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: RoomSocialChrome.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: RoomTools.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: RoomWireframe.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: SocialPreviewState.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: SocialWireframe.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: TableLobbyUi.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: UiCopy.cs",
+      "pass": true
+    },
+    {
+      "name": "balanced C# lexical delimiters: UiReviewCapture.cs",
+      "pass": true
+    },
+    {
+      "name": "UiCopy keys unique",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomAdmin",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomInviteAdmin",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomInviteSuper",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomInviteUnavailable",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomInvitedAdmin",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomInvitedSuper",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomMicLock",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomMicLocked",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomMicUnlock",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomRankMember",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomRankVisitor",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomRemoveRole",
+      "pass": true
+    },
+    {
+      "name": "3 locale entries: roomSuperAdmin",
+      "pass": true
+    },
+    {
+      "name": "new .cs files have unique .meta",
+      "pass": true
+    },
+    {
+      "name": "no settings/packages/fonts/artwork included",
+      "pass": true
+    },
+    {
+      "name": "no legacy Unity Input introduced",
+      "pass": true
+    },
+    {
+      "name": "mic TTL separate from game TTL",
+      "pass": true
+    },
+    {
+      "name": "mic visibility conditional",
+      "pass": true
+    },
+    {
+      "name": "no visitor request in active room path",
+      "pass": true
+    },
+    {
+      "name": "rank cap and TTL explicit",
+      "pass": true
+    },
+    {
+      "name": "existing Ronda rule engine untouched",
+      "pass": true
+    },
+    {
+      "name": "six new test groups present",
+      "pass": true
+    },
+    {
+      "name": "USS brace balance",
+      "pass": true
+    }
+  ],
+  "passed": 45,
+  "failed": 0,
+  "pure_csharp_tests": "NOT RUN (compiler unavailable)",
+  "unity": "NOT RUN",
+  "android": "NOT RUN",
+  "backend_audio": "NOT IMPLEMENTED",
+  "files": {
+    "AGENTS.md": "01a8e5cf1d45a5f82c7b9426f2d3255288533db4c53b06752bb7490f02e11210",
+    "packages/com.jalsafamily.rules/Runtime/Sessions/RoomAuthority.cs": "c6d02362dc45e01386147ef63f40609c991361fb5f19efb993a3a3e0bf1ff6d4",
+    "packages/com.jalsafamily.rules/Runtime/Sessions/RoomAuthority.cs.meta": "43780906af93d95d2a09d36303598689db4faf39fb1c5e86f6873e76ee90a1d1",
+    "packages/com.jalsafamily.rules/Runtime/Sessions/SeatRoster.cs": "57f9bec1233345396f1efbf7f8743bf0a6af81f23a1f0183657db166cff387b6",
+    "packages/com.jalsafamily.rules/Runtime/Sessions/TableLobby.cs": "a7ea0e782bbbc7bda09e8e71c83a8c5bdee1cf9359a14eafd47b15740e7ea59b",
+    "planning/64-room-system-permissions-and-composer.md": "989223335fc10997cad1796d9f99397ff7ffa89bce1e9802736cf2b64c9c064e",
+    "planning/65-room-system-patch-10.2.md": "07f44c60e96e4ab1f0dd3b236031b79408dd82d7ee2478411eff8d2789a7d487",
+    "planning/STATUS.md": "8037ff1cc92212121be82eb2370ff785b433b962ca276a247b3b73194fa57b4a",
+    "tests/Jalsa.Rules.Tests/Program.cs": "9d97b749539e67d7d6a25b5cc4d1b27928d608d949718e70359f7349b149c671",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/FloatingRoom.cs": "938e1b92d9589c6c28ab7ce91c2674cf3ea89b91f383d2eea39e273c76471984",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/JalsaApp.cs": "b914b5a611a5db666aa1ea842810cfbf8c29bb0d2e49540cad30e094951bbb43",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/ReferenceSocialLists.cs": "d02a40839c5b9ccc3443078e1264475c6ad80c787f96fab0b24dacf46a129e4d",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RondaTable.cs": "dcae4b658d6f7f86a67917018bfed64f59fecff7c795863f0c4d338bf7e7b357",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomAdministration.cs": "fc3cdfae114881ff1de737dc28cde21fbdaf298e0680a1cfc12590a65a74f8b2",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomAdministration.cs.meta": "1f9eba22b267927814dc15397db3d73a7d0fb66b7840c632acb429fdb867c305",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomAudience.cs": "b4c8df93c38228de2aa7447c2f702f617bec70d6a121933d27e5168b6b85c78d",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomGlyph.cs": "e521f5c3f4f2765dba52e7a1d6fa9754898c8c4d4680f8c7995cbc877fc5cf85",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomIdentity.cs": "ea970304f23ed5b16fcce40b6c1df96acb8c194314052e97bc1a6cb61fac656a",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomSeats.cs": "847866bb92d051c034efc0832640ee6dd1aad3b7ebfac5051c09c3724b995e7c",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomSocialChrome.cs": "6d1c01db3b65728f38ff04103130879d7bd8b79d348f3382a2ec128897d291ec",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomTools.cs": "a87bfbc3b0097f6f54645f08881816e1c9a81dcf9520cdcaa751a1e5ee5e2654",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomWireframe.cs": "29fe3b24f09cf4cdb2c4f2736c167df1c5f47fe2ee8da70befc0b5d199466b81",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/SocialPreviewState.cs": "e92545209e733f7fd2114bc039dbf442cb305114b55ef31f82702bb7351b7dc9",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/SocialWireframe.cs": "87022b151230781efdd319eec480da95b8bdc0b3039a36605120862a0bae227c",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/TableLobbyUi.cs": "9887c2ccb72c4b2b60195044eea11b453826979913171fcd30e4bcea763b484e",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiCopy.cs": "6fd0624318d9de5d3e5869352943ad47c71162963152e98f8357c1dd6dc85451",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiReviewCapture.cs": "c25d78e7969f9959cfe8cb181bfafc245b700b027cbd7f854c39cf07637df91e",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/UI/Room/RoomSocial.uss": "a9612a09e12085e006a3f41e3dbfe7cac1a3e6d129b5dd04ef492c630052fd29"
+  }
+}

@@ -1,0 +1,43 @@
+{
+    "status": "PASS",
+    "scope": "Native Unity artwork dashboard controls and authoring paths; not manual desktop/file-dialog or Android validation",
+    "checks": [
+        "PASS: native dashboard grid, category tabs and detail panel constructed",
+        "PASS: default browser preserves but hides archived artwork",
+        "PASS: legacy toggle exposes retained original collections",
+        "PASS: case-insensitive search filters artwork keys",
+        "PASS: empty search has an explicit recovery state",
+        "PASS: native category action selects only Home artwork",
+        "PASS: virtualized grid renders native vector-image thumbnails",
+        "PASS: grid materializes visible artwork instead of every image",
+        "PASS: native thumbnail selection opens named artwork review",
+        "PASS: detail panel displays original and current previews",
+        "PASS: native replacement field saves and updates shared resolution",
+        "PASS: changed-only filter exposes actual overrides",
+        "PASS: native reset action restores original artwork",
+        "PASS: transient/non-project images cannot become persistent overrides",
+        "PASS: cancelled or unsupported file selection retains the current artwork",
+        "PASS: external replacement imports use distinct files and preserve originals",
+        "PASS: visible thumbnail cards stay inside browser bounds at 840 units",
+        "PASS: visible thumbnail cards stay inside browser bounds at 1280 units",
+        "PASS: native dashboard adds grid columns at wider window sizes",
+        "PASS: dashboard review restores prior artwork and editor filters"
+    ],
+    "errors": [],
+    "layouts": [
+        {
+            "width": 840.0,
+            "height": 640.0,
+            "browserWidth": 508.0,
+            "columns": 3,
+            "visibleCards": 12
+        },
+        {
+            "width": 1280.0,
+            "height": 800.0,
+            "browserWidth": 948.0,
+            "columns": 6,
+            "visibleCards": 30
+        }
+    ]
+}

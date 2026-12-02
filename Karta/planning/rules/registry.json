@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-30",
+  "scope": "planning_only",
+  "batch_review": "batch-review.md",
+  "shared_policy": "shared-match-policy.md",
+  "runtime_validation": "NOT TESTED",
+  "games": [
+    {
+      "id": "ronda",
+      "spec": "ronda.md",
+      "version": "0.1",
+      "status": "documented_with_digital_adaptations",
+      "cases": "ronda-cases.md",
+      "case_prefix": "R",
+      "case_count": 26
+    },
+    {
+      "id": "hez2",
+      "spec": "hez2.md",
+      "version": "0.1",
+      "status": "documented_with_digital_adaptations",
+      "cases": "acceptance-cases.md",
+      "case_prefix": "H",
+      "case_count": 10
+    },
+    {
+      "id": "quinza15",
+      "spec": "quinza.md",
+      "version": "0.1",
+      "status": "candidate_requires_rule_confirmation",
+      "cases": "acceptance-cases.md",
+      "case_prefix": "Q",
+      "case_count": 10
+    },
+    {
+      "id": "touti",
+      "spec": "touti.md",
+      "version": "0.1",
+      "status": "documented_with_digital_adaptations",
+      "cases": "acceptance-cases.md",
+      "case_prefix": "T",
+      "case_count": 10
+    },
+    {
+      "id": "parchisi_classic",
+      "spec": "ludo-parchisi.md",
+      "version": "0.1",
+      "status": "requires_board_map_and_behavior_review",
+      "cases": "acceptance-cases.md",
+      "case_prefix": "P",
+      "case_count": 10
+    },
+    {
+      "id": "international_draughts",
+      "spec": "international-draughts.md",
+      "version": "0.1",
+      "status": "federation_reference_with_digital_policy",
+      "cases": "acceptance-cases.md",
+      "case_prefix": "D",
+      "case_count": 10
+    },
+    {
+      "id": "chess",
+      "spec": "chess.md",
+      "version": "0.1",
+      "status": "federation_reference_with_digital_policy",
+      "cases": "acceptance-cases.md",
+      "case_prefix": "C",
+      "case_count": 10
+    }
+  ],
+  "shared_cases": {
+    "file": "acceptance-cases.md",
+    "prefix": "N",
+    "count": 8
+  },
+  "planned_case_total": 94,
+  "implementation_gate": "OPEN: quinza rules confirmation, parchisi board map, clocks and economy settlement. Local Ronda2/4 practice, drag play, separate guest voice and consent-based corner lobby implemented/tested locally. Rule-dependent mode catalog includes Ronda3 as preview only; three-player engine and all other game engines, SDK/IL2CPP/device proof and network host remain deferred. See ../40-table-lobby-and-corner-seats.md"
+}

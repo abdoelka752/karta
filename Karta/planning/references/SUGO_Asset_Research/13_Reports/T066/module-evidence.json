@@ -1,0 +1,42 @@
+[
+  {
+    "module": "39430",
+    "document": {
+      "url": "https://web-app.voicemaker.media/js/main.8134c12d.js",
+      "sha256": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5",
+      "bytes": 484746,
+      "path": "SUGO_Asset_Research/13_Reports/T062/documents/55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5.js"
+    },
+    "length": 1625
+  },
+  {
+    "module": "79282",
+    "document": {
+      "url": "https://web-app.voicemaker.media/js/main.8134c12d.js",
+      "sha256": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5",
+      "bytes": 484746,
+      "path": "SUGO_Asset_Research/13_Reports/T062/documents/55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5.js"
+    },
+    "length": 1811
+  },
+  {
+    "module": "36828",
+    "document": {
+      "url": "https://web-app.voicemaker.media/js/118.b30e2d45.js",
+      "sha256": "6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6",
+      "bytes": 94563,
+      "path": "SUGO_Asset_Research/13_Reports/T062/documents/6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6.js"
+    },
+    "length": 936
+  },
+  {
+    "module": "36828",
+    "document": {
+      "url": "https://web-app.voicemaker.media/js/24.ba18bd91.js",
+      "sha256": "d5a4d23e10cbdf4461b0ace16fe20f3ca974dd93bb555b6ed29b49d45b959b2c",
+      "bytes": 13479,
+      "path": "SUGO_Asset_Research/13_Reports/T062/documents/d5a4d23e10cbdf4461b0ace16fe20f3ca974dd93bb555b6ed29b49d45b959b2c.js"
+    },
+    "length": 949
+  }
+]

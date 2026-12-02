@@ -1,0 +1,64 @@
+{
+  "display_size": "Physical size: 1080x2400",
+  "density": "Physical density: 450",
+  "locale": "en-US",
+  "android_api": "34",
+  "packages": [
+    {
+      "package": "com.voicemaker.android",
+      "installed": true,
+      "splits": [
+        {
+          "original_path": "/data/app/~~nX9fMD8JnImcI8C93I178w==/com.voicemaker.android-6xpSsO8lwqg8KLCZ1dm6lg==/base.apk",
+          "sha256": "b74ade02f7b80f364da6da37b11cf3538d80e8293c0741a95cba6a7c81d8cd91",
+          "local_path": "reference_apks/sugo-2.52.0.2/base.apk",
+          "reused_unchanged_archive": true,
+          "index_reused": false,
+          "entries": 8328
+        },
+        {
+          "original_path": "/data/app/~~nX9fMD8JnImcI8C93I178w==/com.voicemaker.android-6xpSsO8lwqg8KLCZ1dm6lg==/split_config.arm64_v8a.apk",
+          "sha256": "b2a4b1055e452e9f82756ccf4701d77c0fd00ec70d28307135af66d1ffc627e5",
+          "local_path": "reference_apks/sugo-2.52.0.2/split_config.arm64_v8a.apk",
+          "reused_unchanged_archive": true,
+          "index_reused": false,
+          "entries": 29
+        },
+        {
+          "original_path": "/data/app/~~nX9fMD8JnImcI8C93I178w==/com.voicemaker.android-6xpSsO8lwqg8KLCZ1dm6lg==/split_config.xxhdpi.apk",
+          "sha256": "d8d20d9e4b367e0dd75b4f57fd42369f97b4695dc83ca0ec033a23565dd7d081",
+          "local_path": "reference_apks/sugo-2.52.0.2/split_config.xxhdpi.apk",
+          "reused_unchanged_archive": true,
+          "index_reused": false,
+          "entries": 104
+        },
+        {
+          "original_path": "/data/app/~~nX9fMD8JnImcI8C93I178w==/com.voicemaker.android-6xpSsO8lwqg8KLCZ1dm6lg==/split_unity_feature.apk",
+          "sha256": "1aad5c9175f3a5b482ab030056c82384f667995070e9322eeaa6f9cf5033c529",
+          "local_path": "reference_apks/sugo-2.52.0.2/split_unity_feature.apk",
+          "reused_unchanged_archive": true,
+          "index_reused": false,
+          "entries": 154
+        },
+        {
+          "original_path": "/data/app/~~nX9fMD8JnImcI8C93I178w==/com.voicemaker.android-6xpSsO8lwqg8KLCZ1dm6lg==/split_unity_feature.config.arm64_v8a.apk",
+          "sha256": "82434f5cf1f46aebdad590fbb687d78b78bba684dbc865562ad48d95f899edc8",
+          "local_path": "reference_apks/sugo-2.52.0.2/split_unity_feature.config.arm64_v8a.apk",
+          "reused_unchanged_archive": true,
+          "index_reused": false,
+          "entries": 10
+        }
+      ],
+      "versionName": "2.52.0.2",
+      "versionCode": "327",
+      "primaryCpuAbi": "arm64-v8a",
+      "installerPackageName": "com.android.vending",
+      "installer": "com.android.vending"
+    },
+    {
+      "package": "com.fiya.android",
+      "installed": false,
+      "splits": []
+    }
+  ]
+}

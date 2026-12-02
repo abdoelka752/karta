@@ -1,0 +1,62 @@
+[
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/AppWebViewJsBridge.java",
+    "sha256": "82b36a05a878ce77adb1b7c793dfe3746a0e0597294ac68b404559a4e388bac0",
+    "bytes": 101016
+  },
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/EffectAnimPlay.java",
+    "sha256": "b548488517f5b76d304b2b435bce0930a83c11c234cfcb907bb4a8fb4f9507c2",
+    "bytes": 15157
+  },
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/EffectAnimView.java",
+    "sha256": "3d5bb444e469e8fbc756d266c623b9ed53b0f615cf292661e039aea771c4078b",
+    "bytes": 9806
+  },
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/EffectCarShowDialog.java",
+    "sha256": "72434b9d09b4e89adb345d69e08900414faaf9ad2eb87598da05629f229e467d",
+    "bytes": 33096
+  },
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/FrescoImage.java",
+    "sha256": "7de4666eceed8f540759bc805f7693cc81948913e3e3ec08bea91447bf68275c",
+    "bytes": 4331
+  },
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/FrescoUriParse.java",
+    "sha256": "ca45894cd3ac088fd1e979736d8e62fe391b8365cfc4019ce5ac8526ad439452",
+    "bytes": 2811
+  },
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/PagCacheMode.java",
+    "sha256": "65369e5a7eea7d1482b595bd19f1a1b49244391f4b04372b723eb4265a8b319e",
+    "bytes": 1332
+  },
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/PreviewAvatarDialog.java",
+    "sha256": "2edee1ed99cc5deaeddd8cb32f7c4d75c26eba94b065c4ce114cd5f95bbd90c0",
+    "bytes": 12235
+  },
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/SVGACache.java",
+    "sha256": "51bd5637600af9d64d5cf0def4a6847d6a2be7aa91d3e64175c0cc3fa200f876",
+    "bytes": 7337
+  },
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/SVGAParser.java",
+    "sha256": "1ad791e9408c1b0f805a91a569833a7b0db8d9891134dc27eb2587edd7d78a7a",
+    "bytes": 40921
+  },
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/SVIPEnterView.java",
+    "sha256": "588712e95e27a520b995ac974672b45337eb520f9850aaf00c9d3dabfc65b300",
+    "bytes": 10370
+  },
+  {
+    "path": "SUGO_Asset_Research/13_Reports/T065/classes/WebViewActivity.java",
+    "sha256": "1d218ddfdf6757c9daefaed6dffd25f68cfa6afca325dce86121ee8665c2186c",
+    "bytes": 53850
+  }
+]

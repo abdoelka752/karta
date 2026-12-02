@@ -1,0 +1,274 @@
+[
+  {
+    "dex": "classes.dex",
+    "class": "libx.android.media.album.MediaMineType"
+  },
+  {
+    "dex": "classes2.dex",
+    "class": "com.biz.audio.partyevents.eventslist.mine.PartyMineEventsFragment$a"
+  },
+  {
+    "dex": "classes2.dex",
+    "class": "com.biz.audio.partyevents.eventslist.mine.PartyMineEventsFragment"
+  },
+  {
+    "dex": "classes2.dex",
+    "class": "com.biz.audio.partyevents.eventslist.mine.child.PartyMineEventsListFragment$a"
+  },
+  {
+    "dex": "classes2.dex",
+    "class": "com.biz.audio.partyevents.eventslist.mine.child.PartyMineEventsListFragment"
+  },
+  {
+    "dex": "classes2.dex",
+    "class": "com.biz.feed.FeedMeFragment"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.party.PartyMineActivity$onContentViewAdded$1$1$a"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.party.PartyMineActivity$onContentViewAdded$1$1"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.party.PartyMineActivity"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.party.sub.PartyListMeFragment"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.ranking.view.mineview.RankingAudioRoomMineView"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.ranking.view.mineview.base.BaseRankingMineView"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.ranking.view.mineview.RankingCPMineView"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.ranking.view.mineview.RankingDefaultMineView"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.ranking.view.mineview.RankingFamilyMineView"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.ranking.view.mineview.RankingGameMineView"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.ranking.view.mineview.RankingGuardMineView"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.ranking.view.mineview.RankingMateMineView"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.user.profile.fragment.AbsProfileFragment"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.user.profile.fragment.BaseProfileFragment$WhenMappings"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.user.profile.fragment.BaseProfileFragment$updateViewInfo$1"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.user.profile.internal.ProfileFragmentImpl"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.biz.user.profile.fragment.BaseProfileFragment"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.voicemaker.android.databinding.ActivityPartyMineBinding"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.voicemaker.android.databinding.LayoutRegionalRankingsMineGuardBinding"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$checkAndPopFake$1"
+  },
+  {
+    "dex": "classes3.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$requestRealPersonVerifyTask$1"
+  },
+  {
+    "dex": "classes5.dex",
+    "class": "com.voicemaker.android.databinding.LayoutFamilyRankingsMineBinding"
+  },
+  {
+    "dex": "classes5.dex",
+    "class": "com.voicemaker.android.databinding.LayoutRegionalRankingsAudioRoomMineBinding"
+  },
+  {
+    "dex": "classes5.dex",
+    "class": "com.voicemaker.android.databinding.LayoutRegionalRankingsDefaultMineBinding"
+  },
+  {
+    "dex": "classes5.dex",
+    "class": "com.voicemaker.android.databinding.LayoutRegionalRankingsFamilyMineBinding"
+  },
+  {
+    "dex": "classes5.dex",
+    "class": "com.voicemaker.android.databinding.LayoutRegionalRankingsGameMineBinding"
+  },
+  {
+    "dex": "classes5.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$b"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$a"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$b"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$c"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$checkAnchorUnreadTip$1"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$checkUnionTip$1$1$emit$1"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$checkUnionTip$1$1"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$checkUnionTip$1"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$checkUnionUnreadTip$1"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$hasAnchorTabUnread$2"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$hasUnionTabUnread$2"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$onViewCreated$2$a"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$onViewCreated$2"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$startSvipRemindIfNeeded$1$imageLoadOk$1$a$a"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$startSvipRemindIfNeeded$1$imageLoadOk$1$a$b"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$startSvipRemindIfNeeded$1$imageLoadOk$1$a"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$startSvipRemindIfNeeded$1$imageLoadOk$1"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment$startSvipRemindIfNeeded$1"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.BaseMeFragment"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewFemaleMeFragment$showChatGrowingGuide$1"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewFemaleMeFragment"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMaleMeFragment"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$FunAdapter"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$GameAdapter$a"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$GameAdapter"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$TypeIndex"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$a"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$c"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$d$a"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$d"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$e"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$f"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$showNextGameGuide$1"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$showNextHostCenterGuide$1"
+  },
+  {
+    "dex": "classes6.dex",
+    "class": "com.voicemaker.main.me.MainNewMeFragment$showShareSugoGuide$1"
+  }
+]

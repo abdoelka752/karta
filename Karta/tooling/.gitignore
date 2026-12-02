@@ -1,0 +1,8 @@
+unity-smoke-test/Library/
+unity-smoke-test/Temp/
+unity-smoke-test/Logs/
+unity-smoke-test/UserSettings/
+unity-smoke-test/obj/
+unity-smoke-test/Builds/
+ui-compile-check/
+rules-build/

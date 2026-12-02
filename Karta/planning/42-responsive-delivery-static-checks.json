@@ -1,0 +1,269 @@
+{
+  "status": "STATIC_CHECKS_PASS_RUNTIME_UNVERIFIED",
+  "original_core_files_checked": 567,
+  "original_core_files_missing": [],
+  "changed_original_core_files": [
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RondaTable.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomWireframe.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/UiReviewCapture.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/UI/Room/RoomSocial.uss"
+  ],
+  "new_editor_files": [
+    "Assets/JalsaFamily/Editor/LocalDelivery.cs",
+    "Assets/JalsaFamily/Editor/LocalDelivery.cs.meta"
+  ],
+  "layout_budget_model": [
+    {
+      "width": 360,
+      "height": 640,
+      "route": "Lobby",
+      "table_budget": 394,
+      "chat_budget": 134
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "Ronda",
+      "table_budget": 394,
+      "chat_budget": 134
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "Preview",
+      "table_budget": 394,
+      "chat_budget": 134
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "route": "Lobby",
+      "table_budget": 450,
+      "chat_budget": 218
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "route": "Ronda",
+      "table_budget": 474,
+      "chat_budget": 194
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "route": "Preview",
+      "table_budget": 470,
+      "chat_budget": 198
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "Lobby",
+      "table_budget": 450,
+      "chat_budget": 282
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "Ronda",
+      "table_budget": 490,
+      "chat_budget": 242
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "Preview",
+      "table_budget": 470,
+      "chat_budget": 262
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "route": "Lobby",
+      "table_budget": 450,
+      "chat_budget": 370
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "route": "Ronda",
+      "table_budget": 490,
+      "chat_budget": 330
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "route": "Preview",
+      "table_budget": 470,
+      "chat_budget": 350
+    }
+  ],
+  "card_wrap_model": [
+    {
+      "width": 310,
+      "height": 60,
+      "count": 1,
+      "face_width": 35
+    },
+    {
+      "width": 310,
+      "height": 60,
+      "count": 4,
+      "face_width": 35
+    },
+    {
+      "width": 310,
+      "height": 60,
+      "count": 5,
+      "face_width": 35
+    },
+    {
+      "width": 310,
+      "height": 60,
+      "count": 6,
+      "face_width": 35
+    },
+    {
+      "width": 310,
+      "height": 60,
+      "count": 7,
+      "face_width": 35
+    },
+    {
+      "width": 310,
+      "height": 60,
+      "count": 8,
+      "face_width": 34
+    },
+    {
+      "width": 310,
+      "height": 60,
+      "count": 12,
+      "face_width": 21
+    },
+    {
+      "width": 310,
+      "height": 60,
+      "count": 20,
+      "face_width": 16
+    },
+    {
+      "width": 310,
+      "height": 60,
+      "count": 36,
+      "face_width": 13
+    },
+    {
+      "width": 310,
+      "height": 90,
+      "count": 1,
+      "face_width": 54
+    },
+    {
+      "width": 310,
+      "height": 90,
+      "count": 4,
+      "face_width": 54
+    },
+    {
+      "width": 310,
+      "height": 90,
+      "count": 5,
+      "face_width": 54
+    },
+    {
+      "width": 310,
+      "height": 90,
+      "count": 6,
+      "face_width": 47
+    },
+    {
+      "width": 310,
+      "height": 90,
+      "count": 7,
+      "face_width": 40
+    },
+    {
+      "width": 310,
+      "height": 90,
+      "count": 8,
+      "face_width": 34
+    },
+    {
+      "width": 310,
+      "height": 90,
+      "count": 12,
+      "face_width": 25
+    },
+    {
+      "width": 310,
+      "height": 90,
+      "count": 20,
+      "face_width": 25
+    },
+    {
+      "width": 310,
+      "height": 90,
+      "count": 36,
+      "face_width": 16
+    },
+    {
+      "width": 350,
+      "height": 150,
+      "count": 1,
+      "face_width": 54
+    },
+    {
+      "width": 350,
+      "height": 150,
+      "count": 4,
+      "face_width": 54
+    },
+    {
+      "width": 350,
+      "height": 150,
+      "count": 5,
+      "face_width": 54
+    },
+    {
+      "width": 350,
+      "height": 150,
+      "count": 6,
+      "face_width": 54
+    },
+    {
+      "width": 350,
+      "height": 150,
+      "count": 7,
+      "face_width": 45
+    },
+    {
+      "width": 350,
+      "height": 150,
+      "count": 8,
+      "face_width": 45
+    },
+    {
+      "width": 350,
+      "height": 150,
+      "count": 12,
+      "face_width": 45
+    },
+    {
+      "width": 350,
+      "height": 150,
+      "count": 20,
+      "face_width": 30
+    },
+    {
+      "width": 350,
+      "height": 150,
+      "count": 36,
+      "face_width": 25
+    }
+  ],
+  "unity_editor_available": false,
+  "unity_compile_run": false,
+  "apk_built": false,
+  "notes": "CRC matches original RAR except intended edits. Geometry is arithmetic only, not Unity UI Toolkit rendering. No rule engine or art asset modifications."
+}

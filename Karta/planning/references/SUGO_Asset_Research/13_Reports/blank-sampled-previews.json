@@ -1,0 +1,16 @@
+[
+  {
+    "sha256": "93bd05952e1f9b9f736e25fd782cb55366a321ea77c34840813b6ccfb6a3d5df",
+    "filename": "pag_lucky_gift_package_reward.pag",
+    "format": "PAG",
+    "thumbnail": "12_Previews/93bd05952e1f9b9f736e25fd782cb55366a321ea77c34840813b6ccfb6a3d5df-composition.png",
+    "note": "Original decoded; sampled 35% still is fully transparent. Inspect original playback; native appearance unverified."
+  },
+  {
+    "sha256": "df1175cb42021292b7425f7ef3426ec1d2f362abb2cfc028a83c284ce87e5aa4",
+    "filename": "anim_tab_slider_hide.json",
+    "format": "Lottie",
+    "thumbnail": "12_Previews/df1175cb42021292b7425f7ef3426ec1d2f362abb2cfc028a83c284ce87e5aa4-composition.png",
+    "note": "Original decoded; sampled 35% still is fully transparent. Inspect original playback; native appearance unverified."
+  }
+]

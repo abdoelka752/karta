@@ -1,0 +1,252 @@
+{
+  "decoder": "UnityPy",
+  "version": "1.25.4",
+  "semantic_status": "Object structure only; no SVIP association inferred",
+  "bundles": [
+    {
+      "source": "11_Unclassified/b6abca31ad122fa0671e9464ccd2cb85891d9e9784367633bcd00025ca0d65f8/bootmodule_assets_all_7479a63b4994b0d25e1877f8adef212d.bundle",
+      "sha256": "b6abca31ad122fa0671e9464ccd2cb85891d9e9784367633bcd00025ca0d65f8",
+      "objects": [
+        {
+          "path_id": -9176779981146110767,
+          "type": "MonoScript",
+          "name": "TableSO",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/b6abca31ad122fa0671e9464ccd2cb85891d9e9784367633bcd00025ca0d65f8/-9176779981146110767.json"
+        },
+        {
+          "path_id": -132718125073599749,
+          "type": "MonoBehaviour",
+          "name": "TableSO",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/b6abca31ad122fa0671e9464ccd2cb85891d9e9784367633bcd00025ca0d65f8/-132718125073599749.json"
+        },
+        {
+          "path_id": 1,
+          "type": "AssetBundle",
+          "name": "0a6c62295d42bf37d862d95142705281.bundle",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/b6abca31ad122fa0671e9464ccd2cb85891d9e9784367633bcd00025ca0d65f8/1.json"
+        }
+      ],
+      "types": {
+        "MonoScript": 1,
+        "MonoBehaviour": 1,
+        "AssetBundle": 1
+      },
+      "errors": [],
+      "containers": [
+        "Assets/MainProgress/AddreaableResource/SOAssets/TableSO.asset"
+      ],
+      "unity_versions": [
+        "2022.3.62f2"
+      ]
+    },
+    {
+      "source": "11_Unclassified/e840836761a83b380affd0998f11be32e1fc9008e9a5a5ce451c15a460f1b46d/catalog.bundle",
+      "sha256": "e840836761a83b380affd0998f11be32e1fc9008e9a5a5ce451c15a460f1b46d",
+      "objects": [
+        {
+          "path_id": -8817377821470568745,
+          "type": "TextAsset",
+          "name": "catalog",
+          "export": "SUGO_Asset_Research/13_Reports/T065/unity/e840836761a83b380affd0998f11be32e1fc9008e9a5a5ce451c15a460f1b46d/-8817377821470568745.bin",
+          "derived_sha256": "58c91734761840da39507cd55456168e73d0041e894284a0cd1123697fe70cc0",
+          "bytes": 2220929
+        },
+        {
+          "path_id": 1,
+          "type": "AssetBundle",
+          "name": "catalog.bundle",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/e840836761a83b380affd0998f11be32e1fc9008e9a5a5ce451c15a460f1b46d/1.json"
+        }
+      ],
+      "types": {
+        "TextAsset": 1,
+        "AssetBundle": 1
+      },
+      "errors": [],
+      "containers": [
+        "Assets/AddressableAssetsData/TempCatalogFolder/catalog.json"
+      ],
+      "unity_versions": [
+        "2022.3.62f2"
+      ]
+    },
+    {
+      "source": "11_Unclassified/e164e5803e29f7663d6190d654945fe8c5b4ee5c93c357181071f1c56e086183/fontgroup_assets_notosansarabic-semibold_93e3433793cb8bc154c378bb3cde6cb0.bundle",
+      "sha256": "e164e5803e29f7663d6190d654945fe8c5b4ee5c93c357181071f1c56e086183",
+      "objects": [
+        {
+          "path_id": -9141686143609782599,
+          "type": "Font",
+          "name": "NotoSansArabic-SemiBold",
+          "font_names": [
+            "Noto Sans Arabic"
+          ],
+          "font_data_bytes": 200868,
+          "export": "SUGO_Asset_Research/13_Reports/T065/unity/e164e5803e29f7663d6190d654945fe8c5b4ee5c93c357181071f1c56e086183/-9141686143609782599.font",
+          "derived_sha256": "f518cfb3258348e30f761650c69be0e4d401a7f2951b3a5335905b524589a94c"
+        },
+        {
+          "path_id": 1,
+          "type": "AssetBundle",
+          "name": "786dbf8e59159a0951a644e1bb10caef.bundle",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/e164e5803e29f7663d6190d654945fe8c5b4ee5c93c357181071f1c56e086183/1.json"
+        },
+        {
+          "path_id": 189809921906982585,
+          "type": "Material",
+          "name": "Font Material",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/e164e5803e29f7663d6190d654945fe8c5b4ee5c93c357181071f1c56e086183/189809921906982585.json"
+        },
+        {
+          "path_id": 539167299131948729,
+          "type": "Texture2D",
+          "name": "Font Texture",
+          "dimensions": [
+            0,
+            0
+          ],
+          "embedded_bytes": 0,
+          "stream": {
+            "path": "",
+            "size": 0
+          },
+          "export_status": "Empty texture placeholder, no pixels to export"
+        }
+      ],
+      "types": {
+        "Font": 1,
+        "AssetBundle": 1,
+        "Material": 1,
+        "Texture2D": 1
+      },
+      "errors": [],
+      "containers": [
+        "Assets/Game/AddressableResource/Fonts/NotoSans/NotoSansArabic-SemiBold.ttf"
+      ],
+      "unity_versions": [
+        "2022.3.62f2"
+      ]
+    },
+    {
+      "source": "11_Unclassified/4faa79a34a0eefaa3bb2acc0b60e23c49ff742cf15024431cfcaed6220912323/fontgroup_assets_roboto-bold_b60ef715e205bc7558256c86ebd2e854.bundle",
+      "sha256": "4faa79a34a0eefaa3bb2acc0b60e23c49ff742cf15024431cfcaed6220912323",
+      "objects": [
+        {
+          "path_id": -1271337162814607525,
+          "type": "Font",
+          "name": "ROBOTO-BOLD",
+          "font_names": [
+            "Roboto"
+          ],
+          "font_data_bytes": 127744,
+          "export": "SUGO_Asset_Research/13_Reports/T065/unity/4faa79a34a0eefaa3bb2acc0b60e23c49ff742cf15024431cfcaed6220912323/-1271337162814607525.font",
+          "derived_sha256": "594d74a49e307be7cc9e1ee5f1023684e6820cf11bcc968bee590391e1ad5a5a"
+        },
+        {
+          "path_id": 1,
+          "type": "AssetBundle",
+          "name": "218c45f3f2480907c481d16de9b98718.bundle",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/4faa79a34a0eefaa3bb2acc0b60e23c49ff742cf15024431cfcaed6220912323/1.json"
+        },
+        {
+          "path_id": 4898911066945204059,
+          "type": "Material",
+          "name": "Font Material",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/4faa79a34a0eefaa3bb2acc0b60e23c49ff742cf15024431cfcaed6220912323/4898911066945204059.json"
+        },
+        {
+          "path_id": 4957990845824675675,
+          "type": "Texture2D",
+          "name": "Font Texture",
+          "dimensions": [
+            0,
+            0
+          ],
+          "embedded_bytes": 0,
+          "stream": {
+            "path": "",
+            "size": 0
+          },
+          "export_status": "Empty texture placeholder, no pixels to export"
+        }
+      ],
+      "types": {
+        "Font": 1,
+        "AssetBundle": 1,
+        "Material": 1,
+        "Texture2D": 1
+      },
+      "errors": [],
+      "containers": [
+        "Assets/Game/AddressableResource/Fonts/ToptopFont/ROBOTO-BOLD.TTF"
+      ],
+      "unity_versions": [
+        "2022.3.62f2"
+      ]
+    },
+    {
+      "source": "11_Unclassified/eb17725c6341d9db09bd2673c77a4da2ae94e9043e6b73b7b62084dded0ee813/material_f781a08eaef37f7b2b41f352468f0dd7.bundle",
+      "sha256": "eb17725c6341d9db09bd2673c77a4da2ae94e9043e6b73b7b62084dded0ee813",
+      "objects": [
+        {
+          "path_id": -6124868748139468711,
+          "type": "Material",
+          "name": "UnionBG",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/eb17725c6341d9db09bd2673c77a4da2ae94e9043e6b73b7b62084dded0ee813/-6124868748139468711.json"
+        },
+        {
+          "path_id": -4488302555424477575,
+          "type": "Material",
+          "name": "GuideMask",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/eb17725c6341d9db09bd2673c77a4da2ae94e9043e6b73b7b62084dded0ee813/-4488302555424477575.json"
+        },
+        {
+          "path_id": -2895949290234809062,
+          "type": "Material",
+          "name": "lineMat",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/eb17725c6341d9db09bd2673c77a4da2ae94e9043e6b73b7b62084dded0ee813/-2895949290234809062.json"
+        },
+        {
+          "path_id": 1,
+          "type": "AssetBundle",
+          "name": "331b0cec2e7043cef49d22a0c40f8c97.bundle",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/eb17725c6341d9db09bd2673c77a4da2ae94e9043e6b73b7b62084dded0ee813/1.json"
+        },
+        {
+          "path_id": 1715128750867707063,
+          "type": "Material",
+          "name": "UnionFlagIcon",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/eb17725c6341d9db09bd2673c77a4da2ae94e9043e6b73b7b62084dded0ee813/1715128750867707063.json"
+        },
+        {
+          "path_id": 5053163613042143896,
+          "type": "Material",
+          "name": "UnionFlag",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/eb17725c6341d9db09bd2673c77a4da2ae94e9043e6b73b7b62084dded0ee813/5053163613042143896.json"
+        },
+        {
+          "path_id": 6905878195072364746,
+          "type": "Material",
+          "name": "GuideMasked",
+          "structure": "SUGO_Asset_Research/13_Reports/T065/unity/eb17725c6341d9db09bd2673c77a4da2ae94e9043e6b73b7b62084dded0ee813/6905878195072364746.json"
+        }
+      ],
+      "types": {
+        "Material": 6,
+        "AssetBundle": 1
+      },
+      "errors": [],
+      "containers": [
+        "Assets/Game/AddressableResource/Material/GuideMask.mat",
+        "Assets/Game/AddressableResource/Material/GuideMasked.mat",
+        "Assets/Game/AddressableResource/Material/UnionBG.mat",
+        "Assets/Game/AddressableResource/Material/UnionFlag.mat",
+        "Assets/Game/AddressableResource/Material/UnionFlagIcon.mat",
+        "Assets/Game/AddressableResource/Material/lineMat.mat"
+      ],
+      "unity_versions": [
+        "2022.3.62f2"
+      ]
+    }
+  ]
+}

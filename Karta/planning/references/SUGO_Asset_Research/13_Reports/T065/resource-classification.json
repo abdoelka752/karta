@@ -1,0 +1,4277 @@
+[
+  {
+    "source_path": "11_Unclassified/b59f68ea1cff0b5fde8af291dedd756c69e08d3676434e0a2000b5b5efb03801/0000000000000000f000000000000000",
+    "source_sha256": "b59f68ea1cff0b5fde8af291dedd756c69e08d3676434e0a2000b5b5efb03801",
+    "sha256": "b59f68ea1cff0b5fde8af291dedd756c69e08d3676434e0a2000b5b5efb03801",
+    "size": 28992,
+    "header_hex": "0000000000000000000000160000000000000000000000b50000000000007140",
+    "entropy_bits_per_byte": 4.325,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/598ab232a12539cf5c7fa92698b62dd2d728cda12ab1eedc3cdce620e0e719af/077ab7a9ffd4647aaa6016afcb4f337d",
+    "source_sha256": "598ab232a12539cf5c7fa92698b62dd2d728cda12ab1eedc3cdce620e0e719af",
+    "sha256": "598ab232a12539cf5c7fa92698b62dd2d728cda12ab1eedc3cdce620e0e719af",
+    "size": 408,
+    "header_hex": "0000000000000000000000160000000000000000000000a00000000000000198",
+    "entropy_bits_per_byte": 2.6805,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/6e91fa8a327060677899fa25e816f224eb0f757e6926cff34b315d484974b623/0cfda343a5ba51947ab58f607f5ca9a5",
+    "source_sha256": "6e91fa8a327060677899fa25e816f224eb0f757e6926cff34b315d484974b623",
+    "sha256": "6e91fa8a327060677899fa25e816f224eb0f757e6926cff34b315d484974b623",
+    "size": 2864,
+    "header_hex": "0000000000000000000000160000000000000000000000550000000000000b30",
+    "entropy_bits_per_byte": 1.6812,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/04100ba368c31f9bc4a7d6cb91335b361748c29a70ef6b7c6a218abb4203a9da/10a25524b0986f9488b430e2829bbbe8",
+    "source_sha256": "04100ba368c31f9bc4a7d6cb91335b361748c29a70ef6b7c6a218abb4203a9da",
+    "sha256": "04100ba368c31f9bc4a7d6cb91335b361748c29a70ef6b7c6a218abb4203a9da",
+    "size": 1728,
+    "header_hex": "0000000000000000000000160000000000000000000002da00000000000006c0",
+    "entropy_bits_per_byte": 3.0917,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/09e8699e597ffc9ec814247b8a329c93957a2926059c9d8a07a991b54b3eb3d0/127279d577f25ac4ea17dae3782e5074",
+    "source_sha256": "09e8699e597ffc9ec814247b8a329c93957a2926059c9d8a07a991b54b3eb3d0",
+    "sha256": "09e8699e597ffc9ec814247b8a329c93957a2926059c9d8a07a991b54b3eb3d0",
+    "size": 760,
+    "header_hex": "00000000000000000000001600000000000000000000008500000000000002f8",
+    "entropy_bits_per_byte": 2.3908,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/f447dbf8e043fe51a3425e0a6d9507c2cea330eb59e34ae267044df149ee2e57/159fc50f1c2574d4ea143a010597198a",
+    "source_sha256": "f447dbf8e043fe51a3425e0a6d9507c2cea330eb59e34ae267044df149ee2e57",
+    "sha256": "f447dbf8e043fe51a3425e0a6d9507c2cea330eb59e34ae267044df149ee2e57",
+    "size": 1384,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000568",
+    "entropy_bits_per_byte": 3.4121,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/b0407b0a98eebc37bdeb374f0ad89e0180539c7b459781fa54c28632d188e064/1c87ab2ce8b8b304d98fbe9a734b1f74",
+    "source_sha256": "b0407b0a98eebc37bdeb374f0ad89e0180539c7b459781fa54c28632d188e064",
+    "sha256": "b0407b0a98eebc37bdeb374f0ad89e0180539c7b459781fa54c28632d188e064",
+    "size": 3976,
+    "header_hex": "0000000000000000000000160000000000000000000005600000000000000f88",
+    "entropy_bits_per_byte": 2.7719,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/8f0302a0d2d22fcfa88967024cc637dc7c6aeda5f95b66654f033dc717461612/20aa0923117a8a449bbe649769f6bd16",
+    "source_sha256": "8f0302a0d2d22fcfa88967024cc637dc7c6aeda5f95b66654f033dc717461612",
+    "sha256": "8f0302a0d2d22fcfa88967024cc637dc7c6aeda5f95b66654f033dc717461612",
+    "size": 5308,
+    "header_hex": "0000000000000000000000160000000000000000000006fe00000000000014bc",
+    "entropy_bits_per_byte": 2.7805,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/4ec6af5916679efab06652d781eea511b6f0e7e1b7f8d0baa2973200f0cc8759/2187241f9bab99244bfd668e9e056e25",
+    "source_sha256": "4ec6af5916679efab06652d781eea511b6f0e7e1b7f8d0baa2973200f0cc8759",
+    "sha256": "4ec6af5916679efab06652d781eea511b6f0e7e1b7f8d0baa2973200f0cc8759",
+    "size": 8176,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000001ff0",
+    "entropy_bits_per_byte": 5.246,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/388522e9c64d8ad5b66edeb2b290e37d925599bf7a7f304c0ec61f99f2ccfa2a/23dfb5d7fc5a2fb4f9a5fc00f697147f",
+    "source_sha256": "388522e9c64d8ad5b66edeb2b290e37d925599bf7a7f304c0ec61f99f2ccfa2a",
+    "sha256": "388522e9c64d8ad5b66edeb2b290e37d925599bf7a7f304c0ec61f99f2ccfa2a",
+    "size": 2144,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000860",
+    "entropy_bits_per_byte": 3.877,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/60ebeb4874b68a9b16a99cb6206b135b03a4a305c7664b80670d3f860ee064e9/298885be62621e042b5946b9c09c039d",
+    "source_sha256": "60ebeb4874b68a9b16a99cb6206b135b03a4a305c7664b80670d3f860ee064e9",
+    "sha256": "60ebeb4874b68a9b16a99cb6206b135b03a4a305c7664b80670d3f860ee064e9",
+    "size": 2660,
+    "header_hex": "0000000000000000000000160000000000000000000000550000000000000a64",
+    "entropy_bits_per_byte": 1.8581,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/efcdf62f0182d2b8cdc51d8b6df67c3726ef53a17991fbcc80351b7687c08ef3/2ac1e31ed7a70544795db2044eb915e1",
+    "source_sha256": "efcdf62f0182d2b8cdc51d8b6df67c3726ef53a17991fbcc80351b7687c08ef3",
+    "sha256": "efcdf62f0182d2b8cdc51d8b6df67c3726ef53a17991fbcc80351b7687c08ef3",
+    "size": 9680,
+    "header_hex": "00000000000000000000001600000000000000000000099400000000000025d0",
+    "entropy_bits_per_byte": 2.7571,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/7e5d636362c5206b34a3de7fcc034a747992120de9ccefbac6908a62ea282de0/2ccea1a2a1be59649956a168449bdb9f",
+    "source_sha256": "7e5d636362c5206b34a3de7fcc034a747992120de9ccefbac6908a62ea282de0",
+    "sha256": "7e5d636362c5206b34a3de7fcc034a747992120de9ccefbac6908a62ea282de0",
+    "size": 2148,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000864",
+    "entropy_bits_per_byte": 3.5085,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/4017da6bf23d2b9da616d30cccecbd663c2530752c297facbfb33855d6f12ae5/2d019437ff89b8d44949727731cd9357",
+    "source_sha256": "4017da6bf23d2b9da616d30cccecbd663c2530752c297facbfb33855d6f12ae5",
+    "sha256": "4017da6bf23d2b9da616d30cccecbd663c2530752c297facbfb33855d6f12ae5",
+    "size": 3968,
+    "header_hex": "0000000000000000000000160000000000000000000005600000000000000f80",
+    "entropy_bits_per_byte": 2.7669,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/06c4689e5ecf69b10442c9805baa2b3beb5af88d19f75e6179c0e3089cb6ad45/2fd39c3920ff82048ad7b8aac693d224",
+    "source_sha256": "06c4689e5ecf69b10442c9805baa2b3beb5af88d19f75e6179c0e3089cb6ad45",
+    "sha256": "06c4689e5ecf69b10442c9805baa2b3beb5af88d19f75e6179c0e3089cb6ad45",
+    "size": 1504,
+    "header_hex": "00000000000000000000001600000000000000000000008500000000000005e0",
+    "entropy_bits_per_byte": 3.367,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/54e79404a178770d2aaf1d2199e50589c49e1c5108be991bd2737c4f6e3d29c6/3024365d197ebaa4abedb991801f0b79",
+    "source_sha256": "54e79404a178770d2aaf1d2199e50589c49e1c5108be991bd2737c4f6e3d29c6",
+    "sha256": "54e79404a178770d2aaf1d2199e50589c49e1c5108be991bd2737c4f6e3d29c6",
+    "size": 5216,
+    "header_hex": "0000000000000000000000160000000000000000000006c40000000000001460",
+    "entropy_bits_per_byte": 2.8971,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d9213713697f138bc905beaef6d4f4c205b8001d38e5cef99d7d19f6a12d0f80/307fd4bc23452cc41bdacc036bc9e0b1",
+    "source_sha256": "d9213713697f138bc905beaef6d4f4c205b8001d38e5cef99d7d19f6a12d0f80",
+    "sha256": "d9213713697f138bc905beaef6d4f4c205b8001d38e5cef99d7d19f6a12d0f80",
+    "size": 19284,
+    "header_hex": "0000000000000000000000160000000000000000000011da0000000000004b54",
+    "entropy_bits_per_byte": 2.6089,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/36e4048b683ef49840254c98d31d974fb2d3a0edfc4cbbbd5c8eb76944d905a4/308ca70361d90ed40bcc5c69d973f7ae",
+    "source_sha256": "36e4048b683ef49840254c98d31d974fb2d3a0edfc4cbbbd5c8eb76944d905a4",
+    "sha256": "36e4048b683ef49840254c98d31d974fb2d3a0edfc4cbbbd5c8eb76944d905a4",
+    "size": 4528,
+    "header_hex": "00000000000000000000001600000000000000000000056e00000000000011b0",
+    "entropy_bits_per_byte": 3.0628,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/48771fc621d73f8b0969de6796f36cf946adbafe7a58d02fc62976ecf91adf36/3234e6770548fe841adb652f4ad4bca6",
+    "source_sha256": "48771fc621d73f8b0969de6796f36cf946adbafe7a58d02fc62976ecf91adf36",
+    "sha256": "48771fc621d73f8b0969de6796f36cf946adbafe7a58d02fc62976ecf91adf36",
+    "size": 41660,
+    "header_hex": "000000000000000000000016000000000000000000002560000000000000a2bc",
+    "entropy_bits_per_byte": 2.4442,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a0067afc1afb247501822510427d0ec7d89093b795cf1da14e84aeba6d877589/326f7c58aed965d41bf7805a782d1e44",
+    "source_sha256": "a0067afc1afb247501822510427d0ec7d89093b795cf1da14e84aeba6d877589",
+    "sha256": "a0067afc1afb247501822510427d0ec7d89093b795cf1da14e84aeba6d877589",
+    "size": 6520,
+    "header_hex": "0000000000000000000000160000000000000000000007a40000000000001978",
+    "entropy_bits_per_byte": 2.487,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/56ee0ad13b816b94b9dd9f066196d6d5bf144ef7dfbc59137cb8a7f3ba8ac21a/3422278a31f39bc4cab9304b78a09d41",
+    "source_sha256": "56ee0ad13b816b94b9dd9f066196d6d5bf144ef7dfbc59137cb8a7f3ba8ac21a",
+    "sha256": "56ee0ad13b816b94b9dd9f066196d6d5bf144ef7dfbc59137cb8a7f3ba8ac21a",
+    "size": 2132,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000854",
+    "entropy_bits_per_byte": 3.1472,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/9711c996c92ece10ef3d6649a71679f295d55ba01425f6b2fa6d5830ccd663d8/3484bf178624a77488fdf8a593f2d7a0",
+    "source_sha256": "9711c996c92ece10ef3d6649a71679f295d55ba01425f6b2fa6d5830ccd663d8",
+    "sha256": "9711c996c92ece10ef3d6649a71679f295d55ba01425f6b2fa6d5830ccd663d8",
+    "size": 25948,
+    "header_hex": "000000000000000000000016000000000000000000001bbe000000000000655c",
+    "entropy_bits_per_byte": 2.5589,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d198dfbf1be6abd16898046e888ac7a41cc4376927a628181759ab4553e87cab/35724102027368d4988847df7e923ddc",
+    "source_sha256": "d198dfbf1be6abd16898046e888ac7a41cc4376927a628181759ab4553e87cab",
+    "sha256": "d198dfbf1be6abd16898046e888ac7a41cc4376927a628181759ab4553e87cab",
+    "size": 960,
+    "header_hex": "00000000000000000000001600000000000000000000008b00000000000003c0",
+    "entropy_bits_per_byte": 3.6993,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/04992057806707c4b0b42907c838b3643128fdd25ddb89903f44b1cf3e6e2b5f/38622dccbe5c7c84782cd2c695aa3521",
+    "source_sha256": "04992057806707c4b0b42907c838b3643128fdd25ddb89903f44b1cf3e6e2b5f",
+    "sha256": "04992057806707c4b0b42907c838b3643128fdd25ddb89903f44b1cf3e6e2b5f",
+    "size": 6100,
+    "header_hex": "00000000000000000000001600000000000000000000070400000000000017d4",
+    "entropy_bits_per_byte": 2.4438,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/b83b90d9bf99a80c22fdee8ec7c39fc9c3dc0184ca02fddf18ced1856fd1e01d/38a07789c9e87004dad98c2909f58369",
+    "source_sha256": "b83b90d9bf99a80c22fdee8ec7c39fc9c3dc0184ca02fddf18ced1856fd1e01d",
+    "sha256": "b83b90d9bf99a80c22fdee8ec7c39fc9c3dc0184ca02fddf18ced1856fd1e01d",
+    "size": 2528,
+    "header_hex": "0000000000000000000000160000000000000000000003e800000000000009e0",
+    "entropy_bits_per_byte": 2.8236,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/7fcdff68ece27aa63495faab4025e0fc6bf99aa0f1b40c718209b9e07e34fe97/3967d34dc919aa04cac871bbf2ebce4b",
+    "source_sha256": "7fcdff68ece27aa63495faab4025e0fc6bf99aa0f1b40c718209b9e07e34fe97",
+    "sha256": "7fcdff68ece27aa63495faab4025e0fc6bf99aa0f1b40c718209b9e07e34fe97",
+    "size": 11136,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000002b80",
+    "entropy_bits_per_byte": 4.7198,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/5b74c24ee99547d7a3d4b36368d382f9ef80611fffdee7480b5b4c10c84ceba5/3f5b5dff67a942289a9defa416b206f3",
+    "source_sha256": "5b74c24ee99547d7a3d4b36368d382f9ef80611fffdee7480b5b4c10c84ceba5",
+    "sha256": "5b74c24ee99547d7a3d4b36368d382f9ef80611fffdee7480b5b4c10c84ceba5",
+    "size": 752,
+    "header_hex": "0000000000000000000000160000000000000000000001ae00000000000002f0",
+    "entropy_bits_per_byte": 3.6177,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/449edfa284dd57a9e7199b37e046218b7be79b4582379500649a7ffb5125b179/408ed745743f47f46ac11b71f96cf1a4",
+    "source_sha256": "449edfa284dd57a9e7199b37e046218b7be79b4582379500649a7ffb5125b179",
+    "sha256": "449edfa284dd57a9e7199b37e046218b7be79b4582379500649a7ffb5125b179",
+    "size": 5716,
+    "header_hex": "0000000000000000000000160000000000000000000007560000000000001654",
+    "entropy_bits_per_byte": 2.8264,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/b56ebe0e5325b7da7d9dd11ac856a09a22d93d2f8be0c24f81164fbcd3f76228/449919ad070ed5f428b1698571eee16d",
+    "source_sha256": "b56ebe0e5325b7da7d9dd11ac856a09a22d93d2f8be0c24f81164fbcd3f76228",
+    "sha256": "b56ebe0e5325b7da7d9dd11ac856a09a22d93d2f8be0c24f81164fbcd3f76228",
+    "size": 1160,
+    "header_hex": "0000000000000000000000160000000000000000000000c10000000000000488",
+    "entropy_bits_per_byte": 3.6274,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d9d6396241be4beab51b4dfad5170508d2ebdb50d56667732451f60a24871807/48ee5588255d30d4e93c3d7627144a7c",
+    "source_sha256": "d9d6396241be4beab51b4dfad5170508d2ebdb50d56667732451f60a24871807",
+    "sha256": "d9d6396241be4beab51b4dfad5170508d2ebdb50d56667732451f60a24871807",
+    "size": 2224,
+    "header_hex": "00000000000000000000001600000000000000000000008500000000000008b0",
+    "entropy_bits_per_byte": 3.0012,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/f1ffdd637f9272ae6fc872ab213e3655856b13fc67a5122149947a99af6619cf/48fb043c850cadc4a883b53785e14c6e",
+    "source_sha256": "f1ffdd637f9272ae6fc872ab213e3655856b13fc67a5122149947a99af6619cf",
+    "sha256": "f1ffdd637f9272ae6fc872ab213e3655856b13fc67a5122149947a99af6619cf",
+    "size": 3904,
+    "header_hex": "0000000000000000000000160000000000000000000003920000000000000f40",
+    "entropy_bits_per_byte": 2.9647,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/e560b8d689dada5752e9f326faa81e6a9e2a1f91b3cd2f42e441dc3c0f52223a/4a8c35e6c2782f145a2598c874369a08",
+    "source_sha256": "e560b8d689dada5752e9f326faa81e6a9e2a1f91b3cd2f42e441dc3c0f52223a",
+    "sha256": "e560b8d689dada5752e9f326faa81e6a9e2a1f91b3cd2f42e441dc3c0f52223a",
+    "size": 9920,
+    "header_hex": "00000000000000000000001600000000000000000000099400000000000026c0",
+    "entropy_bits_per_byte": 2.8205,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/cc18ccd5e4cac1b874d84436c945c197b34a2800ab0f9c6af691259cc5c02814/4ab4b12cc27424017a8c183829e23d01",
+    "source_sha256": "cc18ccd5e4cac1b874d84436c945c197b34a2800ab0f9c6af691259cc5c02814",
+    "sha256": "cc18ccd5e4cac1b874d84436c945c197b34a2800ab0f9c6af691259cc5c02814",
+    "size": 9688,
+    "header_hex": "0000000000000000000000160000000000000000000000f100000000000025d8",
+    "entropy_bits_per_byte": 4.7097,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/8c144fca6abd7417507d54e0616b5458b7838ab426e780cc50d340e5aff84fd2/4c110ad198b0a65458270ceac7690ce5",
+    "source_sha256": "8c144fca6abd7417507d54e0616b5458b7838ab426e780cc50d340e5aff84fd2",
+    "sha256": "8c144fca6abd7417507d54e0616b5458b7838ab426e780cc50d340e5aff84fd2",
+    "size": 640,
+    "header_hex": "0000000000000000000000160000000000000000000000d60000000000000280",
+    "entropy_bits_per_byte": 3.5907,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d440fe1309e2d6dcf33f7960d4637f974a1a3b3676a616e79334f27a31d23061/4c4e45778d3c5f29c-",
+    "source_sha256": "d440fe1309e2d6dcf33f7960d4637f974a1a3b3676a616e79334f27a31d23061",
+    "sha256": "d440fe1309e2d6dcf33f7960d4637f974a1a3b3676a616e79334f27a31d23061",
+    "size": 7084,
+    "header_hex": "6a6176612f696f2f53657269616c697a61626c6546b9794e6ccfab51aa75efec",
+    "entropy_bits_per_byte": 7.9742,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xb9 in position 21: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/813fdee8114db33ec3450e79416e424a2afef02c3b74ccc6e666ee6103a6b4a1/4e46f78eb6d69074d9b4fe427bb2f1a2",
+    "source_sha256": "813fdee8114db33ec3450e79416e424a2afef02c3b74ccc6e666ee6103a6b4a1",
+    "sha256": "813fdee8114db33ec3450e79416e424a2afef02c3b74ccc6e666ee6103a6b4a1",
+    "size": 21298,
+    "header_hex": "0000000000000000000000160000000000000000000000ea0000000000005332",
+    "entropy_bits_per_byte": 6.6472,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 10389,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/c7c48312434c740b38850910d50bb1535dd696ac53471ac8320b1a225cf1e664/4ea5932536416924bab8eb9b5bab3874",
+    "source_sha256": "c7c48312434c740b38850910d50bb1535dd696ac53471ac8320b1a225cf1e664",
+    "sha256": "c7c48312434c740b38850910d50bb1535dd696ac53471ac8320b1a225cf1e664",
+    "size": 3648,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000e40",
+    "entropy_bits_per_byte": 3.9914,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a58f7d4c8ae28be8a9391dadbdbd4a74abd4a8bb1093359a479431057df552f1/5088d0220f0c4df439cf06c5c270eacb",
+    "source_sha256": "a58f7d4c8ae28be8a9391dadbdbd4a74abd4a8bb1093359a479431057df552f1",
+    "sha256": "a58f7d4c8ae28be8a9391dadbdbd4a74abd4a8bb1093359a479431057df552f1",
+    "size": 2832,
+    "header_hex": "0000000000000000000000160000000000000000000003ba0000000000000b10",
+    "entropy_bits_per_byte": 2.8374,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/ba0ee428a5693071e3ac7f8c389b8f02f71675983a51729f6bf4a378c910f75c/5165863976d4445e1b75220aad7465d6",
+    "source_sha256": "ba0ee428a5693071e3ac7f8c389b8f02f71675983a51729f6bf4a378c910f75c",
+    "sha256": "ba0ee428a5693071e3ac7f8c389b8f02f71675983a51729f6bf4a378c910f75c",
+    "size": 492,
+    "header_hex": "0000000000000000000000160000000000000000000000a000000000000001ec",
+    "entropy_bits_per_byte": 2.402,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/52313f312899325ae5d79555a632adee0a4833d81024bdf10c8ac872f6ea54e0/534e3ec14cd78434b8676eec8a7fd9ba",
+    "source_sha256": "52313f312899325ae5d79555a632adee0a4833d81024bdf10c8ac872f6ea54e0",
+    "sha256": "52313f312899325ae5d79555a632adee0a4833d81024bdf10c8ac872f6ea54e0",
+    "size": 5488,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000001570",
+    "entropy_bits_per_byte": 5.9266,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/0dd9ee7d98569871b817edc752e331a7eb5f228b619650ed7628f98da77cafe5/54b8502585d246249bd1f7540a8bf2b9",
+    "source_sha256": "0dd9ee7d98569871b817edc752e331a7eb5f228b619650ed7628f98da77cafe5",
+    "sha256": "0dd9ee7d98569871b817edc752e331a7eb5f228b619650ed7628f98da77cafe5",
+    "size": 2932,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000b74",
+    "entropy_bits_per_byte": 3.6304,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a001301ce130e4e2a20feb47e3b939f2c3c2fe4a9805d5141f8e681e637d7724/54dcbf94ddefe604898e059992c2f974",
+    "source_sha256": "a001301ce130e4e2a20feb47e3b939f2c3c2fe4a9805d5141f8e681e637d7724",
+    "sha256": "a001301ce130e4e2a20feb47e3b939f2c3c2fe4a9805d5141f8e681e637d7724",
+    "size": 2468,
+    "header_hex": "00000000000000000000001600000000000000000000037000000000000009a4",
+    "entropy_bits_per_byte": 3.5389,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/bf1f0f1c73f8d12cf4a619cd9447186dc48b67a3ab6e873263bd2a151265cf94/677c9fb41b6c7e14199885b0b31740ee",
+    "source_sha256": "bf1f0f1c73f8d12cf4a619cd9447186dc48b67a3ab6e873263bd2a151265cf94",
+    "sha256": "bf1f0f1c73f8d12cf4a619cd9447186dc48b67a3ab6e873263bd2a151265cf94",
+    "size": 20238,
+    "header_hex": "0000000000000000000000160000000000000000000000ea0000000000004f0e",
+    "entropy_bits_per_byte": 6.716,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d522fa6f57611da76de427c0b5e70538bc24894ce6bad3a29d947e46d2c6c229/68e6db2ebdc24f95958faec2be5558d6",
+    "source_sha256": "d522fa6f57611da76de427c0b5e70538bc24894ce6bad3a29d947e46d2c6c229",
+    "sha256": "d522fa6f57611da76de427c0b5e70538bc24894ce6bad3a29d947e46d2c6c229",
+    "size": 17584,
+    "header_hex": "00000000000000000000001600000000000000000000008b00000000000044b0",
+    "entropy_bits_per_byte": 5.6963,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a62b46c0fee1d8911cb73b139af1909899d92d5c7905fc39f472de5d52254f4b/6fe1234e2b04b2e44b33619147d02408",
+    "source_sha256": "a62b46c0fee1d8911cb73b139af1909899d92d5c7905fc39f472de5d52254f4b",
+    "sha256": "a62b46c0fee1d8911cb73b139af1909899d92d5c7905fc39f472de5d52254f4b",
+    "size": 8840,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000002288",
+    "entropy_bits_per_byte": 2.9193,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/df43fb1d895ed937840b7c5594d3950567ccc437fa9e31b56d50dec0dcc9bc65/718657b6be420a6498b0f091c199a215",
+    "source_sha256": "df43fb1d895ed937840b7c5594d3950567ccc437fa9e31b56d50dec0dcc9bc65",
+    "sha256": "df43fb1d895ed937840b7c5594d3950567ccc437fa9e31b56d50dec0dcc9bc65",
+    "size": 90766,
+    "header_hex": "0000000000000000000000160000000000000000000000ea000000000001628e",
+    "entropy_bits_per_byte": 7.0845,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/499cb66e1f88bacd94258209887d65953decbc02c07bdbcfcee13dfd9646276f/72f587d74eb73bb4789dd3f6f10b3600",
+    "source_sha256": "499cb66e1f88bacd94258209887d65953decbc02c07bdbcfcee13dfd9646276f",
+    "sha256": "499cb66e1f88bacd94258209887d65953decbc02c07bdbcfcee13dfd9646276f",
+    "size": 24188,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000005e7c",
+    "entropy_bits_per_byte": 4.8818,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/8649c9acdc3cd54c57b4e3c72f2793fd689828bc729ff253befc2b5943e9e31c/74a5091d8707f334b9a5c31ef71a64ba",
+    "source_sha256": "8649c9acdc3cd54c57b4e3c72f2793fd689828bc729ff253befc2b5943e9e31c",
+    "sha256": "8649c9acdc3cd54c57b4e3c72f2793fd689828bc729ff253befc2b5943e9e31c",
+    "size": 81898,
+    "header_hex": "0000000000000000000000160000000000000000000000ea0000000000013fea",
+    "entropy_bits_per_byte": 4.5288,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/355e44be6b91054f9d0fb9806e026cd4bcf1085a688c5d35cc2870f2c6539b02/76eac9450dc776147b628586aac2b0d0",
+    "source_sha256": "355e44be6b91054f9d0fb9806e026cd4bcf1085a688c5d35cc2870f2c6539b02",
+    "sha256": "355e44be6b91054f9d0fb9806e026cd4bcf1085a688c5d35cc2870f2c6539b02",
+    "size": 3608,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000e18",
+    "entropy_bits_per_byte": 3.9642,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a4019ba85011ee860940ba8a1ad20289694b40ce649dd6236dc58dafd821c1b6/77c185820dd1a464eac89cae3abccddf",
+    "source_sha256": "a4019ba85011ee860940ba8a1ad20289694b40ce649dd6236dc58dafd821c1b6",
+    "sha256": "a4019ba85011ee860940ba8a1ad20289694b40ce649dd6236dc58dafd821c1b6",
+    "size": 9448,
+    "header_hex": "000000000000000000000016000000000000000000000a1400000000000024e8",
+    "entropy_bits_per_byte": 2.2807,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/7a2157a13da73b20393d6ae6ea10f2194a9bf691dd420f832abe00bae7b5ccc9/7a0568d5e3330b84687e307992be3030",
+    "source_sha256": "7a2157a13da73b20393d6ae6ea10f2194a9bf691dd420f832abe00bae7b5ccc9",
+    "sha256": "7a2157a13da73b20393d6ae6ea10f2194a9bf691dd420f832abe00bae7b5ccc9",
+    "size": 876,
+    "header_hex": "000000000000000000000016000000000000000000000085000000000000036c",
+    "entropy_bits_per_byte": 2.9337,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a585d7ceccafe8fd2d1fb69fd997f5790f4cb55f70f500fbff87e040ce3a2a98/7c78b588b2e1f7c4a86ca4a985cf6e4a",
+    "source_sha256": "a585d7ceccafe8fd2d1fb69fd997f5790f4cb55f70f500fbff87e040ce3a2a98",
+    "sha256": "a585d7ceccafe8fd2d1fb69fd997f5790f4cb55f70f500fbff87e040ce3a2a98",
+    "size": 77344,
+    "header_hex": "000000000000000000000016000000000000000000003c340000000000012e20",
+    "entropy_bits_per_byte": 2.2903,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/8a2c00a2595171628fc693d5f6cd18be5cba01ae6bdd8c1c8b33d9c81c3227b9/7fc48b80b4a0a4b72a4385cc92473c82",
+    "source_sha256": "8a2c00a2595171628fc693d5f6cd18be5cba01ae6bdd8c1c8b33d9c81c3227b9",
+    "sha256": "8a2c00a2595171628fc693d5f6cd18be5cba01ae6bdd8c1c8b33d9c81c3227b9",
+    "size": 299662,
+    "header_hex": "0000000000000000000000160000000000000000000000ea000000000004928e",
+    "entropy_bits_per_byte": 6.8368,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 183068,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/789e2108793d0ee468b98151b668d9a25cd689980e245e270a84211ad0d76f53/82977a2793246bcb-",
+    "source_sha256": "789e2108793d0ee468b98151b668d9a25cd689980e245e270a84211ad0d76f53",
+    "sha256": "789e2108793d0ee468b98151b668d9a25cd689980e245e270a84211ad0d76f53",
+    "size": 13840,
+    "header_hex": "6a6176612f6c616e672f4f626a65637447c7c1fd32c383f9ef3ff9e06677ac57",
+    "entropy_bits_per_byte": 7.9868,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xc7 in position 17: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 4394,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a8baa9a118e9639b98d624754c26bad8b11f56858cb0371aba9a7dacca431c1c/8778e6b26b51c6a4999b94d7cacd8b5d",
+    "source_sha256": "a8baa9a118e9639b98d624754c26bad8b11f56858cb0371aba9a7dacca431c1c",
+    "sha256": "a8baa9a118e9639b98d624754c26bad8b11f56858cb0371aba9a7dacca431c1c",
+    "size": 1600,
+    "header_hex": "00000000000000000000001600000000000000000000023e0000000000000640",
+    "entropy_bits_per_byte": 2.7131,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/746077762687515d7b7ffb3303f6c8868a305d05cf0029746ab043aeaf6807e5/879b44b39edb0fc46897c1a117413e5a",
+    "source_sha256": "746077762687515d7b7ffb3303f6c8868a305d05cf0029746ab043aeaf6807e5",
+    "sha256": "746077762687515d7b7ffb3303f6c8868a305d05cf0029746ab043aeaf6807e5",
+    "size": 4764,
+    "header_hex": "0000000000000000000000160000000000000000000005ca000000000000129c",
+    "entropy_bits_per_byte": 2.8566,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/e4f8e85f38bde4c8dad8903a3d5ee52cf1866423e723e4f5c4d267a468bdae19/8b93e13a01362424a89df66b813b3403",
+    "source_sha256": "e4f8e85f38bde4c8dad8903a3d5ee52cf1866423e723e4f5c4d267a468bdae19",
+    "sha256": "e4f8e85f38bde4c8dad8903a3d5ee52cf1866423e723e4f5c4d267a468bdae19",
+    "size": 1356,
+    "header_hex": "000000000000000000000016000000000000000000000085000000000000054c",
+    "entropy_bits_per_byte": 3.6832,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/eb260578fe381fb2e49442b83450e27f8bef72a9564f2b6490c20c2fc24318ae/8ccc360b0ed61e54ba5d8fa329ca8988",
+    "source_sha256": "eb260578fe381fb2e49442b83450e27f8bef72a9564f2b6490c20c2fc24318ae",
+    "sha256": "eb260578fe381fb2e49442b83450e27f8bef72a9564f2b6490c20c2fc24318ae",
+    "size": 3008,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000bc0",
+    "entropy_bits_per_byte": 4.1165,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/dc6d0d94d5ec825399dfb42bc33f3ecbae05a0be4ab934f1041a5db2e919396c/94afea5f242d72547979595ba963f335",
+    "source_sha256": "dc6d0d94d5ec825399dfb42bc33f3ecbae05a0be4ab934f1041a5db2e919396c",
+    "sha256": "dc6d0d94d5ec825399dfb42bc33f3ecbae05a0be4ab934f1041a5db2e919396c",
+    "size": 7748,
+    "header_hex": "0000000000000000000000160000000000000000000008ac0000000000001e44",
+    "entropy_bits_per_byte": 2.3929,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/bf51e6ffa66a4c6b19c8ec0cea8b81312a7a92b33ff3ea1327d5264214d1f7b6/9662640d4260c9a4d926c7de03e6609e",
+    "source_sha256": "bf51e6ffa66a4c6b19c8ec0cea8b81312a7a92b33ff3ea1327d5264214d1f7b6",
+    "sha256": "bf51e6ffa66a4c6b19c8ec0cea8b81312a7a92b33ff3ea1327d5264214d1f7b6",
+    "size": 2516,
+    "header_hex": "00000000000000000000001600000000000000000000008500000000000009d4",
+    "entropy_bits_per_byte": 3.5851,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/db878ff2f51914110a5086c7780a49c234f449fd1bf7f1f221ce5fe502589160/988db55689193434fb0b3b89538f978f",
+    "source_sha256": "db878ff2f51914110a5086c7780a49c234f449fd1bf7f1f221ce5fe502589160",
+    "sha256": "db878ff2f51914110a5086c7780a49c234f449fd1bf7f1f221ce5fe502589160",
+    "size": 3704,
+    "header_hex": "0000000000000000000000160000000000000000000003920000000000000e78",
+    "entropy_bits_per_byte": 2.6982,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/1d2ae29697e1395ba717e33d094083ded4d824dcd311bfecb6d4bb5c5c87cc57/9e09b8950236048448238f4c0963f3ad",
+    "source_sha256": "1d2ae29697e1395ba717e33d094083ded4d824dcd311bfecb6d4bb5c5c87cc57",
+    "sha256": "1d2ae29697e1395ba717e33d094083ded4d824dcd311bfecb6d4bb5c5c87cc57",
+    "size": 440,
+    "header_hex": "0000000000000000000000160000000000000000000000d600000000000001b8",
+    "entropy_bits_per_byte": 3.6624,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/f00f25644a628e738c155f493d072af143f253cbf99f08bf4829cbe5d4f4351c/BCLjoy_200.emd",
+    "source_sha256": "f00f25644a628e738c155f493d072af143f253cbf99f08bf4829cbe5d4f4351c",
+    "sha256": "f00f25644a628e738c155f493d072af143f253cbf99f08bf4829cbe5d4f4351c",
+    "size": 17916,
+    "header_hex": "000302a04200c900000000000000006400000000031700000001000312504200",
+    "entropy_bits_per_byte": 6.3608,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xa0 in position 3: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d31213e4f25ff8b21781e786fd89cede5917ef9b3fbe50bdf55d483af136eded/BCLlefteyeclosed_200.emd",
+    "source_sha256": "d31213e4f25ff8b21781e786fd89cede5917ef9b3fbe50bdf55d483af136eded",
+    "sha256": "d31213e4f25ff8b21781e786fd89cede5917ef9b3fbe50bdf55d483af136eded",
+    "size": 8630,
+    "header_hex": "000302a04200c900000000000000006400000000031700000001000312504200",
+    "entropy_bits_per_byte": 6.0569,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xa0 in position 3: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/63ca0bd838e51977489adadb80a0be016c5aa0b7b690fbc389a0645aaccfe4ff/BCLrighteyeclosed_200.emd",
+    "source_sha256": "63ca0bd838e51977489adadb80a0be016c5aa0b7b690fbc389a0645aaccfe4ff",
+    "sha256": "63ca0bd838e51977489adadb80a0be016c5aa0b7b690fbc389a0645aaccfe4ff",
+    "size": 8655,
+    "header_hex": "000302a04200c900000000000000006400000000031700000001000312504200",
+    "entropy_bits_per_byte": 6.0339,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xa0 in position 3: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/0ed5c85282f940d14a5723a6c0af05f9c2abd4e930c3c4f0be5a07236d374111/LMprec_600.emd",
+    "source_sha256": "0ed5c85282f940d14a5723a6c0af05f9c2abd4e930c3c4f0be5a07236d374111",
+    "sha256": "0ed5c85282f940d14a5723a6c0af05f9c2abd4e930c3c4f0be5a07236d374111",
+    "size": 1078354,
+    "header_hex": "000314f04100c9000000580200000067000000000003170000000100030af042",
+    "entropy_bits_per_byte": 6.6241,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xf0 in position 3: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "JPEG",
+        "offset": 414120,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/f0adb04d7b21b4d9889932a62f0eff127eedb27d2f85342a90144153ca0b81b1/MFT_fssd_accgray.pb",
+    "source_sha256": "f0adb04d7b21b4d9889932a62f0eff127eedb27d2f85342a90144153ca0b81b1",
+    "sha256": "f0adb04d7b21b4d9889932a62f0eff127eedb27d2f85342a90144153ca0b81b1",
+    "size": 793,
+    "header_hex": "2d000080bf62c0010a110de0f39fc015f65d4bc01d2fa31cc020000a110d200c",
+    "entropy_bits_per_byte": 5.2631,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0x80 in position 3: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/0943425df1b350e0c58a7be668be1f942eac338c198e1a4f16859ca3e1227f45/MFT_fssd_fastgray.pb",
+    "source_sha256": "0943425df1b350e0c58a7be668be1f942eac338c198e1a4f16859ca3e1227f45",
+    "sha256": "0943425df1b350e0c58a7be668be1f942eac338c198e1a4f16859ca3e1227f45",
+    "size": 792,
+    "header_hex": "2d000080bf62bf010a110de0f39fc015f65d4bc01d2fa31cc020000a110d200c",
+    "entropy_bits_per_byte": 5.2666,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0x80 in position 3: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/6dcd6c2f4801a1794e411cdb12b6b1bd7b5a7aef53076b4d5d80a838da3493a5/M_SenseME_FaceOcclusion_p_1.0.7.1.model",
+    "source_sha256": "6dcd6c2f4801a1794e411cdb12b6b1bd7b5a7aef53076b4d5d80a838da3493a5",
+    "sha256": "6dcd6c2f4801a1794e411cdb12b6b1bd7b5a7aef53076b4d5d80a838da3493a5",
+    "size": 624912,
+    "header_hex": "535445460088090056455203000000005592ef5d19ea575477ad8bdbaac6255f",
+    "entropy_bits_per_byte": 7.9997,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0x88 in position 5: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 48938,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 67968,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 202744,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 243426,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 253937,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 559283,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 617621,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 623928,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/147b7207c34b7e6f38a078cb3db2c097bdd2bfc81ac923371480fe98d43c733c/M_SenseME_Face_Extra_Advanced_Template_p_2.2.1.model",
+    "source_sha256": "147b7207c34b7e6f38a078cb3db2c097bdd2bfc81ac923371480fe98d43c733c",
+    "sha256": "147b7207c34b7e6f38a078cb3db2c097bdd2bfc81ac923371480fe98d43c733c",
+    "size": 4464912,
+    "header_hex": "53544546002044005645520300000000a9af7a4a00f738383d6ddd96528af10b",
+    "entropy_bits_per_byte": 7.9998,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xa9 in position 16: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 9350,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 84643,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 96810,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 116035,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 189003,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 306675,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 378258,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 443691,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/8c097d3aa0456057c4e1d30ec62da2e01a310f8293887a07a995fd44ca3f3e74/M_SenseME_Face_Video_Template_p_4.0.0.model",
+    "source_sha256": "8c097d3aa0456057c4e1d30ec62da2e01a310f8293887a07a995fd44ca3f3e74",
+    "sha256": "8c097d3aa0456057c4e1d30ec62da2e01a310f8293887a07a995fd44ca3f3e74",
+    "size": 2713872,
+    "header_hex": "5354454600682900564552030000000058046ac03978e5df64dbddc6605864ac",
+    "entropy_bits_per_byte": 7.9999,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xc0 in position 19: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 19423,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 103381,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 136918,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 191462,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 271783,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 345927,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 556851,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 643372,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/c92f0c11d504c453114059e0401ad2924e031f5caa1c43086254bdd104e140d7/M_SenseME_Hand_p_7.2.0.model",
+    "source_sha256": "c92f0c11d504c453114059e0401ad2924e031f5caa1c43086254bdd104e140d7",
+    "sha256": "c92f0c11d504c453114059e0401ad2924e031f5caa1c43086254bdd104e140d7",
+    "size": 2375952,
+    "header_hex": "535445460040240056455203000000009b560292953492bd9e2934b1478fc70e",
+    "entropy_bits_per_byte": 7.9999,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0x9b in position 16: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 65754,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 224729,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 333681,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 563253,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 689569,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 696919,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 711066,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 790193,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/f9b11ca1a2f6e21d714f46585b7fa6d19b11b9fd2530a0de4b6d839cafebbc01/M_SenseME_MouthOcclusion_p_1.4.0.model",
+    "source_sha256": "f9b11ca1a2f6e21d714f46585b7fa6d19b11b9fd2530a0de4b6d839cafebbc01",
+    "sha256": "f9b11ca1a2f6e21d714f46585b7fa6d19b11b9fd2530a0de4b6d839cafebbc01",
+    "size": 276752,
+    "header_hex": "5354454600380400564552030000000047d033087afc12e8b452741d4da1e189",
+    "entropy_bits_per_byte": 7.9994,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xd0 in position 17: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 7625,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 10210,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 62647,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 84996,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 94492,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 218495,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/223219c1f8d0b6c913a9e8359d548087559ae5bded3b2605184c4a50905a6997/M_SenseME_Segment_Figure_p_4.14.1.1.model",
+    "source_sha256": "223219c1f8d0b6c913a9e8359d548087559ae5bded3b2605184c4a50905a6997",
+    "sha256": "223219c1f8d0b6c913a9e8359d548087559ae5bded3b2605184c4a50905a6997",
+    "size": 676112,
+    "header_hex": "5354454600500a0056455203000000000c2be192c0f21c1e76fa1e873fe54962",
+    "entropy_bits_per_byte": 7.9998,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xe1 in position 18: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 48817,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 143109,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 294293,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 472685,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 516437,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 558163,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 650982,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 667388,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/5893177d7451b6dd7144c6ddfacbc9c90a5f6bc6c4373ebd7ab4ef2758a78196/M_SenseME_Segment_Hair_p_4.4.0.model",
+    "source_sha256": "5893177d7451b6dd7144c6ddfacbc9c90a5f6bc6c4373ebd7ab4ef2758a78196",
+    "sha256": "5893177d7451b6dd7144c6ddfacbc9c90a5f6bc6c4373ebd7ab4ef2758a78196",
+    "size": 645392,
+    "header_hex": "5354454600d809005645520300000000b6b688d6f5dc22264820cefc00bb8b08",
+    "entropy_bits_per_byte": 7.9997,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xd8 in position 5: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 89651,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 286054,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 334311,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 510886,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 521667,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 523476,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/c0e66d500e0d7b82a278fed2fed8398ecf574a91de06fbc7cf547b7e86aefcbc/SenseME.lic",
+    "source_sha256": "c0e66d500e0d7b82a278fed2fed8398ecf574a91de06fbc7cf547b7e86aefcbc",
+    "sha256": "c0e66d500e0d7b82a278fed2fed8398ecf574a91de06fbc7cf547b7e86aefcbc",
+    "size": 6575,
+    "header_hex": "2323232323232323232323232323232323232323232323232323232323232323",
+    "entropy_bits_per_byte": 6.0482,
+    "category": "unknown",
+    "reason": "No validated format; entropy alone is not encryption evidence",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/98a7950ec6de3242c2e190dfa630188dfa32511a125542b94baa952d1c757d49/System.Data.dll-resources.dat",
+    "source_sha256": "98a7950ec6de3242c2e190dfa630188dfa32511a125542b94baa952d1c757d49",
+    "sha256": "98a7950ec6de3242c2e190dfa630188dfa32511a125542b94baa952d1c757d49",
+    "size": 93718,
+    "header_hex": "3100000001000000e16d01002500000053797374656d2e446174612e53716c43",
+    "entropy_bits_per_byte": 5.1096,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xe1 in position 8: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/7c33aa707bc3fdc83991b81a97d6fc622b140762a767300f08f616c2c0a91255/System.Drawing.dll-resources.dat",
+    "source_sha256": "7c33aa707bc3fdc83991b81a97d6fc622b140762a767300f08f616c2c0a91255",
+    "sha256": "7c33aa707bc3fdc83991b81a97d6fc622b140762a767300f08f616c2c0a91255",
+    "size": 25453,
+    "header_hex": "7500000006000000be100000080000004d6f6e6f2e69636fbe1000000f000000",
+    "entropy_bits_per_byte": 5.0757,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xbe in position 8: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/083bf5a4a333148192786eb28600bbcfc338af97f351c189d31ffd8d54f59aed/a097b58da8de2bf4cb593d05feca1d98",
+    "source_sha256": "083bf5a4a333148192786eb28600bbcfc338af97f351c189d31ffd8d54f59aed",
+    "sha256": "083bf5a4a333148192786eb28600bbcfc338af97f351c189d31ffd8d54f59aed",
+    "size": 1228,
+    "header_hex": "00000000000000000000001600000000000000000000008500000000000004cc",
+    "entropy_bits_per_byte": 4.1249,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/9da442d79c7e24286943d00cd3a8632694d985814e0251c9cdab2f1683a2da96/a0c7ffb7676bd694192d1a9b3f8d20bd",
+    "source_sha256": "9da442d79c7e24286943d00cd3a8632694d985814e0251c9cdab2f1683a2da96",
+    "sha256": "9da442d79c7e24286943d00cd3a8632694d985814e0251c9cdab2f1683a2da96",
+    "size": 2744,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000ab8",
+    "entropy_bits_per_byte": 2.6349,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/2d13ea126f96c340609f7ab74900d1502dc8970e9d0aacf8375c14e64119164c/a0d7355cd1bbc6c44b68f572bb8c2722",
+    "source_sha256": "2d13ea126f96c340609f7ab74900d1502dc8970e9d0aacf8375c14e64119164c",
+    "sha256": "2d13ea126f96c340609f7ab74900d1502dc8970e9d0aacf8375c14e64119164c",
+    "size": 2736,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000ab0",
+    "entropy_bits_per_byte": 2.3346,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a5f28ecba4da9392fe97efb94faa8287ff4cbc1c7d5e57e44a7b054ebd4c0a18/a2148203dd960814ca5db0c293ceda35",
+    "source_sha256": "a5f28ecba4da9392fe97efb94faa8287ff4cbc1c7d5e57e44a7b054ebd4c0a18",
+    "sha256": "a5f28ecba4da9392fe97efb94faa8287ff4cbc1c7d5e57e44a7b054ebd4c0a18",
+    "size": 1600,
+    "header_hex": "00000000000000000000001600000000000000000000023e0000000000000640",
+    "entropy_bits_per_byte": 2.6443,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/c2d4ad8a9a2af1bf3b6eac3af50cd70030dd8c117651a2c92bc630e49b07667b/a674720496c1ed248a5b7ea3e22a11fd",
+    "source_sha256": "c2d4ad8a9a2af1bf3b6eac3af50cd70030dd8c117651a2c92bc630e49b07667b",
+    "sha256": "c2d4ad8a9a2af1bf3b6eac3af50cd70030dd8c117651a2c92bc630e49b07667b",
+    "size": 884,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000374",
+    "entropy_bits_per_byte": 2.9944,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a97d3310d143137301e77cf4b252bc2ba695982db2800ce0a0c1a1931f5df633/a87cfaef648f17c41b568e842e068c51",
+    "source_sha256": "a97d3310d143137301e77cf4b252bc2ba695982db2800ce0a0c1a1931f5df633",
+    "sha256": "a97d3310d143137301e77cf4b252bc2ba695982db2800ce0a0c1a1931f5df633",
+    "size": 1592,
+    "header_hex": "00000000000000000000001600000000000000000000023e0000000000000638",
+    "entropy_bits_per_byte": 2.6449,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/35324525788cde6936c77495f77fc59dc74e874328f52c555f6b7c20c51d94b7/a8d613b67f373cd4285c6d5b0a7f163c",
+    "source_sha256": "35324525788cde6936c77495f77fc59dc74e874328f52c555f6b7c20c51d94b7",
+    "sha256": "35324525788cde6936c77495f77fc59dc74e874328f52c555f6b7c20c51d94b7",
+    "size": 2180,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000884",
+    "entropy_bits_per_byte": 5.0231,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/5236451dba37d559c7e1a1f2b275f45aaef1affbd19d82500498098e63b5de10/abd74791d32aafa4c9ca4f20145cd14c",
+    "source_sha256": "5236451dba37d559c7e1a1f2b275f45aaef1affbd19d82500498098e63b5de10",
+    "sha256": "5236451dba37d559c7e1a1f2b275f45aaef1affbd19d82500498098e63b5de10",
+    "size": 53752,
+    "header_hex": "0000000000000000000000160000000000000000000031b1000000000000d1f8",
+    "entropy_bits_per_byte": 2.5376,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/669c17b9a8da18c0143ddd168eb7f5f70b9d3e6370f9b50eabfd0c6170ccc15d/ad83bc56407925d44a77a5bd01cd6783",
+    "source_sha256": "669c17b9a8da18c0143ddd168eb7f5f70b9d3e6370f9b50eabfd0c6170ccc15d",
+    "sha256": "669c17b9a8da18c0143ddd168eb7f5f70b9d3e6370f9b50eabfd0c6170ccc15d",
+    "size": 3712,
+    "header_hex": "0000000000000000000000160000000000000000000003920000000000000e80",
+    "entropy_bits_per_byte": 2.6879,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d85cf9f64f5669883d62c1afaf11507297f5e3089103de24fc1e4db740621841/ae00bb75e0cd5b04b8fe7fb4ab662629",
+    "source_sha256": "d85cf9f64f5669883d62c1afaf11507297f5e3089103de24fc1e4db740621841",
+    "sha256": "d85cf9f64f5669883d62c1afaf11507297f5e3089103de24fc1e4db740621841",
+    "size": 5808,
+    "header_hex": "00000000000000000000001600000000000000000000048200000000000016b0",
+    "entropy_bits_per_byte": 2.9449,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/1b7553d71c60959b133bcd1899e2160ed06d75ee63ff765bc24a515b32198bc9/av_call_hangup.mp3",
+    "source_sha256": "1b7553d71c60959b133bcd1899e2160ed06d75ee63ff765bc24a515b32198bc9",
+    "sha256": "1b7553d71c60959b133bcd1899e2160ed06d75ee63ff765bc24a515b32198bc9",
+    "size": 7776,
+    "header_hex": "49443304000000000023545353450000000f0000034c61766635382e34312e31",
+    "entropy_bits_per_byte": 5.3618,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 45: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/477c5f5a9ee28dcbdd69e4f568c9234e299ca6e74a8a7f5d2a2e9ff2370bd059/av_call_ring.mp3",
+    "source_sha256": "477c5f5a9ee28dcbdd69e4f568c9234e299ca6e74a8a7f5d2a2e9ff2370bd059",
+    "sha256": "477c5f5a9ee28dcbdd69e4f568c9234e299ca6e74a8a7f5d2a2e9ff2370bd059",
+    "size": 123342,
+    "header_hex": "49443304000000000023545353450000000f0000034c61766635392e32372e31",
+    "entropy_bits_per_byte": 7.7703,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 45: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 3918,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 43591,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 52216,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/1b7d76659783ea155b516896c21ae8920ad798ef7551f8b768a645ed8f6cc656/b07075cb163d9b8489a1ee90ce068409",
+    "source_sha256": "1b7d76659783ea155b516896c21ae8920ad798ef7551f8b768a645ed8f6cc656",
+    "sha256": "1b7d76659783ea155b516896c21ae8920ad798ef7551f8b768a645ed8f6cc656",
+    "size": 3028,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000bd4",
+    "entropy_bits_per_byte": 3.9024,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/9460d58ad6779be26601b8dbb92f8c5f81033924c6e420321556b0ad1c5b2fec/b1590655e6ace004e936321c0d535ad7",
+    "source_sha256": "9460d58ad6779be26601b8dbb92f8c5f81033924c6e420321556b0ad1c5b2fec",
+    "sha256": "9460d58ad6779be26601b8dbb92f8c5f81033924c6e420321556b0ad1c5b2fec",
+    "size": 2488,
+    "header_hex": "00000000000000000000001600000000000000000000008500000000000009b8",
+    "entropy_bits_per_byte": 3.708,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/983e9f067873609c3e89e508648ba8c22fb03e97c9e6720ffcaa6fbfcd89613c/b1e14a36132e86c4a86149b6ecbe53f4",
+    "source_sha256": "983e9f067873609c3e89e508648ba8c22fb03e97c9e6720ffcaa6fbfcd89613c",
+    "sha256": "983e9f067873609c3e89e508648ba8c22fb03e97c9e6720ffcaa6fbfcd89613c",
+    "size": 6092,
+    "header_hex": "0000000000000000000000160000000000000000000008ea00000000000017cc",
+    "entropy_bits_per_byte": 2.9173,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/c95cba833ee120bc9a179b4d3d23967c1bb07f7eed4a6a7838fbc57cb61409ab/b2da6b27df236b144b3516ed8e7d36ac",
+    "source_sha256": "c95cba833ee120bc9a179b4d3d23967c1bb07f7eed4a6a7838fbc57cb61409ab",
+    "sha256": "c95cba833ee120bc9a179b4d3d23967c1bb07f7eed4a6a7838fbc57cb61409ab",
+    "size": 1628,
+    "header_hex": "00000000000000000000001600000000000000000000023e000000000000065c",
+    "entropy_bits_per_byte": 2.6355,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/563843c79fe32696b19f8f24d6f092f8c524e73a564d984656d2098f0947e3ea/b32f9ca33474ad44999aa3570c7f42ee",
+    "source_sha256": "563843c79fe32696b19f8f24d6f092f8c524e73a564d984656d2098f0947e3ea",
+    "sha256": "563843c79fe32696b19f8f24d6f092f8c524e73a564d984656d2098f0947e3ea",
+    "size": 4052,
+    "header_hex": "00000000000000000000001600000000000000000000053a0000000000000fd4",
+    "entropy_bits_per_byte": 2.8168,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/87372e0319e306da65b7950a43194dc1949ace5d8c070ed53a8c3f84834c7cd9/b346b2a2df1d290438be3287b6419408",
+    "source_sha256": "87372e0319e306da65b7950a43194dc1949ace5d8c070ed53a8c3f84834c7cd9",
+    "sha256": "87372e0319e306da65b7950a43194dc1949ace5d8c070ed53a8c3f84834c7cd9",
+    "size": 872,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000368",
+    "entropy_bits_per_byte": 2.9289,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/783a7ce8f8732fda4479d887ed70fec9eaf668b7d3d53c84a1655b6c9b591b4d/b375b5741c9234f4c8e08b2f4c81e15d",
+    "source_sha256": "783a7ce8f8732fda4479d887ed70fec9eaf668b7d3d53c84a1655b6c9b591b4d",
+    "sha256": "783a7ce8f8732fda4479d887ed70fec9eaf668b7d3d53c84a1655b6c9b591b4d",
+    "size": 8084,
+    "header_hex": "000000000000000000000016000000000000000000000a140000000000001f94",
+    "entropy_bits_per_byte": 2.9205,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/122518ba2c4257f3188392a03d57a3d0bcc72adaf168ec6d58098230be8d1b07/b5b46026463fb334bb8a3b95b303b224",
+    "source_sha256": "122518ba2c4257f3188392a03d57a3d0bcc72adaf168ec6d58098230be8d1b07",
+    "sha256": "122518ba2c4257f3188392a03d57a3d0bcc72adaf168ec6d58098230be8d1b07",
+    "size": 3928,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000f58",
+    "entropy_bits_per_byte": 4.2293,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d36c6fa1c3186ba3190094f933f07164eb51915e07cbc14e713260b894886fa2/b69c9e0b4f478f94a8b015db733dc6f7",
+    "source_sha256": "d36c6fa1c3186ba3190094f933f07164eb51915e07cbc14e713260b894886fa2",
+    "sha256": "d36c6fa1c3186ba3190094f933f07164eb51915e07cbc14e713260b894886fa2",
+    "size": 2888,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000b48",
+    "entropy_bits_per_byte": 4.6752,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/ba8c7df95414661e7097f6fd0be67df6184333d3503f23b2409285eca8a907b3/baseline.prof",
+    "source_sha256": "ba8c7df95414661e7097f6fd0be67df6184333d3503f23b2409285eca8a907b3",
+    "sha256": "ba8c7df95414661e7097f6fd0be67df6184333d3503f23b2409285eca8a907b3",
+    "size": 4865,
+    "header_hex": "70726f0030313000082b1b0200f01200007801ed9d797055d51dc7cf7db97909",
+    "entropy_bits_per_byte": 7.7857,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xf0 in position 13: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/11bbd3bb234cda95653d89ba11b4c2887aca2dc7bca93acdb993dfe8510b09f1/baseline.profm",
+    "source_sha256": "11bbd3bb234cda95653d89ba11b4c2887aca2dc7bca93acdb993dfe8510b09f1",
+    "sha256": "11bbd3bb234cda95653d89ba11b4c2887aca2dc7bca93acdb993dfe8510b09f1",
+    "size": 544,
+    "header_hex": "70726d003030320008006d0400000e020000780175533d6f1341107db7bb7717",
+    "entropy_bits_per_byte": 7.5706,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xb7 in position 28: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/9c2e5251c554b4bd891081fe5c94b494391c52136fe0e5ff7c6b3252c8eccd5f/bb4f9efb6ebc3b84cae1ddbccbd53c6f",
+    "source_sha256": "9c2e5251c554b4bd891081fe5c94b494391c52136fe0e5ff7c6b3252c8eccd5f",
+    "sha256": "9c2e5251c554b4bd891081fe5c94b494391c52136fe0e5ff7c6b3252c8eccd5f",
+    "size": 49424,
+    "header_hex": "000000000000000000000016000000000000000000002fc8000000000000c110",
+    "entropy_bits_per_byte": 2.513,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/82e167678ee9661309eaf6ef634c9f8854bff29738f1965df7ef536b33ddc3eb/bf3001d52880d2342a654b878fdae9d5",
+    "source_sha256": "82e167678ee9661309eaf6ef634c9f8854bff29738f1965df7ef536b33ddc3eb",
+    "sha256": "82e167678ee9661309eaf6ef634c9f8854bff29738f1965df7ef536b33ddc3eb",
+    "size": 5668,
+    "header_hex": "0000000000000000000000160000000000000000000006720000000000001624",
+    "entropy_bits_per_byte": 2.8996,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/4f25cc142e96b5f21b3236d2166c2e662920681f1d23942d2510e98c8af6ecdc/blazeface.tfl",
+    "source_sha256": "4f25cc142e96b5f21b3236d2166c2e662920681f1d23942d2510e98c8af6ecdc",
+    "sha256": "4f25cc142e96b5f21b3236d2166c2e662920681f1d23942d2510e98c8af6ecdc",
+    "size": 347928,
+    "header_hex": "1800000054464c3310001c00040008000c001000140018001000000003000000",
+    "entropy_bits_per_byte": 7.4674,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0x98 in position 32: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 30832,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 220900,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 281784,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/7e189607b9b7ec1432224802180147fa920622337fe7d232c5a898941e9e7e84/boot.config",
+    "source_sha256": "7e189607b9b7ec1432224802180147fa920622337fe7d232c5a898941e9e7e84",
+    "sha256": "7e189607b9b7ec1432224802180147fa920622337fe7d232c5a898941e9e7e84",
+    "size": 171,
+    "header_hex": "776169742d666f722d6e61746976652d64656275676765723d300a6864722d64",
+    "entropy_bits_per_byte": 4.8883,
+    "category": "unknown",
+    "reason": "No validated format; entropy alone is not encryption evidence",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/b29fc5e14d2e7aca9d4d9cb62e733084fc93cee6dffca8ca3012cd768f3be6f2/c00f61f0f69828745b7ef9145737e260",
+    "source_sha256": "b29fc5e14d2e7aca9d4d9cb62e733084fc93cee6dffca8ca3012cd768f3be6f2",
+    "sha256": "b29fc5e14d2e7aca9d4d9cb62e733084fc93cee6dffca8ca3012cd768f3be6f2",
+    "size": 5572,
+    "header_hex": "00000000000000000000001600000000000000000000064800000000000015c4",
+    "entropy_bits_per_byte": 2.8242,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/2645168ee4d9070159f2a18919455d3a059a256883f7a62a73706da259acfccc/c3059d02b0eb1694bb1ed7bf533a17c3",
+    "source_sha256": "2645168ee4d9070159f2a18919455d3a059a256883f7a62a73706da259acfccc",
+    "sha256": "2645168ee4d9070159f2a18919455d3a059a256883f7a62a73706da259acfccc",
+    "size": 2176,
+    "header_hex": "0000000000000000000000160000000000000000000003a20000000000000880",
+    "entropy_bits_per_byte": 3.1776,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/40f94a9de1a6d3b852bdb79c63c472db1308ddb6c1c41e3dc001cc04c88e25ef/c41005c129ba4d66911b75229fd70b45",
+    "source_sha256": "40f94a9de1a6d3b852bdb79c63c472db1308ddb6c1c41e3dc001cc04c88e25ef",
+    "sha256": "40f94a9de1a6d3b852bdb79c63c472db1308ddb6c1c41e3dc001cc04c88e25ef",
+    "size": 3720,
+    "header_hex": "0000000000000000000000160000000000000000000001060000000000000e88",
+    "entropy_bits_per_byte": 3.1484,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/009909babf9a6669d568e9336593a36068a2221b8c2943a9a994bc933965fcc5/c8c5aa399662c664f81eda4f07e56ad2",
+    "source_sha256": "009909babf9a6669d568e9336593a36068a2221b8c2943a9a994bc933965fcc5",
+    "sha256": "009909babf9a6669d568e9336593a36068a2221b8c2943a9a994bc933965fcc5",
+    "size": 33032,
+    "header_hex": "000000000000000000000016000000000000000000001f160000000000008108",
+    "entropy_bits_per_byte": 2.5349,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/85420b318f9f6eca19375f811cf37aa952b3b7ff03f93462a4d8b0956100f8dd/ca27eb96a4f0c4145a479ad3e29790a2",
+    "source_sha256": "85420b318f9f6eca19375f811cf37aa952b3b7ff03f93462a4d8b0956100f8dd",
+    "sha256": "85420b318f9f6eca19375f811cf37aa952b3b7ff03f93462a4d8b0956100f8dd",
+    "size": 1364,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000554",
+    "entropy_bits_per_byte": 4.5011,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/7d1931ba4717d964d0476aadf0f7cff0904f8c8fafe06e87c3cacda4041bd275/ca3e294656861a64b8aeeb9f916da0a9",
+    "source_sha256": "7d1931ba4717d964d0476aadf0f7cff0904f8c8fafe06e87c3cacda4041bd275",
+    "sha256": "7d1931ba4717d964d0476aadf0f7cff0904f8c8fafe06e87c3cacda4041bd275",
+    "size": 964,
+    "header_hex": "0000000000000000000000160000000000000000000001e000000000000003c4",
+    "entropy_bits_per_byte": 3.351,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/572f8196202e31de8acd7c7211375f7ec704ca2a16435514cc58a3b105f0aa4c/cdfb48dd49c2d7a4d9f8805cd96e0241",
+    "source_sha256": "572f8196202e31de8acd7c7211375f7ec704ca2a16435514cc58a3b105f0aa4c",
+    "sha256": "572f8196202e31de8acd7c7211375f7ec704ca2a16435514cc58a3b105f0aa4c",
+    "size": 8276,
+    "header_hex": "00000000000000000000001600000000000000000000061c0000000000002054",
+    "entropy_bits_per_byte": 3.9483,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/feabaaecc05bc9eb1de67702c37c5bd77256a6fe8ac3af8afe7b87271933bf24/ce347ad101f41ee4ab5c3fbc0ea447db",
+    "source_sha256": "feabaaecc05bc9eb1de67702c37c5bd77256a6fe8ac3af8afe7b87271933bf24",
+    "sha256": "feabaaecc05bc9eb1de67702c37c5bd77256a6fe8ac3af8afe7b87271933bf24",
+    "size": 2828,
+    "header_hex": "0000000000000000000000160000000000000000000003ba0000000000000b0c",
+    "entropy_bits_per_byte": 2.8295,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a848e5aabf86e2eef91fc3505a44c8da830440ae0d81253ecea6b29932fb16eb/cf6cbdd672089a84796e55a21fed1cbe",
+    "source_sha256": "a848e5aabf86e2eef91fc3505a44c8da830440ae0d81253ecea6b29932fb16eb",
+    "sha256": "a848e5aabf86e2eef91fc3505a44c8da830440ae0d81253ecea6b29932fb16eb",
+    "size": 6224,
+    "header_hex": "0000000000000000000000160000000000000000000007400000000000001850",
+    "entropy_bits_per_byte": 4.9089,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/35efbbd64f8f19d2ab0c4e1a6b16f6ea81eb277ba25ca83eb71c2f21d3557255/cf81c85f95fe47e1a27f6ae460cf182c",
+    "source_sha256": "35efbbd64f8f19d2ab0c4e1a6b16f6ea81eb277ba25ca83eb71c2f21d3557255",
+    "sha256": "35efbbd64f8f19d2ab0c4e1a6b16f6ea81eb277ba25ca83eb71c2f21d3557255",
+    "size": 8140,
+    "header_hex": "0000000000000000000000160000000000000000000000550000000000001fcc",
+    "entropy_bits_per_byte": 5.4453,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/e46d2d91fc704d0779fd412ff408c004cdfaf862f81cb7eecd249521c0d49f7a/com_android_billingclient_heterodyne_info",
+    "source_sha256": "e46d2d91fc704d0779fd412ff408c004cdfaf862f81cb7eecd249521c0d49f7a",
+    "sha256": "e46d2d91fc704d0779fd412ff408c004cdfaf862f81cb7eecd249521c0d49f7a",
+    "size": 46,
+    "header_hex": "0a19636f6d2e616e64726f69642e62696c6c696e67636c69656e74120d0a0b08",
+    "entropy_bits_per_byte": 4.8222,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xa7 in position 32: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/49e31804de6a48859bf2cc1658173ef3d6affb885b939c542e991586096b1cad/com_android_billingclient_registration_info.binarypb",
+    "source_sha256": "49e31804de6a48859bf2cc1658173ef3d6affb885b939c542e991586096b1cad",
+    "sha256": "49e31804de6a48859bf2cc1658173ef3d6affb885b939c542e991586096b1cad",
+    "size": 56,
+    "header_hex": "0a19636f6d2e616e64726f69642e62696c6c696e67636c69656e741a14504c41",
+    "entropy_bits_per_byte": 4.9098,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0x80 in position 53: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/84160bc0c4a749517e62f93cb2c68ab8ff49de571f70eb6d160254ca9a0789c0/contours.tfl",
+    "source_sha256": "84160bc0c4a749517e62f93cb2c68ab8ff49de571f70eb6d160254ca9a0789c0",
+    "sha256": "84160bc0c4a749517e62f93cb2c68ab8ff49de571f70eb6d160254ca9a0789c0",
+    "size": 1124144,
+    "header_hex": "1800000054464c3310001c00040008000c001000140018001000000003000000",
+    "entropy_bits_per_byte": 7.4272,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xbc in position 32: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 145025,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 233745,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 255816,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 267500,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 322621,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 524901,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 730169,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 778073,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/865e815d1ff36f1a2f74ee536d50894cde856b74c6054b4364a51e59f98b0b87/country_phone_prefix.json",
+    "source_sha256": "865e815d1ff36f1a2f74ee536d50894cde856b74c6054b4364a51e59f98b0b87",
+    "sha256": "865e815d1ff36f1a2f74ee536d50894cde856b74c6054b4364a51e59f98b0b87",
+    "size": 17783,
+    "header_hex": "5b7b0a09226e616d655f656e223a202241666768616e697374616e222c0a0922",
+    "entropy_bits_per_byte": 5.0425,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xd8 in position 46: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/503e37ad379e39a05bd254f5955e4980d0720aa1d287202171e44e2ded49b5a1/d1b72323dad76bc4da0da6c26f3dbc2f",
+    "source_sha256": "503e37ad379e39a05bd254f5955e4980d0720aa1d287202171e44e2ded49b5a1",
+    "sha256": "503e37ad379e39a05bd254f5955e4980d0720aa1d287202171e44e2ded49b5a1",
+    "size": 2892,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000b4c",
+    "entropy_bits_per_byte": 4.4755,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/c5b1c03f6c5e0f85b89267bea6a3301ad4fcbaf7461887351d48f16c44d706a8/d30366e803724014382b48500f16271c",
+    "source_sha256": "c5b1c03f6c5e0f85b89267bea6a3301ad4fcbaf7461887351d48f16c44d706a8",
+    "sha256": "c5b1c03f6c5e0f85b89267bea6a3301ad4fcbaf7461887351d48f16c44d706a8",
+    "size": 448,
+    "header_hex": "0000000000000000000000160000000000000000000000d600000000000001c0",
+    "entropy_bits_per_byte": 3.6835,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/295956e6a3de2e2a3999513196d4d9a70759cb0c622c1f415c9b0728a59747e7/d3770aaa3bbd8384aabab9ddd383e21e",
+    "source_sha256": "295956e6a3de2e2a3999513196d4d9a70759cb0c622c1f415c9b0728a59747e7",
+    "sha256": "295956e6a3de2e2a3999513196d4d9a70759cb0c622c1f415c9b0728a59747e7",
+    "size": 2376,
+    "header_hex": "0000000000000000000000160000000000000000000003380000000000000948",
+    "entropy_bits_per_byte": 2.6198,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/b355d6c49096f37f5766f647cc59b3c0bbba954ee626a6fc2e2275919988929d/d47f009476100f545971a81ede14c750",
+    "source_sha256": "b355d6c49096f37f5766f647cc59b3c0bbba954ee626a6fc2e2275919988929d",
+    "sha256": "b355d6c49096f37f5766f647cc59b3c0bbba954ee626a6fc2e2275919988929d",
+    "size": 9000,
+    "header_hex": "0000000000000000000000160000000000000000000009b40000000000002328",
+    "entropy_bits_per_byte": 2.3181,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/dc67061a7e651fc1c0fb01183df8f796f3c910af0eea2c15b47e08b92e425485/d49e78756811bfa4aafb8b6535417991",
+    "source_sha256": "dc67061a7e651fc1c0fb01183df8f796f3c910af0eea2c15b47e08b92e425485",
+    "sha256": "dc67061a7e651fc1c0fb01183df8f796f3c910af0eea2c15b47e08b92e425485",
+    "size": 848,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000350",
+    "entropy_bits_per_byte": 2.6847,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/af375f2241a80e771058fd6b4a3f8fad9bcef6de5a40e8baf0f5d5ecde039efe/d82c1b31c7e74239bff1220585707d2b",
+    "source_sha256": "af375f2241a80e771058fd6b4a3f8fad9bcef6de5a40e8baf0f5d5ecde039efe",
+    "sha256": "af375f2241a80e771058fd6b4a3f8fad9bcef6de5a40e8baf0f5d5ecde039efe",
+    "size": 280,
+    "header_hex": "0000000000000000000000160000000000000000000000550000000000000118",
+    "entropy_bits_per_byte": 4.4107,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/057c3317b5d53e4f03340f272a7912e902f0ef930cc7d65f4de54cbeca273bdd/d866070c81c4ea749b60d2854567cea1",
+    "source_sha256": "057c3317b5d53e4f03340f272a7912e902f0ef930cc7d65f4de54cbeca273bdd",
+    "sha256": "057c3317b5d53e4f03340f272a7912e902f0ef930cc7d65f4de54cbeca273bdd",
+    "size": 5024,
+    "header_hex": "00000000000000000000001600000000000000000000066200000000000013a0",
+    "entropy_bits_per_byte": 2.9901,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/9992384d46a66738b2e80cbb28c16f3df5a587f62b60f4693989ada9732aeeb8/d8c744701b43c864b88e7f8144e19bc5",
+    "source_sha256": "9992384d46a66738b2e80cbb28c16f3df5a587f62b60f4693989ada9732aeeb8",
+    "sha256": "9992384d46a66738b2e80cbb28c16f3df5a587f62b60f4693989ada9732aeeb8",
+    "size": 5480,
+    "header_hex": "0000000000000000000000160000000000000000000004820000000000001568",
+    "entropy_bits_per_byte": 2.6553,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/2cc31bbe5a9a0be1cd4b460b113e255e9650d6008fee41e42947afd3c8e47075/da07703fcc09f8d4799221050659bd55",
+    "source_sha256": "2cc31bbe5a9a0be1cd4b460b113e255e9650d6008fee41e42947afd3c8e47075",
+    "sha256": "2cc31bbe5a9a0be1cd4b460b113e255e9650d6008fee41e42947afd3c8e47075",
+    "size": 4408,
+    "header_hex": "0000000000000000000000160000000000000000000000550000000000001138",
+    "entropy_bits_per_byte": 4.7065,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/85cf155918c4d2796a3f1f8ca9e1878e365ea6569067779f344159c1fddfe4d8/da25ac839bf60420da600c54b4350142",
+    "source_sha256": "85cf155918c4d2796a3f1f8ca9e1878e365ea6569067779f344159c1fddfe4d8",
+    "sha256": "85cf155918c4d2796a3f1f8ca9e1878e365ea6569067779f344159c1fddfe4d8",
+    "size": 1063248,
+    "header_hex": "00000000000000000000001600000000000000000000016c0000000000103950",
+    "entropy_bits_per_byte": 2.6705,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/4a75e713abba657bae9cfe916e73297a5bf17058bf942dff29d52dca21b86b95/daa46a58178a6ad41ae1ddc2dc7f856d",
+    "source_sha256": "4a75e713abba657bae9cfe916e73297a5bf17058bf942dff29d52dca21b86b95",
+    "sha256": "4a75e713abba657bae9cfe916e73297a5bf17058bf942dff29d52dca21b86b95",
+    "size": 12968,
+    "header_hex": "000000000000000000000016000000000000000000000c6c00000000000032a8",
+    "entropy_bits_per_byte": 2.6228,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/c2082656e33df1476a8364f3df56a11caff74dc8620b5a30dd9a143c046625ba/db8aec58b7ce99443a1c4f5cd4d9e408",
+    "source_sha256": "c2082656e33df1476a8364f3df56a11caff74dc8620b5a30dd9a143c046625ba",
+    "sha256": "c2082656e33df1476a8364f3df56a11caff74dc8620b5a30dd9a143c046625ba",
+    "size": 21158,
+    "header_hex": "0000000000000000000000160000000000000000000000ea00000000000052a6",
+    "entropy_bits_per_byte": 6.5804,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/76ed4ff8327b10f2dec50ef1f2ec6423045ec6b2d86d824b731b85389019e49e/dc0f88987826e6e48b1fe9c7c2b53a53",
+    "source_sha256": "76ed4ff8327b10f2dec50ef1f2ec6423045ec6b2d86d824b731b85389019e49e",
+    "sha256": "76ed4ff8327b10f2dec50ef1f2ec6423045ec6b2d86d824b731b85389019e49e",
+    "size": 1592,
+    "header_hex": "00000000000000000000001600000000000000000000023e0000000000000638",
+    "entropy_bits_per_byte": 2.6303,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/34c98596d77cd281abb6dc861af7428f4837c59d6ff326626312452e26641861/dcb585e30175cfe4a-",
+    "source_sha256": "34c98596d77cd281abb6dc861af7428f4837c59d6ff326626312452e26641861",
+    "sha256": "34c98596d77cd281abb6dc861af7428f4837c59d6ff326626312452e26641861",
+    "size": 7544,
+    "header_hex": "6a6176612f6c616e672f4f626a656374f88b31b327be87a2aec4fcdfd6a0ab3c",
+    "entropy_bits_per_byte": 7.9768,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xf8 in position 16: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/752364113332bd1c3d0f98d71638d492cedd4f3fe53e6411803ca4b85f7b50ce/dff6bf51d54250840bdef2ca8260c146",
+    "source_sha256": "752364113332bd1c3d0f98d71638d492cedd4f3fe53e6411803ca4b85f7b50ce",
+    "sha256": "752364113332bd1c3d0f98d71638d492cedd4f3fe53e6411803ca4b85f7b50ce",
+    "size": 20158,
+    "header_hex": "0000000000000000000000160000000000000000000000ea0000000000004ebe",
+    "entropy_bits_per_byte": 6.4819,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/b3e166a7123d3c4039af2e2fa0dcd09dbc479a3ea026503862e87a34a4ab2815/e11d486ec67959544b6425209045f6c7",
+    "source_sha256": "b3e166a7123d3c4039af2e2fa0dcd09dbc479a3ea026503862e87a34a4ab2815",
+    "sha256": "b3e166a7123d3c4039af2e2fa0dcd09dbc479a3ea026503862e87a34a4ab2815",
+    "size": 2556,
+    "header_hex": "00000000000000000000001600000000000000000000005500000000000009fc",
+    "entropy_bits_per_byte": 1.52,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/e5c8303ad52e4cc7ff44f992805b038eb152ad5c7b9d1f6dd6b1ec5acc346279/e574103baba252a409527f51a20b3a29",
+    "source_sha256": "e5c8303ad52e4cc7ff44f992805b038eb152ad5c7b9d1f6dd6b1ec5acc346279",
+    "sha256": "e5c8303ad52e4cc7ff44f992805b038eb152ad5c7b9d1f6dd6b1ec5acc346279",
+    "size": 300,
+    "header_hex": "000000000000000000000016000000000000000000000085000000000000012c",
+    "entropy_bits_per_byte": 2.4737,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/ff31b1a574f148f44fc3e9ad0e4add1c2d1a8176e2df326f644ac35583562d61/e9d93abdefcb7f16d-",
+    "source_sha256": "ff31b1a574f148f44fc3e9ad0e4add1c2d1a8176e2df326f644ac35583562d61",
+    "sha256": "ff31b1a574f148f44fc3e9ad0e4add1c2d1a8176e2df326f644ac35583562d61",
+    "size": 4020,
+    "header_hex": "6a6176612f696f2f53657269616c697a61626c65f8c6d36ad23799b8129a7b58",
+    "entropy_bits_per_byte": 7.9567,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xf8 in position 20: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/c10465cd8f1bc364408090f1e06a985c32b362b28a6d2905ae2adfafc92a1ea1/ec8340b6e7293114da3d567338dc8e9f",
+    "source_sha256": "c10465cd8f1bc364408090f1e06a985c32b362b28a6d2905ae2adfafc92a1ea1",
+    "sha256": "c10465cd8f1bc364408090f1e06a985c32b362b28a6d2905ae2adfafc92a1ea1",
+    "size": 196,
+    "header_hex": "00000000000000000000001600000000000000000000005500000000000000c4",
+    "entropy_bits_per_byte": 2.3198,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/f81afab5ff763be45fde26b8ba5da3a094d5409aa5ee1fb053e4de83c83f4478/email_usual_domain.json",
+    "source_sha256": "f81afab5ff763be45fde26b8ba5da3a094d5409aa5ee1fb053e4de83c83f4478",
+    "sha256": "f81afab5ff763be45fde26b8ba5da3a094d5409aa5ee1fb053e4de83c83f4478",
+    "size": 250,
+    "header_hex": "5b0d202022407961686f6f2e636f6d222c0d20202240676d61696c2e636f6d22",
+    "entropy_bits_per_byte": 4.1708,
+    "category": "unknown",
+    "reason": "No validated format; entropy alone is not encryption evidence",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/6a12bbce71ed86a30318c7a3e756f8b896dea52b0b968c562d88084b08680747/f22bcc84a5f4a1944b075a2c4ac71493",
+    "source_sha256": "6a12bbce71ed86a30318c7a3e756f8b896dea52b0b968c562d88084b08680747",
+    "sha256": "6a12bbce71ed86a30318c7a3e756f8b896dea52b0b968c562d88084b08680747",
+    "size": 5804,
+    "header_hex": "00000000000000000000001600000000000000000000048200000000000016ac",
+    "entropy_bits_per_byte": 2.9469,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/4daca32a362d88158ec9d3e3afddc7e203916c7e1eddc8a4ea9f2cba9e4b29ba/f38fe2ab9831b6c4c9c90aef8dabcb69",
+    "source_sha256": "4daca32a362d88158ec9d3e3afddc7e203916c7e1eddc8a4ea9f2cba9e4b29ba",
+    "sha256": "4daca32a362d88158ec9d3e3afddc7e203916c7e1eddc8a4ea9f2cba9e4b29ba",
+    "size": 8972,
+    "header_hex": "000000000000000000000016000000000000000000000b3a000000000000230c",
+    "entropy_bits_per_byte": 2.8802,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/5333c3f1b6ae85944c36f6d059cb8d600bdd872cfc35b44a4e9f362a957ec75d/f6b1a0fe75d5009449cf55ae76220e2b",
+    "source_sha256": "5333c3f1b6ae85944c36f6d059cb8d600bdd872cfc35b44a4e9f362a957ec75d",
+    "sha256": "5333c3f1b6ae85944c36f6d059cb8d600bdd872cfc35b44a4e9f362a957ec75d",
+    "size": 1896,
+    "header_hex": "0000000000000000000000160000000000000000000003700000000000000768",
+    "entropy_bits_per_byte": 3.2935,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/00bc6129c7b78c8026ee2f2cde84f2fd168d4a3bcad2a763a255e296dede9e5d/f6ce33b91f6ffe54cadacbf4bb112440",
+    "source_sha256": "00bc6129c7b78c8026ee2f2cde84f2fd168d4a3bcad2a763a255e296dede9e5d",
+    "sha256": "00bc6129c7b78c8026ee2f2cde84f2fd168d4a3bcad2a763a255e296dede9e5d",
+    "size": 2060,
+    "header_hex": "0000000000000000000000160000000000000000000002c4000000000000080c",
+    "entropy_bits_per_byte": 3.3253,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/6d5a6a448b711544825ad60fe83fa1f1157a6588500faf1cbce0ed848d4f2a22/f7f5e36797cf0c1408561665c67b179b",
+    "source_sha256": "6d5a6a448b711544825ad60fe83fa1f1157a6588500faf1cbce0ed848d4f2a22",
+    "sha256": "6d5a6a448b711544825ad60fe83fa1f1157a6588500faf1cbce0ed848d4f2a22",
+    "size": 964,
+    "header_hex": "0000000000000000000000160000000000000000000001e000000000000003c4",
+    "entropy_bits_per_byte": 3.3485,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/dcd34ccb8b75ce743b21d7d3fa0d3f28ce0e980c16274409a933e83c623de08e/f952c082cb03451daed3ee968ac6c63e",
+    "source_sha256": "dcd34ccb8b75ce743b21d7d3fa0d3f28ce0e980c16274409a933e83c623de08e",
+    "sha256": "dcd34ccb8b75ce743b21d7d3fa0d3f28ce0e980c16274409a933e83c623de08e",
+    "size": 2460,
+    "header_hex": "0000000000000000000000160000000000000000000000a0000000000000099c",
+    "entropy_bits_per_byte": 3.0338,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/0e1fc6198c98e51ab2228771b8120a0c3d440faceb9eb06d9bc1d1cceaafd646/fa4a3dea13d28344a8bcc77a1a7e2fcf",
+    "source_sha256": "0e1fc6198c98e51ab2228771b8120a0c3d440faceb9eb06d9bc1d1cceaafd646",
+    "sha256": "0e1fc6198c98e51ab2228771b8120a0c3d440faceb9eb06d9bc1d1cceaafd646",
+    "size": 1104,
+    "header_hex": "0000000000000000000000160000000000000000000000850000000000000450",
+    "entropy_bits_per_byte": 3.1517,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a4f33680e688e700022addd2e32d3ba93d82e1f1c878ca733e803c50dd9deaff/fade42e8bc714b018fac513c043d323b",
+    "source_sha256": "a4f33680e688e700022addd2e32d3ba93d82e1f1c878ca733e803c50dd9deaff",
+    "sha256": "a4f33680e688e700022addd2e32d3ba93d82e1f1c878ca733e803c50dd9deaff",
+    "size": 460,
+    "header_hex": "00000000000000000000001600000000000000000000005500000000000001cc",
+    "entropy_bits_per_byte": 5.0046,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/4dcec644b126e81422eb6187ff86548d73159c3c101b322d9d3bf5b2e19ce598/fe393ace9b354375a9cb14cdbbc28be4",
+    "source_sha256": "4dcec644b126e81422eb6187ff86548d73159c3c101b322d9d3bf5b2e19ce598",
+    "sha256": "4dcec644b126e81422eb6187ff86548d73159c3c101b322d9d3bf5b2e19ce598",
+    "size": 13444,
+    "header_hex": "0000000000000000000000160000000000000000000000550000000000003484",
+    "entropy_bits_per_byte": 5.6947,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/071cd0374317a13d4257386045a89c4d858255082e3b7447905036f97c7bdee9/fee06248b02544214841be57f5bdcff9",
+    "source_sha256": "071cd0374317a13d4257386045a89c4d858255082e3b7447905036f97c7bdee9",
+    "sha256": "071cd0374317a13d4257386045a89c4d858255082e3b7447905036f97c7bdee9",
+    "size": 1220,
+    "header_hex": "00000000000000000000001600000000000000000000008b00000000000004c4",
+    "entropy_bits_per_byte": 4.0659,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/57dc1f2a3b9c0c5d949f21e86767d2bf319f10b09281c04005d82fef7c972fbd/fssd_25_8bit_gray_v2.tflite",
+    "source_sha256": "57dc1f2a3b9c0c5d949f21e86767d2bf319f10b09281c04005d82fef7c972fbd",
+    "sha256": "57dc1f2a3b9c0c5d949f21e86767d2bf319f10b09281c04005d82fef7c972fbd",
+    "size": 231816,
+    "header_hex": "1c00000054464c330000000000000e001800040008000c00100014000e000000",
+    "entropy_bits_per_byte": 6.8239,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0x87 in position 37: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d8abae91b0e0af52573c38cbb0a39e34905d4a36cfe54ad59a2fe98351c7f3b4/fssd_25_8bit_v2.tflite",
+    "source_sha256": "d8abae91b0e0af52573c38cbb0a39e34905d4a36cfe54ad59a2fe98351c7f3b4",
+    "sha256": "d8abae91b0e0af52573c38cbb0a39e34905d4a36cfe54ad59a2fe98351c7f3b4",
+    "size": 232096,
+    "header_hex": "1c00000054464c330000000000000e001800040008000c00100014000e000000",
+    "entropy_bits_per_byte": 6.7029,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0x88 in position 37: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/7516ed46c04ab0fb850357b306c4c57f10af6f8ae44d6836318e7b872fc21ff6/fssd_anchors_v2.pb",
+    "source_sha256": "7516ed46c04ab0fb850357b306c4c57f10af6f8ae44d6836318e7b872fc21ff6",
+    "sha256": "7516ed46c04ab0fb850357b306c4c57f10af6f8ae44d6836318e7b872fc21ff6",
+    "size": 146,
+    "header_hex": "0a220d0000c0410d000000420d00002042150000803f150000803f150000803f",
+    "entropy_bits_per_byte": 3.3328,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xc0 in position 5: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/5390cab6b491eb3274b7acaa68e3bcb623eb2c7f9fccde1c97a858befbae110a/fssd_anchors_v5.pb",
+    "source_sha256": "5390cab6b491eb3274b7acaa68e3bcb623eb2c7f9fccde1c97a858befbae110a",
+    "sha256": "5390cab6b491eb3274b7acaa68e3bcb623eb2c7f9fccde1c97a858befbae110a",
+    "size": 144,
+    "header_hex": "0a220d000020410d000070410d0000a041150000803f150000803f150000803f",
+    "entropy_bits_per_byte": 3.5691,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xa0 in position 15: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/f0590874fd3a006cb7853796a5217bc8f1b712dc904ae7a680957ff284619372/fssd_medium_8bit_gray_v5.tflite",
+    "source_sha256": "f0590874fd3a006cb7853796a5217bc8f1b712dc904ae7a680957ff284619372",
+    "sha256": "f0590874fd3a006cb7853796a5217bc8f1b712dc904ae7a680957ff284619372",
+    "size": 613080,
+    "header_hex": "2000000054464c330000000014002000040008000c0010001400000018001c00",
+    "entropy_bits_per_byte": 6.9215,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xc8 in position 40: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "JPEG",
+        "offset": 568387,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "JPEG",
+        "offset": 570583,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "JPEG",
+        "offset": 587879,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/ae2fa78e29441438e16104b815522660afb139ebf683e51672cadf88d6089ff8/fssd_medium_8bit_v5.tflite",
+    "source_sha256": "ae2fa78e29441438e16104b815522660afb139ebf683e51672cadf88d6089ff8",
+    "sha256": "ae2fa78e29441438e16104b815522660afb139ebf683e51672cadf88d6089ff8",
+    "size": 613352,
+    "header_hex": "2000000054464c330000000014002000040008000c0010001400000018001c00",
+    "entropy_bits_per_byte": 6.9518,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xc8 in position 40: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "JPEG",
+        "offset": 574627,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/25e56d1b62080390c3a0416f2e5afd70f6ad2bd2590026da10119bc46b3e8ce4/global-metadata.dat",
+    "source_sha256": "25e56d1b62080390c3a0416f2e5afd70f6ad2bd2590026da10119bc46b3e8ce4",
+    "sha256": "25e56d1b62080390c3a0416f2e5afd70f6ad2bd2590026da10119bc46b3e8ce4",
+    "size": 9511360,
+    "header_hex": "af1bb1fa1f00000000010000e8cc0100e8cd01007ca4060064720800388b1500",
+    "entropy_bits_per_byte": 5.4193,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xaf in position 0: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "PAG",
+        "offset": 663606,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 1600052,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 1600063,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 1751851,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 1752854,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 4263760,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 5298931,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 5298947,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 8140100,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 8458856,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 9388804,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/ae185427eb5d8de43f8730eb27874d6246cf31f306a679bfe02132480721eec6/globalgamemanagers",
+    "source_sha256": "ae185427eb5d8de43f8730eb27874d6246cf31f306a679bfe02132480721eec6",
+    "sha256": "ae185427eb5d8de43f8730eb27874d6246cf31f306a679bfe02132480721eec6",
+    "size": 336100,
+    "header_hex": "000000000000000000000016000000000000000000001d1a00000000000520e4",
+    "entropy_bits_per_byte": 3.6912,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 42760,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 78714,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/df953fb5e404f7f19639aac09c8d6b1765ea8a9b412d827230164105de80b402/globalgamemanagers.assets.split0",
+    "source_sha256": "df953fb5e404f7f19639aac09c8d6b1765ea8a9b412d827230164105de80b402",
+    "sha256": "df953fb5e404f7f19639aac09c8d6b1765ea8a9b412d827230164105de80b402",
+    "size": 1048576,
+    "header_hex": "000000000000000000000016000000000000000000010821000000000078d694",
+    "entropy_bits_per_byte": 6.1412,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xd6 in position 30: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 273904,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/4ef4905712e6c5f26ed998cdf02ae6425dbb34830401f8766d85126ee3dc45f7/globalgamemanagers.assets.split1",
+    "source_sha256": "4ef4905712e6c5f26ed998cdf02ae6425dbb34830401f8766d85126ee3dc45f7",
+    "sha256": "4ef4905712e6c5f26ed998cdf02ae6425dbb34830401f8766d85126ee3dc45f7",
+    "size": 1048576,
+    "header_hex": "280d22270d21270c21260c20250c1f250c1e240b1e230b1d220b1d220b1c210a",
+    "entropy_bits_per_byte": 6.1661,
+    "category": "unknown",
+    "reason": "No validated format; entropy alone is not encryption evidence",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/59f4595a8f2e016d8da7e014634e36c6b5b9c37ee51cb1c38ee01385133a6da7/globalgamemanagers.assets.split2",
+    "source_sha256": "59f4595a8f2e016d8da7e014634e36c6b5b9c37ee51cb1c38ee01385133a6da7",
+    "sha256": "59f4595a8f2e016d8da7e014634e36c6b5b9c37ee51cb1c38ee01385133a6da7",
+    "size": 1048576,
+    "header_hex": "0a131a0a131a0a131a0b131a0b131a0b131a0b131a0b131a0b131a0b131a0b13",
+    "entropy_bits_per_byte": 6.1441,
+    "category": "unknown",
+    "reason": "No validated format; entropy alone is not encryption evidence",
+    "embedded_signatures": [
+      {
+        "candidate": "PAG",
+        "offset": 559680,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 625767,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 851811,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 878235,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/939fcf3ff7116d8e951e2dc2e25c5533704de4e58b7decb847f3cb560f00eda9/globalgamemanagers.assets.split3",
+    "source_sha256": "939fcf3ff7116d8e951e2dc2e25c5533704de4e58b7decb847f3cb560f00eda9",
+    "sha256": "939fcf3ff7116d8e951e2dc2e25c5533704de4e58b7decb847f3cb560f00eda9",
+    "size": 1048576,
+    "header_hex": "603f27613f26633f25644025654025664024674024684024684024683f23683f",
+    "entropy_bits_per_byte": 6.1128,
+    "category": "unknown",
+    "reason": "No validated format; entropy alone is not encryption evidence",
+    "embedded_signatures": [
+      {
+        "candidate": "PAG",
+        "offset": 70712,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 91235,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 277045,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 293554,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 316393,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 326662,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 326665,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 329959,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/c4265e4a621610bbb1c7520ecade7b49f8ee62003d216f41d412eda0c861a6af/globalgamemanagers.assets.split4",
+    "source_sha256": "c4265e4a621610bbb1c7520ecade7b49f8ee62003d216f41d412eda0c861a6af",
+    "sha256": "c4265e4a621610bbb1c7520ecade7b49f8ee62003d216f41d412eda0c861a6af",
+    "size": 1048576,
+    "header_hex": "373e34373e34373f34373f35373f35383f35383f36393f37393f383a40393b40",
+    "entropy_bits_per_byte": 5.8206,
+    "category": "unknown",
+    "reason": "No validated format; entropy alone is not encryption evidence",
+    "embedded_signatures": [
+      {
+        "candidate": "PAG",
+        "offset": 170635,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 233299,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 233326,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 236602,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 236623,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 236626,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 239905,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "PAG",
+        "offset": 239920,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/1bf7c68e546715fa54445218a8cb17af25c6fdfeee7e4e8f66540a7dee57f709/globalgamemanagers.assets.split5",
+    "source_sha256": "1bf7c68e546715fa54445218a8cb17af25c6fdfeee7e4e8f66540a7dee57f709",
+    "sha256": "1bf7c68e546715fa54445218a8cb17af25c6fdfeee7e4e8f66540a7dee57f709",
+    "size": 1048576,
+    "header_hex": "23181d23181d23181d23181d23181d23181d23181d23181d23181d23181d2318",
+    "entropy_bits_per_byte": 6.9731,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0x90 in position 477632: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 478201,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 653327,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/bf787dbf34f7be9103ab002267a9a26356d84eac843dc7299ad75c8d60246436/globalgamemanagers.assets.split6",
+    "source_sha256": "bf787dbf34f7be9103ab002267a9a26356d84eac843dc7299ad75c8d60246436",
+    "sha256": "bf787dbf34f7be9103ab002267a9a26356d84eac843dc7299ad75c8d60246436",
+    "size": 1048576,
+    "header_hex": "ee0ad55f7fe2afa696b490066f800200f80eb12df2a5bfce6eea6fd46f800200",
+    "entropy_bits_per_byte": 6.9765,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xee in position 0: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 346663,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 444185,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 690136,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/7fd99d2e7339e22a67db0b2db5c387e579683ac3537fa0ac7c1beb9eb5588301/globalgamemanagers.assets.split7",
+    "source_sha256": "7fd99d2e7339e22a67db0b2db5c387e579683ac3537fa0ac7c1beb9eb5588301",
+    "sha256": "7fd99d2e7339e22a67db0b2db5c387e579683ac3537fa0ac7c1beb9eb5588301",
+    "size": 579220,
+    "header_hex": "0f2517305c0f0c5a000fb70f2c0f5b00090fbf0f1e2f302e4c00041f34c3122c",
+    "entropy_bits_per_byte": 6.1039,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xb7 in position 10: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 270515,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 472993,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/9a804f1a36accc9f537c3cb650d22f02bf62e55eb3b763af68cb23acf240f48e/grs_sp.bks",
+    "source_sha256": "9a804f1a36accc9f537c3cb650d22f02bf62e55eb3b763af68cb23acf240f48e",
+    "sha256": "9a804f1a36accc9f537c3cb650d22f02bf62e55eb3b763af68cb23acf240f48e",
+    "size": 1470,
+    "header_hex": "0000000200000014458e3bef5e09a5ebb916854730dcbab4991643b100000516",
+    "entropy_bits_per_byte": 7.665,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0x8e in position 9: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d7eb2c2cbe3faad3e1ad004ee1d1465113d83d03a05adaceed164b7a18d50586/hmsincas.bks",
+    "source_sha256": "d7eb2c2cbe3faad3e1ad004ee1d1465113d83d03a05adaceed164b7a18d50586",
+    "sha256": "d7eb2c2cbe3faad3e1ad004ee1d1465113d83d03a05adaceed164b7a18d50586",
+    "size": 3670,
+    "header_hex": "0000000200000014ca5dbd0f9d823f0d20c19fd85765379f1b9693b00000064c",
+    "entropy_bits_per_byte": 7.6534,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xca in position 8: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/52572939bffe5f45d1a6286edc98283466df60c5eb38fafaeade3655d614290e/hmsrootcas.bks",
+    "source_sha256": "52572939bffe5f45d1a6286edc98283466df60c5eb38fafaeade3655d614290e",
+    "sha256": "52572939bffe5f45d1a6286edc98283466df60c5eb38fafaeade3655d614290e",
+    "size": 34118,
+    "header_hex": "00000002000000144dc8cdffdb5ed6b4a2615348b7d23ddde82990b300000784",
+    "entropy_bits_per_byte": 7.6262,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xc8 in position 9: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/ba263cdd0e67dcedd1286d20197aabe4cf9d9372c3a88816a46cbd0f26437192/level0",
+    "source_sha256": "ba263cdd0e67dcedd1286d20197aabe4cf9d9372c3a88816a46cbd0f26437192",
+    "sha256": "ba263cdd0e67dcedd1286d20197aabe4cf9d9372c3a88816a46cbd0f26437192",
+    "size": 34088,
+    "header_hex": "00000000000000000000001600000000000000000000227b0000000000008528",
+    "entropy_bits_per_byte": 2.3844,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/09ea5f5e5c101b95ba63509d2d733bdcfb2796a9751807448a953cad5a9cdbb0/locate_locale.json",
+    "source_sha256": "09ea5f5e5c101b95ba63509d2d733bdcfb2796a9751807448a953cad5a9cdbb0",
+    "sha256": "09ea5f5e5c101b95ba63509d2d733bdcfb2796a9751807448a953cad5a9cdbb0",
+    "size": 9250,
+    "header_hex": "5b0a20207b0a20202020226c6f63616c65223a227a685f434e222c0a20202020",
+    "entropy_bits_per_byte": 4.5196,
+    "category": "unknown",
+    "reason": "No validated format; entropy alone is not encryption evidence",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/42c17be9a494573609b01b256744b73e5e7b2064d80d3e684d44becef7e15255/ludo_bgm_1.mp3",
+    "source_sha256": "42c17be9a494573609b01b256744b73e5e7b2064d80d3e684d44becef7e15255",
+    "sha256": "42c17be9a494573609b01b256744b73e5e7b2064d80d3e684d44becef7e15255",
+    "size": 121156,
+    "header_hex": "fffa33c02c2a000005982d3107bd24a0c9846db4931896aaaa99101e91320b60",
+    "entropy_bits_per_byte": 7.9334,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 0: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/ccef42f002d15520f9a6faaee6ca31cde8ee3ba510454dbae2b911181f412c05/ludo_dice_roll.mp3",
+    "source_sha256": "ccef42f002d15520f9a6faaee6ca31cde8ee3ba510454dbae2b911181f412c05",
+    "sha256": "ccef42f002d15520f9a6faaee6ca31cde8ee3ba510454dbae2b911181f412c05",
+    "size": 20942,
+    "header_hex": "49443304000000000023545353450000000f0000034c61766635382e32302e31",
+    "entropy_bits_per_byte": 7.8369,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 45: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/3a220a25745bd82d6b873a27bd610c4d4b83297031355221496cd0488802357e/ludo_dice_stop3.mp3",
+    "source_sha256": "3a220a25745bd82d6b873a27bd610c4d4b83297031355221496cd0488802357e",
+    "sha256": "3a220a25745bd82d6b873a27bd610c4d4b83297031355221496cd0488802357e",
+    "size": 9386,
+    "header_hex": "49443303000000001000545945520000000a000000323030392d323031335758",
+    "entropy_bits_per_byte": 6.4283,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xa1 in position 90: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/896a1b5555fdf7b093ec40a664cffa5fa41cf70a8e1a77cbd56dd11ed3cabf3e/ludo_failed.mp3",
+    "source_sha256": "896a1b5555fdf7b093ec40a664cffa5fa41cf70a8e1a77cbd56dd11ed3cabf3e",
+    "sha256": "896a1b5555fdf7b093ec40a664cffa5fa41cf70a8e1a77cbd56dd11ed3cabf3e",
+    "size": 51475,
+    "header_hex": "494433030000000023085449543300000018000000d5beb3a4cbd8b2c4287363",
+    "entropy_bits_per_byte": 7.6815,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xd5 in position 21: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 43761,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/43cde935dab3464769ef010b637fee8be232294a7c4e8524945d2de3025052b5/ludo_fee_match_success.mp3",
+    "source_sha256": "43cde935dab3464769ef010b637fee8be232294a7c4e8524945d2de3025052b5",
+    "sha256": "43cde935dab3464769ef010b637fee8be232294a7c4e8524945d2de3025052b5",
+    "size": 43966,
+    "header_hex": "49443304000000000048544452430000001b000003323032302d30342d303754",
+    "entropy_bits_per_byte": 7.6189,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 82: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/123e5d2d36f9b258a52bd671e837114e2ab820590393a6999ca31596eb8022e2/ludo_firework.mp3",
+    "source_sha256": "123e5d2d36f9b258a52bd671e837114e2ab820590393a6999ca31596eb8022e2",
+    "sha256": "123e5d2d36f9b258a52bd671e837114e2ab820590393a6999ca31596eb8022e2",
+    "size": 33110,
+    "header_hex": "49443303000000002d6b54594552000000060000003230323200544441540000",
+    "entropy_bits_per_byte": 7.3392,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xb1 in position 65: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/843ced1723851e6235e634d6cd0153cf7ed2b6aefc2043e7d361acd53dd8202b/ludo_kill_token.mp3",
+    "source_sha256": "843ced1723851e6235e634d6cd0153cf7ed2b6aefc2043e7d361acd53dd8202b",
+    "sha256": "843ced1723851e6235e634d6cd0153cf7ed2b6aefc2043e7d361acd53dd8202b",
+    "size": 18419,
+    "header_hex": "49443303000000000014545045310000000a00000053757065726b696e67fffb",
+    "entropy_bits_per_byte": 7.7838,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 30: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/94acfc90edea59b4e96827f9f0b880dcc3c4d3ccd805211b0d561ce65179f5b7/ludo_last_sec.mp3",
+    "source_sha256": "94acfc90edea59b4e96827f9f0b880dcc3c4d3ccd805211b0d561ce65179f5b7",
+    "sha256": "94acfc90edea59b4e96827f9f0b880dcc3c4d3ccd805211b0d561ce65179f5b7",
+    "size": 10031,
+    "header_hex": "fffb70c40000000000000000000000000000000000496e666f0000000f000000",
+    "entropy_bits_per_byte": 7.7922,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 0: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/aaad10b5cca8044325813f2f81c371721e66c677da5be57e9af65fd1275d2d1f/ludo_my_turn.mp3",
+    "source_sha256": "aaad10b5cca8044325813f2f81c371721e66c677da5be57e9af65fd1275d2d1f",
+    "sha256": "aaad10b5cca8044325813f2f81c371721e66c677da5be57e9af65fd1275d2d1f",
+    "size": 10239,
+    "header_hex": "fffb40c40000000000000000000000000000000000496e666f0000000f000000",
+    "entropy_bits_per_byte": 7.6325,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 0: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/9840271b752c791b3c305913ffde316ee81be2c9da86bcac9cef4723435b7eea/ludo_one_piece_reach_end.mp3",
+    "source_sha256": "9840271b752c791b3c305913ffde316ee81be2c9da86bcac9cef4723435b7eea",
+    "sha256": "9840271b752c791b3c305913ffde316ee81be2c9da86bcac9cef4723435b7eea",
+    "size": 33110,
+    "header_hex": "49443303000000002d6b54594552000000060000003230323200544441540000",
+    "entropy_bits_per_byte": 7.4114,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xb1 in position 65: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/3d1c8153ec533439fc93d5ffe6e4fc208b8e556c1eb55edb2a56e3763b95e2dc/ludo_opponent_turn.mp3",
+    "source_sha256": "3d1c8153ec533439fc93d5ffe6e4fc208b8e556c1eb55edb2a56e3763b95e2dc",
+    "sha256": "3d1c8153ec533439fc93d5ffe6e4fc208b8e556c1eb55edb2a56e3763b95e2dc",
+    "size": 19225,
+    "header_hex": "fffb90c40000000000000000000000000000000000496e666f0000000f000000",
+    "entropy_bits_per_byte": 7.8017,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 0: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/eb23faa4a6fb14b8b3ee234148e7e788e826e93dab48ddba175bb3ebfb15249f/ludo_receive_shield.mp3",
+    "source_sha256": "eb23faa4a6fb14b8b3ee234148e7e788e826e93dab48ddba175bb3ebfb15249f",
+    "sha256": "eb23faa4a6fb14b8b3ee234148e7e788e826e93dab48ddba175bb3ebfb15249f",
+    "size": 17241,
+    "header_hex": "fffba060000004ac6255ad0640024fabf9dfa0940055295d99b8faa01155ab2d",
+    "entropy_bits_per_byte": 7.6609,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 0: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d1ace133890b62778a794a7b90c6dc1dbd541d014ba347515684af9803c92cda/ludo_token_move.mp3",
+    "source_sha256": "d1ace133890b62778a794a7b90c6dc1dbd541d014ba347515684af9803c92cda",
+    "sha256": "d1ace133890b62778a794a7b90c6dc1dbd541d014ba347515684af9803c92cda",
+    "size": 1426,
+    "header_hex": "494433040000000000555458585800000013000003536f667477617265004175",
+    "entropy_bits_per_byte": 7.1309,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 95: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/503b4f70a5def37354f918f975c245d0f77f48c10462b3a30663108eafd80ebd/ludo_turn_to_move.mp3",
+    "source_sha256": "503b4f70a5def37354f918f975c245d0f77f48c10462b3a30663108eafd80ebd",
+    "sha256": "503b4f70a5def37354f918f975c245d0f77f48c10462b3a30663108eafd80ebd",
+    "size": 48146,
+    "header_hex": "49443304000000000048544452430000001b000003323032302d30332d323754",
+    "entropy_bits_per_byte": 7.7796,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 82: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/3a1c2be93e7782c0fbe2f5207b06047a02a77ff75613c9fb00ff68aa977dd4fe/ludo_win_cheer.mp3",
+    "source_sha256": "3a1c2be93e7782c0fbe2f5207b06047a02a77ff75613c9fb00ff68aa977dd4fe",
+    "sha256": "3a1c2be93e7782c0fbe2f5207b06047a02a77ff75613c9fb00ff68aa977dd4fe",
+    "size": 155105,
+    "header_hex": "4944330400000000022254454e430000000d0000034c6f6769632050726f2058",
+    "entropy_bits_per_byte": 7.9666,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xff in position 300: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 31697,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 37596,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 99718,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 110507,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 110769,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/c5baa176a5b72cd545266340e42102d393a5e43d38c95796bc828918bb95277f/mscorlib.dll-resources.dat",
+    "source_sha256": "c5baa176a5b72cd545266340e42102d393a5e43d38c95796bc828918bb95277f",
+    "sha256": "c5baa176a5b72cd545266340e42102d393a5e43d38c95796bc828918bb95277f",
+    "size": 337563,
+    "header_hex": "c90000000700000075d0010012000000636f6c6c6174696f6e2e636f72652e62",
+    "entropy_bits_per_byte": 5.4446,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xc9 in position 0: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 211885,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/3f4835f7de2141e08acf1fb145221cc12631c026628403c7876deaac368b1ced/sharedassets0.assets.split0",
+    "source_sha256": "3f4835f7de2141e08acf1fb145221cc12631c026628403c7876deaac368b1ced",
+    "sha256": "3f4835f7de2141e08acf1fb145221cc12631c026628403c7876deaac368b1ced",
+    "size": 1048576,
+    "header_hex": "00000000000000000000001600000000000000000000121500000000003bb820",
+    "entropy_bits_per_byte": 5.8345,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xb8 in position 30: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 613470,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/9415b56b8aa7087d9afc285ec78ed7b7419473271657b58860b67a01c6e2bdcb/sharedassets0.assets.split1",
+    "source_sha256": "9415b56b8aa7087d9afc285ec78ed7b7419473271657b58860b67a01c6e2bdcb",
+    "sha256": "9415b56b8aa7087d9afc285ec78ed7b7419473271657b58860b67a01c6e2bdcb",
+    "size": 1048576,
+    "header_hex": "00950364130806f349a10000000010004007700013403d515000000000000000",
+    "entropy_bits_per_byte": 5.0893,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0x95 in position 1: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "JPEG",
+        "offset": 265264,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "JPEG",
+        "offset": 298028,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 79004,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 652782,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/cf9fbd37703553a92e01fb0ab6cde17f9fb350940d2cbb199ca1919874beb993/sharedassets0.assets.split2",
+    "source_sha256": "cf9fbd37703553a92e01fb0ab6cde17f9fb350940d2cbb199ca1919874beb993",
+    "sha256": "cf9fbd37703553a92e01fb0ab6cde17f9fb350940d2cbb199ca1919874beb993",
+    "size": 1048576,
+    "header_hex": "00000000fcfdffffffffffff0000000000000000fcfdffffffffffff00000000",
+    "entropy_bits_per_byte": 7.6515,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xfc in position 4: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 235404,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 348390,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 644326,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 730998,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 920742,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 921763,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/46829cb5baab3df6630fc56311858d50389faaf17d9a99c8357d1c11925a9ef2/sharedassets0.assets.split3",
+    "source_sha256": "46829cb5baab3df6630fc56311858d50389faaf17d9a99c8357d1c11925a9ef2",
+    "sha256": "46829cb5baab3df6630fc56311858d50389faaf17d9a99c8357d1c11925a9ef2",
+    "size": 768032,
+    "header_hex": "c6f0e5b6e4545cf6fdd69dd76fc08ea6c4f41dda53ea9979feb99c9c6fc08ca6",
+    "entropy_bits_per_byte": 6.0955,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xc6 in position 0: ordinal not in range(128)",
+    "embedded_signatures": [
+      {
+        "candidate": "JPEG",
+        "offset": 548062,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "JPEG",
+        "offset": 605516,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/e1fbff4c43d748d8d291a9a0ce6d736bcf8bcddc67bbca3f596083d577eec86b/sobotphonecode.json",
+    "source_sha256": "e1fbff4c43d748d8d291a9a0ce6d736bcf8bcddc67bbca3f596083d577eec86b",
+    "sha256": "e1fbff4c43d748d8d291a9a0ce6d736bcf8bcddc67bbca3f596083d577eec86b",
+    "size": 24018,
+    "header_hex": "5b0a20207b0a2020202022656e223a2022416c62616e6961222c0a2020202022",
+    "entropy_bits_per_byte": 4.7955,
+    "category": "unknown",
+    "reason": "Candidate decoding rejected (not encryption evidence): 'ascii' codec can't decode byte 0xe9 in position 38: ordinal not in range(128)",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/a9a74ab363888de3ea14ef01e780f851a395d4c6f5d5bcebad74a2a3e4785d16/unity default resources",
+    "source_sha256": "a9a74ab363888de3ea14ef01e780f851a395d4c6f5d5bcebad74a2a3e4785d16",
+    "sha256": "a9a74ab363888de3ea14ef01e780f851a395d4c6f5d5bcebad74a2a3e4785d16",
+    "size": 1121184,
+    "header_hex": "0000000000000000000000160000000000000000000008f50000000000111ba0",
+    "entropy_bits_per_byte": 4.8958,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.54f1"
+    }
+  },
+  {
+    "source_path": "11_Unclassified/edc6e9260fe92b9ccb03b9547e138589f3e96d9c087fc632abadef99798017a5/unity_app_guid",
+    "source_sha256": "edc6e9260fe92b9ccb03b9547e138589f3e96d9c087fc632abadef99798017a5",
+    "sha256": "edc6e9260fe92b9ccb03b9547e138589f3e96d9c087fc632abadef99798017a5",
+    "size": 36,
+    "header_hex": "35323530633932312d643864312d343530632d623433342d3232383461623662",
+    "entropy_bits_per_byte": 3.6972,
+    "category": "unknown",
+    "reason": "No validated format; entropy alone is not encryption evidence",
+    "embedded_signatures": [],
+    "children": [],
+    "detected": {
+      "format": "unknown",
+      "mime_type": "application/octet-stream",
+      "animated": false
+    }
+  },
+  {
+    "source_path": "11_Unclassified/d73a0d98bb43e6ae739976c9913bc7451f75963c9686fe5bb10363ffed576c21/unity_builtin_extra",
+    "source_sha256": "d73a0d98bb43e6ae739976c9913bc7451f75963c9686fe5bb10363ffed576c21",
+    "sha256": "d73a0d98bb43e6ae739976c9913bc7451f75963c9686fe5bb10363ffed576c21",
+    "size": 542604,
+    "header_hex": "000000000000000000000016000000000000000000000445000000000008478c",
+    "entropy_bits_per_byte": 5.6323,
+    "category": "structured",
+    "reason": "Canonical signature/parser: Unity SerializedFile",
+    "embedded_signatures": [
+      {
+        "candidate": "GZIP",
+        "offset": 50278,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 176579,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 184268,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 188528,
+        "status": "Unvalidated signature occurrence"
+      },
+      {
+        "candidate": "GZIP",
+        "offset": 214856,
+        "status": "Unvalidated signature occurrence"
+      }
+    ],
+    "children": [],
+    "detected": {
+      "format": "Unity SerializedFile",
+      "mime_type": "application/x-unity-serializedfile",
+      "animated": false,
+      "detection": "Validated v22 header, size/offset and Unity version",
+      "unity_version": "2022.3.62f2"
+    }
+  }
+]

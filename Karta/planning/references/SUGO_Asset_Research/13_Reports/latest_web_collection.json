@@ -1,0 +1,3054 @@
+{
+  "session": "20261030T115809215804Z",
+  "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+  "documents": [
+    {
+      "url": "https://web-app.voicemaker.media/css/118.a455cecc.css",
+      "sha256": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6",
+      "bytes": 56743
+    },
+    {
+      "url": "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+      "sha256": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+      "bytes": 187013
+    },
+    {
+      "url": "https://web-app.voicemaker.media/css/326.db961271.css",
+      "sha256": "ae1c75a0ecaa7a1c69a5d176ce05f098f215e9fc416b688bc77d4fc03eca299e",
+      "bytes": 8023
+    },
+    {
+      "url": "https://web-app.voicemaker.media/css/498.c02dc7b7.css",
+      "sha256": "0b3ffa5e1b718b926d431ce63c1db42ef15910cbb3a6736b651bd460355a7b8a",
+      "bytes": 4379
+    },
+    {
+      "url": "https://web-app.voicemaker.media/css/552.dad9e5eb.css",
+      "sha256": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225",
+      "bytes": 64817
+    },
+    {
+      "url": "https://web-app.voicemaker.media/css/673.f0f7829d.css",
+      "sha256": "f07716104f41251287ee99794b9723091458177e5fc383442c8be9467c5f6434",
+      "bytes": 85391
+    },
+    {
+      "url": "https://web-app.voicemaker.media/css/726.460f5459.css",
+      "sha256": "2580e810bc831c94e8b068a1f718317ba102a68766ba1b96ef32906816acb640",
+      "bytes": 5551
+    },
+    {
+      "url": "https://web-app.voicemaker.media/css/914.97a6cdaa.css",
+      "sha256": "a73f92401ef51722c025b4d9936a027a62b46c7208bd23abd5b076d5fe69c76d",
+      "bytes": 8032
+    },
+    {
+      "url": "https://web-app.voicemaker.media/css/997.aba6051b.css",
+      "sha256": "442c959ac2102bdd31c065fd2714c98ee73421b44b3efd49894dd64ae338e699",
+      "bytes": 6532
+    },
+    {
+      "url": "https://web-app.voicemaker.media/css/main.13b0f6e8.css",
+      "sha256": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc",
+      "bytes": 14549
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/118.b30e2d45.js",
+      "sha256": "6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6",
+      "bytes": 94563
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/126.f7fc3eb1.js",
+      "sha256": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37",
+      "bytes": 136761
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/24.ba18bd91.js",
+      "sha256": "d5a4d23e10cbdf4461b0ace16fe20f3ca974dd93bb555b6ed29b49d45b959b2c",
+      "bytes": 13479
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/326.f43a5000.js",
+      "sha256": "79b8de09679cf903b538be85d3846b0d71267498d70a616e0a9fb7a7c346a5d3",
+      "bytes": 17263
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/498.b68bcbde.js",
+      "sha256": "20ddc84536e979b0e2886dc265eb4abe4d7f8a5e90499244ad5ed03f8e4112a5",
+      "bytes": 5143
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/552.90e30d2b.js",
+      "sha256": "50c5ae7fa1ce72a3752e71b612d411b268397652b69b10892cb5573ea13a35c8",
+      "bytes": 64538
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/673.61f87a45.js",
+      "sha256": "02ada9e780d22c310679304ce70a0ff7e5ae5340fe4f3e86050d96fb047a20e6",
+      "bytes": 419057
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/700.04692906.js",
+      "sha256": "4804ee1d1539307b1f4ecbae00718378370154b3c5f2d09876e3f69413e7dba6",
+      "bytes": 21614
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/726.f2d827fd.js",
+      "sha256": "f5d8050e7bfbe4707f33c1cb0218631c3b2b0db905b1b43bc59700ae7859b24c",
+      "bytes": 7160
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/875.477fd681.js",
+      "sha256": "af8154ca539ce85b9d53afe84935d38675cbac81be23cedd5a3d2e9c4dddb58e",
+      "bytes": 26023
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/914.b2b6538d.js",
+      "sha256": "526acf60bf37780e76cbe0810179d7cdf2ec0feea4067926d8d7bd5bb701a0c5",
+      "bytes": 7255
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/929.0a425eaa.js",
+      "sha256": "73d1ede1a29a123c92257128ffb8c03752fcd3f56d9233156a8f90df084d63fc",
+      "bytes": 94568
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/997.8b3c9223.js",
+      "sha256": "1171bc013795053d49de9de5304296d4bef68832997a4f2ec40750fdf8249fd6",
+      "bytes": 18949
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/main.8134c12d.js",
+      "sha256": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5",
+      "bytes": 484746
+    },
+    {
+      "url": "https://web-app.voicemaker.media/js/mico-base-common.3d3213aa.js",
+      "sha256": "37b4739061c9e5ff3b1d679aeaf85c5759ec715f54db533c9abaf63b635d2013",
+      "bytes": 28572
+    },
+    {
+      "url": "https://web-app.voicemaker.media/vip-center.html",
+      "sha256": "57531dc93e2457692f160898cfcc78b5ed64fa41530336e793aad55815bbc5dc",
+      "bytes": 5669
+    }
+  ],
+  "resource_occurrences": 142,
+  "unique_downloaded_hashes": 142,
+  "new_unique_hashes": 0,
+  "inline_images": 42,
+  "failures": [],
+  "preserved_source_occurrences": 8518,
+  "records": [
+    {
+      "source_kind": "web",
+      "original_path": "https://oss-image.voicemaker.media/vip_config/card_lock.png",
+      "filename": "card_lock.png",
+      "extracted_path": "02_Public_Web_Assets/703356bcef2ae54bfcc6c60b0cd00e6d16e4f4cd9f372c6b400301b8185250fd/card_lock.png",
+      "sha256": "703356bcef2ae54bfcc6c60b0cd00e6d16e4f4cd9f372c6b400301b8185250fd",
+      "size": 6985,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/0169caaf.png",
+      "filename": "0169caaf.png",
+      "extracted_path": "02_Public_Web_Assets/feb3d6d9e06b83cf1b09960be3666a2943503e5b1d7e56c7b919d566dac02ea2/0169caaf.png",
+      "sha256": "feb3d6d9e06b83cf1b09960be3666a2943503e5b1d7e56c7b919d566dac02ea2",
+      "size": 1645,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/04127fc7.png",
+      "filename": "04127fc7.png",
+      "extracted_path": "02_Public_Web_Assets/eb73c3a2736efea697f76a4155801c120dc4f5957f3497889714b970c1c4e23b/04127fc7.png",
+      "sha256": "eb73c3a2736efea697f76a4155801c120dc4f5957f3497889714b970c1c4e23b",
+      "size": 208843,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/05c48025.webp",
+      "filename": "05c48025.webp",
+      "extracted_path": "02_Public_Web_Assets/2fd83e51f717676366c7cf3f829298cae5c53b5753c992f2064cdd7a5fd56e05/05c48025.webp",
+      "sha256": "2fd83e51f717676366c7cf3f829298cae5c53b5753c992f2064cdd7a5fd56e05",
+      "size": 94130,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/07b427b6.png",
+      "filename": "07b427b6.png",
+      "extracted_path": "02_Public_Web_Assets/e24b4385d98330afe7fbd014635fc2584e0acd25da9ea311896b6f08a4d2dff2/07b427b6.png",
+      "sha256": "e24b4385d98330afe7fbd014635fc2584e0acd25da9ea311896b6f08a4d2dff2",
+      "size": 611897,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/0a2a15ea.png",
+      "filename": "0a2a15ea.png",
+      "extracted_path": "02_Public_Web_Assets/8e6ccc831feeb38949f299b36092ffe8046de7641943a7686ddf6cec3e39d46b/0a2a15ea.png",
+      "sha256": "8e6ccc831feeb38949f299b36092ffe8046de7641943a7686ddf6cec3e39d46b",
+      "size": 18317,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/0c3b0dd4.png",
+      "filename": "0c3b0dd4.png",
+      "extracted_path": "02_Public_Web_Assets/bd6f2c8440440370ce71557859629162c71e376c95199f810f68211f16b44947/0c3b0dd4.png",
+      "sha256": "bd6f2c8440440370ce71557859629162c71e376c95199f810f68211f16b44947",
+      "size": 39990,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/0d7a548f.png",
+      "filename": "0d7a548f.png",
+      "extracted_path": "02_Public_Web_Assets/b20d4f68174f8c30608a5192463854c04dc2ce49364e57330d897552e12f8a03/0d7a548f.png",
+      "sha256": "b20d4f68174f8c30608a5192463854c04dc2ce49364e57330d897552e12f8a03",
+      "size": 3059,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/11041f9b.png",
+      "filename": "11041f9b.png",
+      "extracted_path": "02_Public_Web_Assets/6f5f309759e4bf546830c9c1c7ef877dc210427f6394a4bdb5141d83f3282720/11041f9b.png",
+      "sha256": "6f5f309759e4bf546830c9c1c7ef877dc210427f6394a4bdb5141d83f3282720",
+      "size": 212630,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/11548b36.png",
+      "filename": "11548b36.png",
+      "extracted_path": "02_Public_Web_Assets/dc6145b30f467f3340489f43752157c60a56c8fdf56211cdbcbc47f32c5d2b5b/11548b36.png",
+      "sha256": "dc6145b30f467f3340489f43752157c60a56c8fdf56211cdbcbc47f32c5d2b5b",
+      "size": 3591,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/13a27580.png",
+      "filename": "13a27580.png",
+      "extracted_path": "02_Public_Web_Assets/7ab6416cc55feb31a335bbbe9948ea33a716afb1fbd6781e5cd6f4efd5bd8883/13a27580.png",
+      "sha256": "7ab6416cc55feb31a335bbbe9948ea33a716afb1fbd6781e5cd6f4efd5bd8883",
+      "size": 18970,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/1a562e17.png",
+      "filename": "1a562e17.png",
+      "extracted_path": "02_Public_Web_Assets/040e79dad5cfbc9e4ffae8dbcca0c0b59f3f8dc471e12f0706b58fd7128a8f79/1a562e17.png",
+      "sha256": "040e79dad5cfbc9e4ffae8dbcca0c0b59f3f8dc471e12f0706b58fd7128a8f79",
+      "size": 45093,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/1a93a571.png",
+      "filename": "1a93a571.png",
+      "extracted_path": "02_Public_Web_Assets/122b49aefc28c814ccff14d31e58ac646d7698936c85d484c5832cf2c79d5029/1a93a571.png",
+      "sha256": "122b49aefc28c814ccff14d31e58ac646d7698936c85d484c5832cf2c79d5029",
+      "size": 5881,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/1b3597d3.png",
+      "filename": "1b3597d3.png",
+      "extracted_path": "02_Public_Web_Assets/62e9c4850db11f72cd03af2b0eb1d50f7f7667a09ad5db24a6e1dfb2b4a0c1ae/1b3597d3.png",
+      "sha256": "62e9c4850db11f72cd03af2b0eb1d50f7f7667a09ad5db24a6e1dfb2b4a0c1ae",
+      "size": 2033,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/207961c9.png",
+      "filename": "207961c9.png",
+      "extracted_path": "02_Public_Web_Assets/33e6154f11692d4a2eadc92b9b529210c87902095ce8f4ba2d9a3e3a75cf37de/207961c9.png",
+      "sha256": "33e6154f11692d4a2eadc92b9b529210c87902095ce8f4ba2d9a3e3a75cf37de",
+      "size": 3269,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/326.f43a5000.js",
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/326.f43a5000.js": "79b8de09679cf903b538be85d3846b0d71267498d70a616e0a9fb7a7c346a5d3",
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js": "50c5ae7fa1ce72a3752e71b612d411b268397652b69b10892cb5573ea13a35c8"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/22169d50.png",
+      "filename": "22169d50.png",
+      "extracted_path": "02_Public_Web_Assets/51b4d62094e281ae52a915db01745f7646f1d7efa30bb4d4b166ce8c6a4ec005/22169d50.png",
+      "sha256": "51b4d62094e281ae52a915db01745f7646f1d7efa30bb4d4b166ce8c6a4ec005",
+      "size": 20211,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js": "6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/24398057.png",
+      "filename": "24398057.png",
+      "extracted_path": "02_Public_Web_Assets/c91aa3e660d439e74f6a92e5b8d8f77f454fec90f760a4adb9721a273a776c5b/24398057.png",
+      "sha256": "c91aa3e660d439e74f6a92e5b8d8f77f454fec90f760a4adb9721a273a776c5b",
+      "size": 108696,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/726.f2d827fd.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/726.f2d827fd.js": "f5d8050e7bfbe4707f33c1cb0218631c3b2b0db905b1b43bc59700ae7859b24c"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/27405047.png",
+      "filename": "27405047.png",
+      "extracted_path": "02_Public_Web_Assets/cde78fabecd5ca5b0122667bc9f85fe336711225758f3cb87f000a719c7a5d68/27405047.png",
+      "sha256": "cde78fabecd5ca5b0122667bc9f85fe336711225758f3cb87f000a719c7a5d68",
+      "size": 42502,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/2912bc6e.png",
+      "filename": "2912bc6e.png",
+      "extracted_path": "02_Public_Web_Assets/485d0591b67ee8d34796ed8a75402a02adfcc6651ed520143055110c81dabfed/2912bc6e.png",
+      "sha256": "485d0591b67ee8d34796ed8a75402a02adfcc6651ed520143055110c81dabfed",
+      "size": 95581,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/2ca12356.png",
+      "filename": "2ca12356.png",
+      "extracted_path": "02_Public_Web_Assets/aa1695db2f1dcb7323bb830cc965ebaa523ac9acc7ba3df07da750a4362ff341/2ca12356.png",
+      "sha256": "aa1695db2f1dcb7323bb830cc965ebaa523ac9acc7ba3df07da750a4362ff341",
+      "size": 44905,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/2e582dd1.png",
+      "filename": "2e582dd1.png",
+      "extracted_path": "02_Public_Web_Assets/4dc6c7125bfaa6a1c82b6c263c17f087f4e8d7710615565577352dea8eacb37c/2e582dd1.png",
+      "sha256": "4dc6c7125bfaa6a1c82b6c263c17f087f4e8d7710615565577352dea8eacb37c",
+      "size": 510657,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/2ff993d2.png",
+      "filename": "2ff993d2.png",
+      "extracted_path": "02_Public_Web_Assets/b4fbe35edcd8990bc24451cafd6734dd5695edac97d14ab7a1432255d8c9da70/2ff993d2.png",
+      "sha256": "b4fbe35edcd8990bc24451cafd6734dd5695edac97d14ab7a1432255d8c9da70",
+      "size": 62023,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/30e13db6.png",
+      "filename": "30e13db6.png",
+      "extracted_path": "02_Public_Web_Assets/2071ee5a846cf4c148f1cc3a7bcde523bfc3955527116f8b328d6d45af291ee9/30e13db6.png",
+      "sha256": "2071ee5a846cf4c148f1cc3a7bcde523bfc3955527116f8b328d6d45af291ee9",
+      "size": 123242,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/726.f2d827fd.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/726.f2d827fd.js": "f5d8050e7bfbe4707f33c1cb0218631c3b2b0db905b1b43bc59700ae7859b24c"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/3132ab97.png",
+      "filename": "3132ab97.png",
+      "extracted_path": "02_Public_Web_Assets/bfafe74a0436b1858854e11a85e89118f58d3b010ad6f3e2a064e564a6d187d3/3132ab97.png",
+      "sha256": "bfafe74a0436b1858854e11a85e89118f58d3b010ad6f3e2a064e564a6d187d3",
+      "size": 28251,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js": "50c5ae7fa1ce72a3752e71b612d411b268397652b69b10892cb5573ea13a35c8"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/39b8c753.png",
+      "filename": "39b8c753.png",
+      "extracted_path": "02_Public_Web_Assets/c26e1f02297fa002418fbfbd9901e3f275461fe88a166235a378b8be8e0f808f/39b8c753.png",
+      "sha256": "c26e1f02297fa002418fbfbd9901e3f275461fe88a166235a378b8be8e0f808f",
+      "size": 43355,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/3c7bdf73.png",
+      "filename": "3c7bdf73.png",
+      "extracted_path": "02_Public_Web_Assets/c805cb415b7abf6bed3710b76c2e8b5ee3f96de673afa1dc89b0fece0dd533c7/3c7bdf73.png",
+      "sha256": "c805cb415b7abf6bed3710b76c2e8b5ee3f96de673afa1dc89b0fece0dd533c7",
+      "size": 1680,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/3d3475dc.png",
+      "filename": "3d3475dc.png",
+      "extracted_path": "02_Public_Web_Assets/3a000beb241a8fd8eb07549f7919503184fe1e47beaf26d62638c604b355b25e/3d3475dc.png",
+      "sha256": "3a000beb241a8fd8eb07549f7919503184fe1e47beaf26d62638c604b355b25e",
+      "size": 2401,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/3dc56dfd.png",
+      "filename": "3dc56dfd.png",
+      "extracted_path": "02_Public_Web_Assets/4edbd5af054bb83426133590263cc009e17408edf0f1453cae01df767d18b8d9/3dc56dfd.png",
+      "sha256": "4edbd5af054bb83426133590263cc009e17408edf0f1453cae01df767d18b8d9",
+      "size": 97902,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/3e6b37c9.png",
+      "filename": "3e6b37c9.png",
+      "extracted_path": "02_Public_Web_Assets/8e7dfd69e28e1d6a0003c2e1158d007c28f9eb41dfb6368ce2365cf5c58fa994/3e6b37c9.png",
+      "sha256": "8e7dfd69e28e1d6a0003c2e1158d007c28f9eb41dfb6368ce2365cf5c58fa994",
+      "size": 26694,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/3f7324e2.png",
+      "filename": "3f7324e2.png",
+      "extracted_path": "02_Public_Web_Assets/b34d7398d179d2b46c0feae2429835b212d5b3a348195dede99735cb8db77d38/3f7324e2.png",
+      "sha256": "b34d7398d179d2b46c0feae2429835b212d5b3a348195dede99735cb8db77d38",
+      "size": 1841,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/419f94e2.png",
+      "filename": "419f94e2.png",
+      "extracted_path": "02_Public_Web_Assets/7580d607fde48bac62c0384c71c61bd47e178787f39d4550a19e732224c8f8b8/419f94e2.png",
+      "sha256": "7580d607fde48bac62c0384c71c61bd47e178787f39d4550a19e732224c8f8b8",
+      "size": 6562,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/42385163.webp",
+      "filename": "42385163.webp",
+      "extracted_path": "02_Public_Web_Assets/b7973751372e42748bf4ca3e1f809678329f05af84225ee98a4195aab76b0158/42385163.webp",
+      "sha256": "b7973751372e42748bf4ca3e1f809678329f05af84225ee98a4195aab76b0158",
+      "size": 449400,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/43c75483.png",
+      "filename": "43c75483.png",
+      "extracted_path": "02_Public_Web_Assets/5340f8dded5396ffc53804a9ef17c1f6a72aa1519643d448a52a077e794e7687/43c75483.png",
+      "sha256": "5340f8dded5396ffc53804a9ef17c1f6a72aa1519643d448a52a077e794e7687",
+      "size": 2702,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/47c20463.png",
+      "filename": "47c20463.png",
+      "extracted_path": "02_Public_Web_Assets/3fb136e728a352ef7323c1d3779074ddefe3b19f9e80dae24716da5dbefee066/47c20463.png",
+      "sha256": "3fb136e728a352ef7323c1d3779074ddefe3b19f9e80dae24716da5dbefee066",
+      "size": 2307,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/4969791c.png",
+      "filename": "4969791c.png",
+      "extracted_path": "02_Public_Web_Assets/b07900540d0659efb2660a819492db776f1c27ceb57eba04e63d6a7d161b8737/4969791c.png",
+      "sha256": "b07900540d0659efb2660a819492db776f1c27ceb57eba04e63d6a7d161b8737",
+      "size": 122888,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/4bfe088f.png",
+      "filename": "4bfe088f.png",
+      "extracted_path": "02_Public_Web_Assets/d2821d36e55134cd90b64b124b8f79e442dc650027bd1b7b36dc905f274321ee/4bfe088f.png",
+      "sha256": "d2821d36e55134cd90b64b124b8f79e442dc650027bd1b7b36dc905f274321ee",
+      "size": 50516,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js": "6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/4c672706.webp",
+      "filename": "4c672706.webp",
+      "extracted_path": "02_Public_Web_Assets/dcfc6eaaab0e6f13ac12e832451671725edc151ad98b85411031fa1e9b286e02/4c672706.webp",
+      "sha256": "dcfc6eaaab0e6f13ac12e832451671725edc151ad98b85411031fa1e9b286e02",
+      "size": 96116,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/4c8ba578.png",
+      "filename": "4c8ba578.png",
+      "extracted_path": "02_Public_Web_Assets/2c3393161355cad639d64c9e94042b62ddbacfbad8ed7d7ff8c18d31b1f67fbe/4c8ba578.png",
+      "sha256": "2c3393161355cad639d64c9e94042b62ddbacfbad8ed7d7ff8c18d31b1f67fbe",
+      "size": 48616,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/562132ae.png",
+      "filename": "562132ae.png",
+      "extracted_path": "02_Public_Web_Assets/e1e7cc3c55373c94470629dd4afe873dd01a0f650887feed3046ca43b4ee168f/562132ae.png",
+      "sha256": "e1e7cc3c55373c94470629dd4afe873dd01a0f650887feed3046ca43b4ee168f",
+      "size": 70831,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/5b585996.png",
+      "filename": "5b585996.png",
+      "extracted_path": "02_Public_Web_Assets/7a63a4ab63f7d2c2aaeebaf434a0d525775af63ed1656842b7e019f5ba5b7940/5b585996.png",
+      "sha256": "7a63a4ab63f7d2c2aaeebaf434a0d525775af63ed1656842b7e019f5ba5b7940",
+      "size": 6127,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/5bf98b61.png",
+      "filename": "5bf98b61.png",
+      "extracted_path": "02_Public_Web_Assets/731ffe1c04ab58297f8cdf4805aa1afed91c56b4745cef962e1dbd9207346952/5bf98b61.png",
+      "sha256": "731ffe1c04ab58297f8cdf4805aa1afed91c56b4745cef962e1dbd9207346952",
+      "size": 5796,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/5c05b95d.png",
+      "filename": "5c05b95d.png",
+      "extracted_path": "02_Public_Web_Assets/3fb19c5561bdb1e013f4eef61a67a4ee8d4ec0ea00b5cb40e67a5511204058e9/5c05b95d.png",
+      "sha256": "3fb19c5561bdb1e013f4eef61a67a4ee8d4ec0ea00b5cb40e67a5511204058e9",
+      "size": 10403,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js": "6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/623c7432.png",
+      "filename": "623c7432.png",
+      "extracted_path": "02_Public_Web_Assets/71aa44b9bb76fe12426570f366007602d516f44e6ea287ffbdcb6cc7640b9ae2/623c7432.png",
+      "sha256": "71aa44b9bb76fe12426570f366007602d516f44e6ea287ffbdcb6cc7640b9ae2",
+      "size": 28224,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css",
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225",
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js": "50c5ae7fa1ce72a3752e71b612d411b268397652b69b10892cb5573ea13a35c8"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/637be20f.png",
+      "filename": "637be20f.png",
+      "extracted_path": "02_Public_Web_Assets/0e508596717ad9330a5b1f517297be9ffa84cb80ab45018df22981ff117a1a1a/637be20f.png",
+      "sha256": "0e508596717ad9330a5b1f517297be9ffa84cb80ab45018df22981ff117a1a1a",
+      "size": 2030063,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js": "50c5ae7fa1ce72a3752e71b612d411b268397652b69b10892cb5573ea13a35c8"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/66287cc0.png",
+      "filename": "66287cc0.png",
+      "extracted_path": "02_Public_Web_Assets/a77e284efa3622e13675ebc0c85cb4c771e408fa48e6201546e58cd574665e25/66287cc0.png",
+      "sha256": "a77e284efa3622e13675ebc0c85cb4c771e408fa48e6201546e58cd574665e25",
+      "size": 47106,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/69719db7.png",
+      "filename": "69719db7.png",
+      "extracted_path": "02_Public_Web_Assets/12ec23f3c0a14ce4c5d451319d63279f7ae93ed792d217bd015b99804dba4415/69719db7.png",
+      "sha256": "12ec23f3c0a14ce4c5d451319d63279f7ae93ed792d217bd015b99804dba4415",
+      "size": 1623,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/69e2ff4f.webp",
+      "filename": "69e2ff4f.webp",
+      "extracted_path": "02_Public_Web_Assets/62c08b6914c2aa3608a275836ca9b15791e5d40d00fd0485b6c696cf78d7dc7f/69e2ff4f.webp",
+      "sha256": "62c08b6914c2aa3608a275836ca9b15791e5d40d00fd0485b6c696cf78d7dc7f",
+      "size": 82146,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/6c4161aa.png",
+      "filename": "6c4161aa.png",
+      "extracted_path": "02_Public_Web_Assets/90ccb1ec11ef2f4a3c36c9337be0d71ecc27020488dadef516a9fe3711ee73a2/6c4161aa.png",
+      "sha256": "90ccb1ec11ef2f4a3c36c9337be0d71ecc27020488dadef516a9fe3711ee73a2",
+      "size": 111675,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/6dd270af.png",
+      "filename": "6dd270af.png",
+      "extracted_path": "02_Public_Web_Assets/fefd15f3e709de92911100c5b9e6bc517a59cb7553ee743623c670baae2ba242/6dd270af.png",
+      "sha256": "fefd15f3e709de92911100c5b9e6bc517a59cb7553ee743623c670baae2ba242",
+      "size": 33727,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/6ef2e6e9.png",
+      "filename": "6ef2e6e9.png",
+      "extracted_path": "02_Public_Web_Assets/28c8cc8bbeb50900c71dc5e822387677224981a0f14bb8c7423aad9368e2a771/6ef2e6e9.png",
+      "sha256": "28c8cc8bbeb50900c71dc5e822387677224981a0f14bb8c7423aad9368e2a771",
+      "size": 6056,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/6f0200b9.png",
+      "filename": "6f0200b9.png",
+      "extracted_path": "02_Public_Web_Assets/ff586eb5f1fcedc7c4fff917aec26b9e68bdad7f474726a35f2d2eeb22665b32/6f0200b9.png",
+      "sha256": "ff586eb5f1fcedc7c4fff917aec26b9e68bdad7f474726a35f2d2eeb22665b32",
+      "size": 6110,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/914.b2b6538d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/914.b2b6538d.js": "526acf60bf37780e76cbe0810179d7cdf2ec0feea4067926d8d7bd5bb701a0c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/78aecb1d.png",
+      "filename": "78aecb1d.png",
+      "extracted_path": "02_Public_Web_Assets/8ebf43a4c0bce0d3b83e3da543e0fedcb0606960bbfefb0d7d1d770ca91b60a3/78aecb1d.png",
+      "sha256": "8ebf43a4c0bce0d3b83e3da543e0fedcb0606960bbfefb0d7d1d770ca91b60a3",
+      "size": 1795,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/7bfce3d6.png",
+      "filename": "7bfce3d6.png",
+      "extracted_path": "02_Public_Web_Assets/7d685edc148191a7a12afc78944a90c881321fa95a67d6dca256848855073cd5/7bfce3d6.png",
+      "sha256": "7d685edc148191a7a12afc78944a90c881321fa95a67d6dca256848855073cd5",
+      "size": 9321,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/7cc3a777.png",
+      "filename": "7cc3a777.png",
+      "extracted_path": "02_Public_Web_Assets/d5762931520577c70ff5a088b58bd59ce950d5c2392bf5c8f9351c19cb061c73/7cc3a777.png",
+      "sha256": "d5762931520577c70ff5a088b58bd59ce950d5c2392bf5c8f9351c19cb061c73",
+      "size": 15381,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/88920865.png",
+      "filename": "88920865.png",
+      "extracted_path": "02_Public_Web_Assets/83006b2411c74d35b10c57751a9ce4f199e1ff600339ee4086894e0d93c58e80/88920865.png",
+      "sha256": "83006b2411c74d35b10c57751a9ce4f199e1ff600339ee4086894e0d93c58e80",
+      "size": 527893,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/726.460f5459.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/726.460f5459.css": "2580e810bc831c94e8b068a1f718317ba102a68766ba1b96ef32906816acb640"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/892efdc8.png",
+      "filename": "892efdc8.png",
+      "extracted_path": "02_Public_Web_Assets/93e0c279a379d4afc8e1d9a944d8b1a47be33b0c76f10abac284a48b72f7ee79/892efdc8.png",
+      "sha256": "93e0c279a379d4afc8e1d9a944d8b1a47be33b0c76f10abac284a48b72f7ee79",
+      "size": 2235,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/8c5a6c96.png",
+      "filename": "8c5a6c96.png",
+      "extracted_path": "02_Public_Web_Assets/8327059b0076ea48980027d7301be63c66e66ba179ebde528019f963b14458dc/8c5a6c96.png",
+      "sha256": "8327059b0076ea48980027d7301be63c66e66ba179ebde528019f963b14458dc",
+      "size": 1088,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js": "50c5ae7fa1ce72a3752e71b612d411b268397652b69b10892cb5573ea13a35c8"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/905e9fea.png",
+      "filename": "905e9fea.png",
+      "extracted_path": "02_Public_Web_Assets/0f7d80ce60b24cc5382b0e8684c53d3d4161554b5778ee8abb53139e9ad81651/905e9fea.png",
+      "sha256": "0f7d80ce60b24cc5382b0e8684c53d3d4161554b5778ee8abb53139e9ad81651",
+      "size": 5600,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/326.f43a5000.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/326.f43a5000.js": "79b8de09679cf903b538be85d3846b0d71267498d70a616e0a9fb7a7c346a5d3"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/952d3d2e.png",
+      "filename": "952d3d2e.png",
+      "extracted_path": "02_Public_Web_Assets/aeb16b27177eae9779ccca90e34553153629202b313968f53c97986270ba689b/952d3d2e.png",
+      "sha256": "aeb16b27177eae9779ccca90e34553153629202b313968f53c97986270ba689b",
+      "size": 2291,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/956fb163.png",
+      "filename": "956fb163.png",
+      "extracted_path": "02_Public_Web_Assets/b45a7d9722b837dd3554eb8a57b43181563017c33dde785ce73fa117cd74555f/956fb163.png",
+      "sha256": "b45a7d9722b837dd3554eb8a57b43181563017c33dde785ce73fa117cd74555f",
+      "size": 48812,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/95992df7.png",
+      "filename": "95992df7.png",
+      "extracted_path": "02_Public_Web_Assets/bf00d422ed9b0b2d3fc6225235ce1029e5ddcbfe785c2245d223e2f152047b45/95992df7.png",
+      "sha256": "bf00d422ed9b0b2d3fc6225235ce1029e5ddcbfe785c2245d223e2f152047b45",
+      "size": 6064,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/9d459b3e.png",
+      "filename": "9d459b3e.png",
+      "extracted_path": "02_Public_Web_Assets/b13b849ea48ece21ae33ad5367aa434d03a390be7feb2837523550adb43c60ac/9d459b3e.png",
+      "sha256": "b13b849ea48ece21ae33ad5367aa434d03a390be7feb2837523550adb43c60ac",
+      "size": 106236,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/9f5f836d.png",
+      "filename": "9f5f836d.png",
+      "extracted_path": "02_Public_Web_Assets/40482d926fd49bca836258103a7ae561f98f7a8d0d4de5a1e0d816d15e03618c/9f5f836d.png",
+      "sha256": "40482d926fd49bca836258103a7ae561f98f7a8d0d4de5a1e0d816d15e03618c",
+      "size": 19576,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js": "6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/9f859d97.png",
+      "filename": "9f859d97.png",
+      "extracted_path": "02_Public_Web_Assets/e63606fd4e569b730060c12081e18a6ca6da0e82bb031bf44db2ac911cf4be08/9f859d97.png",
+      "sha256": "e63606fd4e569b730060c12081e18a6ca6da0e82bb031bf44db2ac911cf4be08",
+      "size": 159244,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/a41e8e81.png",
+      "filename": "a41e8e81.png",
+      "extracted_path": "02_Public_Web_Assets/1f841833849b3082d4fab0f34a609e4ef5f746f0ac00899def4d28976a6b43bf/a41e8e81.png",
+      "sha256": "1f841833849b3082d4fab0f34a609e4ef5f746f0ac00899def4d28976a6b43bf",
+      "size": 1041,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/a4472b13.png",
+      "filename": "a4472b13.png",
+      "extracted_path": "02_Public_Web_Assets/0f9446405cc3a60aa6f185f11451a623f5afc7d4a503e4678ba1a0c910081ab2/a4472b13.png",
+      "sha256": "0f9446405cc3a60aa6f185f11451a623f5afc7d4a503e4678ba1a0c910081ab2",
+      "size": 4648,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/a9642c80.png",
+      "filename": "a9642c80.png",
+      "extracted_path": "02_Public_Web_Assets/f795ec705a460951f9a8275e980351e6e397388aa28550d4ed5a2d2d09f1efa6/a9642c80.png",
+      "sha256": "f795ec705a460951f9a8275e980351e6e397388aa28550d4ed5a2d2d09f1efa6",
+      "size": 6023,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/aa57888c.png",
+      "filename": "aa57888c.png",
+      "extracted_path": "02_Public_Web_Assets/2da97b0da5053867832af7dfae3d2c3bf4af3979d8a63e4db80fad044e291b16/aa57888c.png",
+      "sha256": "2da97b0da5053867832af7dfae3d2c3bf4af3979d8a63e4db80fad044e291b16",
+      "size": 15495,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/aaa521d7.png",
+      "filename": "aaa521d7.png",
+      "extracted_path": "02_Public_Web_Assets/a91e0d023fb9cbe3a371bb64dc0025d9e5d6ea3f050f524b036580546ffb7d19/aaa521d7.png",
+      "sha256": "a91e0d023fb9cbe3a371bb64dc0025d9e5d6ea3f050f524b036580546ffb7d19",
+      "size": 40273,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js": "6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/aaaabc33.png",
+      "filename": "aaaabc33.png",
+      "extracted_path": "02_Public_Web_Assets/a4044b58dad3d88bee1a7113572207a90aefddc6d51307260d4aa75b1d8bbef5/aaaabc33.png",
+      "sha256": "a4044b58dad3d88bee1a7113572207a90aefddc6d51307260d4aa75b1d8bbef5",
+      "size": 8949,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/b112f296.webp",
+      "filename": "b112f296.webp",
+      "extracted_path": "02_Public_Web_Assets/8084e6482faa86dba1e940275f526a00f7f59d7856558275d65b8e0c20d441e2/b112f296.webp",
+      "sha256": "8084e6482faa86dba1e940275f526a00f7f59d7856558275d65b8e0c20d441e2",
+      "size": 40590,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/b696840a.png",
+      "filename": "b696840a.png",
+      "extracted_path": "02_Public_Web_Assets/2ec44f2c1bbecd0296eecfd99b889cd9ab8e33514431ff84d42bb721308acff1/b696840a.png",
+      "sha256": "2ec44f2c1bbecd0296eecfd99b889cd9ab8e33514431ff84d42bb721308acff1",
+      "size": 2452,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/bae6c646.png",
+      "filename": "bae6c646.png",
+      "extracted_path": "02_Public_Web_Assets/7ad9b2dc67289d3895e1de8192609f95c3395bda8fe827adf6b68f083e6ee7dc/bae6c646.png",
+      "sha256": "7ad9b2dc67289d3895e1de8192609f95c3395bda8fe827adf6b68f083e6ee7dc",
+      "size": 15180,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js": "50c5ae7fa1ce72a3752e71b612d411b268397652b69b10892cb5573ea13a35c8"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/bb1f1ef3.png",
+      "filename": "bb1f1ef3.png",
+      "extracted_path": "02_Public_Web_Assets/1ed3b06def7d102c6deb0eb6f6fd627c7c8b6cb315f12ae42ec103d6b4900754/bb1f1ef3.png",
+      "sha256": "1ed3b06def7d102c6deb0eb6f6fd627c7c8b6cb315f12ae42ec103d6b4900754",
+      "size": 3648,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/c95950a9.png",
+      "filename": "c95950a9.png",
+      "extracted_path": "02_Public_Web_Assets/bb4ed400e20ed17679d60586a074721d400ecdf2ad8d3c03d27dcf2e0666f0e7/c95950a9.png",
+      "sha256": "bb4ed400e20ed17679d60586a074721d400ecdf2ad8d3c03d27dcf2e0666f0e7",
+      "size": 887290,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/726.f2d827fd.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/726.f2d827fd.js": "f5d8050e7bfbe4707f33c1cb0218631c3b2b0db905b1b43bc59700ae7859b24c"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/c9c68cb3.png",
+      "filename": "c9c68cb3.png",
+      "extracted_path": "02_Public_Web_Assets/2e090e0529ca0c6d9bf4d6ed750d22826153f68947a5e394d54c904c949b0b85/c9c68cb3.png",
+      "sha256": "2e090e0529ca0c6d9bf4d6ed750d22826153f68947a5e394d54c904c949b0b85",
+      "size": 1308,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/ca46bdf4.png",
+      "filename": "ca46bdf4.png",
+      "extracted_path": "02_Public_Web_Assets/fa6c901eae6db0c6d8a9a32c7a146251f43d68b9bc3c8a16504fd873a46abfe1/ca46bdf4.png",
+      "sha256": "fa6c901eae6db0c6d8a9a32c7a146251f43d68b9bc3c8a16504fd873a46abfe1",
+      "size": 60804,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/cdb3791f.png",
+      "filename": "cdb3791f.png",
+      "extracted_path": "02_Public_Web_Assets/4b27ef440924f6aac111556b821055d55ead5b49cb6c7684b596cdae6f77f467/cdb3791f.png",
+      "sha256": "4b27ef440924f6aac111556b821055d55ead5b49cb6c7684b596cdae6f77f467",
+      "size": 55184,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/ce541c4e.png",
+      "filename": "ce541c4e.png",
+      "extracted_path": "02_Public_Web_Assets/cda9b96a961447c8fc6b4e5384ca867a580e7ff30dc1435b88475e8720a13530/ce541c4e.png",
+      "sha256": "cda9b96a961447c8fc6b4e5384ca867a580e7ff30dc1435b88475e8720a13530",
+      "size": 521079,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/d0cd2a09.webp",
+      "filename": "d0cd2a09.webp",
+      "extracted_path": "02_Public_Web_Assets/6ab12273bf2fffc4fe84493b63774bfc7fdcb48fb3cbecbaebaf34e0df214e8b/d0cd2a09.webp",
+      "sha256": "6ab12273bf2fffc4fe84493b63774bfc7fdcb48fb3cbecbaebaf34e0df214e8b",
+      "size": 9882,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/d426b2d6.png",
+      "filename": "d426b2d6.png",
+      "extracted_path": "02_Public_Web_Assets/c1e3c3bf6179baa028e9b7d3c21a84fc818d0e11cb4501e571b5181762bad193/d426b2d6.png",
+      "sha256": "c1e3c3bf6179baa028e9b7d3c21a84fc818d0e11cb4501e571b5181762bad193",
+      "size": 12876,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/24.ba18bd91.js",
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/24.ba18bd91.js": "d5a4d23e10cbdf4461b0ace16fe20f3ca974dd93bb555b6ed29b49d45b959b2c",
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js": "50c5ae7fa1ce72a3752e71b612d411b268397652b69b10892cb5573ea13a35c8"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/da793b6f.png",
+      "filename": "da793b6f.png",
+      "extracted_path": "02_Public_Web_Assets/8d464a90d211ac84a4b2badca2152b9a88b776817fd9077b985d235918ee8635/da793b6f.png",
+      "sha256": "8d464a90d211ac84a4b2badca2152b9a88b776817fd9077b985d235918ee8635",
+      "size": 8429,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/da8c13ae.png",
+      "filename": "da8c13ae.png",
+      "extracted_path": "02_Public_Web_Assets/577552e0c0d47759fe6a9dd791069782114eb8aa8fadbb0c9520ae6bb8520053/da8c13ae.png",
+      "sha256": "577552e0c0d47759fe6a9dd791069782114eb8aa8fadbb0c9520ae6bb8520053",
+      "size": 5565,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/dbe43cdb.png",
+      "filename": "dbe43cdb.png",
+      "extracted_path": "02_Public_Web_Assets/73a4e63be6791f3f064ccecb170004bca45f51266811653eddc4d45a6ef04bab/dbe43cdb.png",
+      "sha256": "73a4e63be6791f3f064ccecb170004bca45f51266811653eddc4d45a6ef04bab",
+      "size": 1042,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/dd52be21.png",
+      "filename": "dd52be21.png",
+      "extracted_path": "02_Public_Web_Assets/415ee71c82c081da4854a4ea2a0402dda324ce40bb87feb60b5cc2f501ec4772/dd52be21.png",
+      "sha256": "415ee71c82c081da4854a4ea2a0402dda324ce40bb87feb60b5cc2f501ec4772",
+      "size": 4479,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/dd79b158.png",
+      "filename": "dd79b158.png",
+      "extracted_path": "02_Public_Web_Assets/bb13751ad26836cf9b1da4cb6ec7f5ef2e83ac3820c1b613dec30b680d7c5396/dd79b158.png",
+      "sha256": "bb13751ad26836cf9b1da4cb6ec7f5ef2e83ac3820c1b613dec30b680d7c5396",
+      "size": 2720,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/dea3af1d.png",
+      "filename": "dea3af1d.png",
+      "extracted_path": "02_Public_Web_Assets/7b13000ed543a0fdd2ee6390b43e13c5859e8c91f64474f56fcf3b4f5ddc8456/dea3af1d.png",
+      "sha256": "7b13000ed543a0fdd2ee6390b43e13c5859e8c91f64474f56fcf3b4f5ddc8456",
+      "size": 2226,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/e6eff1a6.png",
+      "filename": "e6eff1a6.png",
+      "extracted_path": "02_Public_Web_Assets/59f47d859d19304f79f3b156083fe0d21bb5e80201122f735bdedbc8f66632a5/e6eff1a6.png",
+      "sha256": "59f47d859d19304f79f3b156083fe0d21bb5e80201122f735bdedbc8f66632a5",
+      "size": 129508,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/726.f2d827fd.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/726.f2d827fd.js": "f5d8050e7bfbe4707f33c1cb0218631c3b2b0db905b1b43bc59700ae7859b24c"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/e6f2b3ce.png",
+      "filename": "e6f2b3ce.png",
+      "extracted_path": "02_Public_Web_Assets/126536bea07a916a07e151851b4b5d6220a5e4e665ac43cb82320911b392af12/e6f2b3ce.png",
+      "sha256": "126536bea07a916a07e151851b4b5d6220a5e4e665ac43cb82320911b392af12",
+      "size": 3388,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css",
+        "https://web-app.voicemaker.media/js/914.b2b6538d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225",
+        "https://web-app.voicemaker.media/js/914.b2b6538d.js": "526acf60bf37780e76cbe0810179d7cdf2ec0feea4067926d8d7bd5bb701a0c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/eb6e799e.png",
+      "filename": "eb6e799e.png",
+      "extracted_path": "02_Public_Web_Assets/cb535b3707837dbf2b10d1aefe23afc87cbbe5973daa45d149639e271be41c08/eb6e799e.png",
+      "sha256": "cb535b3707837dbf2b10d1aefe23afc87cbbe5973daa45d149639e271be41c08",
+      "size": 4912,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/ed423b93.png",
+      "filename": "ed423b93.png",
+      "extracted_path": "02_Public_Web_Assets/edccc82ed90cc6993a4b911a9b68ceaaa203cc7c600f255cf8ce0b0dfe3e8951/ed423b93.png",
+      "sha256": "edccc82ed90cc6993a4b911a9b68ceaaa203cc7c600f255cf8ce0b0dfe3e8951",
+      "size": 7622,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js": "6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/efbcf8c6.png",
+      "filename": "efbcf8c6.png",
+      "extracted_path": "02_Public_Web_Assets/f80051cc5989636740453d97d84835061abe240298153f9759023ff165d8ba24/efbcf8c6.png",
+      "sha256": "f80051cc5989636740453d97d84835061abe240298153f9759023ff165d8ba24",
+      "size": 1638,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/f3edcbc7.png",
+      "filename": "f3edcbc7.png",
+      "extracted_path": "02_Public_Web_Assets/891d291bd7601e4521c9a428662c245940aa39f65f42016c69125c5ed34628cb/f3edcbc7.png",
+      "sha256": "891d291bd7601e4521c9a428662c245940aa39f65f42016c69125c5ed34628cb",
+      "size": 8351,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/f4edd7ff.png",
+      "filename": "f4edd7ff.png",
+      "extracted_path": "02_Public_Web_Assets/f63ba57a2d0297efb5737490a9cd41ffbaa58f493ec2efe61a4fba5b9f3233eb/f4edd7ff.png",
+      "sha256": "f63ba57a2d0297efb5737490a9cd41ffbaa58f493ec2efe61a4fba5b9f3233eb",
+      "size": 3681,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/f7735142.png",
+      "filename": "f7735142.png",
+      "extracted_path": "02_Public_Web_Assets/0551b5ceb52ea33531c9c8321874699b704552d1a6e10cf5ef086d8df14f2329/f7735142.png",
+      "sha256": "0551b5ceb52ea33531c9c8321874699b704552d1a6e10cf5ef086d8df14f2329",
+      "size": 2018,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/fa0c71bb.png",
+      "filename": "fa0c71bb.png",
+      "extracted_path": "02_Public_Web_Assets/082a769cec81d3e7204dd42b2e46c5e9646f95b9b64e70d29fedfa137b27b271/fa0c71bb.png",
+      "sha256": "082a769cec81d3e7204dd42b2e46c5e9646f95b9b64e70d29fedfa137b27b271",
+      "size": 35625,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/fb526b9b.png",
+      "filename": "fb526b9b.png",
+      "extracted_path": "02_Public_Web_Assets/8a82891c8148be2f0d92c7410157dcb3f7a82f6084a6b76327748d1851689f35/fb526b9b.png",
+      "sha256": "8a82891c8148be2f0d92c7410157dcb3f7a82f6084a6b76327748d1851689f35",
+      "size": 14100,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/main.8134c12d.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/main.8134c12d.js": "55662091a1f9a78b0aec863530f1ff157c649c325aa90e4d79e5186ae65a37c5"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/fd13aece.png",
+      "filename": "fd13aece.png",
+      "extracted_path": "02_Public_Web_Assets/2a502baa39a366f59755b165d9458ca7843005b0f460b5d6a7255eabf57b9e10/fd13aece.png",
+      "sha256": "2a502baa39a366f59755b165d9458ca7843005b0f460b5d6a7255eabf57b9e10",
+      "size": 18564,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/fd414d60.png",
+      "filename": "fd414d60.png",
+      "extracted_path": "02_Public_Web_Assets/d32b654b18b2b1a9c0a3e8901a4c664f81a5b4c7b22b51c9e0694a294250ae4d/fd414d60.png",
+      "sha256": "d32b654b18b2b1a9c0a3e8901a4c664f81a5b4c7b22b51c9e0694a294250ae4d",
+      "size": 15200,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/118.b30e2d45.js": "6b318bf0b0ddcc37be38489b0e77ebb7ec583ae1a30e547a57448c2561bce2c6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/assets/fdac5e2f.png",
+      "filename": "fdac5e2f.png",
+      "extracted_path": "02_Public_Web_Assets/86f9ef1814dea198b60192fd86ae08b5239fa2648c8a67c4bde049523fe51630/fdac5e2f.png",
+      "sha256": "86f9ef1814dea198b60192fd86ae08b5239fa2648c8a67c4bde049523fe51630",
+      "size": 1773,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": false,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-04cdb0e273e1fc56eca17ab316681e84c4732a7ee4844e87e2adfef25da521b9",
+      "filename": "inline-04cdb0e273e1.png",
+      "extracted_path": "02_Public_Web_Assets/04cdb0e273e1fc56eca17ab316681e84c4732a7ee4844e87e2adfef25da521b9/inline-04cdb0e273e1.png",
+      "sha256": "04cdb0e273e1fc56eca17ab316681e84c4732a7ee4844e87e2adfef25da521b9",
+      "size": 469,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-05865122534b6b0a637fb2b7163ba7790e5c561b3a479bc96b77712322ff11c3",
+      "filename": "inline-05865122534b.png",
+      "extracted_path": "02_Public_Web_Assets/05865122534b6b0a637fb2b7163ba7790e5c561b3a479bc96b77712322ff11c3/inline-05865122534b.png",
+      "sha256": "05865122534b6b0a637fb2b7163ba7790e5c561b3a479bc96b77712322ff11c3",
+      "size": 923,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/552.dad9e5eb.css#inline-07e3f73c3a39790db83c241d69e596abca2e584b068ae50872f6ccf2c8507318",
+      "filename": "inline-07e3f73c3a39.png",
+      "extracted_path": "02_Public_Web_Assets/07e3f73c3a39790db83c241d69e596abca2e584b068ae50872f6ccf2c8507318/inline-07e3f73c3a39.png",
+      "sha256": "07e3f73c3a39790db83c241d69e596abca2e584b068ae50872f6ccf2c8507318",
+      "size": 873,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-0e54855fe50015b45a34a520b6627cb096fab88af501e709fce7c7e5bd9ac2a1",
+      "filename": "inline-0e54855fe500.png",
+      "extracted_path": "02_Public_Web_Assets/0e54855fe50015b45a34a520b6627cb096fab88af501e709fce7c7e5bd9ac2a1/inline-0e54855fe500.png",
+      "sha256": "0e54855fe50015b45a34a520b6627cb096fab88af501e709fce7c7e5bd9ac2a1",
+      "size": 133,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-101ae2e8a3f7c15fe9bb40c7dc150ceb1c47b496382ac37b1648d9a5d7d628d4",
+      "filename": "inline-101ae2e8a3f7.png",
+      "extracted_path": "02_Public_Web_Assets/101ae2e8a3f7c15fe9bb40c7dc150ceb1c47b496382ac37b1648d9a5d7d628d4/inline-101ae2e8a3f7.png",
+      "sha256": "101ae2e8a3f7c15fe9bb40c7dc150ceb1c47b496382ac37b1648d9a5d7d628d4",
+      "size": 142,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-13c0e818dbb28475aa6caaa63997b4390402b4c65e0d8a09c613baaac8090b7e",
+      "filename": "inline-13c0e818dbb2.png",
+      "extracted_path": "02_Public_Web_Assets/13c0e818dbb28475aa6caaa63997b4390402b4c65e0d8a09c613baaac8090b7e/inline-13c0e818dbb2.png",
+      "sha256": "13c0e818dbb28475aa6caaa63997b4390402b4c65e0d8a09c613baaac8090b7e",
+      "size": 516,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+        "https://web-app.voicemaker.media/js/126.f7fc3eb1.js": "c67c80f01579143b530597c66697ec4309ef802c5b2db6a50902884d4eb28d37"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-1c8813ea124a7b40f351eda23fa1451a99680e04dab7e47910a8071e5d014e1d",
+      "filename": "inline-1c8813ea124a.png",
+      "extracted_path": "02_Public_Web_Assets/1c8813ea124a7b40f351eda23fa1451a99680e04dab7e47910a8071e5d014e1d/inline-1c8813ea124a.png",
+      "sha256": "1c8813ea124a7b40f351eda23fa1451a99680e04dab7e47910a8071e5d014e1d",
+      "size": 176,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/main.13b0f6e8.css#inline-2fce35649bad189b9c8b8ca295be703fc2ff76301629d2e68f0800a0494aa2fb",
+      "filename": "inline-2fce35649bad.png",
+      "extracted_path": "02_Public_Web_Assets/2fce35649bad189b9c8b8ca295be703fc2ff76301629d2e68f0800a0494aa2fb/inline-2fce35649bad.png",
+      "sha256": "2fce35649bad189b9c8b8ca295be703fc2ff76301629d2e68f0800a0494aa2fb",
+      "size": 709,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-310a84a1463b318d35a89c5038fea9878da7d9807a8863434502fc4850c0d407",
+      "filename": "inline-310a84a1463b.png",
+      "extracted_path": "02_Public_Web_Assets/310a84a1463b318d35a89c5038fea9878da7d9807a8863434502fc4850c0d407/inline-310a84a1463b.png",
+      "sha256": "310a84a1463b318d35a89c5038fea9878da7d9807a8863434502fc4850c0d407",
+      "size": 328,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/main.13b0f6e8.css#inline-33f7b099eec31bc830bc28f8c7449da6549ff4da2e1a38b42e23740d604cbedc",
+      "filename": "inline-33f7b099eec3.png",
+      "extracted_path": "02_Public_Web_Assets/33f7b099eec31bc830bc28f8c7449da6549ff4da2e1a38b42e23740d604cbedc/inline-33f7b099eec3.png",
+      "sha256": "33f7b099eec31bc830bc28f8c7449da6549ff4da2e1a38b42e23740d604cbedc",
+      "size": 937,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-3478caa04d1af6497951c2104cb86171c08fa05ee21289ed48ab833ae11cb60d",
+      "filename": "inline-3478caa04d1a.png",
+      "extracted_path": "02_Public_Web_Assets/3478caa04d1af6497951c2104cb86171c08fa05ee21289ed48ab833ae11cb60d/inline-3478caa04d1a.png",
+      "sha256": "3478caa04d1af6497951c2104cb86171c08fa05ee21289ed48ab833ae11cb60d",
+      "size": 394,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "https://web-app.voicemaker.media/css/326.db961271.css",
+        "https://web-app.voicemaker.media/css/498.c02dc7b7.css",
+        "https://web-app.voicemaker.media/css/726.460f5459.css",
+        "https://web-app.voicemaker.media/css/914.97a6cdaa.css",
+        "https://web-app.voicemaker.media/css/997.aba6051b.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+        "https://web-app.voicemaker.media/css/326.db961271.css": "ae1c75a0ecaa7a1c69a5d176ce05f098f215e9fc416b688bc77d4fc03eca299e",
+        "https://web-app.voicemaker.media/css/498.c02dc7b7.css": "0b3ffa5e1b718b926d431ce63c1db42ef15910cbb3a6736b651bd460355a7b8a",
+        "https://web-app.voicemaker.media/css/726.460f5459.css": "2580e810bc831c94e8b068a1f718317ba102a68766ba1b96ef32906816acb640",
+        "https://web-app.voicemaker.media/css/914.97a6cdaa.css": "a73f92401ef51722c025b4d9936a027a62b46c7208bd23abd5b076d5fe69c76d",
+        "https://web-app.voicemaker.media/css/997.aba6051b.css": "442c959ac2102bdd31c065fd2714c98ee73421b44b3efd49894dd64ae338e699"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-4376b4c52d1baf387f28fa7b0715659ee051e1efaf0eeecb16cc92b70e27046b",
+      "filename": "inline-4376b4c52d1b.png",
+      "extracted_path": "02_Public_Web_Assets/4376b4c52d1baf387f28fa7b0715659ee051e1efaf0eeecb16cc92b70e27046b/inline-4376b4c52d1b.png",
+      "sha256": "4376b4c52d1baf387f28fa7b0715659ee051e1efaf0eeecb16cc92b70e27046b",
+      "size": 179,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "https://web-app.voicemaker.media/css/326.db961271.css",
+        "https://web-app.voicemaker.media/css/498.c02dc7b7.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css",
+        "https://web-app.voicemaker.media/css/726.460f5459.css",
+        "https://web-app.voicemaker.media/css/914.97a6cdaa.css",
+        "https://web-app.voicemaker.media/css/997.aba6051b.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+        "https://web-app.voicemaker.media/css/326.db961271.css": "ae1c75a0ecaa7a1c69a5d176ce05f098f215e9fc416b688bc77d4fc03eca299e",
+        "https://web-app.voicemaker.media/css/498.c02dc7b7.css": "0b3ffa5e1b718b926d431ce63c1db42ef15910cbb3a6736b651bd460355a7b8a",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225",
+        "https://web-app.voicemaker.media/css/726.460f5459.css": "2580e810bc831c94e8b068a1f718317ba102a68766ba1b96ef32906816acb640",
+        "https://web-app.voicemaker.media/css/914.97a6cdaa.css": "a73f92401ef51722c025b4d9936a027a62b46c7208bd23abd5b076d5fe69c76d",
+        "https://web-app.voicemaker.media/css/997.aba6051b.css": "442c959ac2102bdd31c065fd2714c98ee73421b44b3efd49894dd64ae338e699"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/main.13b0f6e8.css#inline-45bda1990c1381120d687529258ecafb1a95b5890f35d9f824a6bab545935c6f",
+      "filename": "inline-45bda1990c13.png",
+      "extracted_path": "02_Public_Web_Assets/45bda1990c1381120d687529258ecafb1a95b5890f35d9f824a6bab545935c6f/inline-45bda1990c13.png",
+      "sha256": "45bda1990c1381120d687529258ecafb1a95b5890f35d9f824a6bab545935c6f",
+      "size": 292,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/552.dad9e5eb.css#inline-4a3f0b276e26cf0ec02830126399a9d7454dd492b0d96a0abb4fe5ac9440f3fe",
+      "filename": "inline-4a3f0b276e26.png",
+      "extracted_path": "02_Public_Web_Assets/4a3f0b276e26cf0ec02830126399a9d7454dd492b0d96a0abb4fe5ac9440f3fe/inline-4a3f0b276e26.png",
+      "sha256": "4a3f0b276e26cf0ec02830126399a9d7454dd492b0d96a0abb4fe5ac9440f3fe",
+      "size": 843,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/main.13b0f6e8.css#inline-4ac17937382a781cb96e7f6e2bd09c00b705e0bac0bf6d7bbe637d215a733db8",
+      "filename": "inline-4ac17937382a.png",
+      "extracted_path": "02_Public_Web_Assets/4ac17937382a781cb96e7f6e2bd09c00b705e0bac0bf6d7bbe637d215a733db8/inline-4ac17937382a.png",
+      "sha256": "4ac17937382a781cb96e7f6e2bd09c00b705e0bac0bf6d7bbe637d215a733db8",
+      "size": 574,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-4f19fff627e0a78e738083a6b16b450887233eb838f8d5b858f062c0ade96146",
+      "filename": "inline-4f19fff627e0.png",
+      "extracted_path": "02_Public_Web_Assets/4f19fff627e0a78e738083a6b16b450887233eb838f8d5b858f062c0ade96146/inline-4f19fff627e0.png",
+      "sha256": "4f19fff627e0a78e738083a6b16b450887233eb838f8d5b858f062c0ade96146",
+      "size": 480,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-51a00eff699fcf129785835b6206413bc1c909660f9a3ae645fd6946ea6f8408",
+      "filename": "inline-51a00eff699f.png",
+      "extracted_path": "02_Public_Web_Assets/51a00eff699fcf129785835b6206413bc1c909660f9a3ae645fd6946ea6f8408/inline-51a00eff699f.png",
+      "sha256": "51a00eff699fcf129785835b6206413bc1c909660f9a3ae645fd6946ea6f8408",
+      "size": 184,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/552.dad9e5eb.css#inline-548018e3fb2716e3a4444f339f9ee2761d4a9be9567357cb442063a5871adf29",
+      "filename": "inline-548018e3fb27.png",
+      "extracted_path": "02_Public_Web_Assets/548018e3fb2716e3a4444f339f9ee2761d4a9be9567357cb442063a5871adf29/inline-548018e3fb27.png",
+      "sha256": "548018e3fb2716e3a4444f339f9ee2761d4a9be9567357cb442063a5871adf29",
+      "size": 348,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-54c059218c6c3106cff41b4f7a947e187ae2580b54b0acdba9ec717d397485f5",
+      "filename": "inline-54c059218c6c.png",
+      "extracted_path": "02_Public_Web_Assets/54c059218c6c3106cff41b4f7a947e187ae2580b54b0acdba9ec717d397485f5/inline-54c059218c6c.png",
+      "sha256": "54c059218c6c3106cff41b4f7a947e187ae2580b54b0acdba9ec717d397485f5",
+      "size": 456,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-5e63d536917880f352ab2a51f3d76f92aca1bf506d4fdf702244720927815d6d",
+      "filename": "inline-5e63d5369178.png",
+      "extracted_path": "02_Public_Web_Assets/5e63d536917880f352ab2a51f3d76f92aca1bf506d4fdf702244720927815d6d/inline-5e63d5369178.png",
+      "sha256": "5e63d536917880f352ab2a51f3d76f92aca1bf506d4fdf702244720927815d6d",
+      "size": 902,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-60c5f7ef69540cd26524cc7ad54939a78e3fa5d871ab17bf3276dcf859004c58",
+      "filename": "inline-60c5f7ef6954.png",
+      "extracted_path": "02_Public_Web_Assets/60c5f7ef69540cd26524cc7ad54939a78e3fa5d871ab17bf3276dcf859004c58/inline-60c5f7ef6954.png",
+      "sha256": "60c5f7ef69540cd26524cc7ad54939a78e3fa5d871ab17bf3276dcf859004c58",
+      "size": 297,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css",
+        "https://web-app.voicemaker.media/css/326.db961271.css",
+        "https://web-app.voicemaker.media/css/498.c02dc7b7.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css",
+        "https://web-app.voicemaker.media/css/726.460f5459.css",
+        "https://web-app.voicemaker.media/css/914.97a6cdaa.css",
+        "https://web-app.voicemaker.media/css/997.aba6051b.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642",
+        "https://web-app.voicemaker.media/css/326.db961271.css": "ae1c75a0ecaa7a1c69a5d176ce05f098f215e9fc416b688bc77d4fc03eca299e",
+        "https://web-app.voicemaker.media/css/498.c02dc7b7.css": "0b3ffa5e1b718b926d431ce63c1db42ef15910cbb3a6736b651bd460355a7b8a",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225",
+        "https://web-app.voicemaker.media/css/726.460f5459.css": "2580e810bc831c94e8b068a1f718317ba102a68766ba1b96ef32906816acb640",
+        "https://web-app.voicemaker.media/css/914.97a6cdaa.css": "a73f92401ef51722c025b4d9936a027a62b46c7208bd23abd5b076d5fe69c76d",
+        "https://web-app.voicemaker.media/css/997.aba6051b.css": "442c959ac2102bdd31c065fd2714c98ee73421b44b3efd49894dd64ae338e699"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-6401d551e720883ce160013f133e18b352131f2c2a6af505fcd76183f6d5f564",
+      "filename": "inline-6401d551e720.png",
+      "extracted_path": "02_Public_Web_Assets/6401d551e720883ce160013f133e18b352131f2c2a6af505fcd76183f6d5f564/inline-6401d551e720.png",
+      "sha256": "6401d551e720883ce160013f133e18b352131f2c2a6af505fcd76183f6d5f564",
+      "size": 134,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-6f011279a10a8c3ac970a94ece293388c81086ae84d340fd9c6d9ed43366a6ae",
+      "filename": "inline-6f011279a10a.png",
+      "extracted_path": "02_Public_Web_Assets/6f011279a10a8c3ac970a94ece293388c81086ae84d340fd9c6d9ed43366a6ae/inline-6f011279a10a.png",
+      "sha256": "6f011279a10a8c3ac970a94ece293388c81086ae84d340fd9c6d9ed43366a6ae",
+      "size": 146,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-7ecf1a216c9ecf576c4b2c389e8b8a72c0ef1add678b040715bcf0a54bcc2de9",
+      "filename": "inline-7ecf1a216c9e.png",
+      "extracted_path": "02_Public_Web_Assets/7ecf1a216c9ecf576c4b2c389e8b8a72c0ef1add678b040715bcf0a54bcc2de9/inline-7ecf1a216c9e.png",
+      "sha256": "7ecf1a216c9ecf576c4b2c389e8b8a72c0ef1add678b040715bcf0a54bcc2de9",
+      "size": 514,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/552.dad9e5eb.css#inline-862bef30ac884d32387a598672f83a9f1f219f499a7d77e704838d2e71a88b44",
+      "filename": "inline-862bef30ac88.png",
+      "extracted_path": "02_Public_Web_Assets/862bef30ac884d32387a598672f83a9f1f219f499a7d77e704838d2e71a88b44/inline-862bef30ac88.png",
+      "sha256": "862bef30ac884d32387a598672f83a9f1f219f499a7d77e704838d2e71a88b44",
+      "size": 881,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/326.db961271.css#inline-86726f818b2fc02b7c21df4a2c56ea893391a1aebeac26c0e5d75e139f5597c1",
+      "filename": "inline-86726f818b2f.png",
+      "extracted_path": "02_Public_Web_Assets/86726f818b2fc02b7c21df4a2c56ea893391a1aebeac26c0e5d75e139f5597c1/inline-86726f818b2f.png",
+      "sha256": "86726f818b2fc02b7c21df4a2c56ea893391a1aebeac26c0e5d75e139f5597c1",
+      "size": 299,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/326.db961271.css",
+        "https://web-app.voicemaker.media/css/914.97a6cdaa.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/326.db961271.css": "ae1c75a0ecaa7a1c69a5d176ce05f098f215e9fc416b688bc77d4fc03eca299e",
+        "https://web-app.voicemaker.media/css/914.97a6cdaa.css": "a73f92401ef51722c025b4d9936a027a62b46c7208bd23abd5b076d5fe69c76d"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-8c34a0c8ff3ab73347110a7e6e055b68364be9e2d6a4fc326212db55d5966f45",
+      "filename": "inline-8c34a0c8ff3a.png",
+      "extracted_path": "02_Public_Web_Assets/8c34a0c8ff3ab73347110a7e6e055b68364be9e2d6a4fc326212db55d5966f45/inline-8c34a0c8ff3a.png",
+      "sha256": "8c34a0c8ff3ab73347110a7e6e055b68364be9e2d6a4fc326212db55d5966f45",
+      "size": 537,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-9596b46ed1f0454026824c0bb510bb59d92633eee75476be210d8224a8903196",
+      "filename": "inline-9596b46ed1f0.png",
+      "extracted_path": "02_Public_Web_Assets/9596b46ed1f0454026824c0bb510bb59d92633eee75476be210d8224a8903196/inline-9596b46ed1f0.png",
+      "sha256": "9596b46ed1f0454026824c0bb510bb59d92633eee75476be210d8224a8903196",
+      "size": 184,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-a5f657e0618c2bfb37b628ab1c16d9d7d37911178e20cacb458cdaf52d27c5e2",
+      "filename": "inline-a5f657e0618c.png",
+      "extracted_path": "02_Public_Web_Assets/a5f657e0618c2bfb37b628ab1c16d9d7d37911178e20cacb458cdaf52d27c5e2/inline-a5f657e0618c.png",
+      "sha256": "a5f657e0618c2bfb37b628ab1c16d9d7d37911178e20cacb458cdaf52d27c5e2",
+      "size": 752,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css",
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6",
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225",
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/main.13b0f6e8.css#inline-aa02e70b4a12689ead91884f29bd5adb8a28ce248b072d059ec266976b45c96b",
+      "filename": "inline-aa02e70b4a12.png",
+      "extracted_path": "02_Public_Web_Assets/aa02e70b4a12689ead91884f29bd5adb8a28ce248b072d059ec266976b45c96b/inline-aa02e70b4a12.png",
+      "sha256": "aa02e70b4a12689ead91884f29bd5adb8a28ce248b072d059ec266976b45c96b",
+      "size": 431,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/js/552.90e30d2b.js#inline-b691d20cf3ee030cb392697dab44c58ffa4d44cb3be865d4da397992cc0de0bd",
+      "filename": "inline-b691d20cf3ee.png",
+      "extracted_path": "02_Public_Web_Assets/b691d20cf3ee030cb392697dab44c58ffa4d44cb3be865d4da397992cc0de0bd/inline-b691d20cf3ee.png",
+      "sha256": "b691d20cf3ee030cb392697dab44c58ffa4d44cb3be865d4da397992cc0de0bd",
+      "size": 269,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/js/552.90e30d2b.js": "50c5ae7fa1ce72a3752e71b612d411b268397652b69b10892cb5573ea13a35c8"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-b98db3322f5c2ec71f6f0c97f59510cd4f079b321c57d941f768649590b0b3e1",
+      "filename": "inline-b98db3322f5c.png",
+      "extracted_path": "02_Public_Web_Assets/b98db3322f5c2ec71f6f0c97f59510cd4f079b321c57d941f768649590b0b3e1/inline-b98db3322f5c.png",
+      "sha256": "b98db3322f5c2ec71f6f0c97f59510cd4f079b321c57d941f768649590b0b3e1",
+      "size": 143,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-c161ed3b29ab4fdcb74bb0f34f5ed5da86b09cd94dfe0274224f8b926a0b5ee1",
+      "filename": "inline-c161ed3b29ab.png",
+      "extracted_path": "02_Public_Web_Assets/c161ed3b29ab4fdcb74bb0f34f5ed5da86b09cd94dfe0274224f8b926a0b5ee1/inline-c161ed3b29ab.png",
+      "sha256": "c161ed3b29ab4fdcb74bb0f34f5ed5da86b09cd94dfe0274224f8b926a0b5ee1",
+      "size": 259,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-d012803d6a5f2b6ce783cd0dbb8677462318ac33319f738fc21b7ff28cc7b147",
+      "filename": "inline-d012803d6a5f.png",
+      "extracted_path": "02_Public_Web_Assets/d012803d6a5f2b6ce783cd0dbb8677462318ac33319f738fc21b7ff28cc7b147/inline-d012803d6a5f.png",
+      "sha256": "d012803d6a5f2b6ce783cd0dbb8677462318ac33319f738fc21b7ff28cc7b147",
+      "size": 234,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-d03ca231c0c6e5e4a38b553801809dc1a6d49e6df07413072c42acc1d689e86b",
+      "filename": "inline-d03ca231c0c6.png",
+      "extracted_path": "02_Public_Web_Assets/d03ca231c0c6e5e4a38b553801809dc1a6d49e6df07413072c42acc1d689e86b/inline-d03ca231c0c6.png",
+      "sha256": "d03ca231c0c6e5e4a38b553801809dc1a6d49e6df07413072c42acc1d689e86b",
+      "size": 182,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-d13f9ae6af1cec2869990bf0d4ffdb98ba77224d1714aea68d103fbd926cb484",
+      "filename": "inline-d13f9ae6af1c.png",
+      "extracted_path": "02_Public_Web_Assets/d13f9ae6af1cec2869990bf0d4ffdb98ba77224d1714aea68d103fbd926cb484/inline-d13f9ae6af1c.png",
+      "sha256": "d13f9ae6af1cec2869990bf0d4ffdb98ba77224d1714aea68d103fbd926cb484",
+      "size": 334,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-d37caefd6e45289d904613c7bb4fa6369875037fd7a4e3ba03471fcfb6f30441",
+      "filename": "inline-d37caefd6e45.png",
+      "extracted_path": "02_Public_Web_Assets/d37caefd6e45289d904613c7bb4fa6369875037fd7a4e3ba03471fcfb6f30441/inline-d37caefd6e45.png",
+      "sha256": "d37caefd6e45289d904613c7bb4fa6369875037fd7a4e3ba03471fcfb6f30441",
+      "size": 564,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/main.13b0f6e8.css#inline-df49783161b768ae9c8cb927cc1d700903c5678ff5b58b8a4c18b72b13ffb74e",
+      "filename": "inline-df49783161b7.png",
+      "extracted_path": "02_Public_Web_Assets/df49783161b768ae9c8cb927cc1d700903c5678ff5b58b8a4c18b72b13ffb74e/inline-df49783161b7.png",
+      "sha256": "df49783161b768ae9c8cb927cc1d700903c5678ff5b58b8a4c18b72b13ffb74e",
+      "size": 345,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/main.13b0f6e8.css": "abe35a9173671a519e8e0c0535f23a57c375effd4050913ff6c35b0cc2565bbc"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/552.dad9e5eb.css#inline-e087040fc3df5b33401c3e830c963becb4e314307769269fe6c45f305fcb07d5",
+      "filename": "inline-e087040fc3df.png",
+      "extracted_path": "02_Public_Web_Assets/e087040fc3df5b33401c3e830c963becb4e314307769269fe6c45f305fcb07d5/inline-e087040fc3df.png",
+      "sha256": "e087040fc3df5b33401c3e830c963becb4e314307769269fe6c45f305fcb07d5",
+      "size": 688,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/552.dad9e5eb.css": "397f86c4b2c4f80ad24c43d6dec61aefbefc993dfadc863fb3d0b5689b364225"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/126.6e5e75a3.css#inline-eb979faf4a43f66d54c1c4c1ad96347c83bb92e1103b56d2331d72f897a0a054",
+      "filename": "inline-eb979faf4a43.png",
+      "extracted_path": "02_Public_Web_Assets/eb979faf4a43f66d54c1c4c1ad96347c83bb92e1103b56d2331d72f897a0a054/inline-eb979faf4a43.png",
+      "sha256": "eb979faf4a43f66d54c1c4c1ad96347c83bb92e1103b56d2331d72f897a0a054",
+      "size": 530,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/126.6e5e75a3.css": "331b077ac56153674141326d397478e7dbcfaaa8fac2a77a11292bfefde12642"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/326.db961271.css#inline-f5909aef468e0f1b04820bb6a477d23b0e7be62b72d6d3d07748a3e73e9c53fb",
+      "filename": "inline-f5909aef468e.png",
+      "extracted_path": "02_Public_Web_Assets/f5909aef468e0f1b04820bb6a477d23b0e7be62b72d6d3d07748a3e73e9c53fb/inline-f5909aef468e.png",
+      "sha256": "f5909aef468e0f1b04820bb6a477d23b0e7be62b72d6d3d07748a3e73e9c53fb",
+      "size": 206,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/326.db961271.css",
+        "https://web-app.voicemaker.media/css/914.97a6cdaa.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/326.db961271.css": "ae1c75a0ecaa7a1c69a5d176ce05f098f215e9fc416b688bc77d4fc03eca299e",
+        "https://web-app.voicemaker.media/css/914.97a6cdaa.css": "a73f92401ef51722c025b4d9936a027a62b46c7208bd23abd5b076d5fe69c76d"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    },
+    {
+      "source_kind": "web",
+      "original_path": "https://web-app.voicemaker.media/css/118.a455cecc.css#inline-f73cc1f128acf21c7fcf00edb83da6e831d8b28c65c161ccc6840f1851b3eeea",
+      "filename": "inline-f73cc1f128ac.png",
+      "extracted_path": "02_Public_Web_Assets/f73cc1f128acf21c7fcf00edb83da6e831d8b28c65c161ccc6840f1851b3eeea/inline-f73cc1f128ac.png",
+      "sha256": "f73cc1f128acf21c7fcf00edb83da6e831d8b28c65c161ccc6840f1851b3eeea",
+      "size": 179,
+      "source_mtime": null,
+      "first_observed_session": "20261030T115809215804Z",
+      "entry_page": "https://web-app.voicemaker.media/vip-center.html",
+      "asset_scope": "vip-center",
+      "inline_image": true,
+      "referenced_by": [
+        "https://web-app.voicemaker.media/css/118.a455cecc.css"
+      ],
+      "reference_document_hashes": {
+        "https://web-app.voicemaker.media/css/118.a455cecc.css": "c5e8da614ba8565b9243148a82322d5655705984586eae81a6aa8f225cb2dea6"
+      },
+      "feature_association": "Published VIP/SVIP page resource; exact tier/purpose unverified"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "package": "com.voicemaker.android",
+  "selected_package_fields": [
+    "flags=0x0",
+    "flags=0x0",
+    "flags=0x0",
+    "flags=0x0",
+    "versionCode=327 minSdk=32 targetSdk=36",
+    "versionName=2.52.0.2",
+    "flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA LARGE_HEAP ]",
+    "privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_UNRESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_REQUEST_LEGACY_EXTERNAL_STORAGE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]",
+    "pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA LARGE_HEAP ]"
+  ],
+  "debuggable_flag_present": false,
+  "webview_devtools_socket_present": false,
+  "foreground_sugo": false,
+  "pcapdroid_present": false
+}

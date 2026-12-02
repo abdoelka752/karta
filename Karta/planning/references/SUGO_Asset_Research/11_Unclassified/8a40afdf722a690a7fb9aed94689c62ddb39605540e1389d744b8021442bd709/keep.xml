@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  保留全部 string：服务端/动态语言会下发资源名，客户端用
+  Resources.getIdentifier(name, "string", packageName) 查找（见 ResourceUtils.getStringResourceByName）。
+  AGP 9 在 android.nonFinalResIds=true 时走「精确资源缩减」，只保留能静态分析到的 R.string 引用；
+  getIdentifier 对缩减器不可见，会把文案剥掉，运行时 id=0、界面空心。
+  旧版 android.nonFinalResIds=false，缩减器偏保守，这类文案会被留下，所以以前 AAB 正常。
+  只 keep 已发现的 key 会漏掉家族系统消息、运营配置等其它动态 key。
+  图片/布局等仍可被缩减；string 体积相对很小，AAB 还会按语言分包。
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@string/*" />

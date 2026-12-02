@@ -1,0 +1,52 @@
+[
+  {
+    "term": "svipTheme.backgroundCutout",
+    "line": 1066,
+    "context": "yle)( 'background-image: url('.concat( e ? (0, o.unref)(se)(e.svipTheme.backgroundCutout) : '', ')', ), ), }"
+  },
+  {
+    "term": "svipTheme.backgroundCutout",
+    "line": 5336,
+    "context": "yle)( 'background-image: url('.concat( e ? (0, o.unref)(ge)(e.svipTheme.backgroundCutout) : '', ')', ), ), }"
+  },
+  {
+    "term": "e.staticImage",
+    "line": 1272,
+    "context": " class: 'user-info__icon_img', src: (0, o.unref)(se)( e.staticImage, !0, ), alt: '', "
+  },
+  {
+    "term": "e.staticImage",
+    "line": 5479,
+    "context": " 'user-info__icon_img', src: (0, o.unref)(ge)( e.staticImage, !0, ), }, "
+  },
+  {
+    "term": "e.staticImage",
+    "line": 8137,
+    "context": " var t = n.instruction2; v('act', t); } else V(); }, S = function (e) { var n = e.dynamicImage || e.staticImage || e.image || ''; return (0, c.xn)(n); }; return function (e, n) { return ( (0, a.openBlock)(), (0, a.createBlock)( i.A"
+  },
+  {
+    "term": "svipTheme.medalBottom",
+    "line": 5583,
+    "context": " ), e.svipTheme && e.svipTheme.medalBottom ? ((0, o.openBlock)(), (0, o.createElementBlock)( "
+  },
+  {
+    "term": "p.sJ",
+    "line": 733,
+    "context": " for (;;) switch ((e.prev = e.next)) { case 0: return ((be.value = !0), (e.next = 1), (0, s.b)(p.sJ, 'get')); case 1: ((n = e.sent), (t = n.data), (u = t.value) && ((ge.value = u.conf"
+  },
+  {
+    "term": "p.sJ",
+    "line": 5024,
+    "context": " for (;;) switch ((e.prev = e.next)) { case 0: return ((Ie.value = !0), (e.next = 1), (0, s.b)(p.sJ, 'get')); case 1: ((n = e.sent), (t = n.data), (u = t.value) && ((Fe.value = u.conf"
+  },
+  {
+    "term": "ge.value = u.config",
+    "line": 738,
+    "context": " case 1: ((n = e.sent), (t = n.data), (u = t.value) && ((ge.value = u.config), (u.basicInfo = oe( oe({}, u.basicInfo), {}, { soonExpireP"
+  },
+  {
+    "term": "se = m.xn",
+    "line": 541,
+    "context": "ed)(function () { return N.currencyData; }), ce = (0, o.computed)(function () { return c.value; }), se = m.xn, ve = (0, o.computed)(function () { var e, n = k.A.getPlatform().isIos, t = parseInt( (null === (e = document.cookie.split('os=')[1]) || "
+  }
+]

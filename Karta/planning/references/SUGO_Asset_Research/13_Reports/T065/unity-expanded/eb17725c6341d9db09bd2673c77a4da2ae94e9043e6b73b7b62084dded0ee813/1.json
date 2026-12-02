@@ -1,0 +1,139 @@
+{
+  "m_Name": "331b0cec2e7043cef49d22a0c40f8c97.bundle",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 1,
+      "m_PathID": 1014883805239540947
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1715128750867707063
+    },
+    {
+      "m_FileID": 1,
+      "m_PathID": 1014883805239540947
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6124868748139468711
+    },
+    {
+      "m_FileID": 2,
+      "m_PathID": 8439006551645622092
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6905878195072364746
+    },
+    {
+      "m_FileID": 1,
+      "m_PathID": 2377553359975777421
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2895949290234809062
+    },
+    {
+      "m_FileID": 1,
+      "m_PathID": 1014883805239540947
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5053163613042143896
+    },
+    {
+      "m_FileID": 2,
+      "m_PathID": 8439006551645622092
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4488302555424477575
+    }
+  ],
+  "m_Container": [
+    [
+      "Assets/Game/AddressableResource/Material/GuideMask.mat",
+      {
+        "preloadIndex": 10,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4488302555424477575
+        }
+      }
+    ],
+    [
+      "Assets/Game/AddressableResource/Material/GuideMasked.mat",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6905878195072364746
+        }
+      }
+    ],
+    [
+      "Assets/Game/AddressableResource/Material/UnionBG.mat",
+      {
+        "preloadIndex": 2,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6124868748139468711
+        }
+      }
+    ],
+    [
+      "Assets/Game/AddressableResource/Material/UnionFlag.mat",
+      {
+        "preloadIndex": 8,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 5053163613042143896
+        }
+      }
+    ],
+    [
+      "Assets/Game/AddressableResource/Material/UnionFlagIcon.mat",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1715128750867707063
+        }
+      }
+    ],
+    [
+      "Assets/Game/AddressableResource/Material/lineMat.mat",
+      {
+        "preloadIndex": 6,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -2895949290234809062
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "331b0cec2e7043cef49d22a0c40f8c97.bundle",
+  "m_Dependencies": [
+    "cab-4ea7153ee7ac2c0487e44ffe8fead6c9",
+    "cab-b8d253e652a7042ac0d20b5bc95a6a01"
+  ],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 1,
+  "m_PathFlags": 0,
+  "m_SceneHashes": []
+}

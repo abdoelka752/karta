@@ -1,0 +1,122 @@
+{
+  "started_utc": "2026-11-03T14:41:55.368408+00:00",
+  "duration_limit_seconds": 60,
+  "app_uid": 10780,
+  "observations": [],
+  "samples": [
+    {
+      "timestamp_utc": "2026-11-03T14:41:55.510559+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:41:57.668693+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:41:59.810122+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:01.987661+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:04.152494+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:06.281079+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:08.409701+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:10.641426+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:12.769511+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:14.905366+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:17.031936+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:19.189369+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:21.303700+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:23.425453+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:25.571055+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:27.707475+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:29.810512+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:31.940885+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:34.091754+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:36.267258+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:38.399331+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:40.555897+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:42.740923+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:44.876773+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:47.013163+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:49.139192+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:51.272964+00:00",
+      "sugo_foreground": true
+    },
+    {
+      "timestamp_utc": "2026-11-03T14:42:53.420441+00:00",
+      "sugo_foreground": true
+    }
+  ],
+  "privacy": "Raw lines discarded in memory; only selected theme art identifiers retained",
+  "limitation": "Release logging may omit fields; zero observations does not mean no resource load"
+}

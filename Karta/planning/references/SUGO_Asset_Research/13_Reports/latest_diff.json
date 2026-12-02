@@ -1,0 +1,17 @@
+{
+  "session": "20261029T215955086497Z",
+  "feature_context": "T049-final-wealth-charm-store",
+  "new": [],
+  "changed": [],
+  "metadata_changed": [
+    {
+      "original_path": "/sdcard/Android/data/com.voicemaker.android/files/pag/v2.ols100.0/61/Ov-jL9kW0JzU1KvrL4M6LTJNg8w.cnt",
+      "size": 4408,
+      "mtime": 1793311190,
+      "sha256": "1cfd3a8fa492995d99bfaa85607519dcc9415e11562e67f2935d5eaf1261aef6",
+      "status": "preserved"
+    }
+  ],
+  "missing": [],
+  "warning": "Context is temporal evidence only, not proof a screen uses an asset. Excluded personal directories not inventoried."
+}

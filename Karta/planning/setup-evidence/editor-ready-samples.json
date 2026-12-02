@@ -1,0 +1,34 @@
+﻿[
+    {
+        "At":  "2026-11-29T18:07:22.7107895Z",
+        "PID":  9276,
+        "WindowTitle":  "unity-smoke-test - Untitled - Windows, Mac, Linux - Unity 6.3 LTS (6000.3.29f1) \u003cDX11\u003e",
+        "Responding":  true,
+        "EditorWorkingSetMB":  671.6,
+        "CPUSeconds":  63.3
+    },
+    {
+        "At":  "2026-11-29T18:07:32.9392270Z",
+        "PID":  9276,
+        "WindowTitle":  "unity-smoke-test - Untitled - Windows, Mac, Linux - Unity 6.3 LTS (6000.3.29f1) \u003cDX11\u003e",
+        "Responding":  true,
+        "EditorWorkingSetMB":  672.5,
+        "CPUSeconds":  75.4
+    },
+    {
+        "At":  "2026-11-29T18:07:43.2072390Z",
+        "PID":  9276,
+        "WindowTitle":  "unity-smoke-test - Untitled - Windows, Mac, Linux - Unity 6.3 LTS (6000.3.29f1) \u003cDX11\u003e",
+        "Responding":  true,
+        "EditorWorkingSetMB":  672.5,
+        "CPUSeconds":  86.9
+    },
+    {
+        "At":  "2026-11-29T18:07:53.2242464Z",
+        "PID":  9276,
+        "WindowTitle":  "unity-smoke-test - Untitled - Windows, Mac, Linux - Unity 6.3 LTS (6000.3.29f1) \u003cDX11\u003e",
+        "Responding":  true,
+        "EditorWorkingSetMB":  672.2,
+        "CPUSeconds":  100.3
+    }
+]

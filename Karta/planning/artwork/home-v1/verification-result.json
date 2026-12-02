@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "assets": 10,
+  "raw_rgba_bytes": 8281856,
+  "errors": [],
+  "scope": "Source/runtime hashes, dimensions, logo alpha and import metadata. Not mobile memory/performance or renderer evidence."
+}

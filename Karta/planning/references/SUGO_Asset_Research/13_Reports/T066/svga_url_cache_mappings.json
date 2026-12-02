@@ -1,0 +1,1039 @@
+{
+  "implementation": "SVGACache.c/d: MD5(URL.toString UTF-8), lowercase hex",
+  "normalization": "URL protocol lowercasing only; source string retained. Host/path case, escaping, port/query/delimiters preserved",
+  "parity_evidence": "T066 local JDK URLKeyProbe; Android in-process parity not directly tested",
+  "excluded_sensitive_or_nonresource_inputs": 0,
+  "mappings": [
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/0169caaf.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/0169caaf.png",
+      "cache_key": "3256157f4070ab8ddd21833612933f40",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/04127fc7.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/04127fc7.png",
+      "cache_key": "be22ed9d820fddd8d3182634efd61d7b",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/05c48025.webp",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/05c48025.webp",
+      "cache_key": "d33d13ab1b2f0c1c443e6123fe6ea1dc",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/07b427b6.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/07b427b6.png",
+      "cache_key": "5c3bc85c14b4c53e2d32590028afcc33",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/0a2a15ea.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/0a2a15ea.png",
+      "cache_key": "c36fdd601c0df6bf41cf3e762c300f22",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/0c3b0dd4.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/0c3b0dd4.png",
+      "cache_key": "a02015d14fc45d1c5c42441c650c5b9b",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/0d7a548f.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/0d7a548f.png",
+      "cache_key": "b1531e2b64a1e37bc6343ae3a9bf24db",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/11041f9b.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/11041f9b.png",
+      "cache_key": "e6a9586f5c456c90df72a22b5aab0793",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/11548b36.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/11548b36.png",
+      "cache_key": "b5e53ef894546d9298f97576163a0671",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/13a27580.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/13a27580.png",
+      "cache_key": "e7038348e1a99390289e1429a9395560",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/1a562e17.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/1a562e17.png",
+      "cache_key": "b9e6b29e7acd9ec4a21d9b950e9bd87f",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/1a93a571.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/1a93a571.png",
+      "cache_key": "0c9977ad8d4f496f4a5d6879cc8046ea",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/1b3597d3.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/1b3597d3.png",
+      "cache_key": "ec6b59104b60e667d320da57b56e06c7",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/207961c9.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/207961c9.png",
+      "cache_key": "cad2946ae144f9a2f24e3799065f1631",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/22169d50.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/22169d50.png",
+      "cache_key": "753292167ca230c9e763d5a614e90f47",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/24398057.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/24398057.png",
+      "cache_key": "1e176165ec1ba73fceb90a2a0d5d2336",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/27405047.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/27405047.png",
+      "cache_key": "0525ad5065454cc24cfa8ceb12caee78",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/2912bc6e.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/2912bc6e.png",
+      "cache_key": "0053ebae6996bb79ce8e9de0c6a13967",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/2ca12356.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/2ca12356.png",
+      "cache_key": "40006f24aadcae2d192635fd23ea3406",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/2e582dd1.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/2e582dd1.png",
+      "cache_key": "99c08ff1f594449beff32deca475ea8d",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/2ff993d2.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/2ff993d2.png",
+      "cache_key": "c7f9aaa2e20e38d3e65648cbd7b21a35",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/30e13db6.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/30e13db6.png",
+      "cache_key": "1d0e009f34fbdf31ccaee4dea5c83bdb",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3132ab97.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/3132ab97.png",
+      "cache_key": "2930e8c7279cc5693e1dfaff56818c49",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/39653ae5.svg",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/39653ae5.svg",
+      "cache_key": "47946c742a2cb53532a4b002e46608d3",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/39b8c753.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/39b8c753.png",
+      "cache_key": "69a65eda141982ac21556f5ef27532fc",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3c7bdf73.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/3c7bdf73.png",
+      "cache_key": "fa36eacd9b05bfe20fe9fbe776a7b3a9",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3d3475dc.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/3d3475dc.png",
+      "cache_key": "ba70067ca4643f1ca1227580f14886be",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3dc56dfd.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/3dc56dfd.png",
+      "cache_key": "190c7c123fd2bc07368139f1d3eff60d",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3e6b37c9.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/3e6b37c9.png",
+      "cache_key": "cb769f104b94cda501142bd139aaf52b",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/3f7324e2.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/3f7324e2.png",
+      "cache_key": "e61d1d4134785b255c0b6331f044b2fd",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/419f94e2.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/419f94e2.png",
+      "cache_key": "694f85a872529a50bf57bfc288b97ada",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/42385163.webp",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/42385163.webp",
+      "cache_key": "11f8d96def08bf5e3b8b5a455f39b377",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/43c75483.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/43c75483.png",
+      "cache_key": "92ac1e67972e434124d8e4ba71c2a36c",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/47c20463.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/47c20463.png",
+      "cache_key": "9f8b88d4a7fbbb98dbba51f73dc78027",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/4969791c.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/4969791c.png",
+      "cache_key": "42eb81ad8ed77ccae56df8e93df50016",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/4bfe088f.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/4bfe088f.png",
+      "cache_key": "651a3cb18c83de37869940eec6a59d93",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/4c672706.webp",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/4c672706.webp",
+      "cache_key": "b04f113cf064c9befd2655d8b0b4f49c",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/4c8ba578.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/4c8ba578.png",
+      "cache_key": "cdab4bc85ccecca148c427ab45b653a4",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/562132ae.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/562132ae.png",
+      "cache_key": "0bb338267024c180884fd486cd766571",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/5b585996.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/5b585996.png",
+      "cache_key": "34104f1ee0c0a8ab7f0c0128cb25c3d3",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/5bf98b61.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/5bf98b61.png",
+      "cache_key": "a664becc9f83c282933d5b4fb80c1123",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/5c05b95d.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/5c05b95d.png",
+      "cache_key": "3a04c607de748c43bc8aefc8c1f6d1ee",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/623c7432.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/623c7432.png",
+      "cache_key": "2b88b1e9d7d9e216496d1c1c0d5b3ef9",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/637be20f.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/637be20f.png",
+      "cache_key": "2fc1a07d09dcba140abd9b15fbe54005",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/66287cc0.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/66287cc0.png",
+      "cache_key": "5f918f31f1969a60e5bf3bfd1e99b41f",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/69719db7.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/69719db7.png",
+      "cache_key": "ea7e25a8a252256b96940ff1318edaa1",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/69e2ff4f.webp",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/69e2ff4f.webp",
+      "cache_key": "91a303596891bd16115ff16f2ac45ed4",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/6c4161aa.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/6c4161aa.png",
+      "cache_key": "0875835b1b3e8e1f20eba59997881dc2",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/6dd270af.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/6dd270af.png",
+      "cache_key": "c28c550a4f6dfda4be299e4008c33017",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/6ef2e6e9.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/6ef2e6e9.png",
+      "cache_key": "fc548b6c3e950177af52e565875af409",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/6f0200b9.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/6f0200b9.png",
+      "cache_key": "6c2e204491888bcf2270e9e1bde07c3b",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/78aecb1d.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/78aecb1d.png",
+      "cache_key": "180f929a9f1a0cf315ffa22cf91538c4",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/7bfce3d6.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/7bfce3d6.png",
+      "cache_key": "a72f6a3f0dd56b88efae13bbdd6b9156",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/7cc3a777.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/7cc3a777.png",
+      "cache_key": "b32dd2bf54bb4f78814c6adab743faa9",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/88920865.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/88920865.png",
+      "cache_key": "34be7f9eea6d4778596a6f6f4246d422",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/892efdc8.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/892efdc8.png",
+      "cache_key": "924a31ae06752fd4151c67613911e673",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/8c5a6c96.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/8c5a6c96.png",
+      "cache_key": "7651b0deb3dc85aca53a1b6fc2774a55",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/905e9fea.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/905e9fea.png",
+      "cache_key": "3b00b68721e21dc46c88c09eedcb47b9",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/952d3d2e.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/952d3d2e.png",
+      "cache_key": "93eca34198611449a2bfe3284655370b",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/956fb163.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/956fb163.png",
+      "cache_key": "6578c8fa9c9644c79856853c5d9db1db",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/95992df7.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/95992df7.png",
+      "cache_key": "8a00ef8da401af8ff89c50dddcfb399c",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/9d459b3e.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/9d459b3e.png",
+      "cache_key": "7055bb23f8b03434a256f242868a544b",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/9f5f836d.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/9f5f836d.png",
+      "cache_key": "553029976692b46f6eed4c07aca4f055",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/9f859d97.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/9f859d97.png",
+      "cache_key": "98327344a9264b3312be79471f582580",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/a41e8e81.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/a41e8e81.png",
+      "cache_key": "86bbbc7ba937fbec14670e3724e484f5",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/a4472b13.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/a4472b13.png",
+      "cache_key": "9eef20ea7cd396fc3ade509698900238",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/a9642c80.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/a9642c80.png",
+      "cache_key": "60b195842a5e7cdbadaca56ac62eddd4",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/aa57888c.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/aa57888c.png",
+      "cache_key": "aea66ab4108519dd41a3ea09647309e0",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/aaa521d7.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/aaa521d7.png",
+      "cache_key": "7fc245c66893c2cf2c62ee10be4f4c2b",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/aaaabc33.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/aaaabc33.png",
+      "cache_key": "8787426fa6b51bc12160c88e760c7252",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/b112f296.webp",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/b112f296.webp",
+      "cache_key": "9b190f17e10e880d871e83dc1612655a",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/b696840a.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/b696840a.png",
+      "cache_key": "1d68d0206da656cd64b035dff6d649a4",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/bae6c646.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/bae6c646.png",
+      "cache_key": "0a0a8c1d568d1baff62cf6fd1a088e11",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/bb1f1ef3.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/bb1f1ef3.png",
+      "cache_key": "9e71a1b6dd3a3b59725f7b3c54217b1b",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/c95950a9.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/c95950a9.png",
+      "cache_key": "c865f1b469b29d9d91c1ec85efbba985",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/c9c68cb3.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/c9c68cb3.png",
+      "cache_key": "6b943555828b64c0593ebc241c53a319",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/ca46bdf4.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/ca46bdf4.png",
+      "cache_key": "365d1935f252a5b9fe480b7bd49270bd",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://oss-image.voicemaker.media/vip_config/card_lock.png",
+      "url_to_string_value": "https://oss-image.voicemaker.media/vip_config/card_lock.png",
+      "cache_key": "940f07820d84dde17204b9ae7333b2bd",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/cdb3791f.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/cdb3791f.png",
+      "cache_key": "e93fdd3e6666f10d2eedaadc67cfbdf4",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/cdde86b2.svg",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/cdde86b2.svg",
+      "cache_key": "ee2040159a73bbd158e23b51463e7333",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/ce541c4e.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/ce541c4e.png",
+      "cache_key": "51c2034012dd03d284df95c8e7598085",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/d0cd2a09.webp",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/d0cd2a09.webp",
+      "cache_key": "c300f2df54d61efb97375dd5a6d65ab4",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/d426b2d6.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/d426b2d6.png",
+      "cache_key": "736647480f103e3ab37ff2ae347f93f3",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/da793b6f.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/da793b6f.png",
+      "cache_key": "488f51c7732facbf5790f58f2c2e7182",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/da8c13ae.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/da8c13ae.png",
+      "cache_key": "50235d8dabb08b49fae45bdb7dce7b3b",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/dbe43cdb.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/dbe43cdb.png",
+      "cache_key": "fb57a658fc93245f313f2105d716cdb5",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/dd52be21.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/dd52be21.png",
+      "cache_key": "6b58f3afa2ab053455ec1c97f6fd904e",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/dd79b158.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/dd79b158.png",
+      "cache_key": "3e52a6c1c6b57b95b1c6a1b7a3416cfe",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/dea3af1d.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/dea3af1d.png",
+      "cache_key": "7c9c1bc41c6d1b89da3aef551155a1ae",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/e6eff1a6.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/e6eff1a6.png",
+      "cache_key": "497719029c7d851542c34fae880ffd92",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/e6f2b3ce.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/e6f2b3ce.png",
+      "cache_key": "ad4d42dab00e55949e6cdc3e4742359e",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/e8949b42.svg",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/e8949b42.svg",
+      "cache_key": "52eb0ad12484b4ac0be82fd7cffeede5",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/eb6e799e.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/eb6e799e.png",
+      "cache_key": "7222b6422631099f6af1d60b941794d3",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/ed423b93.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/ed423b93.png",
+      "cache_key": "61069ab201b95274eea0fda2cc9202a2",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/efbcf8c6.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/efbcf8c6.png",
+      "cache_key": "575301dd0a07a6c8a21018452b265e06",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/f3edcbc7.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/f3edcbc7.png",
+      "cache_key": "e5b6d10261cb41842677ad5870242581",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/f4edd7ff.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/f4edd7ff.png",
+      "cache_key": "64ce941dde3b45e18bb8dc175093be07",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/f7735142.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/f7735142.png",
+      "cache_key": "1340822fa9b18861b223c99edf21867a",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/fa0c71bb.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/fa0c71bb.png",
+      "cache_key": "03709f9edf63112e8e55316ecc508e3b",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/fb526b9b.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/fb526b9b.png",
+      "cache_key": "bd14628f345a8720fe01a5aae1727826",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/fd13aece.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/fd13aece.png",
+      "cache_key": "a720dd40faece91de298cfb4a7260158",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/fd414d60.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/fd414d60.png",
+      "cache_key": "2d6e7fa1ab10070376202a396918f3f4",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    },
+    {
+      "exact_url": "https://web-app.voicemaker.media/assets/fdac5e2f.png",
+      "url_to_string_value": "https://web-app.voicemaker.media/assets/fdac5e2f.png",
+      "cache_key": "79de5eecb422b01c346bd9e460c70eec",
+      "source_evidence": [
+        "SUGO_Asset_Research/manifest.json"
+      ],
+      "matches": [],
+      "confidence": "No match in supplied accessible filenames"
+    }
+  ],
+  "limitation": "No match is not absence proof. Actual SVGA private cache was not accessed."
+}

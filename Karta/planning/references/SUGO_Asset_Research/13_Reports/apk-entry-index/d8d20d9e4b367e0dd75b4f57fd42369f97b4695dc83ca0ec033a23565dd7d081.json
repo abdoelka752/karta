@@ -1,0 +1,630 @@
+{
+  "sha256": "d8d20d9e4b367e0dd75b4f57fd42369f97b4695dc83ca0ec033a23565dd7d081",
+  "bytes": 198718,
+  "entries": [
+    {
+      "path": "AndroidManifest.xml",
+      "bytes": 1184,
+      "compressed_bytes": 500,
+      "crc32": "17183cec"
+    },
+    {
+      "path": "res/drawable-hdpi-v4/transparent.png",
+      "bytes": 68,
+      "compressed_bytes": 68,
+      "crc32": "c51520d0"
+    },
+    {
+      "path": "res/drawable-ldrtl-xxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png",
+      "bytes": 525,
+      "compressed_bytes": 525,
+      "crc32": "c8e02261"
+    },
+    {
+      "path": "res/drawable-ldrtl-xxhdpi-v17/libtb_ic_nav_back_dark.png",
+      "bytes": 211,
+      "compressed_bytes": 211,
+      "crc32": "ecec08c0"
+    },
+    {
+      "path": "res/drawable-ldrtl-xxhdpi-v17/libtb_ic_nav_back_light.png",
+      "bytes": 318,
+      "compressed_bytes": 318,
+      "crc32": "a36c261b"
+    },
+    {
+      "path": "res/drawable-night-xxhdpi-v8/sobot_icon_dialog_close.png",
+      "bytes": 416,
+      "compressed_bytes": 416,
+      "crc32": "f9e9ee2e"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/com_facebook_button_send_icon_blue.png",
+      "bytes": 460,
+      "compressed_bytes": 460,
+      "crc32": "ff31c680"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/com_facebook_tooltip_black_background.9.png",
+      "bytes": 3156,
+      "compressed_bytes": 3156,
+      "crc32": "8dae3c34"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/com_facebook_tooltip_black_bottomnub.png",
+      "bytes": 776,
+      "compressed_bytes": 776,
+      "crc32": "005eb1f6"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/com_facebook_tooltip_black_topnub.png",
+      "bytes": 581,
+      "compressed_bytes": 581,
+      "crc32": "f288a5d5"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/com_facebook_tooltip_black_xout.png",
+      "bytes": 204,
+      "compressed_bytes": 204,
+      "crc32": "4a4ea510"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/com_facebook_tooltip_blue_background.9.png",
+      "bytes": 3842,
+      "compressed_bytes": 3842,
+      "crc32": "27354f0e"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/com_facebook_tooltip_blue_bottomnub.png",
+      "bytes": 973,
+      "compressed_bytes": 973,
+      "crc32": "ce2cbc6d"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/com_facebook_tooltip_blue_topnub.png",
+      "bytes": 706,
+      "compressed_bytes": 706,
+      "crc32": "aac77446"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/com_facebook_tooltip_blue_xout.png",
+      "bytes": 222,
+      "compressed_bytes": 222,
+      "crc32": "2959d020"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/common_full_open_on_phone.png",
+      "bytes": 489,
+      "compressed_bytes": 489,
+      "crc32": "cc7eabe9"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/fb_dialog_close.png",
+      "bytes": 1652,
+      "compressed_bytes": 1652,
+      "crc32": "33460d93"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/ic_close_web.png",
+      "bytes": 1737,
+      "compressed_bytes": 1737,
+      "crc32": "eea9ba4b"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/ic_email.png",
+      "bytes": 487,
+      "compressed_bytes": 487,
+      "crc32": "9f4ed65a"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/ic_id.png",
+      "bytes": 675,
+      "compressed_bytes": 675,
+      "crc32": "872bd7ae"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/ic_uncheck.png",
+      "bytes": 288,
+      "compressed_bytes": 288,
+      "crc32": "906850a0"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/ic_user.png",
+      "bytes": 640,
+      "compressed_bytes": 640,
+      "crc32": "5f7b8673"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/ico_support.png",
+      "bytes": 968,
+      "compressed_bytes": 968,
+      "crc32": "c5a5bee6"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/libx_ludo_emoji_item_pressed.9.png",
+      "bytes": 662,
+      "compressed_bytes": 662,
+      "crc32": "e5c9d163"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/notification_bg_low_normal.9.png",
+      "bytes": 221,
+      "compressed_bytes": 221,
+      "crc32": "3ad03275"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png",
+      "bytes": 252,
+      "compressed_bytes": 252,
+      "crc32": "c8900a8e"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/notification_bg_normal.9.png",
+      "bytes": 221,
+      "compressed_bytes": 221,
+      "crc32": "9944f31a"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png",
+      "bytes": 247,
+      "compressed_bytes": 247,
+      "crc32": "c29ac558"
+    },
+    {
+      "path": "res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png",
+      "bytes": 138,
+      "compressed_bytes": 138,
+      "crc32": "04576501"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v23/fingerprint_dialog_error.png",
+      "bytes": 1484,
+      "compressed_bytes": 1484,
+      "crc32": "39aa5ea0"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+      "bytes": 286,
+      "compressed_bytes": 286,
+      "crc32": "22603145"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+      "bytes": 307,
+      "compressed_bytes": 307,
+      "crc32": "33d55ad0"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+      "bytes": 593,
+      "compressed_bytes": 593,
+      "crc32": "c02d00e1"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+      "bytes": 984,
+      "compressed_bytes": 984,
+      "crc32": "f7245981"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+      "bytes": 1208,
+      "compressed_bytes": 1208,
+      "crc32": "b3414d08"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+      "bytes": 2463,
+      "compressed_bytes": 2463,
+      "crc32": "abacf2d2"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+      "bytes": 2834,
+      "compressed_bytes": 2834,
+      "crc32": "da81b970"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+      "bytes": 237,
+      "compressed_bytes": 237,
+      "crc32": "813f61b1"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+      "bytes": 224,
+      "compressed_bytes": 224,
+      "crc32": "5d9d5f1a"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+      "bytes": 171,
+      "compressed_bytes": 171,
+      "crc32": "19b7f846"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_list_focused_holo.9.png",
+      "bytes": 245,
+      "compressed_bytes": 245,
+      "crc32": "19c09c27"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_list_longpressed_holo.9.png",
+      "bytes": 221,
+      "compressed_bytes": 221,
+      "crc32": "236b6e98"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_list_pressed_holo_dark.9.png",
+      "bytes": 212,
+      "compressed_bytes": 212,
+      "crc32": "71be1c35"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_list_pressed_holo_light.9.png",
+      "bytes": 212,
+      "compressed_bytes": 212,
+      "crc32": "3bde0e3f"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_list_selector_disabled_holo_dark.9.png",
+      "bytes": 260,
+      "compressed_bytes": 260,
+      "crc32": "1b0c989d"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_list_selector_disabled_holo_light.9.png",
+      "bytes": 258,
+      "compressed_bytes": 258,
+      "crc32": "cff461f2"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+      "bytes": 1779,
+      "compressed_bytes": 1779,
+      "crc32": "e97125d2"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_popup_background_mtrl_mult.9.png",
+      "bytes": 2305,
+      "compressed_bytes": 2305,
+      "crc32": "03217b6e"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+      "bytes": 322,
+      "compressed_bytes": 322,
+      "crc32": "6761bc02"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+      "bytes": 403,
+      "compressed_bytes": 403,
+      "crc32": "f0997f1b"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+      "bytes": 595,
+      "compressed_bytes": 595,
+      "crc32": "01847edd"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+      "bytes": 210,
+      "compressed_bytes": 210,
+      "crc32": "5418f824"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+      "bytes": 207,
+      "compressed_bytes": 207,
+      "crc32": "3a5ce84d"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+      "bytes": 524,
+      "compressed_bytes": 524,
+      "crc32": "b4b2c492"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+      "bytes": 851,
+      "compressed_bytes": 851,
+      "crc32": "a3c882b5"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+      "bytes": 204,
+      "compressed_bytes": 204,
+      "crc32": "e3ea6cb6"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl.png",
+      "bytes": 420,
+      "compressed_bytes": 420,
+      "crc32": "ab2a1853"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl.png",
+      "bytes": 753,
+      "compressed_bytes": 753,
+      "crc32": "9313e5c2"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl.png",
+      "bytes": 422,
+      "compressed_bytes": 422,
+      "crc32": "394ef93c"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+      "bytes": 199,
+      "compressed_bytes": 199,
+      "crc32": "308df7a1"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+      "bytes": 200,
+      "compressed_bytes": 200,
+      "crc32": "3023e3da"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+      "bytes": 187,
+      "compressed_bytes": 187,
+      "crc32": "4164b6d3"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+      "bytes": 186,
+      "compressed_bytes": 186,
+      "crc32": "f52e9e15"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/bg_cancel_certify_dialog.png",
+      "bytes": 2332,
+      "compressed_bytes": 2332,
+      "crc32": "920d73b8"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/bg_red_packet_msg_mask.png",
+      "bytes": 478,
+      "compressed_bytes": 478,
+      "crc32": "063dbcb6"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/btn_login_base.9.png",
+      "bytes": 4309,
+      "compressed_bytes": 4309,
+      "crc32": "1b23d70a"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/btn_login_disable.9.png",
+      "bytes": 2562,
+      "compressed_bytes": 2562,
+      "crc32": "b635c333"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/btn_login_press.9.png",
+      "bytes": 4361,
+      "compressed_bytes": 4361,
+      "crc32": "f96c9af3"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/bubble_avatar_certify_guide_arrow.png",
+      "bytes": 303,
+      "compressed_bytes": 303,
+      "crc32": "dd363c76"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/com_facebook_button_like_icon_selected.png",
+      "bytes": 232,
+      "compressed_bytes": 232,
+      "crc32": "241c74c2"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/com_facebook_button_send_icon_white.png",
+      "bytes": 640,
+      "compressed_bytes": 640,
+      "crc32": "0ba5daea"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/com_facebook_close.png",
+      "bytes": 11274,
+      "compressed_bytes": 11274,
+      "crc32": "278dd0d3"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_normal_background.9.png",
+      "bytes": 1510,
+      "compressed_bytes": 1510,
+      "crc32": "30b789c3"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_normal_background.9.png",
+      "bytes": 1138,
+      "compressed_bytes": 1138,
+      "crc32": "aefcba59"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_normal_background.9.png",
+      "bytes": 1638,
+      "compressed_bytes": 1638,
+      "crc32": "89e3a379"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_normal_background.9.png",
+      "bytes": 1255,
+      "compressed_bytes": 1255,
+      "crc32": "3dae25e9"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/googleg_disabled_color_18.png",
+      "bytes": 727,
+      "compressed_bytes": 727,
+      "crc32": "2c75d16b"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/googleg_standard_color_18.png",
+      "bytes": 1441,
+      "compressed_bytes": 1441,
+      "crc32": "e1b2a1fb"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_arrow.png",
+      "bytes": 1691,
+      "compressed_bytes": 1691,
+      "crc32": "9fc5abbd"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_bg_guide_zoom.png",
+      "bytes": 11257,
+      "compressed_bytes": 11257,
+      "crc32": "d156e73b"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_exposure.png",
+      "bytes": 682,
+      "compressed_bytes": 682,
+      "crc32": "c5f87991"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_family_task_active.png",
+      "bytes": 2003,
+      "compressed_bytes": 2003,
+      "crc32": "edaaee43"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_family_task_done.png",
+      "bytes": 399,
+      "compressed_bytes": 399,
+      "crc32": "055f7720"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_gift_off.png",
+      "bytes": 1274,
+      "compressed_bytes": 1274,
+      "crc32": "4cae6d48"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_lock.png",
+      "bytes": 1064,
+      "compressed_bytes": 1064,
+      "crc32": "123439e4"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_pk.png",
+      "bytes": 16354,
+      "compressed_bytes": 16354,
+      "crc32": "db5c8789"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_profile_block_tips.png",
+      "bytes": 1900,
+      "compressed_bytes": 1900,
+      "crc32": "50b10e23"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_quick_switch_room.png",
+      "bytes": 241,
+      "compressed_bytes": 241,
+      "crc32": "290b43a3"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_sel_check_box.png",
+      "bytes": 670,
+      "compressed_bytes": 670,
+      "crc32": "0bf94756"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_sel_empty.png",
+      "bytes": 1012,
+      "compressed_bytes": 1012,
+      "crc32": "b1755510"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/ic_user_cp_heart.png",
+      "bytes": 2151,
+      "compressed_bytes": 2151,
+      "crc32": "3ca63e89"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/libtb_ic_nav_back_dark.png",
+      "bytes": 211,
+      "compressed_bytes": 211,
+      "crc32": "28fc7dd7"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/libtb_ic_nav_back_light.png",
+      "bytes": 183,
+      "compressed_bytes": 183,
+      "crc32": "49f64e85"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/libtb_ic_nav_close_dark.png",
+      "bytes": 342,
+      "compressed_bytes": 342,
+      "crc32": "8036cb96"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/libtb_ic_nav_close_light.png",
+      "bytes": 288,
+      "compressed_bytes": 288,
+      "crc32": "5cc05e84"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/shape_gradient_white.png",
+      "bytes": 7755,
+      "compressed_bytes": 7755,
+      "crc32": "8bd8aac1"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/snap_connect_login_button_ghost.png",
+      "bytes": 892,
+      "compressed_bytes": 892,
+      "crc32": "f4f5e25f"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/sobot_icon_dialog_close.png",
+      "bytes": 416,
+      "compressed_bytes": 416,
+      "crc32": "f9e9ee2e"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/sugo_notify_logo.png",
+      "bytes": 2611,
+      "compressed_bytes": 2611,
+      "crc32": "f854ece2"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/zalosdk_icon_back_arrow.png",
+      "bytes": 231,
+      "compressed_bytes": 231,
+      "crc32": "a8adb1e9"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/zalosdk_radio_button_normal.png",
+      "bytes": 1823,
+      "compressed_bytes": 1823,
+      "crc32": "3913d0de"
+    },
+    {
+      "path": "res/drawable-xxhdpi-v4/zalosdk_radio_button_selected.png",
+      "bytes": 2650,
+      "compressed_bytes": 2650,
+      "crc32": "ece7d0ca"
+    },
+    {
+      "path": "resources.arsc",
+      "bytes": 33940,
+      "compressed_bytes": 33940,
+      "crc32": "0cdea12c"
+    },
+    {
+      "path": "stamp-cert-sha256",
+      "bytes": 32,
+      "compressed_bytes": 35,
+      "crc32": "62d68276"
+    }
+  ]
+}

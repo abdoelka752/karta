@@ -1,0 +1,20 @@
+[
+  {
+    "directory": "/sdcard/Android/data/com.voicemaker.android/files/pag",
+    "files": 13,
+    "first_four_bytes_counts": {
+      "50414701": 13
+    },
+    "collected": "see current source_records.json and access.json",
+    "reason": "PAG signature detected despite .cnt extension; collection expanded after this discovery."
+  },
+  {
+    "directory": "/sdcard/Android/data/com.voicemaker.android/cache/files",
+    "files": 1,
+    "first_four_bytes_counts": {
+      "01010202": 1
+    },
+    "collected": false,
+    "reason": "No supported standalone asset signature in these cache headers; opaque runtime cache is not assumed to be original animation data."
+  }
+]

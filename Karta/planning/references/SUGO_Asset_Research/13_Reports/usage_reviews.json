@@ -1,0 +1,847 @@
+{
+  "f5104b5db4cde04199f80e52538ff8ef268a7af523ea1df2e2c02dd74320b067": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_search.png"
+    ]
+  },
+  "a29cf5606dbe130f2bd6f115b43b2a5f5a075771e92d4a4d0158eb4655e95a4d": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_search_delete.png"
+    ]
+  },
+  "4e977d6d4acda73b38e60a15ee5fe8ccae4f6f4b54ceda6e55c5fd5dff8e0c20": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_home_filter_dialog_black.png"
+    ]
+  },
+  "79db14a43a179cd3b729b147206d47c339fda9154bc36a5766a10c4c19e3c86f": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_home_filter_male.png"
+    ]
+  },
+  "cec68c0dcdae57574d75d71f5f7983a5bb8baa5076bd44d0409b4e2ce29c884a": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_home_filter_male_selected.png"
+    ]
+  },
+  "c152ea7548510a534b4c45abe2dc9bcaee23f8eed271a38ec9f79fae1e88636e": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_home_filter_female.png"
+    ]
+  },
+  "e13f5c727b2b99dc5a917b4d3874e4597dac28726ba4e3fb41afaf5cf72df17b": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_home_filter_female_selected.png"
+    ]
+  },
+  "e09b9aea559f15492fcd03afb6c2c08287f034358f26b952fef7413b4c7bad30": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_home_filter_vip.png"
+    ]
+  },
+  "117f6d139389da629b586ee511334249925464812e37b21eca8e5d0aa3395827": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_home_filter_aristocracy_privilege.png"
+    ]
+  },
+  "c99ccd09af1ade45769972f8451c106ea73ad01db79d7cc9fcbfc04c26f2cd62": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_home_filter_arrow_right.png"
+    ]
+  },
+  "a37e5438dfb5ebd51e0d97184c1dbe4fdad7ebf2f3e5396062a57a3a0ac7dffc": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_rank_rule.png"
+    ]
+  },
+  "480fc949c5ae436d9c80b157ca9e693ce65e2a827a3965bdb73b53bf040ea635": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_ranking_round_switch.png"
+    ]
+  },
+  "9d9e8dd52666db5ffaa190e0c7ebdc8878635f657a1d5ee4b9daaf9fb796d189": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_ranking_charm_header_wing.png"
+    ]
+  },
+  "05b93b10fc3e2d8cc4efc931c4efa8c78108d5a32fa4ce3699dc614ea3993390": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/ic_common_coin_24.png"
+    ]
+  },
+  "b9455276453779f02dac4af59cdbc6353b08bc79b468554e047d447f8c689fc1": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_charm.webp"
+    ]
+  },
+  "992eef8f2f4a74b6664396d28831047f73c7b57d8339ffb9e2b3aef7ec2855a6": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_wealth.webp"
+    ]
+  },
+  "913c3742af86f50e133753f8096310fb7478e6e698fda4a0fd65d58f0b6a1f50": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_charm_scene.webp"
+    ]
+  },
+  "c94f31bb15284714edf501d4ac5b45fb617c4f0048e58074983234836111f7ef": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_wealth_scene.webp"
+    ]
+  },
+  "72c9795620ff6d4af1540f5978b20a3e1f1e1f25d1ea72ba01fdaceba9be1b64": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_newcomer.webp"
+    ]
+  },
+  "630d01f60f99c369944ecdfa85e31b26c88c04926e876a8962be11e87352db5b": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_audioroom.webp"
+    ]
+  },
+  "474137ac73c6e16183a655200f5a48a074a314a47f43c947ac2da24922517d2c": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_game.webp"
+    ]
+  },
+  "eb65161c7aa543dadae7f961e8059d87850af2d31b6df4ddfdb871febc191606": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_family.webp"
+    ]
+  },
+  "5170ef9be9444a47159c6dfa2ea2714ada96e4675c6356ecdffbf2093a40c9f6": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_charm_header_top1_img.png"
+    ]
+  },
+  "591773cf1b2c2ccad642ac40480e427b42d5b7c1e02ee534b9ba6d6408ca8560": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_charm_header_top2_img.png"
+    ]
+  },
+  "8ff78daa77150f01b27fb8b1e92dcb60c60f367e43b29e97c394badd8795f41b": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_charm_header_top3_img.png"
+    ]
+  },
+  "67d53634cce888be18c2278502fac85052d5417713a3a46e9ef7d7339a73f6d1": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_wealth_header_top1_img.png"
+    ]
+  },
+  "0e4534ef8b9aeeb78d1992df8c132acc53f9efe18054d83fcf5fc9d3dab079e9": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_wealth_header_top2_img.png"
+    ]
+  },
+  "e5a35f9248778388f319f65c093942f13a99b501ecdc47ff56fe69a21a5d4a50": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_wealth_header_top3_img.png"
+    ]
+  },
+  "f8355be5fa6826e51856619be2dba90c445fa9b951178b6055a836b3d8b6d625": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/rank-frame-1.webp"
+    ]
+  },
+  "98df3cf0a78202bbfbe6620e67a30b9746c7436dfa9bbc7f9ded87a5a1fadc3a": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/rank-frame-2.webp"
+    ]
+  },
+  "e77fdf78c11eece3a54e95a5d51d417d9653981d86a6f2a8fcfb92e11dc3dd65": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/rank-frame-3.webp"
+    ]
+  },
+  "affb48a4c75f7881099a2160500f63a87d0587f15f1f80c2619f89e9c53f8455": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/ic_heart_new_18.png"
+    ]
+  },
+  "6b758948ac112a3e0ffa60e57f5062a8127220f52e49cce492f9e81f1de8055f": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_audio_room_header_top1_img.png"
+    ]
+  },
+  "d5fe087f500655ebb117ec249e9a2cabc9dd5a393bbce1626cd64cbc2156b7b5": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_audio_room_header_top2_img.png"
+    ]
+  },
+  "e8ccdec30805696cd9decf6e6abec9f484529ef3dde1fe1930d45e3959a77bd3": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_audio_room_header_top3_img.png"
+    ]
+  },
+  "a43696f7e3398ca52524bd4853ab3f7c0ac5824e3bc010c348ee5f77be6acb97": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_game_header_top1_img.png"
+    ]
+  },
+  "9c4749bc8fff5e4dd3382175c2780ff015fed860f8c2369ea39ce6d62be06caf": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_game_header_top2_img.png"
+    ]
+  },
+  "113f3dacde3a179ca3731e0bb32da455227bedd442d06ddee97128bca5f2f7e5": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_game_header_top3_img.png"
+    ]
+  },
+  "61009d37c6953ed922777f7dd441c8357404c4f5005af7bef152cdde676cb5c5": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_family_header_top1_img.png"
+    ]
+  },
+  "c377c85e19bb5323f57cb8f7e862955ff888b9c186a1331c93e24d63c3dedf2b": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_family_header_top2_img.png"
+    ]
+  },
+  "624e0937c9027138f8339e71ae1044b4dd42cb39071706c7057cce8085db1f65": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_family_header_top3_img.png"
+    ]
+  },
+  "364105e386fb8fe181555d2fb388a0e869b5b7a6a8e955c3234d1751b9d7918d": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_newcomer_scene.webp"
+    ]
+  },
+  "735990c3e1f73d11106cbcc0602fa3a39df41ae40b42c8ba7c27db99c1457d20": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_audio_room_scene.webp"
+    ]
+  },
+  "c43a8312884e0e1244413c28fe5c34311366fd487ff648866315b5fc2dce98df": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_game_scene.webp"
+    ]
+  },
+  "b39e23ae64ddc5cb64af2c5e8dde6324386c7fe49ac8720452d60407e254d64c": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_family_scene.webp"
+    ]
+  },
+  "7d591961b443f5fd3e3ec74dfbed47c1ddbfd7005e1cac1f49ee7217e3b42088": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_guard_scene.webp"
+    ]
+  },
+  "e3060056f1790bfd0189eb755eb41ac90f0a4b9171f95f232cd56f3ef9f45491": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_cp_scene.webp"
+    ]
+  },
+  "b85e65135451d15a38ca4738ee3538d436ee88023a25e1eb2300175a7454604e": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_best_friends_scene.webp"
+    ]
+  },
+  "27ccc338ee13dc830946e6e09772fa0b65dccdfcdb76bff510503e6f6cc31cd8": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_guard.webp"
+    ]
+  },
+  "4f24e37ae422b882e1d0973595065e9309af8ff770a0da5b5bac54c71719d38f": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_cp.webp"
+    ]
+  },
+  "0d202dd2e37be2fa67a5dc9429c5950e40a8907c66518922c9ebbcc3ca0dda1a": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_mate.webp"
+    ]
+  },
+  "6c2c042d82d7d95f214316b67026052e23fc2417bf1e07cab06a54e600ccfc63": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/ic_diamond_24.png"
+    ]
+  },
+  "2bc1bf02aeb60bb369462f2642fb185df4e6b8849a690971b904e52a7b1e6269": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/ic_exchange_cat_coin_24.png"
+    ]
+  },
+  "f7c259923b3fc62a5be57dbc5a64688aebdf35a993b518218e6506de10112fd4": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/ic_power_18_new.png"
+    ]
+  },
+  "549d9b95131d2362fe081c35e25aab4eaf71cfc12334816d9969acefa2afd230": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/ic_guard_list_top_heart_new.png"
+    ]
+  },
+  "b7943868caea5c615b0580bd68d704b11860feb79fea30f78166c2f0466b5ae9": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/ic_ranking_cp_list_top_heart.png"
+    ]
+  },
+  "559fcb45da3623d25255a0d209a176effe3a2102ed1878c58df37ac7334ea834": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/ic_ranking_bestie_list.png"
+    ]
+  },
+  "7aca19f83351b92c8cdb146ad851bc7c764406b5732737518add9695f37184dd": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/ic_rank_mystery.png"
+    ]
+  },
+  "59fe0b436537db004dd3ae1713c690527bca515e1ceb4a9be2fbf24e0b47ad81": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/icon_ranking_guard_link.png"
+    ]
+  },
+  "99b076ae93ca6b7285e0b3ba03e8d2c44e9560a0d718dd890bdaf778c4471ec9": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_relation_top1.webp"
+    ]
+  },
+  "35be6acb39f8987e80d3a2cf5b4592776885778ec296b32d01fb39052a222283": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_relation_top2.webp"
+    ]
+  },
+  "733a2a14389ea0e58d152be878ba438ebce4cedb90a23d5ccd6a20b9b39a9619": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/bg_ranking_relation_top3.webp"
+    ]
+  },
+  "13e4d084b0b52205b21ff9ccc61d645275c668e1a21c2a8a1a5eca9618ae65f0": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/rank-rect-frame-1.webp"
+    ]
+  },
+  "1f2165d3e274761c7b215213fd2ce980e51231d5751173171503861a9f93960f": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/rank-rect-frame-2.webp"
+    ]
+  },
+  "8b6faeaf2e99e4df349d92d5786a9bf9123aa2f5d9628ed0280774bd79dfbf6f": {
+    "license_status": "unverified",
+    "permission_status": "authorized-selected-use",
+    "usage_evidence": [
+      "User selected Search/Filter/Ranking resource use T071; docs/screens/home-search-filter-ranking.md; original source retained."
+    ],
+    "matching_reference_screens": [
+      "T071 live Search/Filter/Ranking captures"
+    ],
+    "intended_project_destinations": [
+      "src/assets/sugo/discovery/rank-rect-frame-3.webp"
+    ]
+  }
+}
