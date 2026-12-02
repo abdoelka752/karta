@@ -1,3 +1,7 @@
+# Full profile design checkpoint — 2026-12-02
+
+Read [101-full-profile-design-proposal.md](planning/101-full-profile-design-proposal.md) and its local static HTML study before continuing. Fresh source and targeted art review plus Unity 6.3 research are recorded. Design proposal only; final art, relationship/edit/RTL states, native validation and explicit implementation approval remain. Preserve all runtime assets and Mini Profile; Studio remains paused.
+
 # Mandatory durable checkpoints — 2026-12-02
 
 User explicitly requires project-file continuity across chats and AI providers. At every meaningful completed or interrupted milestone, persist a concise handoff with actual findings, rationale, examined evidence, approved/proposed decisions, changed paths, test status, blockers and exact next action. Update STATUS and a dated/numbered report; update PROJECT_MEMORY for standing agreements only. Commit on develop with coherent scope; if write fails, report it and preserve a portable checkpoint. Do not depend on chat memory or claim tests not run. Current resume: [100-full-profile-research-checkpoint.md](planning/100-full-profile-research-checkpoint.md), which supersedes only the next-action pointer in report 99.
