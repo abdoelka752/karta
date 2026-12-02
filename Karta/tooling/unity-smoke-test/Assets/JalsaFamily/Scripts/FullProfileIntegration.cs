@@ -11,6 +11,12 @@ namespace Jalsa.Family.UI
         private static bool IsFullProfileRoute(UiRoute route)=>route==UiRoute.FullProfile||route==UiRoute.PersonProfile;
         private void RememberFullProfileNavigation(UiRoute route)
         {
+            if(IsFullProfileRoute(CurrentRoute))
+            {
+                var previous=app?.Q<ScrollView>("fp-scroll");
+                if(previous!=null)fullProfileState.Offsets[fullProfileState.SelectedTab]=previous.scrollOffset.y;
+                fullProfileState.Suspended=true;
+            }
             if(IsFullProfileRoute(route)&&!IsFullProfileRoute(CurrentRoute)&&CurrentRoute!=UiRoute.Conversation)
                 fullProfileReturn=CurrentRoute;
         }

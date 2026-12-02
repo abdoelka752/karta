@@ -671,7 +671,7 @@ namespace Jalsa.Family.UI
             int overflow=0;
             foreach(var button in app.View.Query<UnityEngine.UIElements.Button>().ToList())
                 if(!button.ClassListContains("wire-mic")&&button.resolvedStyle.display!=UnityEngine.UIElements.DisplayStyle.None&&button.worldBound.width>0&&(button.worldBound.xMin<bounds.xMin-2||button.worldBound.xMax>bounds.xMax+2))overflow++;
-            var footer=app.View.Q(className:JalsaApp.IsGame(route)||route==UiRoute.LiveRoom?"chatbar":"bottom-nav");
+            var footer=app.View.Q(className:JalsaApp.IsGame(route)||route==UiRoute.LiveRoom?"chatbar":route==UiRoute.FullProfile||route==UiRoute.PersonProfile?"fp-footer":"bottom-nav");
             bool footerVisible=footer!=null&&footer.worldBound.yMax<=bounds.yMax+2&&footer.worldBound.yMin>=bounds.yMin;
             if(!footerVisible)report.errors.Add("Footer outside viewport: "+lang+"/"+route+"/"+width);
             if(JalsaApp.IsGame(route)||route==UiRoute.LiveRoom)
@@ -1119,7 +1119,7 @@ namespace Jalsa.Family.UI
             Check(report,app.View.Q("dm-send")==null,"one-way outgoing follow does not unlock private chat");
             state.Person="P4";app.Show(UiRoute.Conversation);yield return null;
             Check(report,app.View.Q("dm-send")==null,"one-way incoming follow does not unlock private chat");
-            app.Show(UiRoute.PersonProfile);yield return Submit(app,"person-follow");app.Show(UiRoute.Conversation);yield return null;
+            app.Show(UiRoute.PersonProfile);yield return Submit(app,"fp-follow");app.Show(UiRoute.Conversation);yield return null;
             Check(report,app.View.Q("dm-send")!=null,"following back unlocks mutual-follower composer");
             var input=app.View.Q<TextField>("dm-input");if(input!=null)input.value="local permission check";
             state.Contact.Following=false;yield return Submit(app,"dm-send");
@@ -1135,9 +1135,9 @@ namespace Jalsa.Family.UI
             Check(report,state.Contact.Friend&&app.View.Q("friend-P4")!=null&&app.View.Q("friend-P3")==null,"following back creates friendship and filters the mutual list");
             yield return Submit(app,"friends-tab-followingCount");
             Check(report,app.View.Q("friend-P3")!=null&&app.View.Q("friend-P4")!=null,"following list includes one-way and mutual follows");
-            app.Show(UiRoute.PersonProfile);yield return Submit(app,"person-invite-play");
+            app.Show(UiRoute.PersonProfile);yield return Submit(app,"fp-invite");
             Check(report,app.View.Q("confirm-game-invite")!=null,"mutual friends can open a play invitation preview");
-            app.Show(UiRoute.PersonProfile);yield return Submit(app,"person-block");app.Show(UiRoute.Conversation);yield return null;
+            app.Show(UiRoute.PersonProfile);yield return Submit(app,"fp-more");yield return Submit(app,"fp-block");app.Show(UiRoute.Conversation);yield return null;
             Check(report,app.View.Q("dm-send")==null,"blocking overrides mutual following for private messaging");
             app.ResetSocialPreview();state=app.Preview;app.Show(UiRoute.LiveRoom);yield return Submit(app,ViewerButton(app,"P4"));
             Check(report,app.View.Q("room-person-follow")!=null&&app.View.Q("room-person-chat")!=null&&app.View.Q("room-person-mention")!=null&&app.View.Q("seat-invite-game-P4")!=null&&app.View.Q("room-person-friend")==null,"mini profile provides four compact social actions without friend request");

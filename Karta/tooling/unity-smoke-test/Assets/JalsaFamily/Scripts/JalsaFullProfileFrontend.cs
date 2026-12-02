@@ -8,6 +8,7 @@ namespace Jalsa.Family.UI
     public sealed class FullProfileViewState
     {
         public int SelectedTab;
+        public bool Suspended;
         public readonly float[] Offsets=new float[3];
     }
     public sealed class FullProfileFrontendActions
@@ -28,6 +29,7 @@ namespace Jalsa.Family.UI
         {
             if(actions==null)throw new ArgumentNullException(nameof(actions));
             state=state??new FullProfileViewState();
+            state.Suspended=false;
             bool restoring=false;
             bool rtl=Language==UiLanguage.Darija;
             var root=Box("full-profile");root.name="full-person-profile";
@@ -91,6 +93,7 @@ namespace Jalsa.Family.UI
             var keys=new[]{"profile","honor","relationships"};
             var buttons=new Button[3];var pinnedButtons=new Button[3];
             bool pinned=false;
+            IVisualElementScheduledItem restoreTask=null;
             void Select(int index)
             {
                 state.SelectedTab=index;
@@ -121,12 +124,18 @@ namespace Jalsa.Family.UI
                         actions.IsFriend?FpTr("Mutual follow","Abonnement mutuel","متابعة متبادلة"):
                         actions.IsFollowing?FpTr("Following","Abonné","متابَع"):FpTr("Not following","Non abonné","ما متابعوش"),"fp-body"));section.Add(card);
                 }
-                restoring=true;
-                scroll.schedule.Execute(()=>
+                restoring=true;restoreTask?.Pause();
+                float requestedOffset=state.Offsets[index];
+                int stableTicks=0;float previousHeight=-1;
+                restoreTask=scroll.schedule.Execute(()=>
                 {
-                    if(scroll.panel!=null)scroll.scrollOffset=new Vector2(0,state.Offsets[index]);
-                    restoring=false;Sync();
-                });
+                    float height=scroll.contentContainer.layout.height;
+                    if(scroll.panel==null||scroll.contentViewport.layout.height<=0||section.layout.height+1<scroll.contentViewport.layout.height-46)return;
+                    stableTicks=Mathf.Abs(height-previousHeight)<.5f?stableTicks+1:0;previousHeight=height;
+                    if(stableTicks<2)return;
+                    scroll.scrollOffset=new Vector2(0,requestedOffset);
+                    restoring=false;Sync();restoreTask.Pause();
+                }).Every(16);
             }
             for(int i=0;i<3;i++)
             {
@@ -143,9 +152,9 @@ namespace Jalsa.Family.UI
                 if(compactPortrait!=null)compactPortrait.style.display=pinned?DisplayStyle.Flex:DisplayStyle.None;
             }
             // Overlay does not alter the scroll geometry. Avoid nested vertical scrolls.
-            Action<float> changed=value=>{if(!restoring)state.Offsets[state.SelectedTab]=value;Sync();};
+            Action<float> changed=value=>{if(!restoring&&!state.Suspended)state.Offsets[state.SelectedTab]=value;Sync();};
             scroll.verticalScroller.valueChanged+=changed;
-            root.RegisterCallback<DetachFromPanelEvent>(_=>scroll.verticalScroller.valueChanged-=changed);
+            root.RegisterCallback<DetachFromPanelEvent>(_=>{scroll.verticalScroller.valueChanged-=changed;restoreTask?.Pause();});
             scroll.contentViewport.RegisterCallback<GeometryChangedEvent>(e=>{section.style.minHeight=Mathf.Max(0,e.newRect.height-46);Sync();});
             inline.RegisterCallback<GeometryChangedEvent>(_=>Sync());
             Select(Mathf.Clamp(state.SelectedTab,0,2));

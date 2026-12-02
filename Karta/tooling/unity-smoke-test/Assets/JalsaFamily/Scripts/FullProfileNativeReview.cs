@@ -51,10 +51,14 @@ namespace Jalsa.Family.UI
             app.Show(UiRoute.Friends);app.OpenFullProfile("P2");yield return Submit(app,"fp-tab-honor");
             yield return null;yield return null;
             var scroll=app.View.Q<ScrollView>("fp-scroll");scroll.scrollOffset=new Vector2(0,450);yield return null;yield return null;
+            yield return new WaitForSecondsRealtime(.12f);
             float offset=scroll.scrollOffset.y;
             yield return Submit(app,"fp-message");Check(report,app.View.Q("dm-send")!=null,"mutual contact has original local composer");
-            yield return Submit(app,"conversation-back");yield return null;yield return null;
-            Check(report,app.View.Q<Button>("fp-tab-honor").ClassListContains("fp-active")&&Mathf.Abs(app.View.Q<ScrollView>("fp-scroll").scrollOffset.y-offset)<3,"tab and scroll survive conversation round trip");
+            yield return Submit(app,"conversation-back");yield return new WaitForSecondsRealtime(.18f);yield return null;
+            Check(report,app.View.Q<Button>("fp-tab-honor").ClassListContains("fp-active")&&Mathf.Abs(app.View.Q<ScrollView>("fp-scroll").scrollOffset.y-offset)<3,"tab and scroll survive conversation round trip (before="+offset+", after="+app.View.Q<ScrollView>("fp-scroll").scrollOffset.y+")");
+            yield return ProfileFrame(app,panel,report,output,app.Language,390,844,"compact-honor");
+            yield return Submit(app,"fp-pinned-relationships");
+            yield return ProfileFrame(app,panel,report,output,app.Language,390,844,"relationships");
             app.Preview.People["P2"].Following=false;yield return Submit(app,"fp-invite");
             Check(report,app.View.Q("confirm-game-invite")==null,"stale invite cannot bypass lost mutual follow");
             app.Show(UiRoute.LiveRoom);app.OpenFullProfile("P1");yield return Submit(app,"fp-back");
@@ -68,7 +72,7 @@ namespace Jalsa.Family.UI
         {
             panel.scaleMode=PanelScaleMode.ConstantPixelSize;panel.scale=2;
             var rt=new RenderTexture(width*2,height*2,0,RenderTextureFormat.ARGB32);rt.Create();panel.targetTexture=rt;
-            yield return null;yield return null;yield return new WaitForEndOfFrame();
+            yield return null;yield return null;yield return new WaitForSecondsRealtime(.1f);yield return new WaitForEndOfFrame();
             string file="Profile-"+lang+"-"+width+"x"+height+"-"+state+".png";
             var old=RenderTexture.active;RenderTexture.active=rt;
             var pixels=new Texture2D(rt.width,rt.height,TextureFormat.RGBA32,false);pixels.ReadPixels(new Rect(0,0,rt.width,rt.height),0,0);pixels.Apply();
