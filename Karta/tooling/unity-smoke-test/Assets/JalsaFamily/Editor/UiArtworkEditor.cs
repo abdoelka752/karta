@@ -35,9 +35,9 @@ namespace Jalsa.Family.Editor
         [SerializeField] private bool compactMenu;
         private StudioLayout studioLayout;
         private bool detailOpen;
-        private VisualElement studioNav, artworkPage, modulePage, artworkChrome;
+        private VisualElement studioNav, artworkPage, artworkChrome;
         private Button menuToggle, backToArtwork;
-        private Label moduleTitle, moduleDescription;
+        private StudioUsersPanel usersPanel;
         private StudioStorePanel storePanel;
         private readonly Dictionary<StudioPage,Button> navigation = new Dictionary<StudioPage,Button>();
         private VisualElement browser, inspector, emptyState;
@@ -200,9 +200,7 @@ namespace Jalsa.Family.Editor
             var content=new VisualElement();content.AddToClassList("studio-content");workspace.Add(content);
             artworkPage=new VisualElement{name="studio-artwork"};artworkPage.AddToClassList("studio-page");content.Add(artworkPage);
             storePanel=new StudioStorePanel(()=>catalog);content.Add(storePanel);
-            modulePage=new VisualElement{name="studio-module-preview"};modulePage.AddToClassList("studio-page");modulePage.AddToClassList("studio-module-preview");content.Add(modulePage);
-            moduleTitle=new Label();moduleTitle.AddToClassList("studio-module-title");modulePage.Add(moduleTitle);
-            moduleDescription=new Label();moduleDescription.AddToClassList("studio-module-description");modulePage.Add(moduleDescription);
+            usersPanel=new StudioUsersPanel();content.Add(usersPanel);
 
         }
         private void AddStudioNav(StudioPage page,string glyph)
@@ -243,26 +241,22 @@ namespace Jalsa.Family.Editor
             if(glyph is VectorImage||glyph is Texture2D)menuToggle.Add(ArtworkImage(glyph,"studio-menu-glyph"));
             else menuToggle.text=compactMenu?">":"<";
             storePanel?.SetNarrow(width<900);
+            usersPanel?.SetNarrow(width<900);
             ApplyArtworkLayout();
         }
         private void SetStudioPage(StudioPage page)
         {
             studioPage=page;
-            if(artworkPage==null||modulePage==null)return;
+            if(artworkPage==null||usersPanel==null)return;
             bool isArt=page==StudioPage.Artwork;
             artworkPage.style.display=isArt?DisplayStyle.Flex:DisplayStyle.None;
-            modulePage.style.display=page==StudioPage.Users?DisplayStyle.Flex:DisplayStyle.None;
+            usersPanel.style.display=page==StudioPage.Users?DisplayStyle.Flex:DisplayStyle.None;
             if(storePanel!=null)
             {
                 storePanel.style.display=page==StudioPage.Store?DisplayStyle.Flex:DisplayStyle.None;
                 if(page==StudioPage.Store)storePanel.RefreshArtwork();
             }
             foreach(var pair in navigation)pair.Value.EnableInClassList("selected",pair.Key==page);
-            if(page==StudioPage.Users)
-            {
-                moduleTitle.text="Users";
-                moduleDescription.text="User management — planned module. No account, balance or moderation action is connected.";
-            }
             ApplyArtworkLayout();
         }
         private void ApplyArtworkLayout()
@@ -512,7 +506,7 @@ namespace Jalsa.Family.Editor
             if(window.dashboardReviewRunning)return;
             RunNativeReview();window.dashboardReviewRunning=true;
             var report=new DashboardReport();
-            string output=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/editor-dashboard-10.6.3/dashboard-native-review.json"));
+            string output=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/editor-dashboard-10.6.4/dashboard-native-review.json"));
             Directory.CreateDirectory(Path.GetDirectoryName(output));
             System.Collections.IEnumerator routine=window.ReviewDashboard(report);double next=0;EditorApplication.CallbackFunction tick=null;
             void Save(){File.WriteAllText(output,JsonUtility.ToJson(report,true));}
@@ -595,7 +589,8 @@ namespace Jalsa.Family.Editor
                 DashboardCheck(report,studioPage==StudioPage.Store&&storePanel.style.display.value==DisplayStyle.Flex&&artworkPage.style.display.value==DisplayStyle.None,"Store route displays its independent mock catalog");
                 DashboardCheck(report,StudioStorePanel.ValidateModelProbe(),"store model validates price, duration and required names without modifying saved data");
                 Press("studio-nav-Users");
-                DashboardCheck(report,studioPage==StudioPage.Users&&moduleTitle.text=="Users","Users route is a separate planned module");
+                DashboardCheck(report,studioPage==StudioPage.Users&&usersPanel.style.display.value==DisplayStyle.Flex&&storePanel.style.display.value==DisplayStyle.None,"Users route displays independent demo directory");
+                DashboardCheck(report,StudioUsersPanel.ValidateModelProbe(),"demo moderation transition validates reason, rejects duplicates, preserves balances and records history");
                 Press("studio-nav-Artwork");
                 DashboardCheck(report,studioPage==StudioPage.Artwork&&selectedKey==entry.Key&&searchField.value=="","return to Artwork preserves selected key and filters");
                 position=new Rect(bounds.x,bounds.y,600,500);for(int i=0;i<4;i++)yield return null;
@@ -677,7 +672,7 @@ namespace Jalsa.Family.Editor
                 string actual=AssetDatabase.GetAssetPath(UiArtwork.Load<Texture2D>(icon.Key));
                 string expected=oldIcon!=null?AssetDatabase.GetAssetPath(oldIcon):icon.AssetPath;
                 checks.Add((actual==expected?"PASS: ":"FAIL: ")+"review restores persistent production artwork (actual="+actual+", expected="+expected+")");
-                string path=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/editor-dashboard-10.6.3/artwork-native-review.txt"));
+                string path=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/editor-dashboard-10.6.4/artwork-native-review.txt"));
                 Directory.CreateDirectory(Path.GetDirectoryName(path));File.WriteAllLines(path,checks);Debug.Log("JALSA_ARTWORK_EDITOR_REVIEW: "+string.Join("; ",checks));
             }
         }

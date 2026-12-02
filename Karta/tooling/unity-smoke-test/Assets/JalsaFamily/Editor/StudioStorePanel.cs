@@ -29,7 +29,7 @@ namespace Jalsa.Family.Editor
         private static readonly string[] Categories={"Frames","Backgrounds","Gifts","Effects","Other"};
         private static readonly string[] Currencies={"Coins","Diamonds"};
         private static readonly string[] States={"Draft","Active","Archived"};
-        private const string NoKey="(Choose artwork)";
+        private const string AllCategories="All categories", AllStatuses="All statuses";
         private static readonly string SavePath=Path.GetFullPath("Library/KartaStudio/StorePreview.json");
         private readonly Func<UiArtworkCatalog> getArtwork;
         private StudioStoreData data;
@@ -40,11 +40,15 @@ namespace Jalsa.Family.Editor
         private readonly List<int> rows=new List<int>();
         private int columns=2;
         private ListView grid;
-        private VisualElement browser;
+        private VisualElement browser, inspectorShell, inspectorActions, picker;
         private ScrollView inspector;
         private Label count,empty,message,previewTitle;
         private Image preview;
-        private DropdownField artworkChoice;
+        private Label artworkChoice;
+        private ListView pickerList;
+        private readonly List<UiArtworkEntry> pickerEntries=new List<UiArtworkEntry>();
+        private string pickerQuery="";
+        private Label pickerCount;
         private ObjectField customAsset;
         private IntegerField days;
         private Button add,back;
@@ -58,16 +62,16 @@ namespace Jalsa.Family.Editor
             var hint=new Label("Local catalog preview · not connected to players");hint.AddToClassList("dashboard-hint");heading.Add(hint);
             add=ActionButton("+ Add item",NewItem,"store-add",true);add.SetEnabled(!readOnly);header.Add(add);
             var toolbar=new VisualElement();toolbar.AddToClassList("store-toolbar");Add(toolbar);
-            var search=new ToolbarSearchField{name="store-search"};toolbar.Add(search);
+            var search=new TextField{name="store-search"};search.textEdition.placeholder="Search items by name or ID";toolbar.Add(search);
             search.RegisterValueChangedCallback(e=>{query=e.newValue;RefreshGrid();});
-            var categories=new DropdownField(new List<string>(new[]{"All"}.Concat(Categories)),0){name="store-category-filter"};toolbar.Add(categories);
-            categories.tooltip="Filter category";categories.RegisterValueChangedCallback(e=>{category=e.newValue;RefreshGrid();});
-            var states=new DropdownField(new List<string>(new[]{"All"}.Concat(States)),0){name="store-state-filter"};toolbar.Add(states);
-            states.tooltip="Filter status";states.RegisterValueChangedCallback(e=>{state=e.newValue;RefreshGrid();});
+            var categories=new DropdownField(new List<string>(new[]{AllCategories}.Concat(Categories)),0){name="store-category-filter"};toolbar.Add(categories);
+            categories.tooltip="Filter category";categories.RegisterValueChangedCallback(e=>{category=e.newValue==AllCategories?"All":e.newValue;RefreshGrid();});
+            var states=new DropdownField(new List<string>(new[]{AllStatuses}.Concat(States)),0){name="store-state-filter"};toolbar.Add(states);
+            states.tooltip="Filter status";states.RegisterValueChangedCallback(e=>{state=e.newValue==AllStatuses?"All":e.newValue;RefreshGrid();});
             count=new Label();count.AddToClassList("store-count");toolbar.Add(count);
             var body=new VisualElement();body.AddToClassList("store-body");Add(body);
             browser=new VisualElement();browser.AddToClassList("store-browser");body.Add(browser);
-            grid=new ListView(rows,154,MakeRow,BindRow){name="store-grid",selectionType=SelectionType.None,reorderable=false};
+            grid=new ListView(rows,174,MakeRow,BindRow){name="store-grid",selectionType=SelectionType.None,reorderable=false};
             grid.virtualizationMethod=CollectionVirtualizationMethod.FixedHeight;grid.AddToClassList("store-grid");browser.Add(grid);
             grid.RegisterCallback<GeometryChangedEvent>(e=>
             {
@@ -76,7 +80,9 @@ namespace Jalsa.Family.Editor
                 if(next==columns)return;columns=next;RefreshRows();
             });
             empty=new Label("No items match these filters.");empty.AddToClassList("store-empty");browser.Add(empty);
-            inspector=new ScrollView(ScrollViewMode.Vertical){name="store-inspector"};inspector.AddToClassList("store-inspector");body.Add(inspector);
+            inspectorShell=new VisualElement();inspectorShell.AddToClassList("store-inspector");body.Add(inspectorShell);
+            inspector=new ScrollView(ScrollViewMode.Vertical){name="store-inspector"};inspector.AddToClassList("studio-inspector-scroll");inspectorShell.Add(inspector);
+            inspectorActions=new VisualElement();inspectorActions.AddToClassList("studio-inspector-actions");inspectorShell.Add(inspectorActions);
             message=new Label(readOnly?"Local catalog could not be read. Back up Library/KartaStudio/StorePreview.json before repairing it. Edits disabled.":"Demo catalog saved locally in Library; no runtime purchases.");
             message.AddToClassList("store-message");Add(message);
             RefreshGrid();ShowInspector();ApplyLayout();
@@ -167,7 +173,10 @@ namespace Jalsa.Family.Editor
                 tile.AddToClassList("store-card");tile.EnableInClassList("selected",selectedId==item.id);
                 var image=Thumbnail("store-thumb");SetImage(image,Resolve(item));tile.Add(image);
                 var title=new Label(item.name){pickingMode=PickingMode.Ignore};title.AddToClassList("store-card-name");tile.Add(title);
-                var meta=new Label(Summary(item)+" · "+item.status){pickingMode=PickingMode.Ignore};meta.AddToClassList("store-card-meta");tile.Add(meta);slot.Add(tile);
+                var price=new Label(item.price.ToString("N0")+" "+item.currency){pickingMode=PickingMode.Ignore};price.AddToClassList("store-card-price");tile.Add(price);
+                var meta=new VisualElement{pickingMode=PickingMode.Ignore};meta.AddToClassList("store-meta-row");
+                var duration=new Label(item.permanent?"Permanent":item.days+" days"){pickingMode=PickingMode.Ignore};duration.AddToClassList("store-card-duration");meta.Add(duration);
+                meta.Add(StudioUsersPanel.StateLabel(item.status));tile.Add(meta);slot.Add(tile);
             }
         }
         private bool CanDiscard()
@@ -197,28 +206,71 @@ namespace Jalsa.Family.Editor
         {
             EnableInClassList("store-narrow",narrow);EnableInClassList("store-editing",editing);
             browser.style.display=narrow&&editing?DisplayStyle.None:DisplayStyle.Flex;
-            inspector.style.display=!narrow||editing?DisplayStyle.Flex:DisplayStyle.None;
+            inspectorShell.style.display=!narrow||editing?DisplayStyle.Flex:DisplayStyle.None;
             if(back!=null)back.style.display=narrow?DisplayStyle.Flex:DisplayStyle.None;
         }
         public void RefreshArtwork()
         {
             grid?.RefreshItems();
             if(draft==null||artworkChoice==null)return;
-            artworkChoice.choices=Keys(draft.artworkKey);
-            artworkChoice.SetValueWithoutNotify(string.IsNullOrEmpty(draft.artworkKey)?NoKey:draft.artworkKey);
             UpdatePreview();
+            if(picker!=null)RefreshPicker();
         }
-        private List<string> Keys(string current)
+        private void OpenPicker()
         {
-            var keys=new List<string>{NoKey};
+            if(readOnly||draft==null||picker!=null)return;
+            inspector.style.display=DisplayStyle.None;inspectorActions.style.display=DisplayStyle.None;
+            picker=new VisualElement();picker.AddToClassList("studio-art-picker");inspectorShell.Add(picker);
+            picker.Add(ActionButton("Back to item",ClosePicker,"store-picker-back"));
+            var title=new Label("Choose artwork");title.AddToClassList("inspector-title");picker.Add(title);
+            var field=new TextField{name="store-picker-search"};field.textEdition.placeholder="Search artwork";picker.Add(field);
+            pickerQuery="";field.RegisterValueChangedCallback(e=>{pickerQuery=e.newValue;RefreshPicker();});
+            pickerCount=new Label();pickerCount.AddToClassList("store-count");picker.Add(pickerCount);
+            pickerList=new ListView(pickerEntries,64,()=>new VisualElement(),BindPickerRow){name="store-picker-list",selectionType=SelectionType.None,reorderable=false};
+            pickerList.virtualizationMethod=CollectionVirtualizationMethod.FixedHeight;pickerList.AddToClassList("studio-picker-list");picker.Add(pickerList);
+            RefreshPicker();field.Focus();
+        }
+        private void RefreshPicker()
+        {
+            if(pickerList==null)return;
+            pickerEntries.Clear();
             var catalog=getArtwork();
-            if(catalog!=null)keys.AddRange(catalog.Entries.Where(e=>!string.IsNullOrEmpty(e.Key)&&!e.Key.StartsWith("JalsaV4/")&&!e.Key.StartsWith("JalsaPainted/")).Select(e=>e.Key).Distinct().OrderBy(k=>k,StringComparer.Ordinal));
-            if(!string.IsNullOrEmpty(current)&&!keys.Contains(current))keys.Add(current);
-            return keys;
+            if(catalog!=null)
+                pickerEntries.AddRange(catalog.Entries.Where(e=>!string.IsNullOrEmpty(e.Key)&&
+                    (!e.Key.StartsWith("JalsaV4/")&&!e.Key.StartsWith("JalsaPainted/")||e.Key==draft.artworkKey)&&
+                    (string.IsNullOrWhiteSpace(pickerQuery)||e.Key.IndexOf(pickerQuery.Trim(),StringComparison.OrdinalIgnoreCase)>=0))
+                    .OrderBy(e=>e.Key,StringComparer.Ordinal));
+            pickerCount.text=pickerEntries.Count==0?"No matching artwork":pickerEntries.Count+" artwork";
+            pickerList.RefreshItems();
+        }
+        private void BindPickerRow(VisualElement row,int index)
+        {
+            row.Clear();if(index<0||index>=pickerEntries.Count)return;
+            var entry=pickerEntries[index];
+            var tile=new Button(()=>
+            {
+                if(draft==null)return;
+                draft.artworkKey=entry.Key;draft.assetGuid=null;
+                customAsset?.SetValueWithoutNotify(null);ClosePicker();UpdatePreview();
+            }){tooltip=entry.Key,name="store-picker-item-"+entry.Key};
+            tile.AddToClassList("studio-picker-item");tile.EnableInClassList("selected",draft?.artworkKey==entry.Key);
+            var image=Thumbnail("studio-picker-thumb");SetImage(image,entry.Current);tile.Add(image);
+            var caption=new Label(entry.Key){pickingMode=PickingMode.Ignore};caption.AddToClassList("studio-picker-label");tile.Add(caption);
+            row.Add(tile);
+        }
+        private void ClosePicker()
+        {
+            picker?.RemoveFromHierarchy();picker=null;pickerList=null;pickerCount=null;pickerEntries.Clear();
+            inspector.style.display=DisplayStyle.Flex;inspectorActions.style.display=DisplayStyle.Flex;
+        }
+        private static VisualElement Group(VisualElement parent,string title)
+        {
+            var group=new VisualElement();group.AddToClassList("studio-form-group");
+            var label=new Label(title);label.AddToClassList("studio-section-title");group.Add(label);parent.Add(group);return group;
         }
         private void ShowInspector()
         {
-            inspector.Clear();artworkChoice=null;customAsset=null;preview=null;previewTitle=null;back=null;
+            ClosePicker();inspector.Clear();inspectorActions.Clear();artworkChoice=null;customAsset=null;preview=null;previewTitle=null;back=null;
             if(!editing||draft==null)
             {
                 var prompt=new Label("Select an item or add a new one.");prompt.AddToClassList("store-empty");inspector.Add(prompt);return;
@@ -228,25 +280,23 @@ namespace Jalsa.Family.Editor
             preview=Thumbnail("store-preview");inspector.Add(preview);
             previewTitle=new Label();previewTitle.AddToClassList("store-message");inspector.Add(previewTitle);
             var form=new VisualElement();inspector.Add(form);form.SetEnabled(!readOnly);
-            Text(form,"Name",draft.name,v=>{draft.name=v;UpdatePreview();},"store-name");
-            Text(form,"Arabic",draft.arabic,v=>draft.arabic=v,"store-arabic");
-            Text(form,"French",draft.french,v=>draft.french=v,"store-french");
-            Choice(form,"Category",Categories,draft.category,v=>draft.category=v,"store-item-category");
-            artworkChoice=new DropdownField("Artwork",Keys(draft.artworkKey),string.IsNullOrEmpty(draft.artworkKey)?NoKey:draft.artworkKey){name="store-artwork-key"};
-            artworkChoice.RegisterValueChangedCallback(e=>
-            {
-                draft.artworkKey=e.newValue==NoKey?null:e.newValue;draft.assetGuid=null;
-                customAsset.SetValueWithoutNotify(null);UpdatePreview();
-            });form.Add(artworkChoice);
+            var identity=Group(form,"Item details");
+            Text(identity,"Name",draft.name,v=>{draft.name=v;UpdatePreview();},"store-name");
+            Text(identity,"Arabic",draft.arabic,v=>draft.arabic=v,"store-arabic");
+            Text(identity,"French",draft.french,v=>draft.french=v,"store-french");
+            Choice(identity,"Category",Categories,draft.category,v=>draft.category=v,"store-item-category");
+            var artGroup=Group(form,"Artwork");
+            artworkChoice=new Label(){name="store-artwork-key"};artworkChoice.AddToClassList("inspector-key");artGroup.Add(artworkChoice);
+            artGroup.Add(ActionButton("Choose artwork...",OpenPicker,"store-choose-artwork"));
             customAsset=new ObjectField("Custom image"){objectType=typeof(Texture2D),allowSceneObjects=false,name="store-custom-image"};
             if(string.IsNullOrEmpty(draft.artworkKey))customAsset.SetValueWithoutNotify(Resolve(draft));
             customAsset.RegisterValueChangedCallback(e=>
             {
                 if(e.newValue!=null&&!AssetDatabase.Contains(e.newValue)){customAsset.SetValueWithoutNotify(Resolve(draft));return;}
                 draft.assetGuid=e.newValue==null?null:AssetDatabase.AssetPathToGUID(AssetDatabase.GetAssetPath(e.newValue));
-                draft.artworkKey=null;artworkChoice.SetValueWithoutNotify(NoKey);UpdatePreview();
-            });form.Add(customAsset);
-            form.Add(ActionButton("Import image...",()=>
+                draft.artworkKey=null;UpdatePreview();
+            });artGroup.Add(customAsset);
+            artGroup.Add(ActionButton("Import image...",()=>
             {
                 string path=EditorUtility.OpenFilePanelWithFilters("Import store image",Application.dataPath,new[]{"Images","png,jpg,jpeg"});
                 if(string.IsNullOrEmpty(path))return;
@@ -258,19 +308,20 @@ namespace Jalsa.Family.Editor
                 }
                 catch(Exception ex){message.text="Import failed: "+ex.Message;}
             },"store-import"));
-            Choice(form,"Currency",Currencies,draft.currency,v=>{draft.currency=v;UpdatePreview();},"store-currency");
-            var price=new IntegerField("Price"){value=draft.price,name="store-price"};price.RegisterValueChangedCallback(e=>{draft.price=e.newValue;UpdatePreview();});form.Add(price);
+            var pricing=Group(form,"Price and duration");
+            Choice(pricing,"Currency",Currencies,draft.currency,v=>{draft.currency=v;UpdatePreview();},"store-currency");
+            var price=new IntegerField("Price"){value=draft.price,name="store-price"};price.RegisterValueChangedCallback(e=>{draft.price=e.newValue;UpdatePreview();});pricing.Add(price);
             var permanent=new Toggle("Permanent"){value=draft.permanent,name="store-permanent"};
             days=new IntegerField("Duration (days)"){value=draft.days,name="store-duration"};days.SetEnabled(!draft.permanent);
-            permanent.RegisterValueChangedCallback(e=>{draft.permanent=e.newValue;days.SetEnabled(!e.newValue);UpdatePreview();});form.Add(permanent);
-            days.RegisterValueChangedCallback(e=>{draft.days=e.newValue;UpdatePreview();});form.Add(days);
+            permanent.RegisterValueChangedCallback(e=>{draft.permanent=e.newValue;days.SetEnabled(!e.newValue);UpdatePreview();});pricing.Add(permanent);
+            days.RegisterValueChangedCallback(e=>{draft.days=e.newValue;UpdatePreview();});pricing.Add(days);
             var status=new Label("State: "+draft.status);status.AddToClassList("store-message");form.Add(status);
-            var actions=new VisualElement();actions.AddToClassList("store-actions");form.Add(actions);
+            var actions=new VisualElement();actions.AddToClassList("store-actions");inspectorActions.Add(actions);actions.SetEnabled(!readOnly);
             actions.Add(ActionButton("Save draft",()=>Save("Draft"),"store-save",true));
             actions.Add(ActionButton("Activate (demo)",()=>Save("Active"),"store-activate"));
             if(data.items.Any(i=>i.id==draft.id)&&draft.status!="Archived")
                 actions.Add(ActionButton("Archive",()=>{if(EditorUtility.DisplayDialog("Archive item?","This affects only the local catalog, not shared artwork or players.","Archive","Cancel"))Save("Archived");},"store-archive"));
-            form.Add(ActionButton("Cancel editing",CloseDetails,"store-cancel"));
+            inspectorActions.Add(ActionButton("Cancel editing",CloseDetails,"store-cancel"));
             UpdatePreview();ApplyLayout();
         }
         private static void Text(VisualElement parent,string label,string value,Action<string> changed,string name)
@@ -286,6 +337,8 @@ namespace Jalsa.Family.Editor
         {
             if(draft==null||preview==null)return;SetImage(preview,Resolve(draft));
             previewTitle.text=(string.IsNullOrWhiteSpace(draft.name)?"Untitled item":draft.name)+"\n"+Summary(draft);
+            if(artworkChoice!=null)artworkChoice.text=!string.IsNullOrEmpty(draft.artworkKey)?draft.artworkKey:
+                !string.IsNullOrEmpty(draft.assetGuid)?"Custom image":"No artwork selected";
         }
         internal static string Validate(StudioStoreItem item,bool hasArt)
         {
