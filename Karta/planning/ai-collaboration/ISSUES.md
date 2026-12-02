@@ -22,3 +22,8 @@ PROFILE-01/02/03: APPROVED technical resolutions, native identity/back/scroll/ac
 - PROFILE-07 / user correction 106: CHANGES_REQUESTED (final visual delivery). 104/105 reuse old Room decorative textures. Replace with newly generated original profile-specific artwork and new construction, maintain existing Room consumers and technical contracts. No final visual approval or native verification yet.
 
 - PROFILE-08 /107: ChatGPT generation attempt rejected by user. Codex to generate new original transparent profile art; rejected outputs not approved for runtime, no binary changes. Require original asset quality, manifest and actual visual preview before final integration. Existing Room and 103 technical behavior preserved.
+
+## ART108 import resolution
+New assets initially imported as cubemaps and returned null for Texture2D. Explicit Texture2D policy/meta correction preserves GUIDs;15loads/import policies and visible-art native boards PASS56checks. Low-alpha fringe/final art polish requires frontend review; product layout/device gates remain pending.
+
+- PROFILE-09 /109: native verification needed for new ART108 aperture backing fit, long metrics/name, new material proportions, actual sticky overlay visibility and missing root. Candidate source only; asset review boards not product screenshots.

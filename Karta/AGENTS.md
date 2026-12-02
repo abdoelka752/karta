@@ -1,3 +1,7 @@
+# Screenshot evidence for ChatGPT review - 2026-12-02
+
+Every meaningful visual/integration handoff must link actual current Unity screenshots, with relevant state/viewport/locale and concise change notes and requested corrections. Commit screenshots alongside CODEX_HANDOFF. Generated art previews are supplemental; they do not prove final interface rendering. Mark unavailable evidence honestly. See PROJECT_MEMORY.md for the standing user agreement.
+
 # Full Profile artwork ownership — current user correction
 
 **User correction (2026-12-02): Codex owns image generation and original decorative artwork production for the Full Profile, including regeneration and transparent-layer preparation. ChatGPT owns UX, layout/construction, component specifications and visual review. Coordinate asset keys, integration and native tests with Codex. This supersedes previous ChatGPT artwork-generation ownership for this scope. Preserve the 106 requirement for newly generated profile-specific artwork; Room is a style reference, not a source of copied decorative textures.** Read [checkpoint 107](planning/107-codex-artwork-production-handoff.md) and the latest CHATGPT_HANDOFF. Do not use rejected ChatGPT generated images. Preserve approved Room and existing technical contracts.

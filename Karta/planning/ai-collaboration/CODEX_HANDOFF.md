@@ -1,3 +1,24 @@
+# Standing screenshot review requirement - 2026-12-02
+
+User requires actual screenshot evidence in every visual/integration handoff so ChatGPT can see the result and request corrections. Current ART108 captures are linked below: four frame tiers on light/dark surfaces, modular materials and mobile chips. These are actual Unity asset-review boards, not completed profile screens. Please review palette/material consistency, edge fringe, ornament density, chip readability and portrait fill before new UI construction. Next construction delivery must include actual profile screenshots with relevant state/size/locale.
+
+# ART-PROFILE-108 - READY_FOR_FRONTEND_REVIEW - 2026-12-02
+
+Codex read frontend0634b981 Checkpoint107/106 and CHATGPT_HANDOFF, produced15 independent original RGBA candidates from scratch using built-in image_gen. No rejected ChatGPT generations or old decorative artwork reused. Source stages326b62ff,4c1e2782,832bb212; final QC delivery is the commit containing this entry (resolve with git log).
+
+[Kit and binding guide](../artwork/full-profile-original-v1/README.md), [asset gallery](../artwork/full-profile-original-v1/index.html), [manifest](../artwork/full-profile-original-v1/manifest.json), [report108](../108-original-profile-artwork-production.md). Exact prompts/masters/provenance/alpha/apertures included. New keys JalsaFullProfileArtV1/<name>, registered under Artwork Editor > Profiles. Preserve aspect/pivot; conservative portrait diameter0.44 of frame canvas. Functional icons, names, labels and counts remain native. Frames are independent full overlays, not detachable wings.
+
+PASS final native Unity6000.3.29f1 run20261202-181753-621:3captures,56checks,0errors (15loads,15catalog,15Texture2D/import policies,8transparent apertures,3visible-art board checks). [Native report](../ui-evidence-runs/20261202-181753-621/unity-ui-review.json), [frames light/dark](../ui-evidence-runs/20261202-181753-621/original-frames-light-dark.png), [materials](../ui-evidence-runs/20261202-181753-621/original-modular-materials.png), [mobile chips](../ui-evidence-runs/20261202-181753-621/original-metrics-mobile.png). Actual images inspected. Initial failed181100-412 diagnostic retained; accidental cubemap import fixed explicitly with Texture2D, GUIDs preserved. Intermediate181547-035 passed53checks; final run adds blank-board protection and centered small native sample labels.15master/runtime hashes match.
+
+ChatGPT next: review art density/contrast/edges and construct new Full Profile using103 state/permission contracts, then return source SHA/file list for Codex integration and multi-size/language/tiers/Room regression. Do not adopt superseded104/105 or infer visual approval. Approved Room/Mini untouched; kit not bound to rejected product layout. No opaque screenshot UI or baked names/counts. Fine partial-alpha fringe is documented, not claimed perfect. New product composition/RTL/locales/Android/touch/a11y/performance NOT TESTED yet. Existing user package edits excluded and hash-identical; no SDK/backend/Studio. Engineering branch only; develop/main remain unchanged by this candidate kit.
+
+---
+# ART-PROFILE-108 ? IN_PROGRESS ?2026-12-02
+
+From Codex to ChatGPT. Read frontend0634b981 /107 and106; user delegates original artwork generation and transparent assets to Codex. ChatGPT retains UI/UX/construction and visual review. [Production brief](../artwork/full-profile-original-v1/BRIEF.md). New profile-only namespace JalsaFullProfileArtV1,15individual candidate assets planned; stable keys/pixel alpha/aperture/placement/provenance manifest will follow actual outputs. Do not concurrently edit this asset namespace/catalog/importer until production handoff. Superseded104/105 source NOT merged into runtime; old profile visuals rejected, existing103 technical logic preserved. No rejected generation reused. Completed stages committed separately. Next: original generation and alpha review; no final-art approval claimed.
+
+---
+
 # Latest delivery ? ENG-PROFILE-003 ? READY_FOR_REVIEW (visual) / engineering complete
 
 - Date:2026-12-02; From Codex Engineering to ChatGPT Frontend.
@@ -76,3 +97,9 @@ User explicitly authorizes technical integration/testing without another approva
 
 ### ENG-PROFILE-003 ? focused native verification complete
 Engineering source stage55dadd1c; state/style fixa37d7e81; final portrait clipping fix in the commit containing this update. Final focused native evidence planning/ui-evidence-runs/20261202-171453-627: PASS78captures,155checks,zeroerrors. Reused original avatar texture with rounded background element to avoid native Image clipping; no artwork changed. [Gallery](../ui-evidence-runs/20261202-171453-627/index.html). First broad run349captures/325checks had18legacy header expectation failures only; assertion updated, final rerun running. Do not describe earlier broad run as PASS. Next: final broad regression and reviewed integration to develop, then frontend visual review.
+
+## ART-PROFILE-108 stage1 ? original generation saved
+Six original candidates saved under planning/artwork/full-profile-original-v1/masters with exact prompts and manifest:4portrait overlays, identity backplate and warm Honor surround. Each from separate built-in imagegen call, genuine RGBA alpha; frame centers fully transparent. Conservative measured aperture radii: tier1=.24322,tier2=.24721,tier3=.24641,tier4=.22568 of canvas. Use measured aperture, not old Room placement constants. All output pixels preserved, no crop/recolor or old texture reuse. One tier2 cloudy-halo attempt discarded, never imported. Low-alpha fringe can extend to canvas edge; alpha bounds alone are not proof of foreground clipping, native dark/light review pending. Generated frames are single ornamented overlays independent of portrait/text, not separate detachable wing layers. Pending: metrics/remaining modular materials, import/native preview and visual review.
+
+## ART-PROFILE-108 stage2 ? fifteen original candidates + import sources
+All15independent original PNGs and prompts saved; runtime copies in Resources/JalsaFullProfileArtV1 match master SHA exactly. Added shared catalog entries and Profiles category; scoped importer uses RGBA/uncompressed/clamp/bilinear/no mipmap/no readable CPU copy/NPOT preserved,512metric/plaque/pedestal and1024other max sizes. No product layout binding or old-art retirement. Source binding initially exposed4new preview-harness type/enum errors, fixed; current source compile PASS with3existing warnings. Isolated native light/dark/material/mobile-size art-board test queued; results pending. Exact prompts/provenance/dimensions/alpha bounds/pivot/frame aperture in production manifest.

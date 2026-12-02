@@ -1,71 +1,57 @@
-/* Full Profile 104: room-native art language. No shared stylesheet changes. */
+/* FP109 original profile kit. Only this screen; retain shared Room and Account. */
 .app.unified-ui .full-profile { flex-grow:1; flex-shrink:1; min-height:0; position:relative; background-color:#ffffff; color:#23242d; }
-.app.unified-ui .full-profile .fp-top { height:56px; min-height:56px; flex-shrink:0; flex-direction:row; align-items:center; justify-content:space-between; padding:0 10px; background-color:#ffffff; border-bottom-width:1px; border-bottom-color:#f1edf4; }
+.app.unified-ui .full-profile .fp-top { height:56px; min-height:56px; flex-shrink:0; flex-direction:row; align-items:center; justify-content:space-between; padding:0 8px; background-color:#ffffff; border-bottom-width:1px; border-bottom-color:#f1edf4; }
 .app.unified-ui .full-profile .fp-top-spacer { width:44px; }
 .app.unified-ui .full-profile .fp-compact { flex-grow:1; flex-shrink:1; min-width:0; flex-direction:row; align-items:center; justify-content:center; }
-.app.unified-ui .full-profile .fp-top-name { color:#23242d; font-size:16px; -unity-font-style:normal; flex-shrink:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; margin:0 4px; padding:0; }
+.app.unified-ui .full-profile .fp-top-name { color:#23242d; font-size:16px; flex-shrink:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; margin:0 4px; padding:0; }
 .app.unified-ui .full-profile Button.fp-action { min-height:44px; border-width:0; border-radius:0; margin:0; padding:0; background-image:none; background-color:transparent; color:#48265c; }
 .app.unified-ui .full-profile Button.fp-icon-button { width:44px; height:44px; min-width:44px; flex-shrink:0; align-items:center; justify-content:center; }
 .app.unified-ui .full-profile .fp-icon { width:22px; height:22px; }
 .app.unified-ui .full-profile .fp-scroll { flex-grow:1; flex-shrink:1; min-height:0; }
-.app.unified-ui .full-profile .fp-identity { background-color:#ffffff; padding:0 0 10px; }
-.app.unified-ui .full-profile .fp-identity-line { align-items:center; }
-.app.unified-ui .full-profile .fp-gallery { width:100%; height:145px; flex-shrink:0; position:relative; overflow:visible; align-items:center; justify-content:center; }
-.app.unified-ui .full-profile .fp-stage-material { position:absolute; top:0; left:0; right:0; bottom:0; }
-.app.unified-ui .full-profile .fp-stage-neutral { opacity:.13; }
-.app.unified-ui .full-profile .fp-edge { position:absolute; top:42px; width:45%; height:62px; }
-.app.unified-ui .full-profile .fp-edge-left { left:0; }
-.app.unified-ui .full-profile .fp-edge-right { right:0; }
+.app.unified-ui .full-profile .fp-identity { padding:6px 10px 12px; background-color:#ffffff; flex-shrink:0; }
+.app.unified-ui .full-profile .fp-identity-line { flex-direction:row; align-items:center; min-height:146px; }
 .app.unified-ui .full-profile .fp-portrait { position:relative; align-items:center; justify-content:center; flex-shrink:0; overflow:visible; }
-.app.unified-ui .full-profile .room-tier-frame { position:absolute; overflow:visible; background-size:contain; }
-.app.unified-ui .full-profile .room-tier-layer { position:absolute; left:0; right:0; top:0; bottom:0; background-size:contain; }
+.app.unified-ui .full-profile .fp-portrait-backing { background-color:#e5cce9; border-radius:50%; align-items:center; justify-content:center; flex-shrink:0; }
 .app.unified-ui .full-profile .fp-avatar { border-radius:50%; }
-.app.unified-ui .full-profile .fp-copy { width:100%; align-items:center; padding:0 12px; }
-.app.unified-ui .full-profile .fp-name { font-size:23px; -unity-font-style:normal; color:#23242d; white-space:normal; -unity-text-align:middle-center; margin:0; padding:0; }
-.app.unified-ui .full-profile Button.fp-id { flex-direction:row; align-items:center; justify-content:center; height:44px; min-height:44px; min-width:88px; color:#686d7b; font-size:12px; background-color:transparent; background-image:none; border-width:0; border-radius:0; padding:0 6px; margin:0; }
-.app.unified-ui .full-profile .fp-id-text { color:#686d7b; font-size:12px; margin:0 4px; padding:0; }
-.app.unified-ui .full-profile .fp-relation { font-size:13px; color:#73558a; margin:0; padding:0 0 3px; }
-.app.unified-ui .full-profile Button.fp-add { position:absolute; bottom:3px; right:12px; min-height:44px; padding:0 10px; color:#654a82; }
-.app.unified-ui .full-profile .fp-chips { flex-direction:row; flex-wrap:wrap; justify-content:center; padding:0 10px; margin-top:1px; }
-.app.unified-ui .full-profile .fp-chip { flex-direction:row; justify-content:center; align-items:center; flex-shrink:0; min-width:42px; height:22px; border-radius:10px; margin:2px; padding:0 7px; background-color:transparent; background-size:100% 100%; -unity-slice-left:65; -unity-slice-right:65; -unity-slice-top:45; -unity-slice-bottom:45; -unity-slice-scale:.14px; }
-.app.unified-ui .full-profile .fp-chip-value { color:white; font-size:12px; -unity-font-style:normal; margin:0 3px; padding:0; white-space:nowrap; }
+.app.unified-ui .full-profile .fp-art-fill { position:absolute; left:0; right:0; top:0; bottom:0; }
+.app.unified-ui .full-profile .fp-copy { flex-grow:1; flex-shrink:1; min-width:0; align-items:center; padding:0 4px; }
+.app.unified-ui .full-profile .fp-nameplate { width:100%; aspect-ratio:3; position:relative; justify-content:center; align-items:center; }
+.app.unified-ui .full-profile .fp-name { max-width:80%; color:#382145; font-size:16px; -unity-font-style:normal; -unity-text-align:middle-center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:0; padding:0; }
+.app.unified-ui .full-profile Button.fp-id { flex-direction:row; justify-content:center; align-items:center; height:44px; min-height:44px; max-width:100%; border-width:0; border-radius:0; background-image:none; background-color:transparent; padding:0 4px; margin:0; }
+.app.unified-ui .full-profile .fp-id-text { color:#686d7b; font-size:12px; margin:0 3px; padding:0; }
+.app.unified-ui .full-profile .fp-relation { color:#73558a; font-size:13px; padding:0; margin:0; white-space:normal; -unity-text-align:middle-center; }
+.app.unified-ui .full-profile .fp-chips { flex-direction:row; flex-wrap:wrap; justify-content:center; margin:2px 0 0; }
+.app.unified-ui .full-profile .fp-chip { width:60px; height:20px; flex-shrink:0; flex-direction:row; align-items:center; justify-content:center; position:relative; margin:3px 2px; padding:0 7px; }
+.app.unified-ui .full-profile .fp-chip-value { font-size:11px; -unity-font-style:normal; margin:0 2px; padding:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex-shrink:1; }
 .app.unified-ui .full-profile .fp-tabs { height:46px; min-height:46px; flex-shrink:0; flex-direction:row; align-items:stretch; background-color:#ffffff; border-bottom-width:1px; border-bottom-color:#f0edf3; }
 .app.unified-ui .full-profile .fp-sticky { position:absolute; top:56px; left:0; right:0; }
 .app.unified-ui .full-profile Button.fp-tab { flex-grow:1; flex-basis:0; min-width:0; border-width:0; border-radius:0; border-bottom-width:2px; border-bottom-color:transparent; margin:0 6px; padding:0; background-image:none; background-color:transparent; color:#686d7b; font-size:14px; -unity-font-style:normal; }
 .app.unified-ui .full-profile Button.fp-tab.fp-active { color:#48265c; -unity-font-style:bold; border-bottom-color:#8853ba; }
-.app.unified-ui .full-profile .fp-section { padding:8px 12px 12px; flex-shrink:0; background-color:#ffffff; }
-.app.unified-ui .full-profile .fp-paper { padding:12px 2px; margin:0 0 6px; border-bottom-width:1px; border-bottom-color:#f0edf3; background-color:transparent; }
+.app.unified-ui .full-profile .fp-section { padding:8px 14px 12px; flex-shrink:0; background-color:#ffffff; }
+.app.unified-ui .full-profile .fp-paper { padding:14px 4px; border-bottom-width:1px; border-bottom-color:#f0edf3; }
 .app.unified-ui .full-profile .fp-section-heading { flex-direction:row; align-items:center; margin-bottom:6px; }
-.app.unified-ui .full-profile .fp-heading { color:#23242d; font-size:15px; -unity-font-style:normal; margin:0 7px; padding:0; }
-.app.unified-ui .full-profile .fp-body { white-space:normal; color:#686d7b; font-size:13px; margin:0; padding:0 2px; }
-.app.unified-ui .full-profile Button.fp-room { flex-direction:row; align-items:center; height:62px; margin:3px 0 8px; padding:6px 12px; background-size:100% 100%; background-color:#f4e9f8; -unity-slice-left:28; -unity-slice-right:28; -unity-slice-top:28; -unity-slice-bottom:28; -unity-slice-scale:.5px; border-radius:12px; }
-.app.unified-ui .full-profile .fp-room-medallion { width:38px; height:38px; flex-shrink:0; align-items:center; justify-content:center; background-size:100% 100%; }
+.app.unified-ui .full-profile .fp-heading { color:#23242d; font-size:16px; margin:0 6px; padding:0; }
+.app.unified-ui .full-profile .fp-body { white-space:normal; color:#686d7b; font-size:14px; margin:0; padding:0 3px; }
+.app.unified-ui .full-profile Button.fp-room { width:100%; aspect-ratio:3; position:relative; flex-direction:row; align-items:center; justify-content:center; padding:0 24px; margin:0; }
 .app.unified-ui .full-profile .fp-room-copy { flex-grow:1; flex-shrink:1; min-width:0; margin:0 8px; }
-.app.unified-ui .full-profile .fp-room-title { font-size:15px; color:#48265c; margin:0; padding:0; white-space:normal; }
-.app.unified-ui .full-profile .fp-room-sub { color:#73558a; font-size:12px; margin:0; padding:0; }
-.app.unified-ui .full-profile .fp-footer { flex-direction:row; padding:4px 8px 6px; flex-shrink:0; background-color:#ffffff; border-top-width:1px; border-top-color:#f1f1f3; }
+.app.unified-ui .full-profile .fp-room-title { font-size:15px; color:#48265c; margin:0; padding:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.app.unified-ui .full-profile .fp-room-sub { font-size:12px; color:#664a78; margin:0; padding:0; white-space:normal; }
+.app.unified-ui .full-profile .fp-footer { flex-direction:row; padding:4px 8px 6px; flex-shrink:0; background-color:#ffffff; border-top-width:1px; border-top-color:#f1edf4; }
 .app.unified-ui .full-profile Button.fp-quick { flex-direction:column; flex-grow:1; flex-basis:0; flex-shrink:1; min-width:0; height:58px; align-items:center; justify-content:center; border-right-width:1px; border-right-color:#f0edf3; }
-.app.unified-ui .full-profile .fp-quick-label { font-size:12px; color:#654a82; white-space:normal; -unity-text-align:middle-center; margin:2px 1px 0; padding:0; flex-shrink:1; }
-.app.unified-ui .full-profile .fp-quick-accent .fp-quick-label { color:#76459f; }
+.app.unified-ui .full-profile .fp-quick-label { font-size:12px; white-space:normal; -unity-text-align:middle-center; margin:2px 1px 0; padding:0; }
 .app.unified-ui .full-profile .fp-empty { flex-grow:1; align-items:center; justify-content:center; padding:24px; }
-.app.unified-ui .full-profile .fp-empty-crest { width:156px; height:48px; }
 .app.unified-ui .full-profile .fp-empty-title { color:#686d7b; font-size:15px; white-space:normal; -unity-text-align:middle-center; margin:12px 0; padding:0; }
-.app.unified-ui .full-profile .fp-shelf { position:relative; height:164px; flex-shrink:0; margin-top:16px; margin-bottom:8px; padding:26px 10px 10px; }
-.app.unified-ui .full-profile .fp-shelf-material { position:absolute; top:4px; left:0; right:0; bottom:0; background-size:100% 100%; -unity-slice-left:28; -unity-slice-right:28; -unity-slice-top:28; -unity-slice-bottom:28; -unity-slice-scale:.5px; }
-.app.unified-ui .full-profile .fp-shelf-banner { position:absolute; top:-11px; left:5px; right:5px; height:40px; flex-direction:row; align-items:center; justify-content:center; }
-.app.unified-ui .full-profile .fp-banner-edge { flex-grow:1; flex-shrink:1; min-width:0; height:27px; }
-.app.unified-ui .full-profile .fp-plaque { width:55%; height:36px; background-size:100% 100%; align-items:center; justify-content:center; }
-.app.unified-ui .full-profile .fp-plaque-title { font-size:14px; -unity-font-style:normal; color:#ffffff; margin:0; padding:0; white-space:normal; -unity-text-align:middle-center; }
-.app.unified-ui .full-profile .fp-shelf-count { align-self:flex-end; color:#73558a; font-size:12px; margin:0 6px 0 0; padding:0; }
-.app.unified-ui .full-profile .fp-slots { flex-direction:row; justify-content:space-around; align-items:center; height:78px; flex-shrink:0; }
-.app.unified-ui .full-profile .fp-pedestal { width:28%; height:75px; align-items:center; justify-content:center; }
-.app.unified-ui .full-profile .fp-slot { width:48px; height:48px; align-items:center; justify-content:center; background-size:100% 100%; opacity:.65; }
-.app.unified-ui .full-profile .fp-pedestal-base { width:76%; height:13px; margin-top:3px; }
-.app.unified-ui .full-profile .fp-shelf-note { white-space:normal; -unity-text-align:middle-center; color:#73558a; font-size:12px; margin:3px 0 0; padding:0; }
-.app.unified-ui .full-profile .fp-relation-panel { align-items:center; padding:10px 6px 16px; border-bottom-width:1px; border-bottom-color:#f0edf3; }
-.app.unified-ui .full-profile .fp-relation-crest { width:65%; height:60px; }
-.app.unified-ui .full-profile .fp-relation-title { color:#48265c; font-size:16px; margin:4px 0; padding:0; }
-.app.unified-ui .full-profile .fp-count { color:#73558a; font-size:22px; margin:0; padding:0; }
-.app.unified-ui .fp-rtl .fp-top, .app.unified-ui .fp-rtl .fp-compact, .app.unified-ui .fp-rtl .fp-chips, .app.unified-ui .fp-rtl .fp-tabs, .app.unified-ui .fp-rtl .fp-footer, .app.unified-ui .fp-rtl .fp-room, .app.unified-ui .fp-rtl .fp-section-heading, .app.unified-ui .fp-rtl .fp-chip { flex-direction:row-reverse; }
-.app.unified-ui .fp-rtl Button.fp-add { right:auto; left:12px; }
+.app.unified-ui .full-profile .fp-shelf { margin-bottom:10px; flex-shrink:0; }
+.app.unified-ui .full-profile .fp-honor-heading { flex-direction:row; justify-content:space-between; align-items:center; }
+.app.unified-ui .full-profile .fp-plaque { width:58%; aspect-ratio:3; position:relative; align-items:center; justify-content:center; }
+.app.unified-ui .full-profile .fp-plaque-title { max-width:85%; font-size:14px; color:#48265c; white-space:normal; -unity-text-align:middle-center; margin:0; padding:0; }
+.app.unified-ui .full-profile .fp-shelf-count { color:#654a82; font-size:17px; margin:0 12px; padding:0; }
+.app.unified-ui .full-profile .fp-honor-display { width:100%; aspect-ratio:2; position:relative; align-items:center; justify-content:center; }
+.app.unified-ui .full-profile .fp-slots { width:84%; flex-direction:row; justify-content:space-around; align-items:center; }
+.app.unified-ui .full-profile .fp-slot { width:29%; align-items:center; justify-content:center; }
+.app.unified-ui .full-profile .fp-pedestal { width:100%; aspect-ratio:3; margin-top:2px; }
+.app.unified-ui .full-profile .fp-shelf-note { white-space:normal; -unity-text-align:middle-center; color:#686d7b; font-size:12px; margin:4px 0; padding:0; }
+.app.unified-ui .full-profile .fp-relation-panel { align-items:center; padding:20px 6px; border-bottom-width:1px; border-bottom-color:#f0edf3; }
+.app.unified-ui .full-profile .fp-count { color:#73558a; font-size:24px; margin:4px 0; padding:0; }
+.app.unified-ui .fp-rtl .fp-top, .app.unified-ui .fp-rtl .fp-compact, .app.unified-ui .fp-rtl .fp-identity-line, .app.unified-ui .fp-rtl .fp-chips, .app.unified-ui .fp-rtl .fp-chip, .app.unified-ui .fp-rtl .fp-tabs, .app.unified-ui .fp-rtl .fp-footer, .app.unified-ui .fp-rtl .fp-room, .app.unified-ui .fp-rtl .fp-section-heading, .app.unified-ui .fp-rtl .fp-honor-heading { flex-direction:row-reverse; }
 .app.unified-ui .fp-rtl Button.fp-quick { border-right-width:0; border-left-width:1px; border-left-color:#f0edf3; }

@@ -27,3 +27,11 @@ Engineering: APPROVED for develop integration; frontend visual review: READY_FOR
 - FE-PROFILE-006 /106: CHANGES_REQUESTED on 104/105 final visuals; ChatGPT owns new construction and original transparent asset production/bindings. Codex final visual integration waits for new frontend candidate. Documentation checkpoint only; no source/assets/test changes.
 
 - FE-PROFILE-007 /107: CHANGES_REQUESTED. Codex owns new original artwork generation/preparation/import; ChatGPT owns UX and construction/visual review. User rejected ChatGPT generated candidates; no candidate assets committed. Next: Codex original artwork batch and manifest; coordinate bindings, then native review. Do not merge 104/105 as final.
+
+## ART-PROFILE-108 ? IN_PROGRESS
+Codex owns original15asset production in JalsaFullProfileArtV1 + catalog/importer/manifest. ChatGPT owns next construction/visual review; coordinate through handoff, do not bind rejected104/105 as final. Frontend baseline0634b981; brief saved.
+
+## ART-PROFILE-108 completed production
+READY_FOR_FRONTEND_REVIEW:15original assets, final native3captures/56checks PASS. See latest CODEX_HANDOFF. Codex namespace reservation ends at delivery; ChatGPT may bind reviewed keys in new construction, report exact SHA/files. Final visual approval and product regression pending.
+
+- FE-PROFILE-109: READY_FOR_REVIEW. New original art construction source in JalsaFullProfileFrontend.cs, JalsaFullProfile.uss and narrowly scoped FullProfileIntegration.cs presentation. Codex next: native profile and broad regression/screenshots. Report109 records exact checks. No native run here.

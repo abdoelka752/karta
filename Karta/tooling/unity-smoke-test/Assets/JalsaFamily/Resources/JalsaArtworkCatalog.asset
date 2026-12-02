@@ -1353,3 +1353,63 @@ MonoBehaviour:
     AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/honor-slot.svg
     IsVector: 1
     Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/portrait-tier1
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier1.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/portrait-tier3
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier3.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/portrait-tier4
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier4.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/portrait-tier2
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier2.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/identity-backplate
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/identity-backplate.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/honor-surround-warm
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/honor-surround-warm.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/metric-relationships
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-relationships.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/metric-gifts
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-gifts.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/metric-achievements
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-achievements.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/metric-level
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-level.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/metric-vip
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-vip.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/honor-surround-lilac
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/honor-surround-lilac.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/title-plaque
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/title-plaque.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/pedestal
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/pedestal.png
+    IsVector: 0
+    Replacement: {fileID: 0}
+  - Key: JalsaFullProfileArtV1/room-entry
+    AssetPath: Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/room-entry.png
+    IsVector: 0
+    Replacement: {fileID: 0}
