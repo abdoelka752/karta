@@ -1,0 +1,9 @@
+﻿# Actual Full Profile109 screenshots - native Unity
+
+Run20261202-190220-010, source679dc895. PASS338 unique screenshots/4049native checks/0errors. Open index.html for language, size and state filters. Every image in this gallery is committed; PNGs render at2x the reported logical viewport. evidence-verification.json verifies filenames, hashes, PNG dimensions and the complete matrix.
+
+Coverage:360x740,360x800,390x844,430x932; Darija RTL/French/English; appearance levels3/6/10/15 (tiers1/2/3/4); self/friend/nonfriend/blocked/Honor/unavailable across the full48-combination cross-product (288captures). Additional48captures cover filled local edit, Relations, long name/bio/counts and isolated long-ID binding at each size/language; two focused captures show sticky Honor and pinned Relations activation. Actual Arabic input values are included in Darija edit screenshots. No screenshot is a generated mockup or phone capture.
+
+Long-ID is an isolated presentation stress fixture with no action callbacks/room/footer, intentionally not a real profile or route-permission test. Other captures use session fixtures and retain existing permission callbacks. Native interaction checks cover local edit save, mutual-follow/blocked messaging, stale follow/invite guards, room/caller return, reachable sticky tabs and exact scroll/tab restoration. Those checks do not establish server authorization.
+
+Review sampled real screens for visual polish: empty white space below short About, compact metrics at60x20/large-count ellipsis, contrasting portrait backing and tier density, inherited cream labels/shared drawer header and square native input outlines. Functional text visibility was fixed without replacing109construction or original artwork. No final user/design approval. Android/device/touch/keyboard/cutouts/a11y/performance NOT TESTED.
