@@ -27,7 +27,8 @@ namespace Jalsa.Family.Editor
         private readonly List<StudioDemoUser> users=new List<StudioDemoUser>();
         private readonly List<StudioDemoUser> visible=new List<StudioDemoUser>();
         private readonly ListView list;
-        private readonly VisualElement browser,detail,toolbar,footer;
+        private readonly VisualElement browser,detail,toolbar,footer,tableHeader;
+        private bool compactTable=true;
         private readonly ScrollView scroll;
         private readonly Label count,empty,message;
         private readonly TextField search;
@@ -56,13 +57,20 @@ namespace Jalsa.Family.Editor
             count=new Label();count.AddToClassList("store-count");toolbar.Add(count);
             var body=new VisualElement();body.AddToClassList("store-body");Add(body);
             browser=new VisualElement();browser.AddToClassList("store-browser");body.Add(browser);
-            list=new ListView(visible,76,()=>new VisualElement(),BindRow){name="users-list",selectionType=SelectionType.None,reorderable=false};
+            tableHeader=new VisualElement();tableHeader.AddToClassList("users-table-header");
+            tableHeader.Add(Line("User / ID","users-column-identity"));
+            AddColumn(tableHeader,"Level","users-column-small");AddColumn(tableHeader,"VIP","users-column-small");
+            AddColumn(tableHeader,"Coins","users-column-money");AddColumn(tableHeader,"Diamonds","users-column-money");
+            AddColumn(tableHeader,"Status","users-column-status");browser.Add(tableHeader);
+            list=new ListView(visible,64,()=>new VisualElement(),BindRow){name="users-list",selectionType=SelectionType.None,reorderable=false};
             list.virtualizationMethod=CollectionVirtualizationMethod.FixedHeight;list.AddToClassList("store-grid");browser.Add(list);
+            browser.RegisterCallback<GeometryChangedEvent>(e=>UpdateTableWidth(e.newRect.width));
             empty=new Label("No demo accounts match these filters.");empty.AddToClassList("store-empty");browser.Add(empty);
             detail=new VisualElement();detail.AddToClassList("store-inspector");body.Add(detail);
             scroll=new ScrollView(ScrollViewMode.Vertical);scroll.AddToClassList("studio-inspector-scroll");detail.Add(scroll);
             footer=new VisualElement();footer.AddToClassList("studio-inspector-actions");detail.Add(footer);
             message=new Label("Preview only. Account actions reset when the editor window is rebuilt or closed.");message.AddToClassList("store-message");Add(message);
+            EnableInClassList("users-compact-table",true);
             Refresh();ShowDetail();ApplyLayout();
         }
         private static StudioDemoUser Create(string id,string name,string avatar,int level,int vip,int coins,int diamonds,bool suspended,params string[] items)
@@ -110,9 +118,26 @@ namespace Jalsa.Family.Editor
             button.AddToClassList("users-row");button.EnableInClassList("selected",selected==user);
             button.Add(Avatar(user,"users-avatar"));
             var identity=new VisualElement{pickingMode=PickingMode.Ignore};identity.AddToClassList("users-identity");button.Add(identity);
-            identity.Add(Line(user.name+"  ·  "+user.id,"users-name"));
-            identity.Add(Line("Lv "+user.level+"   ·   VIP "+user.vip+"   ·   "+user.coins.ToString("N0")+" C   ·   "+user.diamonds.ToString("N0")+" D","users-meta"));
-            button.Add(StateLabel(user.Status));row.Add(button);
+            identity.Add(Line(user.name,"users-name"));
+            identity.Add(Line(user.id,"users-meta"));
+            var compact=Line("Lv "+user.level+" · VIP "+user.vip+" · "+user.coins.ToString("N0")+" C / "+user.diamonds.ToString("N0")+" D","users-meta");
+            compact.AddToClassList("users-compact-summary");identity.Add(compact);
+            AddColumn(button,user.level.ToString(),"users-column-small");
+            AddColumn(button,user.vip.ToString(),"users-column-small");
+            AddColumn(button,user.coins.ToString("N0"),"users-column-money");
+            AddColumn(button,user.diamonds.ToString("N0"),"users-column-money");
+            var stateBox=new VisualElement{pickingMode=PickingMode.Ignore};stateBox.AddToClassList("users-column-status");stateBox.Add(StateLabel(user.Status));button.Add(stateBox);row.Add(button);
+        }
+        private static void AddColumn(VisualElement parent,string text,string cls)
+        {
+            var label=Line(text,cls);label.AddToClassList("users-table-column");parent.Add(label);
+        }
+        private void UpdateTableWidth(float width)
+        {
+            if(width<=0||float.IsNaN(width))return;
+            bool next=width<670;
+            if(next==compactTable)return;
+            compactTable=next;EnableInClassList("users-compact-table",next);
         }
         public void SetNarrow(bool value){if(narrow==value)return;narrow=value;ApplyLayout();}
         private void ApplyLayout()

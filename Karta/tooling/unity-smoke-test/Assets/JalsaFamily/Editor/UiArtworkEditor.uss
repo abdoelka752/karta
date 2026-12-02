@@ -171,3 +171,45 @@
 .artwork-dashboard .users-history-entry { padding: 5px; background-color: #24212b; border-radius: 5px; margin-bottom: 5px; }
 .artwork-dashboard.light .studio-section-title, .artwork-dashboard.light .users-detail-line { color: #352c42; }
 .artwork-dashboard.light .store-page .unity-base-text-field__input, .artwork-dashboard.light .users-page .unity-base-text-field__input, .artwork-dashboard.light .store-page .unity-popup-field__input, .artwork-dashboard.light .users-page .unity-popup-field__input { background-color: #f7f3fb; color: #352c42; border-color: #c8bad6; }
+
+/* 10.6.5 compact directory columns and Room preview, editor only. */
+.artwork-dashboard .users-row { height: 60px; }
+.artwork-dashboard .users-avatar { width: 36px; height: 36px; border-radius: 18px; }
+.artwork-dashboard .users-identity { flex-basis: 0; flex-grow: 1; align-items: flex-start; justify-content: center; }
+.artwork-dashboard .users-row .users-name, .artwork-dashboard .users-row .users-meta { -unity-text-align: middle-left; align-self: stretch; }
+.artwork-dashboard .users-table-header { flex-direction: row; align-items: center; padding: 4px 9px; margin-right: 14px; min-height: 28px; }
+.artwork-dashboard .users-table-header Label { color: #b7aac8; font-size: 11px; -unity-font-style: bold; }
+.artwork-dashboard .users-column-identity { flex-grow: 1; flex-basis: 0; min-width: 0; }
+.artwork-dashboard .users-table-column { flex-shrink: 0; font-size: 11px; -unity-text-align: middle-center; color: #eee9f6; margin: 0; }
+.artwork-dashboard .users-column-small { width: 48px; }
+.artwork-dashboard .users-column-money { width: 86px; }
+.artwork-dashboard .users-column-status { width: 88px; flex-shrink: 0; align-items: flex-end; -unity-text-align: middle-right; }
+.artwork-dashboard .users-compact-summary { display: none; }
+.artwork-dashboard .users-compact-table .users-table-header { display: none; }
+.artwork-dashboard .users-compact-table .users-table-column { display: none; }
+.artwork-dashboard .users-compact-table .users-compact-summary { display: flex; font-size: 10px; }
+.artwork-dashboard .users-compact-table .users-row .users-meta { font-size: 10px; }
+.artwork-dashboard.light .users-table-header Label { color: #65556e; }
+.artwork-dashboard .rooms-page { flex-grow: 1; min-width: 0; min-height: 0; }
+.artwork-dashboard .rooms-row { height: 76px; flex-direction: row; align-items: center; justify-content: flex-start; padding: 6px 8px; margin: 2px 0; background-color: #312d3a; border-width: 1px; border-color: #484050; border-radius: 7px; }
+.artwork-dashboard .rooms-row.selected, .artwork-dashboard .rooms-row:focus { border-color: #b28ae4; background-color: #42334e; }
+.artwork-dashboard .rooms-cover { width: 52px; height: 58px; flex-shrink: 0; background-color: #211e27; border-radius: 6px; margin-right: 9px; }
+.artwork-dashboard .rooms-identity { flex-grow: 1; flex-basis: 0; min-width: 0; align-items: flex-start; }
+.artwork-dashboard .rooms-identity Label { align-self: stretch; -unity-text-align: middle-left; }
+.artwork-dashboard .rooms-states { flex-shrink: 0; align-items: flex-end; }
+.artwork-dashboard .rooms-states Label { margin: 2px 0; }
+.artwork-dashboard .rooms-detail-states { flex-direction: row; align-items: center; }
+.artwork-dashboard .rooms-detail-states Label { margin-right: 5px; }
+.artwork-dashboard .rooms-background { width: 100%; height: 160px; background-color: #211e27; border-radius: 6px; }
+.artwork-dashboard .rooms-mic-grid { flex-direction: row; flex-wrap: wrap; }
+.artwork-dashboard .rooms-mic-slot { width: 18%; height: 28px; margin: 2px 1%; background-color: #40384b; color: #b7aac8; border-radius: 5px; -unity-text-align: middle-center; }
+.artwork-dashboard .rooms-mic-slot.occupied { background-color: #62447e; color: #ffffff; }
+.artwork-dashboard .rooms-member-row { flex-direction: row; align-items: center; margin-top: 5px; }
+.artwork-dashboard .rooms-member-name { flex-grow: 1; min-width: 0; font-size: 12px; white-space: normal; }
+.artwork-dashboard .rooms-member-role { flex-shrink: 0; font-size: 11px; color: #c4b5d2; }
+.artwork-dashboard .rooms-page .unity-base-text-field__input, .artwork-dashboard .rooms-page .unity-popup-field__input { min-height: 25px; background-color: #24212b; border-color: #51485e; border-radius: 4px; color: #eee9f6; }
+.artwork-dashboard.light .rooms-page .unity-base-text-field__input, .artwork-dashboard.light .rooms-page .unity-popup-field__input { background-color: #f7f3fb; color: #352c42; border-color: #c8bad6; }
+.artwork-dashboard.light .rooms-member-role { color: #65556e; }
+.artwork-dashboard.studio-top.studio-small .studio-navigation { flex-wrap: wrap; }
+.artwork-dashboard.studio-top.studio-small .studio-nav-button { padding: 4px; }
+.artwork-dashboard.studio-top.studio-small .studio-nav-icon { margin-right: 4px; }

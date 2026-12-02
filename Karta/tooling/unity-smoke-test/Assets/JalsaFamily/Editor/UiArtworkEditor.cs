@@ -29,7 +29,7 @@ namespace Jalsa.Family.Editor
         private readonly Dictionary<string,Button> tabs = new Dictionary<string,Button>();
         private static readonly string[] Categories = {"All","Home","Rooms","Profiles","Icons","Buttons","Cards","Other"};
         private ListView grid;
-        private enum StudioPage { Artwork, Store, Users }
+        private enum StudioPage { Artwork, Store, Users, Rooms }
         private enum StudioLayout { Top, Rail, Expanded }
         [SerializeField] private StudioPage studioPage;
         [SerializeField] private bool compactMenu;
@@ -38,6 +38,7 @@ namespace Jalsa.Family.Editor
         private VisualElement studioNav, artworkPage, artworkChrome;
         private Button menuToggle, backToArtwork;
         private StudioUsersPanel usersPanel;
+        private StudioRoomsPanel roomsPanel;
         private StudioStorePanel storePanel;
         private readonly Dictionary<StudioPage,Button> navigation = new Dictionary<StudioPage,Button>();
         private VisualElement browser, inspector, emptyState;
@@ -197,10 +198,12 @@ namespace Jalsa.Family.Editor
             AddStudioNav(StudioPage.Artwork,"image");
             AddStudioNav(StudioPage.Store,"layout-grid");
             AddStudioNav(StudioPage.Users,"users");
+            AddStudioNav(StudioPage.Rooms,"mic");
             var content=new VisualElement();content.AddToClassList("studio-content");workspace.Add(content);
             artworkPage=new VisualElement{name="studio-artwork"};artworkPage.AddToClassList("studio-page");content.Add(artworkPage);
             storePanel=new StudioStorePanel(()=>catalog);content.Add(storePanel);
             usersPanel=new StudioUsersPanel();content.Add(usersPanel);
+            roomsPanel=new StudioRoomsPanel();content.Add(roomsPanel);
 
         }
         private void AddStudioNav(StudioPage page,string glyph)
@@ -242,6 +245,7 @@ namespace Jalsa.Family.Editor
             else menuToggle.text=compactMenu?">":"<";
             storePanel?.SetNarrow(width<900);
             usersPanel?.SetNarrow(width<900);
+            roomsPanel?.SetNarrow(width<900);
             ApplyArtworkLayout();
         }
         private void SetStudioPage(StudioPage page)
@@ -251,6 +255,11 @@ namespace Jalsa.Family.Editor
             bool isArt=page==StudioPage.Artwork;
             artworkPage.style.display=isArt?DisplayStyle.Flex:DisplayStyle.None;
             usersPanel.style.display=page==StudioPage.Users?DisplayStyle.Flex:DisplayStyle.None;
+            if(roomsPanel!=null)
+            {
+                roomsPanel.style.display=page==StudioPage.Rooms?DisplayStyle.Flex:DisplayStyle.None;
+                if(page==StudioPage.Rooms)roomsPanel.RefreshArtwork();
+            }
             if(storePanel!=null)
             {
                 storePanel.style.display=page==StudioPage.Store?DisplayStyle.Flex:DisplayStyle.None;
@@ -506,7 +515,7 @@ namespace Jalsa.Family.Editor
             if(window.dashboardReviewRunning)return;
             RunNativeReview();window.dashboardReviewRunning=true;
             var report=new DashboardReport();
-            string output=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/editor-dashboard-10.6.4/dashboard-native-review.json"));
+            string output=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/editor-dashboard-10.6.5/dashboard-native-review.json"));
             Directory.CreateDirectory(Path.GetDirectoryName(output));
             System.Collections.IEnumerator routine=window.ReviewDashboard(report);double next=0;EditorApplication.CallbackFunction tick=null;
             void Save(){File.WriteAllText(output,JsonUtility.ToJson(report,true));}
@@ -591,6 +600,9 @@ namespace Jalsa.Family.Editor
                 Press("studio-nav-Users");
                 DashboardCheck(report,studioPage==StudioPage.Users&&usersPanel.style.display.value==DisplayStyle.Flex&&storePanel.style.display.value==DisplayStyle.None,"Users route displays independent demo directory");
                 DashboardCheck(report,StudioUsersPanel.ValidateModelProbe(),"demo moderation transition validates reason, rejects duplicates, preserves balances and records history");
+                Press("studio-nav-Rooms");
+                DashboardCheck(report,studioPage==StudioPage.Rooms&&roomsPanel.style.display.value==DisplayStyle.Flex&&usersPanel.style.display.value==DisplayStyle.None,"Rooms route displays independent room fixtures");
+                DashboardCheck(report,StudioRoomsPanel.ValidateModelProbe(),"room admission changes preserve occupants, roles, owner presence and other fixtures");
                 Press("studio-nav-Artwork");
                 DashboardCheck(report,studioPage==StudioPage.Artwork&&selectedKey==entry.Key&&searchField.value=="","return to Artwork preserves selected key and filters");
                 position=new Rect(bounds.x,bounds.y,600,500);for(int i=0;i<4;i++)yield return null;
@@ -672,7 +684,7 @@ namespace Jalsa.Family.Editor
                 string actual=AssetDatabase.GetAssetPath(UiArtwork.Load<Texture2D>(icon.Key));
                 string expected=oldIcon!=null?AssetDatabase.GetAssetPath(oldIcon):icon.AssetPath;
                 checks.Add((actual==expected?"PASS: ":"FAIL: ")+"review restores persistent production artwork (actual="+actual+", expected="+expected+")");
-                string path=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/editor-dashboard-10.6.4/artwork-native-review.txt"));
+                string path=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/editor-dashboard-10.6.5/artwork-native-review.txt"));
                 Directory.CreateDirectory(Path.GetDirectoryName(path));File.WriteAllLines(path,checks);Debug.Log("JALSA_ARTWORK_EDITOR_REVIEW: "+string.Join("; ",checks));
             }
         }
