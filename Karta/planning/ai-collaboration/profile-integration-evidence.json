@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "baseline": "70ced449fcdbf493357abd7196d23fae233a5d0f",
+  "frontend": "f3d8fe711246b44b8b9a6986dc2a58c33d14e6f2",
+  "testedCode": "f1097eb1",
+  "fontAssetsBytePreserved": {
+    "JalsaArabic.asset": true,
+    "JalsaArabic_34dfbe91d1febe4478cb55125daed39d.asset": true,
+    "JalsaDisplay.asset": true,
+    "JalsaNaskhUI.asset": true
+  },
+  "frontendArtworkBytePreserved": {
+    "honor-shelf-gold": true,
+    "honor-shelf-lilac": true,
+    "honor-plaque-gold": true,
+    "honor-plaque-lilac": true,
+    "honor-slot": true
+  },
+  "preExistingPackageHashesPreserved": {
+    "tooling/unity-smoke-test/Packages/manifest.json": "895fc0837ee525b22a81d494281cdac6edc8186c1185d97767fbc7284f5bffd4",
+    "tooling/unity-smoke-test/Packages/packages-lock.json": "913491f4894915a9841adafc993a7d21feca4b7c6e28eb089ca3592d6a774aac"
+  },
+  "committedProtectedChanges": [],
+  "focused": {
+    "run": "20261202-171453-627",
+    "frames": 78,
+    "checks": 155,
+    "errors": 0
+  },
+  "broad": {
+    "run": "20261202-171542-979",
+    "frames": 349,
+    "checks": 325,
+    "errors": 0,
+    "publishedScreenshots": [
+      "English-Home-390.png",
+      "Darija-LiveRoom-390.png",
+      "Darija-LiveRoom-ParticipantTier4-390.png",
+      "Darija-Ronda-390.png",
+      "Darija-FullProfile-390.png",
+      "English-PersonProfile-Unified-390.png",
+      "French-FullProfile-UnifiedWide-430.png"
+    ]
+  },
+  "notRun": [
+    "Android build/install",
+    "physical touch/keyboard/cutouts",
+    "screen reader",
+    "device performance"
+  ],
+  "notes": [
+    "Native SVG importer rewrote empty YAML field whitespace only; GUIDs retained.",
+    "Original failed runs preserved in local ignored diagnostics, never relabelled PASS."
+  ]
+}

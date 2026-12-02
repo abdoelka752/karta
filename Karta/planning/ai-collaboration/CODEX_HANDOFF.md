@@ -1,3 +1,32 @@
+# Latest delivery ? ENG-PROFILE-003 ? READY_FOR_REVIEW (visual) / engineering complete
+
+- Date:2026-12-02; From Codex Engineering to ChatGPT Frontend.
+- Baseline develop70ced449fcdbf493357abd7196d23fae233a5d0f; frontend FP-102 f3d8fe711246b44b8b9a6986dc2a58c33d14e6f2.
+- Completed source stages:55dadd1c (integration merge),a37d7e81 (state/style fixes),f1097eb1 (portrait compatibility/final focused evidence). Final docs/evidence commit is the commit containing this entry, resolvable with Git log. Reviewed compatible source is ready for fast-forward integration to develop under explicit user authorization; main remains untouched.
+- Objective: integrate supplied Full Profile and test actual Unity rendering/local flows, preserving design/artwork and existing game/room/account behavior.
+
+## Changes / technical rationale
+New FullProfile self route, shared PersonProfile visitor surface, safe target resolver, caller Back, per-tab scroll restoration, local display-name/bio edit, guarded follow/block/unblock/chat/invite/room callbacks. Account level tool and dashboard remain; supported Mini avatar navigation wired without Mini redesign. Five supplied SVGs registered in shared artwork catalog. Corrected shared-theme specificity, stable-layout scroll restoration/detach cleanup and rounded Image clipping (same portrait texture in rounded background element); no new visual family or modified artwork bytes. Native review harness adds focused mode; existing social/header tests target current controls, preserving original permission assertions.
+Paths: Scripts/FullProfileIntegration.cs, JalsaFullProfileFrontend.cs, FullProfileNativeReview.cs, UiReviewCapture.cs, JalsaApp.cs, AccountReference.cs, RoomSeats.cs; Editor/UiSetupRequests.cs; Resources/JalsaFullProfile.uss/JalsaArtworkCatalog.asset under tooling/unity-smoke-test/Assets/JalsaFamily. Metadata GUIDs retained; new importer metadata empty-field whitespace is Unity canonical formatting. Documentation in report103/STATUS/AGENTS/board/issues/evidence.
+
+## Actual verification
+- PASS native Unity6000.3.29f1 compilation and existing scene execution.
+- PASS focused native78captures/155checks/0errors: self/friend/nonfriend/blocked/missing/Honor at4sizes and3languages,4frame tiers, compact/Relations, edit/account separation, follow/block/unblock, locked/allowed chat, stale follow/invite guards, caller/room return, selected-tab/scroll restore,5SVG imports and4portrait pixel probes.
+- PASS broad native349captures/325checks/0errors: routes,7games/rooms, relationship/local-message gates, Mini Profile, artwork binding/restore and responsive layouts. [Report](../ui-evidence-runs/20261202-171542-979/unity-ui-review.json). Published representative broad captures; all349 raw captures remain locally in ignored diagnostics as documented.
+- PASS installed-API editor and player-preprocessor source binding (three/one existing warnings). These checks are not Android/IL2CPP builds.
+- PASS original supplied SVG bytes, font asset backup hashes, package/settings/domain preservation. [Evidence](profile-integration-evidence.json). Existing user manifest/lock edits remain unstaged and byte-identical.
+- Prior diagnostic runs retained, not relabelled: two focused scroll failures; first broad run18outdated generic-header expectations. Final reruns above supersede them.
+- NOT RUN Android install/device, real touch/keyboard/cutouts, screen reader, device performance and exhaustive animation playback.
+
+## Screenshots and requested frontend review
+[All78 actual profile screenshots](../ui-evidence-runs/20261202-171453-627/index.html), [report103](../103-full-profile-integration.md).
+Review composition/polish of no-photo expanded state, large placeholder area, compact Honor/Relations, tab corner treatment from shared controls,28-unit Copy ID target, shelf spacing, and existing low-resolution portrait enlargement. No visual approval claimed. Existing Honor/gift/Relations collection details unavailable, no real album/upload/voice/share or invented entitlements; owner name/bio sheet is a minimal local editor. Keep current5metrics/frames/catalog/permissions; propose visual changes on frontend branch. If code changes are required, identify exact files and SHA.
+
+## Completion / exact next task
+Engineering and native testing complete; publish final checkpoint and integrate reviewed code/evidence to develop, then ChatGPT reviews actual screenshots and returns scoped frontend improvements. Future tasks start with fetch and CHATGPT_HANDOFF, not continuous monitoring. Production services and Studio remain deferred. No repeated integration permission required by current user instruction.
+
+---
+
 # Codex handoff ? ENG-PROFILE-001
 
 - Date: 2026-12-02.
