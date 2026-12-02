@@ -218,7 +218,7 @@ namespace Jalsa.Family.UI
         {
             var chip=Box("fp-chip");chip.name="fp-metric-"+kind;chip.tooltip=title;
             chip.Add(FpArt("metric-"+kind,"fp-art-fill"));
-            var ink=kind=="achievements"||kind=="vip"?new Color32(56,30,77,255):Color.white;
+            Color ink=kind=="achievements"||kind=="vip"?(Color)new Color32(56,30,77,255):Color.white;
             chip.Add(MiniSocialIcon(art,12,ink));
             var number=Label(MiniProfileValue(value),"fp-chip-value");number.languageDirection=LanguageDirection.LTR;
             number.style.color=ink;number.tooltip=MiniProfileValue(value);chip.Add(number);return chip;
@@ -238,7 +238,7 @@ namespace Jalsa.Family.UI
             var button=FpAction("",action,"fp-quick",id);button.tooltip=title;
             var ink=accent?new Color32(118,69,159,255):new Color32(83,91,107,255);
             if(glyph=="game")button.Add(MiniSocialIcon("game",22,ink));else button.Add(FpGlyph(glyph,22,ink));
-            var label=Label(title,"fp-quick-label");label.style.color=ink;button.Add(label);return button;
+            var label=Label(title,"fp-quick-label");label.style.color=(Color)ink;button.Add(label);return button;
         }
         private Button FpRoom(string title,Action open)
         {

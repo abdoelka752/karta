@@ -13,21 +13,40 @@ namespace Jalsa.Family.UI
             report.scope="Full Profile native UI integration; local fixtures only, not Android/backend validation";
             foreach(var lang in new[]{UiLanguage.Darija,UiLanguage.French,UiLanguage.English})
             foreach(var size in new[]{new Vector2Int(360,740),new Vector2Int(360,800),new Vector2Int(390,844),new Vector2Int(430,932)})
+            foreach(int level in new[]{3,6,10,15})
             foreach(var state in new[]{"self","friend","nonfriend","blocked","honor","missing"})
             {
                 app.ResetSocialPreview();app.Show(UiRoute.Home);app.SetLanguage(lang);
+                app.Preview.SelfProfile.Level=level;app.Preview.SelfProfile.PreviewAvatarAsset="demo-avatar-"+(level==3?1:level==6?2:level==10?3:4);
+                foreach(var person in app.Preview.People.Values){person.Profile.Level=level;person.Profile.PreviewAvatarAsset=app.Preview.SelfProfile.PreviewAvatarAsset;}
                 if(state=="self") {app.Show(UiRoute.Profile);app.OpenFullProfile("P1");}
                 else {app.Show(UiRoute.Friends);app.OpenFullProfile(state=="nonfriend"?"P3":state=="missing"?"unknown":"P2");}
                 if(state=="blocked"){app.Preview.People["P2"].Blocked=true;app.Show(UiRoute.PersonProfile);}
                 if(state=="honor")yield return Submit(app,"fp-tab-honor");
-                yield return ProfileFrame(app,panel,report,output,lang,size.x,size.y,state);
+                yield return ProfileFrame(app,panel,report,output,lang,size.x,size.y,state+"-tier-"+level);
             }
-            foreach(int level in new[]{3,6,10,15})
+            foreach(var lang in new[]{UiLanguage.Darija,UiLanguage.French,UiLanguage.English})
+            foreach(var size in new[]{new Vector2Int(360,740),new Vector2Int(360,800),new Vector2Int(390,844),new Vector2Int(430,932)})
+            foreach(var state in new[]{"edit","relationships","long-copy"})
             {
-                app.ResetSocialPreview();app.Show(UiRoute.Home);app.Preview.SelfProfile.Level=level;
-                app.Preview.SelfProfile.PreviewAvatarAsset="demo-avatar-"+(level==3?1:level==6?2:level==10?3:4);
-                app.OpenFullProfile("P1");
-                yield return ProfileFrame(app,panel,report,output,app.Language,390,844,"tier-"+level);
+                app.ResetSocialPreview();app.Show(UiRoute.Home);app.SetLanguage(lang);
+                if(state=="long-copy")
+                {
+                    app.Preview.SelfProfile.DisplayName="Long profile name / \u0627\u0633\u0645 \u0637\u0648\u064a\u0644 \u0644\u0644\u0627\u062e\u062a\u0628\u0627\u0631 1234567890";
+                    app.Preview.SelfProfile.Bio="Mixed Arabic \u0627\u0644\u0639\u0631\u0628\u064a\u0629 / Fran\u00e7ais / English 1234567890. "+new string('x',220);
+                    app.Preview.SelfProfile.RelationshipCount=int.MaxValue;
+                    app.Preview.SelfProfile.GiftCount=int.MaxValue;
+                    app.Preview.SelfProfile.AchievementCount=int.MaxValue;
+                }
+                app.Show(UiRoute.Profile);app.OpenFullProfile("P1");
+                if(state=="edit")yield return Submit(app,"fp-edit");
+                if(state=="relationships")yield return Submit(app,"fp-tab-relationships");
+                yield return ProfileFrame(app,panel,report,output,lang,size.x,size.y,state);
+                if(state=="edit")
+                {
+                    Check(report,app.View.Q<TextField>("fp-edit-name")!=null&&app.View.Q<TextField>("fp-edit-bio")!=null,"localized local edit fields present "+lang+"/"+size);
+                    app.Show(UiRoute.Home);
+                }
             }
             app.ResetSocialPreview();app.Show(UiRoute.Profile);yield return Submit(app,"profile-edit");
             Check(report,app.CurrentRoute==UiRoute.FullProfile&&app.View.Q("fp-edit")!=null,"Account identity opens full self profile");
@@ -50,13 +69,16 @@ namespace Jalsa.Family.UI
             yield return Submit(app,"fp-back");Check(report,app.CurrentRoute==UiRoute.Friends,"profile Back returns to original caller after locked conversation");
             app.Show(UiRoute.Friends);app.OpenFullProfile("P2");yield return Submit(app,"fp-tab-honor");
             yield return null;yield return null;
-            var scroll=app.View.Q<ScrollView>("fp-scroll");scroll.scrollOffset=new Vector2(0,450);yield return null;yield return null;
+            var scroll=app.View.Q<ScrollView>("fp-scroll");float pinThreshold=app.View.Q("fp-tabs-inline").layout.y;
+            scroll.scrollOffset=new Vector2(0,pinThreshold+24);yield return null;yield return null;
             yield return new WaitForSecondsRealtime(.12f);
             float offset=scroll.scrollOffset.y;
+            Check(report,pinThreshold>0&&offset>=pinThreshold&&app.View.Q("fp-tabs-sticky").resolvedStyle.display==DisplayStyle.Flex,"sticky tabs are actually reachable/visible before round trip (threshold="+pinThreshold+", offset="+offset+")");
             yield return Submit(app,"fp-message");Check(report,app.View.Q("dm-send")!=null,"mutual contact has original local composer");
             yield return Submit(app,"conversation-back");yield return new WaitForSecondsRealtime(.18f);yield return null;
             Check(report,app.View.Q<Button>("fp-tab-honor").ClassListContains("fp-active")&&Mathf.Abs(app.View.Q<ScrollView>("fp-scroll").scrollOffset.y-offset)<3,"tab and scroll survive conversation round trip (before="+offset+", after="+app.View.Q<ScrollView>("fp-scroll").scrollOffset.y+")");
             yield return ProfileFrame(app,panel,report,output,app.Language,390,844,"compact-honor");
+            Check(report,app.View.Q("fp-tabs-sticky").resolvedStyle.display==DisplayStyle.Flex,"pinned Relations is visible before submission");
             yield return Submit(app,"fp-pinned-relationships");
             yield return ProfileFrame(app,panel,report,output,app.Language,390,844,"relationships");
             app.Preview.People["P2"].Following=false;yield return Submit(app,"fp-invite");
@@ -65,8 +87,8 @@ namespace Jalsa.Family.UI
             Check(report,app.CurrentRoute==UiRoute.LiveRoom,"self profile Back restores room route");
             app.Show(UiRoute.Friends);app.OpenFullProfile("unknown");yield return Submit(app,"fp-back");
             Check(report,app.CurrentRoute==UiRoute.Friends,"unknown profile resolves unavailable and returns safely");
-            foreach(var key in new[]{"honor-shelf-gold","honor-shelf-lilac","honor-plaque-gold","honor-plaque-lilac","honor-slot"})
-                Check(report,UiArtwork.Load<VectorImage>("JalsaProfileArt/"+key)!=null,"SVG imported: "+key);
+            foreach(var key in new[]{"portrait-tier1","portrait-tier2","portrait-tier3","portrait-tier4","identity-backplate","metric-relationships","metric-gifts","metric-achievements","metric-level","metric-vip","honor-surround-warm","honor-surround-lilac","title-plaque","pedestal","room-entry"})
+                Check(report,UiArtwork.Load<Texture2D>("JalsaFullProfileArtV1/"+key)!=null,"original profile texture imported: "+key);
         }
         private IEnumerator ProfileFrame(JalsaApp app,PanelSettings panel,Report report,string output,UiLanguage lang,int width,int height,string state)
         {
@@ -76,7 +98,7 @@ namespace Jalsa.Family.UI
             string file="Profile-"+lang+"-"+width+"x"+height+"-"+state+".png";
             var old=RenderTexture.active;RenderTexture.active=rt;
             var pixels=new Texture2D(rt.width,rt.height,TextureFormat.RGBA32,false);pixels.ReadPixels(new Rect(0,0,rt.width,rt.height),0,0);pixels.Apply();
-            if(state.StartsWith("tier-"))
+            if(state.StartsWith("self-tier-")||state.StartsWith("friend-tier-"))
             {
                 var portrait=app.View.Q(className:"fp-identity-line").Q(className:"fp-portrait");
                 var point=portrait.worldBound.center-app.View.worldBound.position;
@@ -86,10 +108,25 @@ namespace Jalsa.Family.UI
             System.IO.File.WriteAllBytes(System.IO.Path.Combine(output,file),pixels.EncodeToPNG());
             RenderTexture.active=old;Destroy(pixels);
             var root=app.View;var full=root.Q("full-person-profile");var footer=root.Q(className:"fp-footer");
-            bool bounded=full==null||Mathf.Abs(full.worldBound.width-width)<3&&full.worldBound.height>100;
+            bool bounded=full!=null&&Mathf.Abs(full.worldBound.width-width)<3&&full.worldBound.height>100;
             bool contained=footer==null||footer.worldBound.yMax<=root.worldBound.yMax+1;
             Check(report,bounded&&contained,"profile bounds/footer "+file);
-            if(state!="missing"&&state!="blocked")Check(report,full.Query(className:"fp-chip").ToList().Count==5,"five metrics "+file);
+            if(!state.StartsWith("missing")&&!state.StartsWith("blocked")&&full!=null)
+            {
+                Check(report,full.Query(className:"fp-chip").ToList().Count==5,"five metrics "+file);
+                var portrait=full.Q(className:"fp-identity-line")?.Q<Image>("fp-original-frame");
+                Check(report,portrait!=null&&portrait.image!=null,"original portrait art bound "+file);
+                foreach(var cls in new[]{"fp-nameplate","fp-room","fp-plaque","fp-honor-display","fp-pedestal"})
+                foreach(var element in full.Query(className:cls).ToList())
+                {
+                    float ratio=cls=="fp-honor-display"?2:3;
+                    Check(report,element.layout.height>0&&Mathf.Abs(element.layout.width/element.layout.height-ratio)<.12f,"material aspect "+cls+" "+file+" actual="+element.layout.size);
+                }
+                foreach(var chip in full.Query(className:"fp-chip").ToList())
+                    Check(report,chip.Q<Image>()?.image!=null,"metric art bound "+chip.name+" "+file);
+                var id=full.Q("fp-copy-id");
+                Check(report,id!=null&&id.worldBound.height>=43&&id.worldBound.xMin>=full.worldBound.xMin-1&&id.worldBound.xMax<=full.worldBound.xMax+1,"Copy ID target contained "+file);
+            }
             report.frames.Add(new FrameEvidence{route=app.CurrentRoute.ToString(),language=lang.ToString(),file=file,variant=state,width=width,height=height,contentWidth=full?.worldBound.width??0,contentHeight=full?.worldBound.height??0,footerVisible=contained});
             System.IO.File.WriteAllText(System.IO.Path.Combine(output,"unity-ui-review.json"),JsonUtility.ToJson(report,true));
             panel.targetTexture=null;rt.Release();Destroy(rt);

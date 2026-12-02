@@ -187,3 +187,6 @@ Rechecked Unity6000.3 official [Asset Database refresh](https://docs.unity.com/e
 - https://docs.unity.com/en-us/engine/6000.3/script-reference/unityeditor/editorutility : OpenFilePanelWithFilters is an explicit local chooser. Cancel retains the current binding; validate image type and project asset persistence before assigning.
 - https://docs.unity.com/en-us/engine/6000.3/script-reference/unityeditor/assetdatabase : GenerateUniqueAssetPath avoids overwriting originals when importing a chosen external replacement. Imported assets remain after Undo/reset; only the catalog binding changes.
 - No package/engine/SDK/backend/game-rule changes. Native control/geometry verification is separate from manual file-dialog and desktop screenshot review.
+
+##2026-12-02 - Full Profile109 aspect compatibility
+Unity6000.3 supported properties and reference confirm aspect-ratio is supported; preserve frontend3:1/2:1 rules and measure actual native geometry. https://docs.unity.com/en-us/engine/6000.3/manual/uitoolkits/uielements/uie-uss/properties/supported-properties . No engine/package change; native rendering remains required.

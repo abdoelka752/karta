@@ -35,3 +35,6 @@ Codex owns original15asset production in JalsaFullProfileArtV1 + catalog/importe
 READY_FOR_FRONTEND_REVIEW:15original assets, final native3captures/56checks PASS. See latest CODEX_HANDOFF. Codex namespace reservation ends at delivery; ChatGPT may bind reviewed keys in new construction, report exact SHA/files. Final visual approval and product regression pending.
 
 - FE-PROFILE-109: READY_FOR_REVIEW. New original art construction source in JalsaFullProfileFrontend.cs, JalsaFullProfile.uss and narrowly scoped FullProfileIntegration.cs presentation. Codex next: native profile and broad regression/screenshots. Report109 records exact checks. No native run here.
+
+## ENG-PROFILE-110 IN_PROGRESS
+Codex claims Checkpoint109 cc28f1ee integration, FullProfileNativeReview.cs and scoped compatibility fixes after actual native evidence. Original artwork/frontend construction preserved. Full cross-product four sizes x three languages x four tiers x six states, extra edit/Relations/long-copy, sticky guards and broad app/Room regression; screenshots/handoff required.
