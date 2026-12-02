@@ -6,7 +6,7 @@ using UnityEngine.UIElements;
 
 namespace Jalsa.Family.UI
 {
-    public enum UiRoute { Home, Rooms, CreateRoom, LiveRoom, Ronda, Hez2, Quinza, Touti, Parchisi, Draughts, Chess, Result, Friends, Shop, Profile, Settings, Ranking, Rewards, GameSetup, Messages, Conversation, PersonProfile, Requests }
+    public enum UiRoute { Home, Rooms, CreateRoom, LiveRoom, Ronda, Hez2, Quinza, Touti, Parchisi, Draughts, Chess, Result, Friends, Shop, Profile, Settings, Ranking, Rewards, GameSetup, Messages, Conversation, PersonProfile, Requests, FullProfile }
 
     [ExecuteAlways, RequireComponent(typeof(UIDocument))]
     public sealed partial class JalsaApp : MonoBehaviour
@@ -175,6 +175,7 @@ namespace Jalsa.Family.UI
             rondaComputerTimer?.Pause();
             RememberRoomOnNavigation(route);
             if(IsRoomScreen(route))roomRefreshAfterPause=false;
+            RememberFullProfileNavigation(route);
             CurrentRoute=route;
             if(IsGame(route)) SelectedGame=route;
             if(mount==null)return;
@@ -198,6 +199,10 @@ namespace Jalsa.Family.UI
             if(font!=null) app.style.unityFontDefinition=FontDefinition.FromSDFFont(font);
             mount.Add(app);
             app.Add(Label(L(route==UiRoute.Ronda&&!(social.Room.Lobby?.Playing==true&&social.Room.Lobby.Proposal.Players.Count==3)?"rondaPracticeRibbon":"preview"),"preview-ribbon"));
+            if(IsFullProfileRoute(route))
+            {
+                BuildIntegratedFullProfile();ApplySafeArea();BuildFloatingRoomCard();return;
+            }
             var header=Box("header");
             if(route==UiRoute.Home)
             {

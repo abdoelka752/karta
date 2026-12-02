@@ -8,7 +8,7 @@ namespace Jalsa.Family.UI
         private void AccountReference(VisualElement page)
         {
             app.AddToClassList("account-reference");
-            var identity=Button("",AccountDetails,"account-identity","profile-edit");
+            var identity=Button("",()=>OpenFullProfile("P1"),"account-identity","profile-edit");
             var avatar=Box("account-avatar");avatar.Add(RoomProfilePortrait("P1",48));AddTierFrame(avatar,social.SelfProfile.Level,72,false);identity.Add(avatar);
             var copy=Box("account-identity-copy");copy.Add(Label("P1 • "+L("you"),"account-name"));copy.Add(Label(L("viewEditProfile"),"account-muted"));
             var badges=Box("account-badges");badges.Add(Label(L("level")+" 4","account-badge"));badges.Add(Label("VIP • "+L("previewBadge"),"account-badge account-vip-badge"));copy.Add(badges);identity.Add(copy);identity.Add(Label(Language==UiLanguage.Darija?"‹":"›","account-chevron"));page.Add(identity);

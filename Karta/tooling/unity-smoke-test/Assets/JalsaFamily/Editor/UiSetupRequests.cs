@@ -42,17 +42,17 @@ namespace Jalsa.Family.Editor
             // on disk until the refreshed editor can start the existing scene.
             string action=File.ReadAllText(request).Trim();
             if(EditorApplication.isPlayingOrWillChangePlaymode){EditorApplication.isPlaying=false;return;}
-            if(action=="review-existing")
+            if(action=="review-existing"||action=="profile-review-existing")
             {
-                File.WriteAllText(request,"review-start-existing");
+                File.WriteAllText(request,action=="profile-review-existing"?"profile-start-existing":"review-start-existing");
                 AssetDatabase.Refresh();return;
             }
-            if(action=="review-start-existing")
+            if(action=="review-start-existing"||action=="profile-start-existing")
             {
                 if(UnityEngine.SceneManagement.SceneManager.GetActiveScene().path!=UiProjectSetup.ScenePath)
                 { File.Delete(request);Debug.LogError("JALSA_UI_REVIEW_FAIL: open the existing JalsaFamilyUI scene first; settings were preserved.");return; }
                 File.Delete(request);
-                File.WriteAllText(Path.GetFullPath(Path.Combine(Application.dataPath,"../Temp/JalsaUIReview.request")),"capture");
+                File.WriteAllText(Path.GetFullPath(Path.Combine(Application.dataPath,"../Temp/JalsaUIReview.request")),action=="profile-start-existing"?"profile":"capture");
                 var gameView=typeof(EditorWindow).Assembly.GetType("UnityEditor.GameView");
                 if(gameView!=null)EditorWindow.GetWindow(gameView).Focus();
                 Debug.Log("JALSA_UI_REVIEW_EXISTING: entering Play Mode with existing scene/settings.");

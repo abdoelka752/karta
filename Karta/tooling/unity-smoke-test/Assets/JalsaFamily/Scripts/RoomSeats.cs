@@ -69,7 +69,7 @@ namespace Jalsa.Family.UI
             bool hasProfile=self||contact!=null;
             var details=RoomProfileDetails(person);
             ApplyTierProfileArt(sheet,banner,stage,more,details?.Level);
-            var avatar=Button("",()=>{if(self)Show(UiRoute.Profile);else if(social.People.ContainsKey(person)){social.Person=person;Show(UiRoute.PersonProfile);}},"room-mini-avatar","room-person-avatar");
+            var avatar=Button("",()=>{if(self||social.People.ContainsKey(person))OpenFullProfile(person);},"room-mini-avatar","room-person-avatar");
             avatar.tooltip=L("viewProfile");avatar.Add(RoomProfilePortrait(person,64));
             AddTierFrame(avatar,details?.Level,144,true,"room-person-frame");
             avatar.SetEnabled(hasProfile);stage.Add(avatar);

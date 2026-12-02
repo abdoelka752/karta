@@ -6,7 +6,7 @@ using UnityEngine.UIElements;
 namespace Jalsa.Family.UI
 {
     // In-editor renderer evidence. Never runs in a shipped player.
-    public sealed class UiReviewCapture : MonoBehaviour
+    public sealed partial class UiReviewCapture : MonoBehaviour
     {
 #if UNITY_EDITOR
         [System.Serializable] private sealed class FrameEvidence
@@ -67,6 +67,7 @@ namespace Jalsa.Family.UI
             priorBackground=Application.runInBackground;Application.runInBackground=true;
             UnityEditor.EditorApplication.isPaused=false;
             Debug.Log("JALSA_UI_REVIEW_STARTED: background="+Application.runInBackground+", batch="+Application.isBatchMode);
+            bool profileOnly=System.IO.File.ReadAllText(request).Trim()=="profile";
             System.IO.File.Delete(request);
             // Each run gets its own evidence directory; do not overwrite the historical baseline.
             string output=System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath,"../../../planning/ui-evidence-runs/"+System.DateTime.UtcNow.ToString("yyyyMMdd-HHmmss-fff")));System.IO.Directory.CreateDirectory(output);
@@ -84,6 +85,14 @@ namespace Jalsa.Family.UI
                 System.IO.File.WriteAllText(System.IO.Path.Combine(output,"unity-ui-review.json"),JsonUtility.ToJson(report,true));
             };
             Application.logMessageReceived+=reviewLog;
+            if(profileOnly)
+            {
+                yield return FullProfileReview(app,panel,report,output);
+                report.status=report.errors.Count==0?"PASS":"FAIL";report.phase="complete";
+                System.IO.File.WriteAllText(System.IO.Path.Combine(output,"unity-ui-review.json"),JsonUtility.ToJson(report,true));
+                app.ResetSocialPreview();app.Show(UiRoute.Home);FinishReview();
+                Debug.Log("JALSA_PROFILE_REVIEW_DONE: "+report.status+" "+output);yield break;
+            }
             yield return ArtworkCatalogChecks(app,report);
             var targets=(UiRoute[])System.Enum.GetValues(typeof(UiRoute));
             foreach(var route in targets) yield return Capture(app,panel,report,output,route,UiLanguage.Darija,390,844);

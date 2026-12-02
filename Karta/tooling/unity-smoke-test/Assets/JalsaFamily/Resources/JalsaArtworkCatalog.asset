@@ -1333,3 +1333,23 @@ MonoBehaviour:
     AssetPath: Assets/JalsaFamily/Resources/JalsaV4/Surfaces/secondary.png
     IsVector: 0
     Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/honor-shelf-gold
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/honor-shelf-gold.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/honor-shelf-lilac
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/honor-shelf-lilac.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/honor-plaque-gold
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/honor-plaque-gold.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/honor-plaque-lilac
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/honor-plaque-lilac.svg
+    IsVector: 1
+    Replacement: {fileID: 0}
+  - Key: JalsaProfileArt/honor-slot
+    AssetPath: Assets/JalsaFamily/Resources/JalsaProfileArt/honor-slot.svg
+    IsVector: 1
+    Replacement: {fileID: 0}

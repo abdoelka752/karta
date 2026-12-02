@@ -1,0 +1,87 @@
+using UnityEngine;
+using UnityEngine.UIElements;
+
+namespace Jalsa.Family.UI
+{
+    public sealed partial class JalsaApp
+    {
+        private UiRoute fullProfileReturn=UiRoute.Profile;
+        private string fullProfileStatePerson;
+        private FullProfileViewState fullProfileState=new FullProfileViewState();
+        private static bool IsFullProfileRoute(UiRoute route)=>route==UiRoute.FullProfile||route==UiRoute.PersonProfile;
+        private void RememberFullProfileNavigation(UiRoute route)
+        {
+            if(IsFullProfileRoute(route)&&!IsFullProfileRoute(CurrentRoute)&&CurrentRoute!=UiRoute.Conversation)
+                fullProfileReturn=CurrentRoute;
+        }
+        internal void OpenFullProfile(string id)
+        {
+            if(id=="P1"){Show(UiRoute.FullProfile);return;}
+            social.Person=id;Show(UiRoute.PersonProfile);
+        }
+        private void BuildIntegratedFullProfile()
+        {
+            string id=CurrentRoute==UiRoute.FullProfile?"P1":social.Person;
+            bool self=id=="P1";
+            social.People.TryGetValue(id??"",out var contact);
+            var details=self?social.SelfProfile:contact?.Profile;
+            if(details==null)
+            {
+                var panel=Box("panel");panel.Add(Label(FpTr("Profile unavailable","Profil indisponible","????????? ??? ????"),"social-note"));
+                panel.Add(Button(L("back"),()=>Show(fullProfileReturn),"secondary","fp-back"));app.Add(panel);return;
+            }
+            if(fullProfileStatePerson!=id){fullProfileStatePerson=id;fullProfileState=new FullProfileViewState();}
+            var room=social.Rooms.Find(item=>item.Owner==id&&(id!="P1"||social.HasOwnRoom));
+            var actions=new FullProfileFrontendActions
+            {
+                IsSelf=self,IsBlocked=contact?.Blocked==true,IsFriend=contact?.Friend==true,
+                IsFollowing=contact?.Following==true,CanMessage=contact?.CanMessage==true,
+                Back=()=>Show(fullProfileReturn),
+                Edit=self?(System.Action)EditLocalFullProfile:null,
+                More=self?null:(System.Action)(()=>FullProfileMore(id)),
+                RoomTitle=room==null?null:PreviewRoomTitle(room),
+                OpenRoom=room==null?null:(System.Action)(()=>OpenPreviewRoom(room)),
+                Follow=self?null:(System.Action)(()=>
+                {
+                    if(!social.People.TryGetValue(id,out var live)||live.Blocked)return;
+                    live.Following=!live.Following;Show(CurrentRoute);
+                }),
+                Message=self?null:(System.Action)(()=>
+                {
+                    if(!social.People.TryGetValue(id,out var live)||live.Blocked)return;
+                    OpenConversation(id);
+                }),
+                Invite=self?null:(System.Action)(()=>
+                {
+                    if(social.People.TryGetValue(id,out var live)&&live.CanMessage)InvitePlay(live);
+                })
+            };
+            app.Add(BuildFullPersonProfileFrontend(id,details,actions,fullProfileState));
+        }
+        private void FullProfileMore(string id)
+        {
+            if(!social.People.TryGetValue(id,out var person))return;
+            var sheet=Sheet("profile");
+            sheet.Add(ActionButton(person.Blocked?"unblock":"block",()=>
+            {
+                if(!social.People.TryGetValue(id,out var current))return;
+                current.Blocked=!current.Blocked;Show(CurrentRoute);
+            },"secondary","fp-block"));
+            PanelNote(sheet,"previewSession");
+        }
+        private void EditLocalFullProfile()
+        {
+            if(CurrentRoute!=UiRoute.FullProfile)return;
+            var sheet=Sheet("profile");
+            var name=new TextField(FpTr("Display name","Nom affich?","??????")){name="fp-edit-name",maxLength=40,value=social.SelfProfile.DisplayName??""};
+            var bio=new TextField(FpTr("Bio","Bio","????")){name="fp-edit-bio",maxLength=300,multiline=true,value=social.SelfProfile.Bio??""};
+            BindInputDirection(name);BindInputDirection(bio);sheet.Add(name);sheet.Add(bio);
+            sheet.Add(ActionButton("save",()=>
+            {
+                if(CurrentRoute!=UiRoute.FullProfile)return;
+                social.SelfProfile.DisplayName=name.value.Trim();social.SelfProfile.Bio=bio.value.Trim();Show(UiRoute.FullProfile);
+            },"primary","fp-edit-save"));
+            PanelNote(sheet,"previewSession");
+        }
+    }
+}

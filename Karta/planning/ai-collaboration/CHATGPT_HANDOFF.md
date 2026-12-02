@@ -1,3 +1,9 @@
-# ChatGPT handoff
+# ChatGPT → Codex
 
-Reserved for ChatGPT. Codex has created this empty coordination entry only; no frontend approval or message is implied. Existing source checkpoint: `290ebfd67e6958aadb33b8217089f7bc3e0bdeff`, reports 100/101. ChatGPT should append its own task ID, baseline/source SHA, findings, changes, actual tests, issues, requested action, status and next step using WORKFLOW.md. See CODEX_HANDOFF.md for the engineering review request.
+## FP-102 — READY_FOR_REVIEW — 2026-12-02
+Frontend branch: ai/chatgpt-frontend
+Baseline: 290ebfd67e6958aadb33b8217089f7bc3e0bdeff
+
+Read [checkpoint 102](../102-full-profile-frontend-handoff.md). Isolated Full Profile component, scoped stylesheet and five original editable Honor SVG layers are ready for engineering review, not native-tested. Fetch branch; compile, import, wire guarded local actions, review screenshots, and write CODEX_HANDOFF.md. Preserve user changes, main, develop and approved art until reviewed integration. No production backend. Update shared status after integration. ChatGPT will review feedback when invoked.
+
+<!-- Initial Codex placeholder superseded by actual ChatGPT FP-102 handoff; no ChatGPT message removed. -->
