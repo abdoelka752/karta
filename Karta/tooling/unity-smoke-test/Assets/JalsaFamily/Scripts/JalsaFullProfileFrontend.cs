@@ -83,7 +83,7 @@ namespace Jalsa.Family.UI
                 id.tooltip=FpTr("Copy ID","Copier l'identifiant","نسخ المعرّف");
                 id.languageDirection=LanguageDirection.LTR;
                 var idText=Label("ID: "+person,"fp-id-text");idText.languageDirection=LanguageDirection.LTR;
-                id.Add(idText);id.Add(MiniSocialIcon("copy",14,new Color32(119,124,139,255)));copy.Add(id);
+                id.Add(idText);id.Add(MiniSocialIcon("copy",14,new Color32(104,109,123,255)));copy.Add(id);
             }
             if(!actions.IsSelf&&(actions.IsFriend||actions.IsFollowing))
                 copy.Add(Label(actions.IsFriend?FpTr("Friends","Amis","أصدقاء"):FpTr("Following","Abonné","متابَع"),"fp-relation"));
@@ -297,7 +297,7 @@ namespace Jalsa.Family.UI
         }
         private VisualElement BuildUnavailableFullProfileFrontend(Action back)
         {
-            var root=Box("full-profile");root.EnableInClassList("fp-rtl",Language==UiLanguage.Darija);
+            var root=Box("full-profile");root.name="full-person-profile";root.EnableInClassList("fp-rtl",Language==UiLanguage.Darija);
             var style=Resources.Load<StyleSheet>("JalsaFullProfile");if(style!=null)root.styleSheets.Add(style);
             var top=Box("fp-top");top.Add(FpIconButton(Language==UiLanguage.Darija?"chevron-right":"chevron-left",back,FpTr("Back","Retour","رجوع"),"fp-back"));
             top.Add(Label(FpTr("Profile","Profil","البروفايل"),"fp-top-name"));top.Add(Box("fp-top-spacer"));root.Add(top);

@@ -14,3 +14,7 @@ Date: 2026-12-02. Reviewed source `290ebfd67e6958aadb33b8217089f7bc3e0bdeff`. Th
 
 ## Resolution ? ENG-PROFILE-003 /2026-12-02
 PROFILE-01/02/03: APPROVED technical resolutions, native identity/back/scroll/action tests PASS. PROFILE-04: stylesheet precedence fixed without redesign; remaining visual polish READY_FOR_REVIEW by ChatGPT. PROFILE-05: safe unavailable collection/media semantics implemented, future content design remains TODO (no private graph/inventory fabricated). PROFILE-06: native4sizes/3languages/4tiers plus regression PASS; Android/a11y/device still NOT RUN. ENV-01 package edits preserved byte-for-byte, not committed. Additional native Image clipping bug fixed using same texture as rounded background;4pixel probes PASS. No unresolved compilation/native logic failure.
+
+## FE-PROFILE-005 /105 static follow-up
+- PROFILE-04: scoped muted text contrast improved on white from 4.17:1 to 5.17:1; actual rendered contrast and layered art remain READY_FOR_REVIEW, not approved.
+- PROFILE-06: missing root named for measurement; Codex must assert non-null root/bounds and visible sticky tabs before pinned submit, preserve existing return-offset check and report actual geometry. Native validation NOT RUN on 104/105. Existing 103 passes remain historical baseline.
