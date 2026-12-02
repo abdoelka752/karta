@@ -68,7 +68,7 @@ namespace Jalsa.Family.UI
             UnityEditor.EditorApplication.isPaused=false;
             Debug.Log("JALSA_UI_REVIEW_STARTED: background="+Application.runInBackground+", batch="+Application.isBatchMode);
             string reviewMode=System.IO.File.ReadAllText(request).Trim();
-            bool profileOnly=reviewMode=="profile",artOnly=reviewMode=="art";
+            bool profileOnly=reviewMode=="profile"||reviewMode=="profile-edge",artOnly=reviewMode=="art";
             System.IO.File.Delete(request);
             // Each run gets its own evidence directory; do not overwrite the historical baseline.
             string output=System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath,"../../../planning/ui-evidence-runs/"+System.DateTime.UtcNow.ToString("yyyyMMdd-HHmmss-fff")));System.IO.Directory.CreateDirectory(output);
@@ -89,7 +89,7 @@ namespace Jalsa.Family.UI
             if(profileOnly||artOnly)
             {
                 if(artOnly)yield return OriginalProfileArtReview(app,panel,report,output);
-                else yield return FullProfileReview(app,panel,report,output);
+                else yield return FullProfileReview(app,panel,report,output,reviewMode=="profile-edge");
                 report.status=report.errors.Count==0?"PASS":"FAIL";report.phase="complete";
                 System.IO.File.WriteAllText(System.IO.Path.Combine(output,"unity-ui-review.json"),JsonUtility.ToJson(report,true));
                 app.ResetSocialPreview();app.Show(UiRoute.Home);FinishReview();
@@ -260,7 +260,8 @@ namespace Jalsa.Family.UI
             app.Show(UiRoute.Profile);yield return null;
             Check(report,app.View.Q("room-tier-frame")!=null,"account reuses shared room portrait frame layers");
             app.Show(UiRoute.PersonProfile);yield return null;
-            Check(report,app.View.Q("room-tier-frame")!=null,"person profile reuses shared room portrait frame layers");
+            var originalFrame=app.View.Q<Image>("fp-original-frame");
+            Check(report,originalFrame!=null&&originalFrame.image!=null&&app.View.Q("room-tier-frame")==null,"person profile uses new original profile art without Room decorative reuse");
 
         }
 

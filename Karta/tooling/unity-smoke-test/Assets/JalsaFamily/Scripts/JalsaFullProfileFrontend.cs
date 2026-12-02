@@ -67,7 +67,7 @@ namespace Jalsa.Family.UI
             {
                 var id=Button("",()=>GUIUtility.systemCopyBuffer=person,"fp-id","fp-copy-id");
                 id.tooltip=FpTr("Copy ID","Copier l'identifiant","نسخ المعرّف");id.languageDirection=LanguageDirection.LTR;
-                var idText=Label("ID: "+person,"fp-id-text");idText.languageDirection=LanguageDirection.LTR;
+                var idText=Label("ID: "+person,"fp-id-text");idText.languageDirection=LanguageDirection.LTR;idText.tooltip=person;
                 id.Add(idText);id.Add(FpGlyph("copy",15,new Color32(104,109,123,255)));copy.Add(id);
             }
             if(!actions.IsSelf&&(actions.IsFriend||actions.IsFollowing))

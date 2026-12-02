@@ -77,11 +77,12 @@ namespace Jalsa.Family.UI
         private void EditLocalFullProfile()
         {
             if(CurrentRoute!=UiRoute.FullProfile)return;
-            var sheet=Sheet("profile");
+            var sheet=Sheet("profile");sheet.AddToClassList("fp-edit-sheet");
+            var profileStyle=Resources.Load<StyleSheet>("JalsaFullProfile");if(profileStyle!=null)sheet.styleSheets.Add(profileStyle);
             var name=new TextField(FpTr("Display name","Nom affiché","الاسم")){name="fp-edit-name",maxLength=40,value=social.SelfProfile.DisplayName??""};
             var bio=new TextField(FpTr("Bio","Bio","نبذة")){name="fp-edit-bio",maxLength=300,multiline=true,value=social.SelfProfile.Bio??""};
             BindInputDirection(name);BindInputDirection(bio);sheet.Add(name);sheet.Add(bio);
-            sheet.Add(ActionButton("save",()=>
+            sheet.Add(ActionButton("roomSave",()=>
             {
                 if(CurrentRoute!=UiRoute.FullProfile)return;
                 social.SelfProfile.DisplayName=name.value.Trim();social.SelfProfile.Bio=bio.value.Trim();Show(UiRoute.FullProfile);

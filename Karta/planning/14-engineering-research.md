@@ -190,3 +190,5 @@ Rechecked Unity6000.3 official [Asset Database refresh](https://docs.unity.com/e
 
 ##2026-12-02 - Full Profile109 aspect compatibility
 Unity6000.3 supported properties and reference confirm aspect-ratio is supported; preserve frontend3:1/2:1 rules and measure actual native geometry. https://docs.unity.com/en-us/engine/6000.3/manual/uitoolkits/uielements/uie-uss/properties/supported-properties . No engine/package change; native rendering remains required.
+
+Full Profile edit compatibility:6000.3 ATG documentation supports TextFields and RTL, so do not fall back to old6000.0 limitations or disable Arabic shaping. Native diagnostics confirm typed text exists with dark color/transparent fill but pixels are blank; investigate native input ancestor paint/clipping locally. https://docs.unity.com/en-us/engine/6000.3/manual/uitoolkits/uielements/uie-work-with-text/uie-advanced-text-generator/enable-and-use-atg . No SDK/font replacement or engine upgrade.

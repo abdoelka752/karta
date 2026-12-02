@@ -17,8 +17,8 @@
 .app.unified-ui .full-profile .fp-copy { flex-grow:1; flex-shrink:1; min-width:0; align-items:center; padding:0 4px; }
 .app.unified-ui .full-profile .fp-nameplate { width:100%; aspect-ratio:3; position:relative; justify-content:center; align-items:center; }
 .app.unified-ui .full-profile .fp-name { max-width:80%; color:#382145; font-size:16px; -unity-font-style:normal; -unity-text-align:middle-center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin:0; padding:0; }
-.app.unified-ui .full-profile Button.fp-id { flex-direction:row; justify-content:center; align-items:center; height:44px; min-height:44px; max-width:100%; border-width:0; border-radius:0; background-image:none; background-color:transparent; padding:0 4px; margin:0; }
-.app.unified-ui .full-profile .fp-id-text { color:#686d7b; font-size:12px; margin:0 3px; padding:0; }
+.app.unified-ui .full-profile Button.fp-id { width:100%; flex-direction:row; justify-content:center; align-items:center; height:44px; min-height:44px; max-width:100%; border-width:0; border-radius:0; background-image:none; background-color:transparent; padding:0 4px; margin:0; }
+.app.unified-ui .full-profile .fp-id-text { max-width:80%; color:#686d7b; font-size:12px; margin:0 3px; padding:0; min-width:0; flex-shrink:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .app.unified-ui .full-profile .fp-relation { color:#73558a; font-size:13px; padding:0; margin:0; white-space:normal; -unity-text-align:middle-center; }
 .app.unified-ui .full-profile .fp-chips { flex-direction:row; flex-wrap:wrap; justify-content:center; margin:2px 0 0; }
 .app.unified-ui .full-profile .fp-chip { width:60px; height:20px; flex-shrink:0; flex-direction:row; align-items:center; justify-content:center; position:relative; margin:3px 2px; padding:0 7px; }
@@ -55,3 +55,7 @@
 .app.unified-ui .full-profile .fp-count { color:#73558a; font-size:24px; margin:4px 0; padding:0; }
 .app.unified-ui .fp-rtl .fp-top, .app.unified-ui .fp-rtl .fp-compact, .app.unified-ui .fp-rtl .fp-identity-line, .app.unified-ui .fp-rtl .fp-chips, .app.unified-ui .fp-rtl .fp-chip, .app.unified-ui .fp-rtl .fp-tabs, .app.unified-ui .fp-rtl .fp-footer, .app.unified-ui .fp-rtl .fp-room, .app.unified-ui .fp-rtl .fp-section-heading, .app.unified-ui .fp-rtl .fp-honor-heading { flex-direction:row-reverse; }
 .app.unified-ui .fp-rtl Button.fp-quick { border-right-width:0; border-left-width:1px; border-left-color:#f0edf3; }
+
+/* Native rounded input clipping hid typed text; scope the compatibility fix to this sheet. */
+.app.v4.unified-ui .fp-edit-sheet TextField TextElement { background-image:none; background-color:transparent; color:#382145; border-width:0; border-radius:0; }
+.app.v4.unified-ui .fp-edit-sheet TextField .unity-text-field__input, .app.v4.unified-ui .fp-edit-sheet TextField .unity-base-text-field__input { color:#382145; border-radius:0; overflow:visible; background-image:none; }

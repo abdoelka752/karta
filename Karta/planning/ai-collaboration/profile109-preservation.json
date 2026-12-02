@@ -1,0 +1,160 @@
+{
+  "baseline": "cc28f1ee",
+  "assets": [
+    {
+      "name": "portrait-tier1",
+      "sha256": "eb508588af6af842aac3fe6112c604ad7c33155706dc65ddf323cd4da8e4e1bf",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "3fad7ad94f2d447783af87e7bd15e287",
+      "guidPreserved": true
+    },
+    {
+      "name": "portrait-tier3",
+      "sha256": "f266eb1166953b9151b1a3f1d199b532d0bbc01435ac3b99e4ce6911d544f1bf",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "a23fa9184be9456ab02ba0bc1b6237d8",
+      "guidPreserved": true
+    },
+    {
+      "name": "portrait-tier4",
+      "sha256": "3429643706754a49a8af85e304e7f27427693eb5928ba8bdc4cdf573c60ba5f5",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "d94eea89ee104413a7407d101aa39956",
+      "guidPreserved": true
+    },
+    {
+      "name": "portrait-tier2",
+      "sha256": "ef42063d57572d53b945992024fa8d8ba319e5e3fbbac7e199f12b7b416f9089",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "69bae608c120498898f1d683543a76f0",
+      "guidPreserved": true
+    },
+    {
+      "name": "identity-backplate",
+      "sha256": "72bf80260226109f726600131d8a5de693db675bf43cfe909c12458fbb640ca4",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "9a82b17b111b4eea943341d2336657e2",
+      "guidPreserved": true
+    },
+    {
+      "name": "honor-surround-warm",
+      "sha256": "995e14343b0527e32a03fca9cbd0823bc691299e0536137da85ffd984d853b3a",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "5335da6d4ed044e5afe1dca76b48b43e",
+      "guidPreserved": true
+    },
+    {
+      "name": "metric-relationships",
+      "sha256": "f1c3e53d6a89fe8a5abdba831deb061471e03bd23659c9656d023875cd509e2f",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "87bfd72803564180a759a913fc2f960a",
+      "guidPreserved": true
+    },
+    {
+      "name": "metric-gifts",
+      "sha256": "e3e956ee1aa80db85ee5c95129533ab3bc49f9f7e4ec46535c3bc8fb1fa8356d",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "77253343afd6407a9f2f2e6f6c7ef626",
+      "guidPreserved": true
+    },
+    {
+      "name": "metric-achievements",
+      "sha256": "9ea97c6743690e038db981892276849ca3fee2bcdf57f5aca907e81d9d43ac93",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "efb835b69c274d8ba81cd098818d4bb4",
+      "guidPreserved": true
+    },
+    {
+      "name": "metric-level",
+      "sha256": "7696169cc5d0abd3c88a0d768ecd0102d8e4f981e1bc785ab68124da002a2d8c",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "65bf83694696424fad9f05dd1adf8e93",
+      "guidPreserved": true
+    },
+    {
+      "name": "metric-vip",
+      "sha256": "830d8da478493beb158e276d2af465d5ac1606de4c7f789b6ae41e78f816bf65",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "ac25befc5a52435a836b9bcd77dc067b",
+      "guidPreserved": true
+    },
+    {
+      "name": "honor-surround-lilac",
+      "sha256": "fe8e5a33bfddfee787c07599a1598a12aa0228683074fb95a8881ec7bfadd661",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "3ad990fc59b140ba9f6059fdf30a0b40",
+      "guidPreserved": true
+    },
+    {
+      "name": "title-plaque",
+      "sha256": "99956d025853336a3b2dc7535e65ed03882f7730867a9929c33c41637576a1aa",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "2f268d567e214c7c958cc513262e6e03",
+      "guidPreserved": true
+    },
+    {
+      "name": "pedestal",
+      "sha256": "756a8adbffab02c453ea54c0cc8ba4a4ff9d685346584f454a15fd20955f02eb",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "dcf4003cdc1f44ae8b73df75422d9a73",
+      "guidPreserved": true
+    },
+    {
+      "name": "room-entry",
+      "sha256": "5ee91e1b2c2712f6ac055f85ebd57a502b3cd57e61c780fe230982c46f8901e9",
+      "masterMatches": true,
+      "manifestMatches": true,
+      "guid": "6256edb600c34d55866461d2e8b228c3",
+      "guidPreserved": true
+    }
+  ],
+  "protected": {
+    "originalProfileAndRoomArt": {
+      "unchangedIgnoringWhitespace": true,
+      "diffBytes": 0
+    },
+    "roomConstruction": {
+      "unchangedIgnoringWhitespace": true,
+      "diffBytes": 0
+    },
+    "sceneSettings": {
+      "unchangedIgnoringWhitespace": true,
+      "diffBytes": 0
+    },
+    "domain": {
+      "unchangedIgnoringWhitespace": true,
+      "diffBytes": 0
+    },
+    "catalogAndOverrides": {
+      "unchangedIgnoringWhitespace": true,
+      "diffBytes": 0
+    }
+  },
+  "userPackages": [
+    {
+      "file": "manifest.json",
+      "sha256": "895fc0837ee525b22a81d494281cdac6edc8186c1185d97767fbc7284f5bffd4",
+      "matchesUserBaseline": true
+    },
+    {
+      "file": "packages-lock.json",
+      "sha256": "913491f4894915a9841adafc993a7d21feca4b7c6e28eb089ca3592d6a774aac",
+      "matchesUserBaseline": true
+    }
+  ],
+  "limits": "Metadata empty-field whitespace ignored; no device/production claim."
+}
