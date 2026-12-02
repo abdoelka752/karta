@@ -6,6 +6,8 @@ Do not put task names, progress reports, test counts, pending work, roadmaps or 
 
 ## Working project and scope
 
+- GitHub account preference (2026-12-02): user selects Abdo / `abdoelka752` for this project and `abdoelka752/karta`. Reuse that account and existing credentials; do not repeatedly ask which account to use. Repository-local credential username hint may select it; never store tokens in memory or bypass a required GitHub/credential-manager authentication prompt. Ask only if access fails or an actual account ambiguity remains.
+
 - Active project: `C:/Users/TAWAB/Downloads/Karta-Unity-test-candidate/Karta`.
 - Unity project: `tooling/unity-smoke-test`; scene: `Assets/JalsaFamily/Scenes/JalsaFamilyUI.unity`; Unity6000.3.29f1. Use the existing editor/project.
 - `C:/Users/TAWAB/Documents/Karta` is an older workspace, not this active Unity project. Historical KARTA Godot handoffs/references are not the current Jalsa Family runtime. Do not silently switch projects.
