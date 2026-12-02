@@ -336,7 +336,7 @@ namespace Jalsa.Family.Editor
         private static string CategoryFor(string key)
         {
             if(key.StartsWith("JalsaHome",StringComparison.Ordinal))return "Home";
-            if(key.StartsWith("JalsaProfileArt/",StringComparison.Ordinal))return "Profiles";
+            if(key.StartsWith("JalsaProfileArt/",StringComparison.Ordinal)||key.StartsWith("JalsaFullProfileArtV1/",StringComparison.Ordinal))return "Profiles";
             if(key.Contains("/Buttons/")||key.Contains("/Surfaces/"))return "Buttons";
             if(key.Contains("/Icons/")||key.StartsWith("JalsaLucide/",StringComparison.Ordinal))return "Icons";
             if(key.StartsWith("JalsaCards/",StringComparison.Ordinal))return "Cards";
