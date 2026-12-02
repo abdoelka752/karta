@@ -187,8 +187,11 @@ namespace Jalsa.Family.UI
             var tex=FpPhoto(details);
             if(tex!=null)
             {
-                var image=new Image{image=tex,scaleMode=ScaleMode.ScaleAndCrop,pickingMode=PickingMode.Ignore};
-                image.style.width=aperture;image.style.height=aperture;image.AddToClassList("fp-avatar");portrait.Add(image);
+                // Rounded background avoids native Image/overflow clipping turning the aperture white.
+                var image=Box("fp-avatar");image.pickingMode=PickingMode.Ignore;
+                image.style.backgroundImage=new StyleBackground(tex);
+                image.style.backgroundSize=new BackgroundSize(BackgroundSizeType.Cover);
+                image.style.width=aperture;image.style.height=aperture;portrait.Add(image);
             }
             else portrait.Add(RoomAvatar(aperture));
             AddTierFrame(portrait,details?.Level,outer,false);return portrait;

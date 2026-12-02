@@ -22,3 +22,6 @@ Keep visual decisions with ChatGPT. Review the actual expanded and compact compo
 
 ## Next
 Complete broad regression, review source preservation and exact remaining failures, publish evidence/handoff and integrate reviewed compatible work into develop. Final SHA is the commit containing completed handoff; source-integration SHA above remains immutable.
+
+## Native portrait compatibility follow-up
+Final focused run171453-627: PASS78captures/155checks/zeroerrors, including4new pixel checks that portrait apertures render instead of blank white. Rounded native Image clipping was replaced with a rounded background VisualElement using the same texture and frame, preserving artwork. Fixed native settling time for capture. [Final profile gallery](ui-evidence-runs/20261202-171453-627/index.html). Earlier170644 screenshots are retained historical evidence, superseded for portrait rendering. First broad run170854 completed349captures/325interaction checks;18failures exclusively from the obsolete generic-header assertion. Updated that assertion to verify actual fp-top material, keeping all other assertions. Final broad rerun pending.

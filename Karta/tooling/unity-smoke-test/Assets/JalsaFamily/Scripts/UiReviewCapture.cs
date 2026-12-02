@@ -643,8 +643,9 @@ namespace Jalsa.Family.UI
             }
             int buttons=app.View.Query<UnityEngine.UIElements.Button>().ToList().Count;
             var bounds=app.View.worldBound;
-            var themedHeader=app.View.Q(className:JalsaApp.IsGame(route)||route==UiRoute.LiveRoom?"room-identity-toolbar":"header");
-            if(!app.View.ClassListContains("v4")||themedHeader==null||(route!=UiRoute.Home&&!JalsaApp.IsGame(route)&&route!=UiRoute.LiveRoom&&themedHeader.resolvedStyle.backgroundImage.texture==null))
+            bool fullProfile=route==UiRoute.FullProfile||route==UiRoute.PersonProfile;
+            var themedHeader=app.View.Q(className:JalsaApp.IsGame(route)||route==UiRoute.LiveRoom?"room-identity-toolbar":fullProfile?"fp-top":"header");
+            if(!app.View.ClassListContains("v4")||themedHeader==null||(fullProfile?themedHeader.resolvedStyle.backgroundColor.a<.9f:route!=UiRoute.Home&&!JalsaApp.IsGame(route)&&route!=UiRoute.LiveRoom&&themedHeader.resolvedStyle.backgroundImage.texture==null))
                 report.errors.Add("V4 header/theme missing: "+lang+"/"+route+"/"+width);
             if(route==UiRoute.Home)
             {

@@ -76,6 +76,13 @@ namespace Jalsa.Family.UI
             string file="Profile-"+lang+"-"+width+"x"+height+"-"+state+".png";
             var old=RenderTexture.active;RenderTexture.active=rt;
             var pixels=new Texture2D(rt.width,rt.height,TextureFormat.RGBA32,false);pixels.ReadPixels(new Rect(0,0,rt.width,rt.height),0,0);pixels.Apply();
+            if(state.StartsWith("tier-"))
+            {
+                var portrait=app.View.Q(className:"fp-identity-line").Q(className:"fp-portrait");
+                var point=portrait.worldBound.center-app.View.worldBound.position;
+                var color=pixels.GetPixel(Mathf.Clamp((int)(point.x*2),0,pixels.width-1),Mathf.Clamp(pixels.height-1-(int)(point.y*2),0,pixels.height-1));
+                Check(report,color.r<.94f||color.g<.94f||color.b<.94f,"portrait aperture is rendered, not blank white: "+state);
+            }
             System.IO.File.WriteAllBytes(System.IO.Path.Combine(output,file),pixels.EncodeToPNG());
             RenderTexture.active=old;Destroy(pixels);
             var root=app.View;var full=root.Q("full-person-profile");var footer=root.Q(className:"fp-footer");

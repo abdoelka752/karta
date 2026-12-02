@@ -17,7 +17,7 @@
 .app.unified-ui .full-profile .fp-portrait { position:relative; align-items:center; justify-content:center; flex-shrink:0; overflow:visible; }
 .app.unified-ui .full-profile .room-tier-frame { position:absolute; overflow:visible; background-size:contain; }
 .app.unified-ui .full-profile .room-tier-layer { position:absolute; left:0; right:0; top:0; bottom:0; background-size:contain; }
-.app.unified-ui .full-profile .fp-avatar { border-radius:50%; overflow:hidden; }
+.app.unified-ui .full-profile .fp-avatar { border-radius:50%; }
 .app.unified-ui .full-profile .fp-copy { flex-grow:1; min-width:0; margin:0 10px; }
 .app.unified-ui .full-profile .fp-name { font-size:21px; -unity-font-style:bold; color:#381e4d; white-space:normal; }
 .app.unified-ui .full-profile .fp-id { align-self:flex-start; min-height:28px; color:#766381; font-size:12px; background-color:rgba(0,0,0,0); border-width:0; padding:3px 0; margin:0; }
