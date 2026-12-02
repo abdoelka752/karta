@@ -9,7 +9,8 @@ Do not put task names, progress reports, test counts, pending work, roadmaps or 
 - Active project: `C:/Users/TAWAB/Downloads/Karta-Unity-test-candidate/Karta`.
 - Unity project: `tooling/unity-smoke-test`; scene: `Assets/JalsaFamily/Scenes/JalsaFamilyUI.unity`; Unity6000.3.29f1. Use the existing editor/project.
 - `C:/Users/TAWAB/Documents/Karta` is an older workspace, not this active Unity project. Historical KARTA Godot handoffs/references are not the current Jalsa Family runtime. Do not silently switch projects.
-- Edit the active project directly. No ZIP unless explicitly requested. Preserve engine, packages, Android toolchain, fonts, Input System, .meta GUIDs and existing domain logic.
+- Shared source of truth (2026-12-02): GitHub `abdoelka752/karta`, project root `Karta/`. Develop on `develop`; keep `main` stable until user approval. Deliver reviewed commits for local Git Pull; ZIP only on explicit request or agreed fallback. The existing Downloads Unity project remains the user's test target. Preserve engine, packages, Android toolchain, fonts, Input System, .meta GUIDs and existing domain logic.
+- Research relevant current official documentation and compare techniques before implementation; use the newest suitable stable approach compatible with Unity 6000.3.29f1, not novelty at the expense of stability. Do not upgrade engine or add packages without authorization. Clearly separate actual verification from assumptions.
 - UI/UX first: complete a consistent interactive mobile prototype using local simulation. Production auth/databases/network/audio/cloud/payments/complex game work remain deferred unless explicitly authorized.
 
 ## User decisions that must carry forward
@@ -39,6 +40,8 @@ Paths below are relative to `tooling/unity-smoke-test/Assets/JalsaFamily/` unles
 - `Resources/JalsaArtworkOverrides.uss` is generated for USS consumers; edit through the editor/catalog, not by hand. Preserve selectors, disabled states and cache invalidation.
 - Approved resource families: `JalsaHomeV1` logo,`JalsaHomeV2` lounge/banners,`JalsaRoomV1` garden,`JalsaMicArt` shared drawer/control material,`JalsaProfileArt` tier layers/crests,`JalsaReferenceV2` painted icons/buttons,`JalsaLucide` line glyphs,`JalsaCards/RedrawnV1` unchanged40 card faces. Retained legacy assets are not automatic replacements for current art.
 - Reference locations: [editor guide](planning/UI-ARTWORK-EDITOR.md) and [asset inventory](planning/ui-artwork-audit-10.6.json). Consult the existing planning files for generation work.
+- Mandatory visual references (2026-12-02): [planning/references/](planning/references/) — [SUGO research](planning/references/SUGO_Asset_Research/) for compact social UI, shop and asset previews; [Parchisi STAR](planning/references/parchisi-star/) for premium casual game art; [user reference screenshots](planning/references/reference_screenshots/) for actual interaction states; [Rush Royale](planning/references/rush-royale/) for the previously scoped painted artwork treatment (not a replacement for approved Lucide functional icons). Reopen relevant actual images and associated analysis before designing. Reference-only; do not import third-party art without established rights or silently change the accepted art direction.
+- Dashboard authoring direction: preserve the existing visual artwork editor and its replace/reset/Undo contracts; simple categories, compact responsive navigation and previews. Keep appearance bindings separate from store item metadata, player inventory, balances and permissions. Management UI uses mock data only until production services are explicitly authorized.
 
 ## How to update this memory
 

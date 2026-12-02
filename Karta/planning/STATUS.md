@@ -1,3 +1,5 @@
+> **GitHub collaboration, 2026-12-02:** development uses `develop`; `main` remains stable pending user approval. Baseline 10.6.1 authoring / 10.6 runtime unchanged. [Dashboard research and plan](92-management-dashboard-research.md) records the audit and proposed architecture; implementation not started.
+
 > **Continuity update,2026-12-02:** [PROJECT_MEMORY.md](../PROJECT_MEMORY.md) is the mandatory project-memory entry point. It records only agreements, accepted design/assets, standing decisions and recurring reminders. Implementation, evidence, pending work and next steps remain in STATUS and planning files. Linked from AGENTS.md. Documentation-only update; runtime/artwork unchanged.
 
 # Current development priority - UI/UX first
@@ -12,7 +14,7 @@ Updated 2026-12-02 by explicit user instruction. This priority supersedes older 
 
 **Deferred unless explicitly authorized:** production databases, authentication, multiplayer networking, real voice, cloud services, payments and complex game logic. Preserve working systems. Room Level/business rules, persistence and online roadmap entries are not automatic next tasks.
 
-**Workflow:** inspect -> analyze references -> review visual hierarchy/proportions/type/spacing -> identify duplicates -> reuse approved system -> implement authorized UI -> verify responsive layouts and interaction states -> document -> deliver one reviewed patch. Avoid unrelated changes, unnecessary refactoring and excessive research.
+**Workflow:** inspect -> analyze references -> review visual hierarchy/proportions/type/spacing -> identify duplicates -> reuse approved system -> implement authorized UI -> verify responsive layouts and interaction states -> document -> deliver one reviewed GitHub commit on `develop` for user Git Pull (ZIP only if requested). Avoid unrelated changes, unnecessary refactoring and excessive research.
 
 **Latest authoring patch:** [10.6.1 UI Artwork Editor dashboard](91-ui-artwork-editor-dashboard.md). Simple category tabs, responsive thumbnail grid/names, review/replace/reset, legacy/changed filters, collapsed advanced details and safe unique import of chosen external images. Existing shared catalog/Undo/C#/USS behavior retained. Application runtime baseline remains10.6 in the same Downloads Unity project.
 
@@ -24,7 +26,7 @@ Updated 2026-12-02 by explicit user instruction. This priority supersedes older 
 
 **NOT RUN:** fresh Android export/install, actual phone touch/keyboard/cutouts, screen reader, device performance, every manual editor-control interaction and every drawer/state across all locale/size combinations. No claim of completed device approval or production services.
 
-**Exact next task:** user review of the dashboard in **Jalsa Family > UI Artwork Editor**. Keep refinements scoped to the requested editor UI/UX. Full application/device follow-up remains separately recorded; no automatic game logic/backend or artwork generation.
+**Exact next task (2026-12-02):** review the management dashboard plan and prototype, then implement only the approved responsive shell and preserve the existing artwork module. Store and Users mock modules follow in bounded batches. See [92 — management dashboard research](92-management-dashboard-research.md). Reference inventory and selected visual samples reviewed; exhaustive visual audit and dedicated admin references remain outstanding. No runtime/UI code changed in this planning pass. Full application/device follow-up remains separate; no automatic backend or artwork generation.
 
 
 ## Historical delivery log

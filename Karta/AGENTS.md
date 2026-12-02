@@ -1,3 +1,9 @@
+# Current collaboration and research workflow (2026-12-02)
+
+Read `PROJECT_MEMORY.md`, `planning/STATUS.md`, and relevant visual references under `planning/references/` before changing anything. GitHub `abdoelka752/karta`, with project root `Karta/`, is the shared source of truth; the user's existing Downloads Unity workspace is the local test target. Develop on `develop`; keep `main` stable until the user approves promotion. Deliver one scoped, reviewed commit per batch; user pulls and tests locally. ZIP is a fallback only on request. Never force-push, replace the project or claim unrun tests. Report the commit, paths, review and remaining test limits. Keep approved artwork and .meta GUIDs.
+
+Analyze -> inspect memory/references -> research current official sources and compare compatible approaches -> plan -> design -> implement authorized scope -> review diff and regression risks -> test what is actually available -> document -> commit/deliver. Prefer stable APIs compatible with Unity 6000.3.29f1, not newer engine requirements or unnecessary packages. For design/research-only requests, stop before implementation. Record durable decisions in PROJECT_MEMORY, progress/evidence in planning. See [dashboard planning audit](planning/92-management-dashboard-research.md). Older local/ZIP and next-task statements below are historical where superseded.
+
 # Required project memory (2026-12-02)
 
 The user explicitly requires durable design/asset continuity. Before every task, read `PROJECT_MEMORY.md`, then `planning/STATUS.md`, then only relevant linked documents. Use the active Downloads Unity project identified there; historical Documents/Godot notes are not the current runtime. Treat accepted design/assets as standing decisions across all pages. Reuse the shared catalog/theme; do not silently regenerate or replace approved artwork.
