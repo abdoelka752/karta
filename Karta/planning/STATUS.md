@@ -1,3 +1,5 @@
+> **Current checkpoint (2026-12-02):** user temporarily paused Karta Studio at 10.6.7 source commit `b4931111236f0fa15a22a478d629425e4782dac9` (runtime 10.6). Dashboard full native review remains pending; do not resume without request. Current focus: runtime personal/profile UX research; [Profile reference audit and handoff](99-profile-reference-audit-and-handoff.md). No runtime or asset change in this documentation-only batch.
+
 > **GitHub collaboration, 2026-12-02:** development uses `develop`; `main` remains stable pending user approval. Authoring candidate 10.6.7 / runtime 10.6. [Integrated Studio polish](98-studio-design-system-polish.md) is the current source candidate; 10.6.6 user screenshots verify wide display of eight routes. Native 10.6.7 verification pending. Prior: [Full Studio dashboard](97-full-studio-dashboard.md) implemented as source candidate. User screenshots of 10.6.5 confirm wide compact navigation, Rooms directory/details and Users columns, not all interactions. Native verification pending.
 
 > **Continuity update,2026-12-02:** [PROJECT_MEMORY.md](../PROJECT_MEMORY.md) is the mandatory project-memory entry point. It records only agreements, accepted design/assets, standing decisions and recurring reminders. Implementation, evidence, pending work and next steps remain in STATUS and planning files. Linked from AGENTS.md. Documentation-only update; runtime/artwork unchanged.
@@ -26,7 +28,7 @@ Updated 2026-12-02 by explicit user instruction. This priority supersedes older 
 
 **NOT RUN:** fresh Android export/install, actual phone touch/keyboard/cutouts, screen reader, device performance, every manual editor-control interaction and every drawer/state across all locale/size combinations. No claim of completed device approval or production services.
 
-**Exact next task (2026-12-02):** review all ten 10.6.7 routes together in Unity (wide, medium, narrow, light/dark) and test existing authoring, demo actions, draft review and persistence. Collect one consolidated feedback batch; no additional modules or backend by default.
+**Exact next task (2026-12-02):** review Profile research and agree on a single coherent runtime profile UI and artwork plan (self Me, full self/other profile, shared mini-profile contracts). Continue targeted SUGO reference inspection where coverage is incomplete. No runtime implementation, new generation, or asset deletion until design scope is agreed. Dashboard 10.6.7 paused; resume native regression review only on request.
 
 
 ## Historical delivery log
