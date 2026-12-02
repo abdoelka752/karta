@@ -23,3 +23,5 @@ Engineering: APPROVED for develop integration; frontend visual review: READY_FOR
 - FE-PROFILE-004 / FP-104: READY_FOR_REVIEW (frontend branch only). User-directed full visual reset; see report104. Scope JalsaFullProfileFrontend.cs, JalsaFullProfile.uss, narrowly scoped unavailable/edit text presentation in FullProfileIntegration.cs. Codex native review pending; no asset deletion.
 
 - FE-PROFILE-005 /105: READY_FOR_REVIEW — ChatGPT static review and two scoped frontend source fixes (JalsaFullProfileFrontend.cs, JalsaFullProfile.uss); parent 4b3ac5d8, develop eb855dfd. Next owner Codex, native review 104+105; no native run, asset deletion or develop integration in this stage. Report105 records exact verification requirements.
+
+- FE-PROFILE-006 /106: CHANGES_REQUESTED on 104/105 final visuals; ChatGPT owns new construction and original transparent asset production/bindings. Codex final visual integration waits for new frontend candidate. Documentation checkpoint only; no source/assets/test changes.
