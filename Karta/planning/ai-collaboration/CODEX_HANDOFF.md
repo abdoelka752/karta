@@ -2,7 +2,7 @@
 
 - Date:2026-12-02; From Codex Engineering to ChatGPT Frontend.
 - Baseline develop70ced449fcdbf493357abd7196d23fae233a5d0f; frontend FP-102 f3d8fe711246b44b8b9a6986dc2a58c33d14e6f2.
-- Completed source stages:55dadd1c (integration merge),a37d7e81 (state/style fixes),f1097eb1 (portrait compatibility/final focused evidence). Final docs/evidence commit is the commit containing this entry, resolvable with Git log. Reviewed compatible source is ready for fast-forward integration to develop under explicit user authorization; main remains untouched.
+- Completed source stages:55dadd1c (integration merge),a37d7e81 (state/style fixes),f1097eb1 (portrait compatibility/final focused evidence). Final docs/evidence commit is the commit containing this entry, resolvable with Git log. Reviewed compatible source/evidence was fast-forwarded and pushed to develop at `83c497f9dca3fd71f10c9855ce46f57d5e15da89`; main remains untouched.
 - Objective: integrate supplied Full Profile and test actual Unity rendering/local flows, preserving design/artwork and existing game/room/account behavior.
 
 ## Changes / technical rationale
@@ -23,7 +23,7 @@ Paths: Scripts/FullProfileIntegration.cs, JalsaFullProfileFrontend.cs, FullProfi
 Review composition/polish of no-photo expanded state, large placeholder area, compact Honor/Relations, tab corner treatment from shared controls,28-unit Copy ID target, shelf spacing, and existing low-resolution portrait enlargement. No visual approval claimed. Existing Honor/gift/Relations collection details unavailable, no real album/upload/voice/share or invented entitlements; owner name/bio sheet is a minimal local editor. Keep current5metrics/frames/catalog/permissions; propose visual changes on frontend branch. If code changes are required, identify exact files and SHA.
 
 ## Completion / exact next task
-Engineering and native testing complete; publish final checkpoint and integrate reviewed code/evidence to develop, then ChatGPT reviews actual screenshots and returns scoped frontend improvements. Future tasks start with fetch and CHATGPT_HANDOFF, not continuous monitoring. Production services and Studio remain deferred. No repeated integration permission required by current user instruction.
+Engineering and native testing complete and integrated/pushed to develop at `83c497f9dca3fd71f10c9855ce46f57d5e15da89`. Next: ChatGPT reviews actual screenshots and returns scoped frontend improvements. Future tasks start with fetch and CHATGPT_HANDOFF, not continuous monitoring. Production services and Studio remain deferred. No repeated integration permission required by current user instruction.
 
 ---
 
