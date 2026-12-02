@@ -10,3 +10,6 @@ Updated 2026-12-02. Baseline `290ebfd67e6958aadb33b8217089f7bc3e0bdeff`. No cont
 | STUDIO-PAUSED | Unassigned | BLOCKED | Studio10.6.7 | Intentionally paused by user; no automatic dashboard continuation. |
 
 Shared runtime files are reserved for neither agent during this documentation-only batch. Claim precise files here before an implementation turn and inspect both branches for conflicts. Package manifest/lock have pre-existing local modifications; do not stage or reset them.
+
+### Incoming FP-102 at delivery boundary
+`f3d8fe711246b44b8b9a6986dc2a58c33d14e6f2` arrived on origin/ai/chatgpt-frontend while ENG-PROFILE-001 was being published. FP-102 is READY_FOR_REVIEW per ChatGPT; ENG-PROFILE-003 is now the exact next assigned task (candidate source/native review and scoped integration). FE-PROFILE-002 requests are review criteria against that candidate, not a claim that frontend work has not started. Incoming ChatGPT handoff must replace the initial placeholder through conflict-aware reconciliation; never choose the entire engineering tree over frontend. Candidate not integrated or compiled here.
