@@ -1,0 +1,202 @@
+{
+  "stage": "portrait-and-material-candidates",
+  "assets": [
+    {
+      "name": "portrait-tier1",
+      "resourceKey": "JalsaFullProfileArtV1/portrait-tier1",
+      "master": "planning/artwork/full-profile-original-v1/masters/portrait-tier1.png",
+      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-dc5c0b76-e0bc-4a75-b40b-67996ca5492b.png",
+      "generation": "built-in image_gen",
+      "sha256": "eb508588af6af842aac3fe6112c604ad7c33155706dc65ddf323cd4da8e4e1bf",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        0,
+        1253,
+        1254
+      ],
+      "transparentFraction": 0.69403,
+      "partialAlphaFraction": 0.30568,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "candidate": true,
+      "clearAperture": {
+        "center": [
+          0.4996012759170654,
+          0.4996012759170654
+        ],
+        "safeRadiusPixels": 305,
+        "safeRadiusNormalized": 0.24322,
+        "alphaThreshold": 8
+      }
+    },
+    {
+      "name": "portrait-tier3",
+      "resourceKey": "JalsaFullProfileArtV1/portrait-tier3",
+      "master": "planning/artwork/full-profile-original-v1/masters/portrait-tier3.png",
+      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-8a5a0187-6a71-4786-9b12-05f47fed0401.png",
+      "generation": "built-in image_gen",
+      "sha256": "f266eb1166953b9151b1a3f1d199b532d0bbc01435ac3b99e4ce6911d544f1bf",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        15,
+        1253,
+        1254
+      ],
+      "transparentFraction": 0.69458,
+      "partialAlphaFraction": 0.30522,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "candidate": true,
+      "clearAperture": {
+        "center": [
+          0.4996012759170654,
+          0.4996012759170654
+        ],
+        "safeRadiusPixels": 309,
+        "safeRadiusNormalized": 0.24641,
+        "alphaThreshold": 8
+      }
+    },
+    {
+      "name": "portrait-tier4",
+      "resourceKey": "JalsaFullProfileArtV1/portrait-tier4",
+      "master": "planning/artwork/full-profile-original-v1/masters/portrait-tier4.png",
+      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-10dc7bd9-16f0-48c3-b1c5-8cb213af78e6.png",
+      "generation": "built-in image_gen",
+      "sha256": "3429643706754a49a8af85e304e7f27427693eb5928ba8bdc4cdf573c60ba5f5",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        35,
+        18,
+        1230,
+        1238
+      ],
+      "transparentFraction": 0.7266,
+      "partialAlphaFraction": 0.2729,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "candidate": true,
+      "clearAperture": {
+        "center": [
+          0.4996012759170654,
+          0.4996012759170654
+        ],
+        "safeRadiusPixels": 283,
+        "safeRadiusNormalized": 0.22568,
+        "alphaThreshold": 8
+      }
+    },
+    {
+      "name": "portrait-tier2",
+      "resourceKey": "JalsaFullProfileArtV1/portrait-tier2",
+      "master": "planning/artwork/full-profile-original-v1/masters/portrait-tier2.png",
+      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-373483b5-b05c-4a14-b236-40389de903cf.png",
+      "generation": "built-in image_gen",
+      "sha256": "ef42063d57572d53b945992024fa8d8ba319e5e3fbbac7e199f12b7b416f9089",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        8,
+        1240,
+        1254
+      ],
+      "transparentFraction": 0.72726,
+      "partialAlphaFraction": 0.27251,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "candidate": true,
+      "clearAperture": {
+        "center": [
+          0.4996012759170654,
+          0.4996012759170654
+        ],
+        "safeRadiusPixels": 310,
+        "safeRadiusNormalized": 0.24721,
+        "alphaThreshold": 8
+      }
+    },
+    {
+      "name": "identity-backplate",
+      "resourceKey": "JalsaFullProfileArtV1/identity-backplate",
+      "master": "planning/artwork/full-profile-original-v1/masters/identity-backplate.png",
+      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-0e86b657-b188-488f-9599-4ad7cde69d5d.png",
+      "generation": "built-in image_gen",
+      "sha256": "72bf80260226109f726600131d8a5de693db675bf43cfe909c12458fbb640ca4",
+      "dimensions": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        9,
+        2163,
+        724
+      ],
+      "transparentFraction": 0.53905,
+      "partialAlphaFraction": 0.46089,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "candidate": true
+    },
+    {
+      "name": "honor-surround-warm",
+      "resourceKey": "JalsaFullProfileArtV1/honor-surround-warm",
+      "master": "planning/artwork/full-profile-original-v1/masters/honor-surround-warm.png",
+      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-e2d204c0-3434-49f8-8c62-1f09c85b62f1.png",
+      "generation": "built-in image_gen",
+      "sha256": "995e14343b0527e32a03fca9cbd0823bc691299e0536137da85ffd984d853b3a",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "alphaBounds": [
+        0,
+        4,
+        1730,
+        842
+      ],
+      "transparentFraction": 0.3156,
+      "partialAlphaFraction": 0.6842,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "candidate": true
+    }
+  ],
+  "review": "pending ChatGPT visual review; alpha measured; not screen approval",
+  "rejectedVariant": {
+    "source": "exec-45f9783e-1b51-429b-bab6-be8750800666.png",
+    "reason": "cloudy halo; not copied/imported"
+  }
+}
