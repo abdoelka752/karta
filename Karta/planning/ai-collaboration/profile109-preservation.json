@@ -142,6 +142,10 @@
     "catalogAndOverrides": {
       "unchangedIgnoringWhitespace": true,
       "diffBytes": 0
+    },
+    "serializedAssetsAndSourceFonts": {
+      "unchangedIgnoringWhitespace": true,
+      "diffBytes": 0
     }
   },
   "userPackages": [
@@ -156,5 +160,7 @@
       "matchesUserBaseline": true
     }
   ],
-  "limits": "Metadata empty-field whitespace ignored; no device/production claim."
+  "limits": "Metadata empty-field whitespace ignored; no device/production claim.",
+  "finalNativeProfile": "20261202-190220-010",
+  "finalNativeBroad": "20261202-190510-492"
 }

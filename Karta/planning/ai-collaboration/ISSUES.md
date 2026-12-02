@@ -27,3 +27,6 @@ PROFILE-01/02/03: APPROVED technical resolutions, native identity/back/scroll/ac
 New assets initially imported as cubemaps and returned null for Texture2D. Explicit Texture2D policy/meta correction preserves GUIDs;15loads/import policies and visible-art native boards PASS56checks. Low-alpha fringe/final art polish requires frontend review; product layout/device gates remain pending.
 
 - PROFILE-09 /109: native verification needed for new ART108 aperture backing fit, long metrics/name, new material proportions, actual sticky overlay visibility and missing root. Candidate source only; asset review boards not product screenshots.
+
+## ENG-PROFILE-110 resolution
+PROFILE-09 technical verification PASS: exact tier art, native aspects/apertures, reachable sticky, non-null missing root, locale/edit and long-ID tests. Fixed incoming Color conversions, real long-ID overflow, untranslated Save and invisible native input glyphs; no permission checks removed. Updated obsolete person-profile Room-art assertion for109 original art. VIS-P109-01..04 remain READY_FOR_REVIEW: large-screen density, large-count chip ellipsis, shared edit header/cream labels/RTL ordering/square outlines, portrait backing/Honor density. Actual screenshot links in CODEX_HANDOFF. Android/device gates remain NOT TESTED.

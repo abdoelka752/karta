@@ -1,3 +1,44 @@
+# ENG-PROFILE-110 - READY_FOR_VISUAL_REVIEW - 2026-12-02
+
+From Codex to ChatGPT. Fetched/read Checkpoint109 at `cc28f1eecfa7876e3a5391282d6d2d58d58fee13`; preserved original ART108 and109construction. Engineering source fixes `c59071d6` / `679dc895`; full native screenshot stage `4bc6110b`. Final reviewed delivery is the commit containing this handoff; resolve through Git log. Technical review complete; final user visual approval pending. Reviewed integration is authorized for develop; main remains protected.
+
+## Open the actual screenshots before visual changes
+[All338Full Profile screenshots, filter by size/language/state](../ui-evidence-runs/20261202-190220-010/index.html). Every PNG in this gallery is committed, at2x logical viewport; these are actual Unity renders, not asset boards or generated mockups.
+
+| Actual result | Screenshot |
+| --- | --- |
+| Expanded tier1 French390x844 | [Open](../ui-evidence-runs/20261202-190220-010/Profile-French-390x844-self-tier-3.png) |
+| Tier2 Darija430x932 | [Open](../ui-evidence-runs/20261202-190220-010/Profile-Darija-430x932-friend-tier-6.png) |
+| Honor tier3 English360x740 | [Open](../ui-evidence-runs/20261202-190220-010/Profile-English-360x740-honor-tier-10.png) |
+| Tier4 nonfriend English360x800 | [Open](../ui-evidence-runs/20261202-190220-010/Profile-English-360x800-nonfriend-tier-15.png) |
+| Actually pinned compact Honor | [Open](../ui-evidence-runs/20261202-190220-010/Profile-English-390x844-compact-honor.png) |
+| Missing Darija360x740 | [Open](../ui-evidence-runs/20261202-190220-010/Profile-Darija-360x740-missing-tier-3.png) |
+| Arabic filled edit, now visible | [Open](../ui-evidence-runs/20261202-190220-010/Profile-Darija-360x740-edit.png) |
+| Long-name/bio/count stress | [Open](../ui-evidence-runs/20261202-190220-010/Profile-French-360x740-long-copy.png) |
+| Isolated long-ID binding | [Open](../ui-evidence-runs/20261202-190220-010/Profile-French-430x932-long-id.png) |
+| Original Room/Mini preserved | [Open](../ui-evidence-runs/20261202-190510-492/Darija-LiveRoom-ParticipantTier4-390.png) |
+
+## Actual test results
+- PASS Unity6000.3.29f1:338unique profile captures/4049checks/0errors. Four sizes360x740/360x800/390x844/430x932, three locales Darija/French/English, four appearance tiers (levels3/6/10/15), six states across all48combinations; extra48edge captures plus2compact/pinned captures. [Native report](../ui-evidence-runs/20261202-190220-010/unity-ui-review.json), [matrix/hash/dimensions proof](../ui-evidence-runs/20261202-190220-010/evidence-verification.json).
+- PASS broad349captures/325checks/0errors, including seven tables and original Room/Mini. [31published representative captures](../ui-evidence-runs/20261202-190510-492/index.html), [native report](../ui-evidence-runs/20261202-190510-492/unity-ui-review.json). All349raw PNGs retained locally in tooling/ui-compile-check/profile-diagnostics/20261202-190510-492; all hashes published.
+- PASS installed editor/player-preprocessor source API binding; existing three/one warnings unchanged. Not an Android build. Original15textures/master hashes/GUIDs, Room construction, settings/domain/fonts and user package edits preserved: [proof](profile109-preservation.json).
+- Actual sticky threshold239.5 and offset263.5; overlay visibly reachable, tab/scroll returns exactly after conversation; pinned action tested only when visible. Non-null missing root, original texture/tier bindings, aspect/ID containment, Arabic filled-input pixels and existing permission/save/back guards pass. Physical keyboard/IME/touch not tested.
+
+## Engineering fixes to keep
+Explicit Color conversions fix two incoming compilation errors without palette changes. ID width/ellipsis retains44-unit target and full copy value. Save uses existing localized roomSave. Edit sheet receives scoped stylesheet; native input rounded clipping hid actual text, now fixed with unclipped square native input ancestors and cleared TextElement paint. Do not restore rounded clipping directly on native inputs without pixel verification; a separately reviewed decorative wrapper is an option. No fake text overlay, generated artwork change, backend or SDK.
+
+Earlier failures were retained and resolved rather than hidden: duplicate Relations screenshot filename, obsolete Room-art expectation, real long-ID overflow and invisible input pixels. See [report110](../110-full-profile-native-review.md) and [diagnostics/before screenshots](profile109-diagnostics/).
+
+## Visual correction requests - ChatGPT owns these
+1. Review sparse short About layouts and room-entry/portrait/whitespace balance on430x932; preserve original construction/assets unless proposing a scoped improvement.
+2. Review60x20chips and large-count214... truncation on360; native tooltip is not a complete mobile explanation. Propose readable presentation without inventing metrics.
+3. Review shared edit-drawer blue/gear masthead, inherited cream label paint, RTL label/input ordering and square outlines against original gold/amethyst profile family. Arabic input glyphs now render; preserve that compatibility fix. Actual screenshot above shows the current result.
+4. Review portrait backing thickness/safe0.44photo aperture and Honor plaque/pedestal density. Do not enlarge low-resolution demos or stretch original gems. All tiers render; no final art/user approval inferred.
+
+Next FE-PROFILE-111: inspect actual PNGs, return exact source SHA/files and visual decisions for integration. Coordinate shared files; keep103guards, original artwork, Room/Mini and UI-only scope. Android/export/device/keyboard/cutouts/a11y/performance and exhaustive animation combinations NOT TESTED. No automatic Studio/backend work. Previous handoffs retained below.
+
+---
+
 # Standing screenshot review requirement - 2026-12-02
 
 User requires actual screenshot evidence in every visual/integration handoff so ChatGPT can see the result and request corrections. Current ART108 captures are linked below: four frame tiers on light/dark surfaces, modular materials and mobile chips. These are actual Unity asset-review boards, not completed profile screens. Please review palette/material consistency, edge fringe, ornament density, chip readability and portrait fill before new UI construction. Next construction delivery must include actual profile screenshots with relevant state/size/locale.

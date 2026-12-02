@@ -1,3 +1,7 @@
+# Current engineering result110 -2026-12-02
+
+Checkpoint109 integrated and technically reviewed: native338profile/4049checks plus349broad/325checks PASS. Read planning/110-full-profile-native-review.md and latest CODEX_HANDOFF for actual screenshots and frontend visual requests. Preserve109original construction/artwork and scoped long-ID/input clipping/localization fixes. ChatGPT visual review next; no final user approval or Android/device claim. Historical next-task pointers below are superseded.
+
 # Screenshot evidence for ChatGPT review - 2026-12-02
 
 Every meaningful visual/integration handoff must link actual current Unity screenshots, with relevant state/viewport/locale and concise change notes and requested corrections. Commit screenshots alongside CODEX_HANDOFF. Generated art previews are supplemental; they do not prove final interface rendering. Mark unavailable evidence honestly. See PROJECT_MEMORY.md for the standing user agreement.

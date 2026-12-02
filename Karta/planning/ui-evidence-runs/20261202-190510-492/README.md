@@ -1,0 +1,1 @@
+PASS 349 actual native captures / 325 checks / 0 errors. This gallery publishes 31 representative screenshots; complete raw349 PNGs remain locally in tooling/ui-compile-check/profile-diagnostics/20261202-190510-492. Broad report width/height fields are raster dimensions (unlike the logical dimensions in the focused profile report). No Android/device claim.
