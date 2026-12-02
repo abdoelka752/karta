@@ -13,6 +13,8 @@ Do not put task names, progress reports, test counts, pending work, roadmaps or 
 - Research relevant current official documentation and compare techniques before implementation; use the newest suitable stable approach compatible with Unity 6000.3.29f1, not novelty at the expense of stability. Do not upgrade engine or add packages without authorization. Clearly separate actual verification from assumptions.
 - UI/UX first: complete a consistent interactive mobile prototype using local simulation. Production auth/databases/network/audio/cloud/payments/complex game work remain deferred unless explicitly authorized.
 
+- Agent collaboration agreement (2026-12-02): GitHub is shared continuity. ChatGPT owns frontend/UX/artwork on `ai/chatgpt-frontend`; Codex owns engineering/native testing/integration on `ai/codex-engineering`. Reviewed integration goes to `develop`, `main` requires explicit approval. Use `planning/ai-collaboration/` for handoffs, tasks, issues and integration evidence. Preserve other agent messages and user work; check incoming changes at task start, no autonomous monitoring. Keep existing Downloads Unity project, approved Mini Profile/frames/chips and UI-first local scope. This supersedes the earlier develop-only editing convention.
+
 ## User decisions that must carry forward
 
 | Decision | Standing requirement |

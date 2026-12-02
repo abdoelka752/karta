@@ -1,0 +1,22 @@
+{
+  "task": "ENG-PROFILE-001",
+  "baseline": "290ebfd67e6958aadb33b8217089f7bc3e0bdeff",
+  "sourceCompile": "PASS: installed Unity API binding, not Unity native/player",
+  "warnings": [
+    "StudioRoomsPanel.visible CS0108",
+    "StudioUsersPanel.visible CS0108",
+    "RoomPhotoPicker.roomPhotoPicking CS0649"
+  ],
+  "htmlWide": {
+    "viewport": "1700x1200",
+    "status": "rendered and visually inspected",
+    "file": "profile-review-101-wide.png"
+  },
+  "narrow": "EXCLUDED: clipped, actual CSS viewport not measured",
+  "nativeUnity": "NOT RUN",
+  "Android": "NOT RUN",
+  "preservedLocalPackageHashes": {
+    "tooling/unity-smoke-test/Packages/manifest.json": "895fc0837ee525b22a81d494281cdac6edc8186c1185d97767fbc7284f5bffd4",
+    "tooling/unity-smoke-test/Packages/packages-lock.json": "913491f4894915a9841adafc993a7d21feca4b7c6e28eb089ca3592d6a774aac"
+  }
+}

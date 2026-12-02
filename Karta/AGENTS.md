@@ -1,3 +1,7 @@
+# Multi-agent collaboration (2026-12-02)
+
+Explicit user workflow supersedes older develop-only authoring notes: ChatGPT owns frontend/design on `ai/chatgpt-frontend`; Codex owns engineering/integration on `ai/codex-engineering`. Read both handoffs, TASK_BOARD and ISSUES in [planning/ai-collaboration](planning/ai-collaboration/WORKFLOW.md) after PROJECT_MEMORY/STATUS. Fetch/status/diff before every task, preserve user edits, coordinate shared files, no force-push/reset. Integrate reviewed compatible work into develop; never change main without explicit approval. Existing Downloads Unity project only. Check incoming frontend at task start, not continuous polling. Full Person Profile is current; Studio paused. See [engineering review102](planning/102-full-profile-engineering-review.md). Production services remain deferred. Do not overwrite the other agent's handoff.
+
 # Full profile design checkpoint — 2026-12-02
 
 Read [101-full-profile-design-proposal.md](planning/101-full-profile-design-proposal.md) and its local static HTML study before continuing. Fresh source and targeted art review plus Unity 6.3 research are recorded. Design proposal only; final art, relationship/edit/RTL states, native validation and explicit implementation approval remain. Preserve all runtime assets and Mini Profile; Studio remains paused.

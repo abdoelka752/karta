@@ -1,0 +1,13 @@
+# Integration and design issues
+
+Date: 2026-12-02. Reviewed source `290ebfd67e6958aadb33b8217089f7bc3e0bdeff`. These are integration requirements for proposed Full Profile, not claims of new regressions. No runtime fixes made.
+
+| ID | Priority / status | Evidence and impact | Requested owner / resolution |
+| --- | --- | --- | --- |
+| PROFILE-01 | High / TODO | People lacks P1/demo IDs; Contact uses dictionary index. Naive new self/demo routing throws or reads wrong person. | Codex/ChatGPT: explicit profile target resolution; missing/unsupported state, never fallback to unrelated contact. |
+| PROFILE-02 | High / TODO | Show resets scroll; generic header Back -> Home. Proposal requires return-to-caller, compact header and pinned tabs. | Both: scoped profile navigation/offset state and one vertical scroll; preserve room/minimized presence, chat drafts and other routes. |
+| PROFILE-03 | High / TODO | CanMessage is !Blocked && mutual follow; InvitePlay guards again. Mini has separate room authority. | Both: explicit action matrix and revalidation; blocked state cannot follow/chat/invite; no room rank actions in global profile. |
+| PROFILE-04 | Medium / CHANGES_REQUESTED | Wide HTML screenshot shows white glyphs with poor visibility on pale compact header/info/room/shelves; 101 has no localized/blocked/edit studies. | ChatGPT: contextual ink/contrast and missing design states, same approved icon shapes. No independent Codex redesign. |
+| PROFILE-05 | Medium / TODO | Nullable counts, missing collection/gallery/ID data; enlarged existing avatar is soft. Relationship tab could imply exposing another user's contacts. | ChatGPT: define public fields/tab semantics and unknown/empty states; Codex: contract mapping after agreement. No invented inventory, photos, entitlements or social graph. |
+| PROFILE-06 | Medium / TODO | Preview is static English; native collapsed-header geometry and transitions not tested. Narrow browser attempt has unverified viewport. | Both: actual 360x740/360x800/390x844/430x932, Darija/FR/EN, all4tiers, detach/return/blocked checks before runtime approval. |
+| ENV-01 | Info / TODO | Uncommitted manifest/lock add Unity AI Assistant/Inference and dependencies, present before this task. | User-owned changes preserved, excluded from commit. Evaluate separately only if requested; source compile here does not prove package/runtime integration. |
