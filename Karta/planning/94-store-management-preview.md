@@ -1,0 +1,19 @@
+# 94 — Store management preview (10.6.3 source candidate)
+
+Date: 2026-12-02. Parent 2bbe8d5004ec4948276c1f831b27d63512c30b80. Runtime remains 10.6. User sent three 10.6.2 desktop screenshots showing Artwork, Store and Users routes; wide navigation and original/current preview visible, not proof of replacement, narrow layout or every control. User agreed to the Store/polish batch. No blanket design approval.
+
+## Research and decisions
+Reopened project memory/status, shell source, catalog keys and SUGO T049-store-background-preview.png. Reuse original Karta profile rings and garden, never third-party artwork. [PlayFab catalog](https://learn.microsoft.com/en-us/gaming/playfab/economy-monetization/economy-v2/catalog/catalog-overview) and [inventory](https://learn.microsoft.com/en-us/gaming/playfab/economy-monetization/economy-v2/inventory/items-and-inventory-overview) motivate separation of offer metadata, currencies and ownership. [Unity 6000.3 ObjectField](https://docs.unity.cn/6000.3/Documentation/Manual/UIE-uxml-element-ObjectField.html), existing fixed-height ListView pattern and prior official UI Toolkit research guide implementation. No SDK or new package.
+
+## Delivered
+- Editor-only StudioStorePanel and data model, separate from UiArtworkCatalog and SocialPreviewState. Three clearly demo draft items with existing artwork keys. Search (name, Arabic/French, ID), category/status filters, responsive virtualized thumbnail rows, independent inspector. No duplicate return button on wide module navigation.
+- Add item, edit name and optional Arabic/French names, category, shared artwork key or custom imported Texture2D, currency, nonnegative integer price, positive duration or permanent, live image/name/price preview. Save draft, activate demo or archive with confirmation. Cancel or switch selection asks before discarding unsaved changes. Archive does not delete artwork. No purchase, entitlement, account or balance mutation.
+- Local persistence in Library/KartaStudio/StorePreview.json; atomic temp-file replacement and read-only failure on unreadable/invalid-ID data. Not a shared production catalog, not committed to Git. Existing imported asset references use GUID; external images use existing unique import path ArtworkOverrides. Imported images intentionally retained if the user cancels or archives; no destructive cleanup.
+- Artwork grid rows 194 -> 158, thumbnail 112 -> 92, width target 156 -> 142. Removed redundant Review / replace labels (retained missing/replaced states). Search height increased; drag label shortened with tooltip; menu toggle moved into sidebar using existing Lucide chevrons. Users placeholder remains.
+- Updated native probe to verify Store route, pure model validation and existing navigation; evidence output separate in editor-dashboard-10.6.3. No new runtime assets.
+
+## Verification
+Source candidate only. Review: artwork replacement/import/apply/generated USS and runtime paths preserved; editor-only file and meta added; documentation updated. Existing Unity assets/GUIDs, ProjectSettings, packages, game/domain source unchanged. Native compilation, Unity layout, actual store UI actions, persistence I/O, Play Mode and Android NOT RUN. Validate actual styles and native control behavior locally; no claim of fresh native PASS.
+
+## Local walkthrough
+Pull develop, open Management Dashboard. Store: search and filters, add item, use an existing frame/background key, import a new local image, edit price/duration, test negative price and zero nonpermanent days, save, activate, archive, cancel, reopen Unity and verify saved data. Try narrow/medium/wide, compact rail, scroll, light/dark. Inspect actual assets and git status after import. Test missing artwork or malformed local catalog with backup; no deletion of existing data. Artwork: select, Replace, Reset, Undo/Redo, filters, preview. Historical 10.6.2 screenshots only wide. Users remains next after review.

@@ -1,4 +1,4 @@
-> **GitHub collaboration, 2026-12-02:** development uses `develop`; `main` remains stable pending user approval. Authoring candidate 10.6.2 / runtime 10.6. [Responsive shell](93-responsive-dashboard-shell.md) implemented as source candidate; Unity verification pending.
+> **GitHub collaboration, 2026-12-02:** development uses `develop`; `main` remains stable pending user approval. Authoring candidate 10.6.3 / runtime 10.6. [Store management preview](94-store-management-preview.md) implemented as source candidate; Unity verification pending. User screenshots confirm wide 10.6.2 shell and three navigation routes, not all interactions.
 
 > **Continuity update,2026-12-02:** [PROJECT_MEMORY.md](../PROJECT_MEMORY.md) is the mandatory project-memory entry point. It records only agreements, accepted design/assets, standing decisions and recurring reminders. Implementation, evidence, pending work and next steps remain in STATUS and planning files. Linked from AGENTS.md. Documentation-only update; runtime/artwork unchanged.
 
@@ -16,7 +16,7 @@ Updated 2026-12-02 by explicit user instruction. This priority supersedes older 
 
 **Workflow:** inspect -> analyze references -> review visual hierarchy/proportions/type/spacing -> identify duplicates -> reuse approved system -> implement authorized UI -> verify responsive layouts and interaction states -> document -> deliver one reviewed GitHub commit on `develop` for user Git Pull (ZIP only if requested). Avoid unrelated changes, unnecessary refactoring and excessive research.
 
-**Latest authoring candidate:** [10.6.2 responsive Studio shell](93-responsive-dashboard-shell.md). Existing artwork module retained; compact navigation and narrow inspector flow; Store/Users are planned routes only. Native verification NOT RUN. **Previous authoring patch:** [10.6.1 UI Artwork Editor dashboard](91-ui-artwork-editor-dashboard.md). Simple category tabs, responsive thumbnail grid/names, review/replace/reset, legacy/changed filters, collapsed advanced details and safe unique import of chosen external images. Existing shared catalog/Undo/C#/USS behavior retained. Application runtime baseline remains10.6 in the same Downloads Unity project.
+**Latest authoring candidate:** [10.6.3 mock Store](94-store-management-preview.md). Independent local catalog, create/edit/preview, price/duration validation, draft/active/archived demo states, artwork grid polish. Native tests NOT RUN. **Previous candidate:** [10.6.2 responsive Studio shell](93-responsive-dashboard-shell.md). Existing artwork module retained; compact navigation and narrow inspector flow; Store/Users are planned routes only. Native verification NOT RUN. **Previous authoring patch:** [10.6.1 UI Artwork Editor dashboard](91-ui-artwork-editor-dashboard.md). Simple category tabs, responsive thumbnail grid/names, review/replace/reset, legacy/changed filters, collapsed advanced details and safe unique import of chosen external images. Existing shared catalog/Undo/C#/USS behavior retained. Application runtime baseline remains10.6 in the same Downloads Unity project.
 
 **Historical 10.6.1 editor evidence (not a new 10.6.2 run):** PASS20 native dashboard checks +6 native authoring/Undo/restore checks; source API binding.840x640 gives3columns,1280x800 gives6columns; native bounds pass. [Dashboard report](editor-dashboard-10.6.1/dashboard-native-review.json), [source review](editor-dashboard-10.6.1/source-review.json). Game/domain source,330 original images, source fonts, game styles, packages/settings/GUIDs unchanged. Two serialized FontAsset files changed incidentally during native refresh; the source review records this limit. Manual desktop/file-dialog/visual walkthrough and Android NOT RUN.
 
@@ -26,7 +26,7 @@ Updated 2026-12-02 by explicit user instruction. This priority supersedes older 
 
 **NOT RUN:** fresh Android export/install, actual phone touch/keyboard/cutouts, screen reader, device performance, every manual editor-control interaction and every drawer/state across all locale/size combinations. No claim of completed device approval or production services.
 
-**Exact next task (2026-12-02):** local Unity compilation and responsive shell walkthrough at narrow/medium/wide widths, including artwork replacement/Undo/Redo and native dashboard probe. Resolve any issues before implementing Store mock CRUD; Users follows later. Exhaustive reference review and Android follow-up remain separate. No production backend or new artwork.
+**Exact next task (2026-12-02):** local Unity compile and test 10.6.3 Store CRUD, catalog persistence, filtering, responsive forms, artwork Replace/Undo/Redo; fix user findings before Users mock module. No real backend or new artwork.
 
 
 ## Historical delivery log

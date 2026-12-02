@@ -4,6 +4,10 @@ Read `PROJECT_MEMORY.md`, `planning/STATUS.md`, and relevant visual references u
 
 Analyze -> inspect memory/references -> research current official sources and compare compatible approaches -> plan -> design -> implement authorized scope -> review diff and regression risks -> test what is actually available -> document -> commit/deliver. Prefer stable APIs compatible with Unity 6000.3.29f1, not newer engine requirements or unnecessary packages. For design/research-only requests, stop before implementation. Record durable decisions in PROJECT_MEMORY, progress/evidence in planning. See [dashboard planning audit](planning/92-management-dashboard-research.md). Older local/ZIP and next-task statements below are historical where superseded.
 
+# Latest authoring candidate — 10.6.3 mock Store (2026-12-02)
+
+Read `planning/94-store-management-preview.md`. Store is editor-only, independent of shared artwork and player state; local JSON under Library. User screenshots of 10.6.2 show wide Artwork and navigation, not exhaustive testing. Polish compact artwork grid and menu; Users remains planned. No runtime changes, production transactions or SDK. Native compilation and tests NOT RUN for 10.6.3.
+
 # Latest authoring candidate — 10.6.2 responsive Studio shell (2026-12-02)
 
 Read `planning/93-responsive-dashboard-shell.md`. Existing artwork editor gains one responsive Studio shell, navigation, compact rail, and narrow single-pane details. Store/Users routes explicitly planned-only. Keep old menu and artwork behavior. Source candidate; native compile/visual/runtime tests NOT RUN. Do not use historical 10.6.1 evidence as current proof. User continues from `develop`; no runtime changes.
