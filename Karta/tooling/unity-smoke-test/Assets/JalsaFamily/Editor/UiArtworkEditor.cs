@@ -29,6 +29,16 @@ namespace Jalsa.Family.Editor
         private readonly Dictionary<string,Button> tabs = new Dictionary<string,Button>();
         private static readonly string[] Categories = {"All","Home","Rooms","Profiles","Icons","Buttons","Cards","Other"};
         private ListView grid;
+        private enum StudioPage { Artwork, Store, Users }
+        private enum StudioLayout { Top, Rail, Expanded }
+        [SerializeField] private StudioPage studioPage;
+        [SerializeField] private bool compactMenu;
+        private StudioLayout studioLayout;
+        private bool detailOpen;
+        private VisualElement studioNav, artworkPage, modulePage, artworkChrome;
+        private Button menuToggle, backToArtwork;
+        private Label moduleTitle, moduleDescription;
+        private readonly Dictionary<StudioPage,Button> navigation = new Dictionary<StudioPage,Button>();
         private VisualElement browser, inspector, emptyState;
         private Label counter, noticeLabel;
         private ToolbarSearchField searchField;
@@ -44,8 +54,15 @@ namespace Jalsa.Family.Editor
         [MenuItem("Jalsa Family/UI Artwork Editor")]
         public static void Open()
         {
-            var window = GetWindow<UiArtworkEditor>("UI Artwork Editor");
-            window.minSize = new Vector2(820, 500); window.Show();
+            var window = GetWindow<UiArtworkEditor>("Karta Studio");
+            window.minSize = new Vector2(480, 360); window.studioPage=StudioPage.Artwork; window.Show();
+            window.SetStudioPage(StudioPage.Artwork);
+        }
+        [MenuItem("Jalsa Family/Management Dashboard")]
+        public static void OpenStudio()
+        {
+            var window=GetWindow<UiArtworkEditor>("Karta Studio");
+            window.minSize=new Vector2(480,360);window.Show();
         }
         private void OnEnable()
         {
@@ -58,6 +75,7 @@ namespace Jalsa.Family.Editor
             Undo.undoRedoPerformed -= OnUndoRedo;
             EditorApplication.projectChanged -= OnProjectChanged;
             projectRefresh?.Pause();
+            rootVisualElement.UnregisterCallback<GeometryChangedEvent>(OnStudioGeometry);
         }
         private void OnProjectChanged()
         {
@@ -101,41 +119,43 @@ namespace Jalsa.Family.Editor
         }
         public void CreateGUI()
         {
-            minSize=new Vector2(820,500);
-            var root=rootVisualElement;root.Clear();root.AddToClassList("artwork-dashboard");
+            minSize=new Vector2(480,360);
+            var root=rootVisualElement;
+            root.UnregisterCallback<GeometryChangedEvent>(OnStudioGeometry);
+            projectRefresh?.Pause();
+            root.Clear();root.AddToClassList("artwork-dashboard");
             root.EnableInClassList("light",!EditorGUIUtility.isProSkin);
             var sheet=AssetDatabase.LoadAssetAtPath<StyleSheet>(Root+"/Editor/UiArtworkEditor.uss");
             if(sheet!=null&&!root.styleSheets.Contains(sheet))root.styleSheets.Add(sheet);
             catalog=AssetDatabase.LoadAssetAtPath<UiArtworkCatalog>(CatalogPath);
-            var heading=new VisualElement();heading.AddToClassList("dashboard-heading");root.Add(heading);
+            BuildStudioShell(root);
+            artworkChrome=new VisualElement();artworkChrome.AddToClassList("artwork-chrome");artworkPage.Add(artworkChrome);
+            var heading=new VisualElement();heading.AddToClassList("dashboard-heading");artworkChrome.Add(heading);
             var title=new VisualElement();title.style.flexGrow=1;
             title.Add(new Label("UI Artwork"){name="dashboard-title"});
             var hint=new Label("Choose an image. Replace it everywhere.");hint.AddToClassList("dashboard-hint");title.Add(hint);heading.Add(title);
             heading.Add(ToolButton("Refresh assets",()=>{catalog=EnsureCatalog();usages.Clear();RefreshDashboard();SetNotice("Assets refreshed. Your replacements are retained.");},"refresh-artwork"));
             heading.Add(ToolButton("Save / Apply",()=>Apply(true),"apply-artwork"));
-            if(catalog==null)
-            {
-                root.Add(new HelpBox("Scan the project to create its shared artwork catalog.",HelpBoxMessageType.Info));return;
-            }
-            var filters=new VisualElement();filters.AddToClassList("dashboard-filters");root.Add(filters);
+            var filters=new VisualElement();filters.AddToClassList("dashboard-filters");artworkChrome.Add(filters);
             searchField=new ToolbarSearchField{name="artwork-search",value=search};searchField.style.flexGrow=1;
             searchField.RegisterValueChangedCallback(e=>{search=e.newValue;RefreshGrid();});filters.Add(searchField);
             changedToggle=new Toggle("Changed only"){name="changed-filter",value=onlyReplaced};
             changedToggle.RegisterValueChangedCallback(e=>{onlyReplaced=e.newValue;RefreshGrid();});filters.Add(changedToggle);
             legacyToggle=new Toggle("Show legacy"){name="legacy-filter",value=showLegacy};
             legacyToggle.RegisterValueChangedCallback(e=>{showLegacy=e.newValue;RefreshGrid();});filters.Add(legacyToggle);
-            var categories=new VisualElement();categories.AddToClassList("dashboard-tabs");root.Add(categories);tabs.Clear();
+            var categories=new VisualElement();categories.AddToClassList("dashboard-tabs");artworkChrome.Add(categories);tabs.Clear();
             foreach(string group in Categories)
             {
                 string key=group;var tab=new Button(()=>{category=key;RefreshGrid();}){name="category-"+key};
                 tab.AddToClassList("dashboard-tab");tabs[key]=tab;categories.Add(tab);
             }
-            var body=new VisualElement();body.AddToClassList("dashboard-body");root.Add(body);
+            var body=new VisualElement();body.AddToClassList("dashboard-body");artworkPage.Add(body);
             browser=new VisualElement{name="artwork-browser"};browser.AddToClassList("artwork-browser");body.Add(browser);
             grid=new ListView(rows,194,MakeRow,BindRow){name="artwork-grid",selectionType=SelectionType.None,reorderable=false};
             grid.virtualizationMethod=CollectionVirtualizationMethod.FixedHeight;grid.AddToClassList("artwork-grid");browser.Add(grid);
             grid.RegisterCallback<GeometryChangedEvent>(e=>
             {
+                if(e.newRect.width<=0||grid.style.display.value==DisplayStyle.None)return;
                 int next=Mathf.Clamp(Mathf.FloorToInt(e.newRect.width/156f),1,8);
                 if(next==columns)return;columns=next;RefreshRows();
             });
@@ -143,11 +163,11 @@ namespace Jalsa.Family.Editor
             emptyState.Add(new Label("No artwork found"));emptyState.Add(new Label("Try another category or clear the search."));
             emptyState.Add(ToolButton("Clear filters",()=>{search="";category="All";onlyReplaced=false;showLegacy=false;searchField.SetValueWithoutNotify("");changedToggle.SetValueWithoutNotify(false);legacyToggle.SetValueWithoutNotify(false);RefreshGrid();},"clear-artwork-filters"));browser.Add(emptyState);
             inspector=new ScrollView(ScrollViewMode.Vertical){name="artwork-inspector"};inspector.AddToClassList("artwork-inspector");body.Add(inspector);
-            var footer=new VisualElement();footer.AddToClassList("dashboard-footer");root.Add(footer);
+            var footer=new VisualElement();footer.AddToClassList("dashboard-footer");artworkPage.Add(footer);
             counter=new Label();counter.AddToClassList("dashboard-hint");footer.Add(counter);
             footer.Add(new Label("Unity Undo / Redo: Ctrl+Z / Ctrl+Y"));
-            noticeLabel=new Label(notice){name="artwork-notice"};noticeLabel.AddToClassList("dashboard-notice");root.Add(noticeLabel);
-            var preview=new Foldout{text="Preview in the game",value=false};preview.AddToClassList("dashboard-scene-preview");root.Add(preview);
+            noticeLabel=new Label(notice){name="artwork-notice"};noticeLabel.AddToClassList("dashboard-notice");artworkPage.Add(noticeLabel);
+            var preview=new Foldout{text="Preview in the game",value=false};preview.AddToClassList("dashboard-scene-preview");artworkPage.Add(preview);
             var previewRow=new VisualElement();previewRow.AddToClassList("dashboard-preview-row");preview.Add(previewRow);
             var routeField=new EnumField(previewRoute);routeField.RegisterValueChangedCallback(e=>previewRoute=(UiRoute)e.newValue);previewRow.Add(routeField);
             var languageField=new EnumField(previewLanguage);languageField.RegisterValueChangedCallback(e=>previewLanguage=(UiLanguage)e.newValue);previewRow.Add(languageField);
@@ -157,6 +177,97 @@ namespace Jalsa.Family.Editor
                 {app.SetLanguage(previewLanguage);app.Show(previewRoute);}
             },"preview-artwork-screen"));
             RefreshDashboard();
+            root.RegisterCallback<GeometryChangedEvent>(OnStudioGeometry);
+            UpdateStudioLayout(position.width);
+            SetStudioPage(studioPage);
+        }
+
+        private void BuildStudioShell(VisualElement root)
+        {
+            var header=new VisualElement();header.AddToClassList("studio-header");root.Add(header);
+            var brand=new Label("Karta Studio");brand.AddToClassList("studio-brand");header.Add(brand);
+            var tag=new Label("Editor preview");tag.AddToClassList("studio-tag");header.Add(tag);
+            menuToggle=ToolButton("Compact menu",()=>{compactMenu=!compactMenu;UpdateStudioLayout(root.layout.width);},"studio-menu-toggle");
+            header.Add(menuToggle);
+            var workspace=new VisualElement();workspace.AddToClassList("studio-workspace");root.Add(workspace);
+            studioNav=new VisualElement{name="studio-navigation"};studioNav.AddToClassList("studio-navigation");workspace.Add(studioNav);
+            navigation.Clear();
+            AddStudioNav(StudioPage.Artwork,"image");
+            AddStudioNav(StudioPage.Store,"layout-grid");
+            AddStudioNav(StudioPage.Users,"users");
+            var content=new VisualElement();content.AddToClassList("studio-content");workspace.Add(content);
+            artworkPage=new VisualElement{name="studio-artwork"};artworkPage.AddToClassList("studio-page");content.Add(artworkPage);
+            modulePage=new VisualElement{name="studio-module-preview"};modulePage.AddToClassList("studio-page");modulePage.AddToClassList("studio-module-preview");content.Add(modulePage);
+            moduleTitle=new Label();moduleTitle.AddToClassList("studio-module-title");modulePage.Add(moduleTitle);
+            moduleDescription=new Label();moduleDescription.AddToClassList("studio-module-description");modulePage.Add(moduleDescription);
+            modulePage.Add(ToolButton("Back to Artwork",()=>SetStudioPage(StudioPage.Artwork),"studio-module-back"));
+        }
+        private void AddStudioNav(StudioPage page,string glyph)
+        {
+            var button=new Button(()=>SetStudioPage(page)){name="studio-nav-"+page,tooltip=page.ToString()};
+            button.AddToClassList("studio-nav-button");
+            var asset=AssetDatabase.LoadMainAssetAtPath(ResourcesRoot+"/JalsaLucide/"+glyph+".svg");
+            if(asset is VectorImage||asset is Texture2D)
+                button.Add(ArtworkImage(asset,"studio-nav-icon"));
+            else button.AddToClassList("studio-nav-no-icon");
+            var label=new Label(page.ToString()){pickingMode=PickingMode.Ignore};label.AddToClassList("studio-nav-label");button.Add(label);
+            navigation.Add(page,button);studioNav.Add(button);
+        }
+        private void OnStudioGeometry(GeometryChangedEvent evt)
+        {
+            if(evt.newRect.width>0&&Math.Abs(evt.newRect.width-evt.oldRect.width)>.5f)
+                UpdateStudioLayout(evt.newRect.width);
+        }
+        private static StudioLayout LayoutFor(float width,bool compact)
+        {
+            if(width<900)return StudioLayout.Top;
+            return width<1200||compact?StudioLayout.Rail:StudioLayout.Expanded;
+        }
+        private void UpdateStudioLayout(float width)
+        {
+            if(studioNav==null||float.IsNaN(width)||width<=0)return;
+            var next=LayoutFor(width,compactMenu);
+            studioLayout=next;
+            var root=rootVisualElement;
+            root.EnableInClassList("studio-top",next==StudioLayout.Top);
+            root.EnableInClassList("studio-rail",next==StudioLayout.Rail);
+            root.EnableInClassList("studio-expanded",next==StudioLayout.Expanded);
+            root.EnableInClassList("studio-small",width<600);
+            menuToggle.style.display=width>=1200?DisplayStyle.Flex:DisplayStyle.None;
+            menuToggle.text=compactMenu?"Expand menu":"Compact menu";
+            ApplyArtworkLayout();
+        }
+        private void SetStudioPage(StudioPage page)
+        {
+            studioPage=page;
+            if(artworkPage==null||modulePage==null)return;
+            bool isArt=page==StudioPage.Artwork;
+            artworkPage.style.display=isArt?DisplayStyle.Flex:DisplayStyle.None;
+            modulePage.style.display=isArt?DisplayStyle.None:DisplayStyle.Flex;
+            foreach(var pair in navigation)pair.Value.EnableInClassList("selected",pair.Key==page);
+            if(!isArt)
+            {
+                moduleTitle.text=page.ToString();
+                moduleDescription.text=page==StudioPage.Store
+                    ?"Store management — planned module. No items, prices or inventory are changed here yet."
+                    :"User management — planned module. No account, balance or moderation action is connected.";
+            }
+            ApplyArtworkLayout();
+        }
+        private void ApplyArtworkLayout()
+        {
+            if(browser==null||inspector==null||artworkChrome==null)return;
+            bool narrow=studioLayout==StudioLayout.Top;
+            bool detail=narrow&&detailOpen;
+            rootVisualElement.EnableInClassList("studio-detail",detail);
+            browser.style.display=detail?DisplayStyle.None:DisplayStyle.Flex;
+            inspector.style.display=!narrow||detail?DisplayStyle.Flex:DisplayStyle.None;
+            if(backToArtwork!=null)backToArtwork.style.display=narrow?DisplayStyle.Flex:DisplayStyle.None;
+        }
+        private void CloseArtworkDetail()
+        {
+            detailOpen=false;ApplyArtworkLayout();
+            searchField?.Focus();
         }
         private static Button ToolButton(string text,Action action,string name)
         {var button=new Button(action){text=text,name=name};button.AddToClassList("dashboard-button");return button;}
@@ -183,8 +294,14 @@ namespace Jalsa.Family.Editor
         }
         private void RefreshGrid()
         {
-            if(grid==null||catalog==null)return;
+            if(grid==null)return;
             filtered.Clear();
+            if(catalog==null)
+            {
+                emptyState.style.display=DisplayStyle.Flex;grid.style.display=DisplayStyle.None;
+                counter.text="No artwork catalog";SetNotice("Refresh assets to create the shared artwork catalog.");
+                RefreshRows();return;
+            }
             foreach(var entry in catalog.Entries)
             {
                 if(!showLegacy&&IsLegacy(entry.Key))continue;
@@ -230,15 +347,23 @@ namespace Jalsa.Family.Editor
             else if(asset is VectorImage vector)image.vectorImage=vector;
             return image;
         }
-        private void Select(string key){selectedKey=key;grid?.RefreshItems();ShowDetails();}
+        private void Select(string key)
+        {
+            selectedKey=key;detailOpen=studioLayout==StudioLayout.Top;
+            grid?.RefreshItems();ShowDetails();ApplyArtworkLayout();
+            if(detailOpen)backToArtwork?.Focus();
+        }
         private void ShowDetails()
         {
             if(inspector==null)return;inspector.Clear();
+            backToArtwork=ToolButton("Back to artwork",CloseArtworkDetail,"artwork-detail-back");
+            backToArtwork.AddToClassList("studio-detail-back");inspector.Add(backToArtwork);
+            backToArtwork.style.display=studioLayout==StudioLayout.Top?DisplayStyle.Flex:DisplayStyle.None;
             var entry=catalog?.Entries.Find(e=>e.Key==selectedKey);
             if(entry==null)
             {
                 var title=new Label("Choose an image");title.AddToClassList("inspector-title");inspector.Add(title);
-                inspector.Add(new Label("Click a thumbnail to review it or replace its shared artwork."));return;
+                var prompt=new Label("Click a thumbnail to review it or replace its shared artwork.");prompt.AddToClassList("inspector-note");inspector.Add(prompt);return;
             }
             var name=new Label(FriendlyName(entry.Key)){name="selected-artwork-name"};name.AddToClassList("inspector-title");inspector.Add(name);
             var key=new Label(entry.Key);key.AddToClassList("inspector-key");inspector.Add(key);
@@ -372,7 +497,8 @@ namespace Jalsa.Family.Editor
             if(window.dashboardReviewRunning)return;
             RunNativeReview();window.dashboardReviewRunning=true;
             var report=new DashboardReport();
-            string output=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/editor-dashboard-10.6.1/dashboard-native-review.json"));
+            string output=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/editor-dashboard-10.6.2/dashboard-native-review.json"));
+            Directory.CreateDirectory(Path.GetDirectoryName(output));
             System.Collections.IEnumerator routine=window.ReviewDashboard(report);double next=0;EditorApplication.CallbackFunction tick=null;
             void Save(){File.WriteAllText(output,JsonUtility.ToJson(report,true));}
             tick=()=>
@@ -402,12 +528,14 @@ namespace Jalsa.Family.Editor
             Undo.IncrementCurrentGroup();int reviewUndoGroup=Undo.GetCurrentGroup();
             string priorSearch=search,priorCategory=category,priorKey=selectedKey;
             bool priorLegacy=showLegacy,priorChanged=onlyReplaced;Rect bounds=position;
+            var priorPage=studioPage;bool priorCompact=compactMenu,priorDetail=detailOpen;
             var entry=catalog.Entries.Find(e=>e.Key=="JalsaReferenceV2/Icons/Trophy");Object priorReplacement=entry.Replacement;
             var imported=new List<string>();string folder=Root+"/ArtworkOverrides";bool folderExisted=AssetDatabase.IsValidFolder(folder);
             string source=Path.GetFullPath("Temp/jalsa-artwork-dashboard-probe.png");
             try
             {
-                search="";category="All";showLegacy=false;onlyReplaced=false;CreateGUI();Show();Focus();
+                search="";category="All";showLegacy=false;onlyReplaced=false;
+                studioPage=StudioPage.Artwork;compactMenu=false;detailOpen=false;CreateGUI();Show();Focus();
                 position=new Rect(bounds.x,bounds.y,1040,720);for(int i=0;i<4;i++)yield return null;
                 DashboardCheck(report,rootVisualElement.panel!=null&&grid!=null&&tabs.Count==8,"native dashboard grid, category tabs and detail panel constructed");
                 DashboardCheck(report,filtered.Count>0&&filtered.All(e=>!IsLegacy(e.Key)),"default browser preserves but hides archived artwork");
@@ -447,11 +575,29 @@ namespace Jalsa.Family.Editor
                 var second=ImportReplacement(source,false);if(second!=null)imported.Add(AssetDatabase.GetAssetPath(second));
                 DashboardCheck(report,first is Texture2D&&second is Texture2D&&imported.Count==2&&imported[0]!=imported[1]&&imported.All(x=>x.StartsWith(folder+"/",StringComparison.Ordinal)),"external replacement imports use distinct files and preserve originals");
                 searchField.value="";onlyReplaced=false;changedToggle.SetValueWithoutNotify(false);RefreshGrid();
-                position=new Rect(bounds.x,bounds.y,840,640);for(int i=0;i<4;i++)yield return null;
+                DashboardCheck(report,LayoutFor(599,false)==StudioLayout.Top&&LayoutFor(900,false)==StudioLayout.Rail&&LayoutFor(1200,false)==StudioLayout.Expanded&&LayoutFor(1280,true)==StudioLayout.Rail,"responsive mode boundaries and manual compact override");
+                Press("studio-nav-Store");
+                DashboardCheck(report,studioPage==StudioPage.Store&&modulePage.style.display.value==DisplayStyle.Flex&&artworkPage.style.display.value==DisplayStyle.None,"Store route is a separate planned module");
+                Press("studio-nav-Users");
+                DashboardCheck(report,studioPage==StudioPage.Users&&moduleTitle.text=="Users","Users route is a separate planned module");
+                Press("studio-module-back");
+                DashboardCheck(report,studioPage==StudioPage.Artwork&&selectedKey==entry.Key&&searchField.value=="","return to Artwork preserves selected key and filters");
+                position=new Rect(bounds.x,bounds.y,600,500);for(int i=0;i<4;i++)yield return null;
+                DashboardCheck(report,studioLayout==StudioLayout.Top&&inspector.style.display.value==DisplayStyle.None,"narrow shell uses top navigation and a full-width browser");
                 int narrow=columns;RecordDashboardLayout(report);
+                searchField.value="Trophy";for(int i=0;i<3;i++)yield return null;
+                Press("artwork-tile-"+entry.Key);yield return null;
+                DashboardCheck(report,detailOpen&&browser.style.display.value==DisplayStyle.None&&inspector.style.display.value==DisplayStyle.Flex,"narrow selection opens the dedicated inspector");
+                Press("artwork-detail-back");yield return null;
+                DashboardCheck(report,!detailOpen&&browser.style.display.value==DisplayStyle.Flex&&searchField.value=="Trophy","back preserves the artwork filter");
+                searchField.value="";
+                position=new Rect(bounds.x,bounds.y,840,640);for(int i=0;i<4;i++)yield return null;RecordDashboardLayout(report);
                 position=new Rect(bounds.x,bounds.y,1280,800);for(int i=0;i<4;i++)yield return null;
                 int wide=columns;RecordDashboardLayout(report);
-                DashboardCheck(report,wide>narrow,"native dashboard adds grid columns at wider window sizes");
+                DashboardCheck(report,studioLayout==StudioLayout.Expanded&&wide>narrow,"wide dashboard restores the side inspector and adds columns relative to 600 units");
+                Press("studio-menu-toggle");yield return null;
+                DashboardCheck(report,studioLayout==StudioLayout.Rail&&compactMenu,"manual compact menu collapses the wide sidebar");
+                Press("studio-menu-toggle");
             }
             finally
             {
@@ -466,6 +612,7 @@ namespace Jalsa.Family.Editor
                 if(!folderExisted&&Directory.Exists(folder)&&!Directory.EnumerateFileSystemEntries(folder).Any())AssetDatabase.DeleteAsset(folder);
                 if(File.Exists(source))File.Delete(source);
                 search=priorSearch;category=priorCategory;selectedKey=priorKey;showLegacy=priorLegacy;onlyReplaced=priorChanged;
+                studioPage=priorPage;compactMenu=priorCompact;detailOpen=priorDetail;
                 position=bounds;CreateGUI();
                 DashboardCheck(report,catalog.Entries.Find(e=>e.Key==entry.Key).Replacement==priorReplacement,"dashboard review restores prior artwork and editor filters");
             }
@@ -514,8 +661,8 @@ namespace Jalsa.Family.Editor
                 string actual=AssetDatabase.GetAssetPath(UiArtwork.Load<Texture2D>(icon.Key));
                 string expected=oldIcon!=null?AssetDatabase.GetAssetPath(oldIcon):icon.AssetPath;
                 checks.Add((actual==expected?"PASS: ":"FAIL: ")+"review restores persistent production artwork (actual="+actual+", expected="+expected+")");
-                string path=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/ui-artwork-editor-native-review.txt"));
-                File.WriteAllLines(path,checks);Debug.Log("JALSA_ARTWORK_EDITOR_REVIEW: "+string.Join("; ",checks));
+                string path=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../planning/editor-dashboard-10.6.2/artwork-native-review.txt"));
+                Directory.CreateDirectory(Path.GetDirectoryName(path));File.WriteAllLines(path,checks);Debug.Log("JALSA_ARTWORK_EDITOR_REVIEW: "+string.Join("; ",checks));
             }
         }
     }

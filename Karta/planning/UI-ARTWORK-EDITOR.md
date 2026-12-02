@@ -1,6 +1,13 @@
 # UI Artwork Editor
 
-Open the existing Unity project, then **Jalsa Family > UI Artwork Editor**.
+Open the existing Unity project, then **Jalsa Family > Management Dashboard** (Karta Studio). The existing **Jalsa Family > UI Artwork Editor** menu still opens the same window directly on Artwork.
+
+## Navigation and responsive layout (10.6.2 candidate)
+
+- Artwork is the working module; Store and Users are clearly labelled planned routes, not connected management tools.
+- Below 900 logical units, navigation moves to the top and selecting an image opens a dedicated scrollable inspector. Use **Back to artwork** to return to the grid without clearing the filter.
+- From 900–1199 units the sidebar is compact; at 1200+ it expands and can be manually collapsed. The existing side-by-side inspector is retained in these modes.
+- The floating window minimum is 480 x 360; actual usable bounds, docked layout and keyboard behavior need local Unity verification. These are proposed thresholds, not certified dimensions.
 
 ## Browse visually
 
