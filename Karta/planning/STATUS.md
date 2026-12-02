@@ -173,3 +173,5 @@ Historical next task (superseded by current handoff above): user visual review o
 التاريخ السابق محفوظ في [الأرشيف](STATUS-history-before-home-v2.md) و[L01](34-ronda-foundation-and-card-reuse.md). الأرقام السابقة تاريخية؛ الدليل التاريخي134لقطة/134فحص واجهة و54مجموعة منطق، والبحث التقني مستقل عنهما.
 
 
+
+Screenshot review agreement2026-12-02: each visual/integration handoff to ChatGPT includes actual current Unity screenshots and review notes; recorded in AGENTS/PROJECT_MEMORY/CODEX_HANDOFF. Documentation-only update; no new rendering or runtime tests.

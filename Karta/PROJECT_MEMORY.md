@@ -21,6 +21,8 @@ Do not put task names, progress reports, test counts, pending work, roadmaps or 
 
 - Original Full Profile art ownership (2026-12-02,107): Codex owns original image generation, transparent preparation/import and technical checks; ChatGPT owns UX/construction/specifications and visual review. Room artistic quality/palette is a reference only. User rejects102/103 visuals,104/105 decorative reuse and ChatGPT atlas/landscape generation attempts. New profile-specific art must be original, independent transparent layers with live labels; preserve existing Room/Mini resources. This supersedes earlier frontend-only artwork ownership for this scope.
 
+- Screenshot handoff rule (2026-12-02): every meaningful visual/integration delivery to ChatGPT must include linked actual Unity screenshots of the changed result, capture context (screen/state, size and locale where relevant), what changed, and focused questions for corrections. Commit captures with CODEX_HANDOFF so frontend can inspect them through GitHub. Never substitute generated concepts or old captures for actual current rendering; explicitly mark any unavailable screenshot evidence.
+
 ## User decisions that must carry forward
 
 | Decision | Standing requirement |

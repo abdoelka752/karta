@@ -1,3 +1,7 @@
+# Screenshot evidence for ChatGPT review - 2026-12-02
+
+Every meaningful visual/integration handoff must link actual current Unity screenshots, with relevant state/viewport/locale and concise change notes and requested corrections. Commit screenshots alongside CODEX_HANDOFF. Generated art previews are supplemental; they do not prove final interface rendering. Mark unavailable evidence honestly. See PROJECT_MEMORY.md for the standing user agreement.
+
 # Current engineering checkpoint ? Full Profile (2026-12-02)
 
 User explicitly authorizes technical frontend integration, compatibility/logic fixes, native testing/screenshots, stage commits/pushes and reviewed develop integration without repeated approval. Preserve ChatGPT design/art ownership. Read [report103](planning/103-full-profile-integration.md) and latest [CODEX_HANDOFF](planning/ai-collaboration/CODEX_HANDOFF.md): FP-102 integrated self/contact profile with guarded local actions and native fixes; PASS78profile/155checks plus349app/325checks. Actual Android/device remains untested; no production services or Studio resumption. Fetch/read CHATGPT_HANDOFF at each new task. Older profile implementation-wait notes are superseded for supplied authorized frontend integration.

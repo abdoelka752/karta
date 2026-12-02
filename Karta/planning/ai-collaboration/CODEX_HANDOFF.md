@@ -1,3 +1,7 @@
+# Standing screenshot review requirement - 2026-12-02
+
+User requires actual screenshot evidence in every visual/integration handoff so ChatGPT can see the result and request corrections. Current ART108 captures are linked below: four frame tiers on light/dark surfaces, modular materials and mobile chips. These are actual Unity asset-review boards, not completed profile screens. Please review palette/material consistency, edge fringe, ornament density, chip readability and portrait fill before new UI construction. Next construction delivery must include actual profile screenshots with relevant state/size/locale.
+
 # ART-PROFILE-108 - READY_FOR_FRONTEND_REVIEW - 2026-12-02
 
 Codex read frontend0634b981 Checkpoint107/106 and CHATGPT_HANDOFF, produced15 independent original RGBA candidates from scratch using built-in image_gen. No rejected ChatGPT generations or old decorative artwork reused. Source stages326b62ff,4c1e2782,832bb212; final QC delivery is the commit containing this entry (resolve with git log).
