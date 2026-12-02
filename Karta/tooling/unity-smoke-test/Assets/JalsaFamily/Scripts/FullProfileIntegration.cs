@@ -33,8 +33,7 @@ namespace Jalsa.Family.UI
             var details=self?social.SelfProfile:contact?.Profile;
             if(details==null)
             {
-                var panel=Box("panel");panel.Add(Label(FpTr("Profile unavailable","Profil indisponible","????????? ??? ????"),"social-note"));
-                panel.Add(Button(L("back"),()=>Show(fullProfileReturn),"secondary","fp-back"));app.Add(panel);return;
+                app.Add(BuildUnavailableFullProfileFrontend(()=>Show(fullProfileReturn)));return;
             }
             if(fullProfileStatePerson!=id){fullProfileStatePerson=id;fullProfileState=new FullProfileViewState();}
             var room=social.Rooms.Find(item=>item.Owner==id&&(id!="P1"||social.HasOwnRoom));
@@ -79,8 +78,8 @@ namespace Jalsa.Family.UI
         {
             if(CurrentRoute!=UiRoute.FullProfile)return;
             var sheet=Sheet("profile");
-            var name=new TextField(FpTr("Display name","Nom affich?","??????")){name="fp-edit-name",maxLength=40,value=social.SelfProfile.DisplayName??""};
-            var bio=new TextField(FpTr("Bio","Bio","????")){name="fp-edit-bio",maxLength=300,multiline=true,value=social.SelfProfile.Bio??""};
+            var name=new TextField(FpTr("Display name","Nom affiché","الاسم")){name="fp-edit-name",maxLength=40,value=social.SelfProfile.DisplayName??""};
+            var bio=new TextField(FpTr("Bio","Bio","نبذة")){name="fp-edit-bio",maxLength=300,multiline=true,value=social.SelfProfile.Bio??""};
             BindInputDirection(name);BindInputDirection(bio);sheet.Add(name);sheet.Add(bio);
             sheet.Add(ActionButton("save",()=>
             {

@@ -49,37 +49,44 @@ namespace Jalsa.Family.UI
                 actions.IsSelf?FpTr("Edit profile","Modifier le profil","تعديل البروفايل"):FpTr("More","Plus","المزيد"),"fp-more"));
             if(blocked)
             {
-                root.Add(Label(FpTr("This profile is blocked.","Ce profil est bloqué.","هاد البروفايل محظور."),"fp-blocked"));
+                var empty=Box("fp-empty");empty.Add(FpLucide("ban",42,new Color32(118,99,129,255)));
+                empty.Add(Label(FpTr("This profile is blocked.","Ce profil est bloqué.","هاد البروفايل محظور."),"fp-empty-title"));root.Add(empty);
                 return root;
             }
             var scroll=new ScrollView(ScrollViewMode.Vertical){name="fp-scroll",horizontalScrollerVisibility=ScrollerVisibility.Hidden,verticalScrollerVisibility=ScrollerVisibility.Hidden};
             scroll.AddToClassList("fp-scroll");
             scroll.touchScrollBehavior=ScrollView.TouchScrollBehavior.Clamped;
             root.Add(scroll);
-            var gallery=Box("fp-gallery");gallery.name="fp-gallery";scroll.Add(gallery);
-            var tex=FpPhoto(details);
-            if(tex!=null)
+            // One stage, one portrait. Existing circular demo avatars are not gallery photos.
+            // Use the very same tier art as the accepted room Mini Profile.
+            var identity=Box("fp-identity");scroll.Add(identity);
+            var line=Box("fp-identity-line");identity.Add(line);
+            var gallery=Box("fp-gallery");gallery.name="fp-gallery";line.Add(gallery);
+            int tier=ProfileArtTier(details?.Level);
+            if(tier>1)
             {
-                var cover=new Image{image=tex,scaleMode=ScaleMode.ScaleAndCrop,pickingMode=PickingMode.Ignore};
-                cover.AddToClassList("fp-cover");gallery.Add(cover);
+                gallery.Add(FpTexture("JalsaProfileArt/tier"+tier+"-header-v2","fp-stage-material",true));
+                gallery.Add(FpTexture("JalsaProfileArt/tier"+tier+"-edge-left-v2","fp-edge fp-edge-left",true));
+                gallery.Add(FpTexture("JalsaProfileArt/tier"+tier+"-edge-right-v2","fp-edge fp-edge-right",true));
             }
             else
             {
-                var fallback=Box("fp-fallback");fallback.Add(FpPortrait(details,92,140));
-                fallback.Add(Label(FpTr("No photo yet","Aucune photo","ما كايناش صورة"),"fp-muted"));gallery.Add(fallback);
+                gallery.Add(FpTexture("JalsaProfileArt/tier1-background","fp-stage-material fp-stage-neutral",true));
             }
-            if(actions.IsSelf&&actions.AddPhoto!=null)gallery.Add(FpAction(FpTr("Add photo","Ajouter une photo","زيد صورة"),actions.AddPhoto,"fp-add","fp-add-photo"));
-            var identity=Box("fp-identity");scroll.Add(identity);
-            var line=Box("fp-identity-line");identity.Add(line);
-            line.Add(FpPortrait(details,58,88));
+            gallery.Add(FpPortrait(details,64,144));
+            if(actions.IsSelf&&actions.AddPhoto!=null)
+                gallery.Add(FpAction(FpTr("Add photo","Ajouter une photo","زيد صورة"),actions.AddPhoto,"fp-add","fp-add-photo"));
             var copy=Box("fp-copy");line.Add(copy);copy.Add(Label(name,"fp-name"));
             if(!string.IsNullOrEmpty(person))
             {
-                var id=Button("ID: "+person,()=>GUIUtility.systemCopyBuffer=person,"fp-id","fp-copy-id");
-                id.languageDirection=LanguageDirection.LTR;copy.Add(id);
+                var id=Button("",()=>GUIUtility.systemCopyBuffer=person,"fp-id","fp-copy-id");
+                id.tooltip=FpTr("Copy ID","Copier l'identifiant","نسخ المعرّف");
+                id.languageDirection=LanguageDirection.LTR;
+                var idText=Label("ID: "+person,"fp-id-text");idText.languageDirection=LanguageDirection.LTR;
+                id.Add(idText);id.Add(MiniSocialIcon("copy",14,new Color32(119,124,139,255)));copy.Add(id);
             }
             if(!actions.IsSelf&&(actions.IsFriend||actions.IsFollowing))
-                copy.Add(Label(actions.IsFriend?FpTr("Friends","Amis","أصدقاء"):FpTr("Following","Abonné","متابَع"),"fp-muted"));
+                copy.Add(Label(actions.IsFriend?FpTr("Friends","Amis","أصدقاء"):FpTr("Following","Abonné","متابَع"),"fp-relation"));
             var chips=Box("fp-chips");identity.Add(chips);
             chips.Add(FpMetric("heart",details?.RelationshipCount,"relationships",L("miniProfileRelationships")));
             chips.Add(FpMetric("gift",details?.GiftCount,"gifts",L("miniProfileGifts")));
@@ -106,8 +113,8 @@ namespace Jalsa.Family.UI
                 if(index==0)
                 {
                     if(!string.IsNullOrWhiteSpace(actions.RoomTitle)&&actions.OpenRoom!=null)
-                        section.Add(FpAction(actions.RoomTitle,actions.OpenRoom,"fp-room","fp-open-room"));
-                    var card=Box("fp-paper");card.Add(Label(FpTr("About","À propos","نبذة"),"fp-heading"));
+                        section.Add(FpRoom(actions.RoomTitle,actions.OpenRoom));
+                    var card=Box("fp-paper");card.Add(FpSectionHeading(FpTr("About","À propos","نبذة"),"user-round"));
                     card.Add(Label(string.IsNullOrWhiteSpace(details?.Bio)?FpTr("No bio provided","Aucune bio renseignée","ما كايناش نبذة"):details.Bio,"fp-body"));
                     section.Add(card);
                 }
@@ -118,8 +125,10 @@ namespace Jalsa.Family.UI
                 }
                 else
                 {
-                    var card=Box("fp-paper");card.Add(Label(FpTr("Relationships","Relations","العلاقات"),"fp-heading"));
-                    card.Add(Label(MiniProfileValue(details?.RelationshipCount),"fp-count"));
+                    var card=Box("fp-relation-panel");
+                    card.Add(FpTexture("JalsaProfileArt/crest-people","fp-relation-crest"));
+                    card.Add(Label(FpTr("Relationships","Relations","العلاقات"),"fp-relation-title"));
+                    var relationCount=Label(MiniProfileValue(details?.RelationshipCount),"fp-count");relationCount.languageDirection=LanguageDirection.LTR;card.Add(relationCount);
                     card.Add(Label(actions.IsSelf?FpTr("Relationship details unavailable","Détails indisponibles","تفاصيل العلاقات غير متاحة"):
                         actions.IsFriend?FpTr("Mutual follow","Abonnement mutuel","متابعة متبادلة"):
                         actions.IsFollowing?FpTr("Following","Abonné","متابَع"):FpTr("Not following","Non abonné","ما متابعوش"),"fp-body"));section.Add(card);
@@ -161,18 +170,18 @@ namespace Jalsa.Family.UI
             var footer=Box("fp-footer");
             if(actions.IsSelf)
             {
-                if(actions.Edit!=null)footer.Add(FpAction(FpTr("Edit profile","Modifier le profil","تعديل البروفايل"),actions.Edit,"fp-primary","fp-edit"));
+                if(actions.Edit!=null)footer.Add(FpFooterAction(FpTr("Edit profile","Modifier le profil","تعديل البروفايل"),"pencil",actions.Edit,"fp-edit",true));
             }
             else
             {
-                if(actions.Follow!=null)footer.Add(FpAction(actions.IsFollowing?FpTr("Unfollow","Se désabonner","إلغاء المتابعة"):FpTr("Follow","Suivre","تابع"),actions.Follow,"fp-primary","fp-follow"));
+                if(actions.Follow!=null)footer.Add(FpFooterAction(actions.IsFollowing?FpTr("Unfollow","Se désabonner","إلغاء المتابعة"):FpTr("Follow","Suivre","تابع"),actions.IsFollowing?"check":"plus",actions.Follow,"fp-follow",true));
                 if(actions.Message!=null)
                 {
-                    var msg=FpAction(FpTr("Message","Message","رسالة"),actions.Message,"fp-secondary","fp-message");
+                    var msg=FpFooterAction(FpTr("Message","Message","رسالة"),"chat",actions.Message,"fp-message");
                     if(!actions.CanMessage)msg.tooltip=FpTr("Mutual follow required","Abonnement mutuel requis","خاص متابعة متبادلة");
                     footer.Add(msg);
                 }
-                if(actions.IsFriend&&actions.Invite!=null)footer.Add(FpAction(FpTr("Play","Jouer","لعب"),actions.Invite,"fp-secondary","fp-invite"));
+                if(actions.IsFriend&&actions.Invite!=null)footer.Add(FpFooterAction(FpTr("Play","Jouer","لعب"),"game",actions.Invite,"fp-invite"));
             }
             if(footer.childCount>0)root.Add(footer);
             root.Add(sticky);return root;
@@ -217,28 +226,84 @@ namespace Jalsa.Family.UI
         private VisualElement FpMetric(string art,int? value,string kind,string title)
         {
             var chip=Box("fp-chip fp-chip-"+kind);chip.name="fp-metric-"+kind;chip.tooltip=title;
-            chip.Add(MiniSocialIcon(art,14,Color.white));
+            FpPaint(chip,"JalsaMicArt/social-chip-"+kind);chip.Add(MiniSocialIcon(art,13,Color.white));
             var number=Label(MiniProfileValue(value),"fp-chip-value");number.languageDirection=LanguageDirection.LTR;chip.Add(number);return chip;
         }
-        private static VisualElement FpArt(string key,string cls)
+        private static void FpPaint(VisualElement target,string key)
         {
-            var image=new Image{vectorImage=UiArtwork.Load<VectorImage>("JalsaProfileArt/"+key),scaleMode=ScaleMode.StretchToFill,pickingMode=PickingMode.Ignore};
-            image.AddToClassList(cls);return image;
+            var texture=UiArtwork.Load<Texture2D>(key);
+            if(texture!=null)target.style.backgroundImage=new StyleBackground(texture);
+        }
+        private static Image FpTexture(string key,string cls,bool stretch=false)
+        {
+            var image=new Image{image=UiArtwork.Load<Texture2D>(key),scaleMode=stretch?ScaleMode.StretchToFill:ScaleMode.ScaleToFit,pickingMode=PickingMode.Ignore};
+            foreach(var name in cls.Split(' '))image.AddToClassList(name);return image;
+        }
+        private static Image FpLucide(string key,float size,Color ink)
+        {
+            var image=new Image{vectorImage=UiArtwork.Load<VectorImage>("JalsaLucide/"+key),scaleMode=ScaleMode.ScaleToFit,tintColor=ink,pickingMode=PickingMode.Ignore};
+            image.style.width=size;image.style.height=size;image.style.flexShrink=0;return image;
+        }
+        private Button FpFooterAction(string label,string icon,Action action,string id,bool accent=false)
+        {
+            var button=FpAction("",action,"fp-quick"+(accent?" fp-quick-accent":""),id);
+            button.tooltip=label;
+            var ink=accent?new Color32(118,69,159,255):new Color32(83,91,107,255);
+            if(icon=="pencil")button.Add(FpLucide(icon,21,ink));
+            else button.Add(MiniSocialIcon(icon,21,ink));
+            button.Add(Label(label,"fp-quick-label"));return button;
+        }
+        private VisualElement FpSectionHeading(string title,string icon)
+        {
+            var row=Box("fp-section-heading");
+            row.Add(FpLucide(icon,18,new Color32(100,74,130,255)));
+            row.Add(Label(title,"fp-heading"));return row;
+        }
+        private Button FpRoom(string title,Action open)
+        {
+            var room=FpAction("",open,"fp-room","fp-open-room");room.tooltip=title;
+            FpPaint(room,"JalsaMicArt/social-card-gifts");
+            var badge=Box("fp-room-medallion");FpPaint(badge,"JalsaMicArt/social-chip-gifts");
+            badge.Add(MiniSocialIcon("game",23,Color.white));room.Add(badge);
+            var text=Box("fp-room-copy");text.Add(Label(title,"fp-room-title"));
+            text.Add(Label(FpTr("Enter room","Entrer dans le salon","دخل للروم"),"fp-room-sub"));room.Add(text);
+            room.Add(FpLucide(Language==UiLanguage.Darija?"chevron-left":"chevron-right",20,new Color32(100,74,130,255)));
+            return room;
         }
         private VisualElement FpShelf(string title,int? count,string tone,string art)
         {
+            // Room materials, ribbon and existing metric art; no fabricated trophies.
+            var kind=art=="award"?"achievements":"gifts";
             var shelf=Box("fp-shelf fp-shelf-"+tone);
-            shelf.Add(FpArt("honor-shelf-"+tone,"fp-shelf-art"));
-            var plaque=Box("fp-plaque");plaque.Add(FpArt("honor-plaque-"+tone,"fp-plaque-art"));plaque.Add(Label(title,"fp-plaque-title"));shelf.Add(plaque);
+            var material=Box("fp-shelf-material");FpPaint(material,"JalsaMicArt/social-card-"+kind);shelf.Add(material);
+            var banner=Box("fp-shelf-banner");
+            banner.Add(FpTexture("JalsaMicArt/ribbon-left","fp-banner-edge"));
+            var plaque=Box("fp-plaque");FpPaint(plaque,"JalsaMicArt/ribbon-center");plaque.Add(Label(title,"fp-plaque-title"));banner.Add(plaque);
+            banner.Add(FpTexture("JalsaMicArt/ribbon-right","fp-banner-edge"));shelf.Add(banner);
             var num=Label(MiniProfileValue(count),"fp-shelf-count");num.languageDirection=LanguageDirection.LTR;shelf.Add(num);
             var slots=Box("fp-slots");
             for(int i=0;i<3;i++)
             {
-                var slot=Box("fp-slot");slot.Add(FpArt("honor-slot","fp-slot-art"));
-                slot.Add(MiniSocialIcon(art,24,new Color32(123,91,145,150)));slots.Add(slot);
+                var pedestal=Box("fp-pedestal");
+                var slot=Box("fp-slot");FpPaint(slot,"JalsaMicArt/social-chip-"+kind);
+                slot.Add(MiniSocialIcon(art,25,Color.white));pedestal.Add(slot);
+                pedestal.Add(FpTexture("JalsaMicArt/level-"+(tone=="gold"?"gold":"lilac"),"fp-pedestal-base",true));
+                slots.Add(pedestal);
             }
-            shelf.Add(slots);shelf.Add(Label(count==0?FpTr("Nothing here yet","Aucun élément","ما كاين والو دابا"):
-                FpTr("Collection details unavailable","Détails indisponibles","تفاصيل المجموعة غير متاحة"),"fp-shelf-note"));return shelf;
+            shelf.Add(slots);
+            shelf.Add(Label(count==0?FpTr("Nothing here yet","Aucun élément","ما كاين والو دابا"):
+                FpTr("Collection details unavailable","Détails indisponibles","تفاصيل المجموعة غير متاحة"),"fp-shelf-note"));
+            return shelf;
+        }
+        private VisualElement BuildUnavailableFullProfileFrontend(Action back)
+        {
+            var root=Box("full-profile");root.EnableInClassList("fp-rtl",Language==UiLanguage.Darija);
+            var style=Resources.Load<StyleSheet>("JalsaFullProfile");if(style!=null)root.styleSheets.Add(style);
+            var top=Box("fp-top");top.Add(FpIconButton(Language==UiLanguage.Darija?"chevron-right":"chevron-left",back,FpTr("Back","Retour","رجوع"),"fp-back"));
+            top.Add(Label(FpTr("Profile","Profil","البروفايل"),"fp-top-name"));top.Add(Box("fp-top-spacer"));root.Add(top);
+            var empty=Box("fp-empty");empty.Add(FpTexture("JalsaProfileArt/crest-people","fp-empty-crest"));
+            empty.Add(Label(FpTr("Profile unavailable","Profil indisponible","البروفايل غير متاح"),"fp-empty-title"));
+            root.Add(empty);return root;
         }
     }
 }
