@@ -1,0 +1,57 @@
+/* Scoped Full Profile candidate; does not replace current theme or mini profile. */
+.full-profile { flex-grow:1; flex-shrink:1; min-height:0; position:relative; background-color:#f6f0fa; color:#381e4d; }
+.full-profile .fp-top { height:56px; min-height:56px; flex-shrink:0; flex-direction:row; align-items:center; justify-content:space-between; padding:0 10px; background-color:#fbf7ff; border-bottom-width:1px; border-bottom-color:#e2d4eb; }
+.full-profile .fp-compact { flex-grow:1; flex-shrink:1; min-width:0; flex-direction:row; align-items:center; justify-content:center; }
+.full-profile .fp-top-name { color:#381e4d; font-size:16px; -unity-font-style:bold; flex-shrink:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.full-profile .fp-action { height:44px; min-height:44px; border-width:0; border-radius:12px; margin:0; padding:6px 9px; font-size:14px; -unity-font-style:bold; -unity-text-align:middle-center; background-color:#eee3f7; color:#381e4d; }
+.full-profile .fp-icon-button { width:44px; min-width:44px; flex-shrink:0; background-color:rgba(0,0,0,0); align-items:center; justify-content:center; padding:0; }
+.full-profile .fp-icon { width:22px; height:22px; }
+.full-profile .fp-scroll { flex-grow:1; flex-shrink:1; min-height:0; }
+.full-profile .fp-gallery { height:230px; flex-shrink:0; position:relative; overflow:hidden; background-color:#e5d5f0; }
+.full-profile .fp-cover { position:absolute; left:0; right:0; top:0; bottom:0; }
+.full-profile .fp-fallback { flex-grow:1; align-items:center; justify-content:center; }
+.full-profile .fp-muted { font-size:13px; color:#766381; white-space:normal; }
+.full-profile .fp-add { position:absolute; bottom:10px; left:12px; min-width:112px; background-color:#fbf7ff; }
+.full-profile .fp-identity { padding:10px 14px 14px; background-color:#fbf7ff; }
+.full-profile .fp-identity-line { flex-direction:row; align-items:center; }
+.full-profile .fp-portrait { position:relative; align-items:center; justify-content:center; flex-shrink:0; overflow:visible; }
+.full-profile .room-tier-frame { position:absolute; overflow:visible; background-size:contain; }
+.full-profile .room-tier-layer { position:absolute; left:0; right:0; top:0; bottom:0; background-size:contain; }
+.full-profile .fp-avatar { border-radius:50%; overflow:hidden; }
+.full-profile .fp-copy { flex-grow:1; min-width:0; margin:0 10px; }
+.full-profile .fp-name { font-size:21px; -unity-font-style:bold; color:#381e4d; white-space:normal; }
+.full-profile .fp-id { align-self:flex-start; min-height:28px; color:#766381; font-size:12px; background-color:rgba(0,0,0,0); border-width:0; padding:3px 0; margin:0; }
+.full-profile .fp-chips { flex-direction:row; justify-content:space-between; margin-top:9px; }
+.full-profile .fp-chip { flex-direction:row; justify-content:center; align-items:center; flex-grow:1; flex-basis:0; min-width:0; height:28px; border-radius:14px; margin:0 2px; }
+.full-profile .fp-chip-value { color:white; font-size:12px; -unity-font-style:bold; margin:0 2px; }
+.full-profile .fp-chip-relationships { background-color:#a9538b; }
+.full-profile .fp-chip-gifts { background-color:#5276b8; }
+.full-profile .fp-chip-achievements { background-color:#a47526; }
+.full-profile .fp-chip-level { background-color:#8853ba; }
+.full-profile .fp-chip-vip { background-color:#b36e28; }
+.full-profile .fp-tabs { height:46px; min-height:46px; flex-shrink:0; flex-direction:row; align-items:stretch; background-color:#fbf7ff; border-bottom-width:1px; border-bottom-color:#e2d4eb; }
+.full-profile .fp-sticky { position:absolute; top:56px; left:0; right:0; }
+.full-profile .fp-tab { flex-grow:1; flex-basis:0; min-width:0; border-width:0; border-bottom-width:3px; border-bottom-color:rgba(0,0,0,0); margin:0; padding:2px; background-color:rgba(0,0,0,0); color:#766381; font-size:14px; }
+.full-profile .fp-active { color:#76459f; -unity-font-style:bold; border-bottom-color:#8853ba; }
+.full-profile .fp-section { padding:12px; flex-shrink:0; }
+.full-profile .fp-paper { padding:14px; border-radius:14px; border-width:1px; border-color:#e2d4eb; background-color:#fbf7ff; margin-bottom:10px; }
+.full-profile .fp-heading { color:#381e4d; font-size:17px; -unity-font-style:bold; margin-bottom:8px; }
+.full-profile .fp-body { white-space:normal; color:#766381; font-size:14px; }
+.full-profile .fp-count { color:#76459f; font-size:24px; -unity-font-style:bold; }
+.full-profile .fp-room { height:62px; background-color:#eee3f7; margin-bottom:12px; }
+.full-profile .fp-footer { flex-direction:row; padding:10px 12px; flex-shrink:0; background-color:#fbf7ff; border-top-width:1px; border-top-color:#e2d4eb; }
+.full-profile .fp-footer .fp-action { flex-grow:1; flex-basis:0; min-width:0; margin:0 3px; }
+.full-profile .fp-primary { background-color:#8853ba; color:white; }
+.full-profile .fp-secondary { background-color:#eee3f7; color:#694887; }
+.full-profile .fp-blocked { white-space:normal; -unity-text-align:middle-center; flex-grow:1; color:#766381; }
+.full-profile .fp-shelf { position:relative; height:178px; flex-shrink:0; margin-top:12px; margin-bottom:15px; padding:22px 10px 12px; border-radius:15px; background-color:#eee3f7; }
+.full-profile .fp-shelf-gold { background-color:#f9e8c4; }
+.full-profile .fp-shelf-art, .full-profile .fp-plaque-art, .full-profile .fp-slot-art { position:absolute; left:0; right:0; top:0; bottom:0; }
+.full-profile .fp-plaque { position:absolute; top:-11px; left:20%; right:20%; height:36px; justify-content:center; align-items:center; }
+.full-profile .fp-plaque-title { font-size:14px; -unity-font-style:bold; color:#381e4d; }
+.full-profile .fp-shelf-count { align-self:flex-end; color:#694887; font-size:13px; -unity-font-style:bold; margin-right:7px; }
+.full-profile .fp-slots { flex-direction:row; justify-content:space-around; align-items:center; height:82px; flex-shrink:0; }
+.full-profile .fp-slot { width:64px; height:64px; position:relative; align-items:center; justify-content:center; }
+.full-profile .fp-shelf-note { white-space:normal; -unity-text-align:middle-center; color:#604571; font-size:12px; }
+.fp-rtl .fp-top, .fp-rtl .fp-compact, .fp-rtl .fp-identity-line, .fp-rtl .fp-chips, .fp-rtl .fp-tabs, .fp-rtl .fp-footer { flex-direction:row-reverse; }
+.fp-rtl .fp-add { left:auto; right:12px; }
