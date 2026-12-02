@@ -33,6 +33,8 @@ namespace Jalsa.Family.Editor
     {
         private readonly List<StudioDemoRoom> rooms=new List<StudioDemoRoom>();
         private readonly List<StudioDemoRoom> visible=new List<StudioDemoRoom>();
+        internal int DemoCount=>rooms.Count;
+        internal int LiveCount=>rooms.Count(r=>r.Present>0);
         private readonly VisualElement browser,detail,toolbar,footer;
         private readonly ScrollView scroll;
         private readonly ListView list;
@@ -55,7 +57,7 @@ namespace Jalsa.Family.Editor
                 Person("DEMO-1002","Player 002","Owner",0,false),
                 Person("DEMO-1004","Player 004","Super Admin",1,true),
                 Person("DEMO-1001","Player 001","Member",2,true)));
-            rooms.Add(Create("ROOM-DEMO-03","Ocean Lounge","DEMO-1004",3,"JalsaRoomBackgrounds/ocean",false,
+            rooms.Add(Create("ROOM-DEMO-03","Ocean Lounge","DEMO-1004",4,"JalsaRoomBackgrounds/ocean",false,
                 Person("DEMO-1004","Player 004","Owner",0,false)));
             rooms[1].history.Add(new StudioUserAction{action="Close admission",reason="Sample owner action",utc="Demo fixture"});
             var header=new VisualElement();header.AddToClassList("dashboard-heading");Add(header);
@@ -117,7 +119,7 @@ namespace Jalsa.Family.Editor
         {
             row.Clear();if(index<0||index>=visible.Count)return;
             var room=visible[index];
-            var button=new Button(()=>{selected=room;ShowDetail();ApplyLayout();list.RefreshItems();}){name="rooms-row-"+room.id,tooltip=room.id};
+            var button=new Button(()=>{selected=room;ShowDetail();scroll.scrollOffset=Vector2.zero;ApplyLayout();list.RefreshItems();}){name="rooms-row-"+room.id,tooltip=room.id};
             button.AddToClassList("rooms-row");button.EnableInClassList("selected",selected==room);
             button.Add(Art(room.cover,"rooms-cover"));
             var identity=new VisualElement{pickingMode=PickingMode.Ignore};identity.AddToClassList("rooms-identity");
@@ -158,6 +160,7 @@ namespace Jalsa.Family.Editor
             scroll.Add(Line(room.name,"inspector-title"));scroll.Add(Line(room.id,"inspector-key"));
             var states=new VisualElement();states.AddToClassList("rooms-detail-states");states.Add(RoomState(room.Status,room.Present>0));states.Add(RoomState(room.Privacy,!room.closed));scroll.Add(states);
             var art=Section(scroll,"Background preview");backgroundPreview=Art(room.background,"rooms-background");art.Add(backgroundPreview);
+            if(room.background.StartsWith("JalsaRoomBackgrounds/"))art.Add(Line("Existing background resource; some original options are flat-color placeholders.","store-message"));
             var summary=Section(scroll,"Room details");
             summary.Add(Line("Owner: "+OwnerName(room)+" ("+room.ownerId+")","users-detail-line"));
             summary.Add(Line("Owner "+(room.OwnerPresent?"present":"away")+" · Room level "+room.level,"users-detail-line"));

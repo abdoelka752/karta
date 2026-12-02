@@ -5,9 +5,13 @@ Open the existing Unity project, then **Jalsa Family > Management Dashboard** (K
 ## Navigation and responsive layout (10.6.2 candidate)
 
 - Artwork remains the shared visual editor. Store now provides a local mock catalog (see [Store guide and review](94-store-management-preview.md)); Users provides a fictional session directory with read-only balances/inventory and demo moderation. No real player data or purchases are connected. See [10.6.4 review](95-users-management-and-store-polish.md). Rooms adds a separate fictional directory, ten mic slots, role/presence and admission preview; [10.6.5 guide](96-voice-rooms-and-users-table.md).
-- Below 900 logical units, navigation moves to the top and selecting an image opens a dedicated scrollable inspector. Use **Back to artwork** to return to the grid without clearing the filter.
+- Below 900 logical units, a compact page selector replaces the sidebar so all ten routes remain reachable. Selecting an image opens a dedicated scrollable inspector. Use **Back to artwork** to return to the grid without clearing the filter.
 - From 900–1199 units the sidebar is compact; at 1200+ it expands and can be manually collapsed. The existing side-by-side inspector is retained in these modes.
 - The floating window minimum is 480 x 360; actual usable bounds, docked layout and keyboard behavior need local Unity verification. These are proposed thresholds, not certified dimensions.
+
+## Full dashboard (10.6.6 candidate)
+
+Overview, Artwork, Store, Users, Rooms, Games, Economy, Moderation, Localization and Settings share one navigation shell. Games previews the seven existing routes and links to shared artwork. Economy has read-only demo totals and an isolated wallet sandbox; Moderation is a separate report review queue; Localization reads actual UiCopy keys and supports session drafts and native scene preview; Settings changes compact navigation and shared preview language. No live service integration. See [full review guide](97-full-studio-dashboard.md).
 
 ## Browse visually
 

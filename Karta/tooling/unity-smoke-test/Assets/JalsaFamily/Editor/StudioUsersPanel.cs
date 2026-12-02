@@ -29,6 +29,10 @@ namespace Jalsa.Family.Editor
         private readonly ListView list;
         private readonly VisualElement browser,detail,toolbar,footer,tableHeader;
         private bool compactTable=true;
+        internal int DemoCount=>users.Count;
+        internal int ActiveCount=>users.Count(u=>!u.suspended);
+        internal long TotalCoins=>users.Sum(u=>(long)u.coins);
+        internal long TotalDiamonds=>users.Sum(u=>(long)u.diamonds);
         private readonly ScrollView scroll;
         private readonly Label count,empty,message;
         private readonly TextField search;
@@ -114,7 +118,7 @@ namespace Jalsa.Family.Editor
         {
             row.Clear();if(index<0||index>=visible.Count)return;
             var user=visible[index];
-            var button=new Button(()=>{selected=user;ShowDetail();ApplyLayout();list.RefreshItems();}){name="users-row-"+user.id,tooltip=user.id};
+            var button=new Button(()=>{selected=user;ShowDetail();scroll.scrollOffset=Vector2.zero;ApplyLayout();list.RefreshItems();}){name="users-row-"+user.id,tooltip=user.id};
             button.AddToClassList("users-row");button.EnableInClassList("selected",selected==user);
             button.Add(Avatar(user,"users-avatar"));
             var identity=new VisualElement{pickingMode=PickingMode.Ignore};identity.AddToClassList("users-identity");button.Add(identity);

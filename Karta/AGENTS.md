@@ -4,6 +4,10 @@ Read `PROJECT_MEMORY.md`, `planning/STATUS.md`, and relevant visual references u
 
 Analyze -> inspect memory/references -> research current official sources and compare compatible approaches -> plan -> design -> implement authorized scope -> review diff and regression risks -> test what is actually available -> document -> commit/deliver. Prefer stable APIs compatible with Unity 6000.3.29f1, not newer engine requirements or unnecessary packages. For design/research-only requests, stop before implementation. Record durable decisions in PROJECT_MEMORY, progress/evidence in planning. See [dashboard planning audit](planning/92-management-dashboard-research.md). Older local/ZIP and next-task statements below are historical where superseded.
 
+# Latest authoring candidate — 10.6.6 full Studio preview (2026-12-02)
+
+Read `planning/97-full-studio-dashboard.md`. User requested a single integrated dashboard delivery, not one approval per module. All ten planned routes implemented at editor-preview scope; existing modules retained, new overview/games/economy/moderation/localization/settings. No production integration. Source candidate only; native compile and full UI tests NOT RUN.
+
 # Latest authoring candidate — 10.6.5 Voice Rooms and Users layout (2026-12-02)
 
 Read `planning/96-voice-rooms-and-users-table.md`. Rooms is an editor-only fictional directory with distinct activity/admission, background preview, ten microphones, read-only room roles and owner-scoped local admission demo/history. Users table aligns data with avatars and collapses columns at narrow actual browser widths. Store and runtime unchanged. 10.6.4 screenshots verify wide display and sticky Store actions only; native 10.6.5 compilation/tests NOT RUN.

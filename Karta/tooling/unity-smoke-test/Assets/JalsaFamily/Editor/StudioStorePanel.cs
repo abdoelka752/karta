@@ -33,6 +33,7 @@ namespace Jalsa.Family.Editor
         private static readonly string SavePath=Path.GetFullPath("Library/KartaStudio/StorePreview.json");
         private readonly Func<UiArtworkCatalog> getArtwork;
         private StudioStoreData data;
+        internal int ItemCount=>readOnly?-1:(data?.items.Count??0);
         private bool readOnly, narrow, editing;
         private string selectedId, query="", category="All", state="All";
         private StudioStoreItem draft;
