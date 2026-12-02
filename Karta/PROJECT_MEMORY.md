@@ -47,6 +47,8 @@ Paths below are relative to `tooling/unity-smoke-test/Assets/JalsaFamily/` unles
 - Profile visual research agreement (2026-12-02): distinguish self account dashboard, full self/other profile and room Mini Profile; reuse identity, layered frames and compact metric components, but keep actions/permissions context-specific. Inspect original SUGO screenshots and categorized asset evidence before any new art; screenshots/crops/upscales/redraws are reference only, not guaranteed native originals. Keep Karta's accepted five icon+number mini chips, carousel, four level-based frame styles, purple tools and Lucide functional icons; do not conflate SUGO VIP1–16 with Karta's appearance tiers or entitlements.
 - Dashboard authoring direction: preserve the existing visual artwork editor and its replace/reset/Undo contracts; simple categories, compact responsive navigation and previews. Keep appearance bindings separate from store item metadata, player inventory, balances and permissions. Management UI uses mock data only until production services are explicitly authorized.
 
+- Durable checkpoint agreement (2026-12-02): persist completed and interrupted milestones, research findings, design rationale, evidence, decisions, changes, validation and exact continuation instructions in project files/GitHub, independent of chat history or AI provider. Keep progress in STATUS and numbered planning reports; keep durable agreements here. Commit reviewed batches on develop; disclose unsaved work or failed writes explicitly.
+
 ## How to update this memory
 
 1. Before editing: identify the active project, user's current request, accepted design/assets and relevant source paths here. Inspect actual files; memory is not a substitute for current verification.

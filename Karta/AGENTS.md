@@ -1,3 +1,7 @@
+# Mandatory durable checkpoints — 2026-12-02
+
+User explicitly requires project-file continuity across chats and AI providers. At every meaningful completed or interrupted milestone, persist a concise handoff with actual findings, rationale, examined evidence, approved/proposed decisions, changed paths, test status, blockers and exact next action. Update STATUS and a dated/numbered report; update PROJECT_MEMORY for standing agreements only. Commit on develop with coherent scope; if write fails, report it and preserve a portable checkpoint. Do not depend on chat memory or claim tests not run. Current resume: [100-full-profile-research-checkpoint.md](planning/100-full-profile-research-checkpoint.md), which supersedes only the next-action pointer in report 99.
+
 # Current collaboration and research workflow (2026-12-02)
 
 Read `PROJECT_MEMORY.md`, `planning/STATUS.md`, and relevant visual references under `planning/references/` before changing anything. GitHub `abdoelka752/karta`, with project root `Karta/`, is the shared source of truth; the user's existing Downloads Unity workspace is the local test target. Develop on `develop`; keep `main` stable until the user approves promotion. Deliver one scoped, reviewed commit per batch; user pulls and tests locally. ZIP is a fallback only on request. Never force-push, replace the project or claim unrun tests. Report the commit, paths, review and remaining test limits. Keep approved artwork and .meta GUIDs.

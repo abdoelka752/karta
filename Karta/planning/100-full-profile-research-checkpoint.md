@@ -1,0 +1,26 @@
+# 100 — Full profile research restart and durable AI checkpoint
+
+Date: 2026-12-02. Parent: 8a4afb1f61b04b495d2b8957bffc615f0595df24. Scope: reference review and documentation only. Studio 10.6.7 paused; runtime 10.6, Unity 6000.3.29f1. User explicitly requires durable checkpoints after each completed milestone and meaningful partial investigation, independent of chat history or AI provider.
+
+## Current session evidence
+- GitHub repository abdoelka752/karta confirmed accessible with read/write permissions; develop baseline verified. Project root Karta/. Read current AGENTS, PROJECT_MEMORY, STATUS and full report 99.
+- Listed the actual me reference directory, then fetched and visually reopened all nine direct JPEGs from develop (not merely filenames). Filenames follow Screenshot_2026-10-28-{timestamp}_com.voicemaker.android.jpg.jpeg.
+- 16-11-26-148 and 16-11-31-845: Me dashboard; identity and counters above commercial/tools cards, expanding game grid and persistent dock. Keep this separate from Full Profile; do not replace Karta navigation or import these games.
+- 16-11-39-734: expanded owner profile; large photo, contrasting overlay back/share/edit actions, thumbnail selector and owner add, separate identity/chips and ornamental crest, four tabs. Karta proposal: keep photo, overlay controls and portrait/frame independent; retain five Karta icon+number metrics rather than reference-specific labels. Large photo must not consume too much of a short portrait viewport.
+- 16-11-46-796 and 16-11-49-523: compact top identity and sticky tab row persist during scroll; room card, album, wrapped tags, simple information rows. Propose a compact header and selected tab retained without duplicating controls or exposing unavailable/private fields.
+- 16-11-55-495: Honor uses repeated decorative three-slot shelves, differentiated warm gold, purple, indigo and blue material, centered title and separate count/open action. Karta proposal: one reusable scalable shelf composition with independent artwork layers, dynamic titles/counts and medals/gifts. No automatic vehicles/titles feature.
+- 16-11-58-519: Moment empty state with owner-only bottom action; 16-12-01-840: relationship pair card and invite tiles with locked example. These are reference features only; no new posts, partnership or VIP gating rules approved.
+- 21-30-27-218: enlarged screenshot of photo/voice intro/chips/tabs. The external magnifier/gear and orange border are not Karta design elements. Do not reproduce actual reference identity, account data, photos or third-party assets.
+
+## Proposed next design slice (not approved artwork or implementation)
+1. Reopen targeted VIP/frame/chip comparisons, honor asset candidates and existing Karta runtime source/artwork listed in report 99; record exact examined files and reuse/retirement candidates. Earlier report 99 is historical evidence for those files, not newly verified by this session.
+2. Research version-matched Unity UI Toolkit layout/ScrollView behavior before technical design. Compare safe compact/sticky-header approaches; document sources and limitations. No new package or engine upgrade.
+3. Present coherent visual proposal for full own and visitor profiles, expanded/collapsed states and Honor; use approved cream/lilac/purple material, Lucide functional glyphs, existing portrait/frame system and five metrics. Candidate tabs Profile, Honor, Relationships; Moments remains optional/unapproved. Use existing relationship guards and unknown vs empty distinctions. Do not create fake production features.
+4. Review actual asset gaps and obtain explicit authorization before generating new artwork or implementing. No deletion before approved replacement and dependency migration.
+5. Test plan: portrait 360x740, 360x800,390x844,430x932; Darija RTL, French and English; self/friend/nonfriend/blocked, all four tiers, missing data/photos, scroll, tab and navigation continuity. No native or device test run in this session.
+
+## Resume record
+Completed: repository confirmation, existing documentation and report 99 review, directory inventory and nine direct screenshot visual re-review, initial design implications recorded. Remaining: targeted asset/animation inspection, actual source verification, technical documentation research, consolidated visual design and explicit implementation gate. No runtime/asset files changed; no artwork generated, removed or imported. No Unity/Android tests run. Main untouched. Keep this report as evidence; next AI should start at the first remaining task rather than redo the entire handoff.
+
+## Checkpoint format for subsequent work
+Record date, scope, baseline commit, exact source/reference paths, concrete findings and design rationale (not private chain of thought), approved vs proposed decisions, changed paths, dependencies, verification method and PASS/FAIL/NOT RUN, blockers, and the exact next action. Update STATUS at each meaningful completed or interrupted milestone; update PROJECT_MEMORY for durable agreements and AGENTS for standing workflow changes. Commit coherent documentation and code together on develop when safe. If no repository write is available, report the blocker and supply the checkpoint as a file/text rather than claiming it was saved. Never depend on a chat transcript alone.
