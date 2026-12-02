@@ -4,6 +4,10 @@ Read `PROJECT_MEMORY.md`, `planning/STATUS.md`, and relevant visual references u
 
 Analyze -> inspect memory/references -> research current official sources and compare compatible approaches -> plan -> design -> implement authorized scope -> review diff and regression risks -> test what is actually available -> document -> commit/deliver. Prefer stable APIs compatible with Unity 6000.3.29f1, not newer engine requirements or unnecessary packages. For design/research-only requests, stop before implementation. Record durable decisions in PROJECT_MEMORY, progress/evidence in planning. See [dashboard planning audit](planning/92-management-dashboard-research.md). Older local/ZIP and next-task statements below are historical where superseded.
 
+# Latest authoring candidate — 10.6.7 integrated Studio polish (2026-12-02)
+
+Read `planning/98-studio-design-system-polish.md`. One integrated visual batch: grouped navigation, fixed-size wrapping cards, shared split layout, compact forms, report rows, translation table and detail metrics. Retain 10.6.6 features and editor-only scope. Native compile/visual tests NOT RUN.
+
 # Latest authoring candidate — 10.6.6 full Studio preview (2026-12-02)
 
 Read `planning/97-full-studio-dashboard.md`. User requested a single integrated dashboard delivery, not one approval per module. All ten planned routes implemented at editor-preview scope; existing modules retained, new overview/games/economy/moderation/localization/settings. No production integration. Source candidate only; native compile and full UI tests NOT RUN.

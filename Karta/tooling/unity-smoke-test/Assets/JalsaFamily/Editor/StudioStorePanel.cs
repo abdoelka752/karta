@@ -72,12 +72,12 @@ namespace Jalsa.Family.Editor
             count=new Label();count.AddToClassList("store-count");toolbar.Add(count);
             var body=new VisualElement();body.AddToClassList("store-body");Add(body);
             browser=new VisualElement();browser.AddToClassList("store-browser");body.Add(browser);
-            grid=new ListView(rows,174,MakeRow,BindRow){name="store-grid",selectionType=SelectionType.None,reorderable=false};
+            grid=new ListView(rows,192,MakeRow,BindRow){name="store-grid",selectionType=SelectionType.None,reorderable=false};
             grid.virtualizationMethod=CollectionVirtualizationMethod.FixedHeight;grid.AddToClassList("store-grid");browser.Add(grid);
             grid.RegisterCallback<GeometryChangedEvent>(e=>
             {
                 if(e.newRect.width<=0||grid.style.display.value==DisplayStyle.None)return;
-                int next=Mathf.Clamp(Mathf.FloorToInt(e.newRect.width/160f),1,8);
+                int next=Mathf.Clamp(Mathf.FloorToInt(e.newRect.width/176f),1,8);
                 if(next==columns)return;columns=next;RefreshRows();
             });
             empty=new Label("No items match these filters.");empty.AddToClassList("store-empty");browser.Add(empty);
@@ -190,12 +190,12 @@ namespace Jalsa.Family.Editor
         private void NewItem()
         {
             if(readOnly||!CanDiscard())return;
-            draft=new StudioStoreItem{id=Guid.NewGuid().ToString("N")};selectedId=draft.id;editing=true;ShowInspector();ApplyLayout();grid.RefreshItems();
+            draft=new StudioStoreItem{id=Guid.NewGuid().ToString("N")};selectedId=draft.id;editing=true;ShowInspector();inspector.scrollOffset=Vector2.zero;ApplyLayout();grid.RefreshItems();
         }
         private void Select(StudioStoreItem item)
         {
             if(!CanDiscard())return;
-            selectedId=item.id;draft=item.Copy();editing=true;ShowInspector();ApplyLayout();grid.RefreshItems();
+            selectedId=item.id;draft=item.Copy();editing=true;ShowInspector();inspector.scrollOffset=Vector2.zero;ApplyLayout();grid.RefreshItems();
         }
         private void CloseDetails()
         {

@@ -162,10 +162,11 @@ namespace Jalsa.Family.Editor
             var profile=new VisualElement();profile.AddToClassList("users-profile");scroll.Add(profile);
             profile.Add(Avatar(user,"users-profile-avatar"));profile.Add(Line(user.name,"inspector-title"));profile.Add(Line(user.id,"inspector-key"));profile.Add(StateLabel(user.Status));
             var info=Section(scroll,"Account");
-            info.Add(Line("Level  "+user.level+"      VIP  "+user.vip,"users-detail-line"));
+            var accountRow=new VisualElement();accountRow.AddToClassList("studio-detail-metrics");info.Add(accountRow);
+            DetailMetric(accountRow,"Level",user.level.ToString());DetailMetric(accountRow,"VIP",user.vip.ToString());
             var balance=Section(scroll,"Balances (demo)");
-            balance.Add(Line("Coins     "+user.coins.ToString("N0"),"users-detail-line"));
-            balance.Add(Line("Diamonds     "+user.diamonds.ToString("N0"),"users-detail-line"));
+            var balanceRow=new VisualElement();balanceRow.AddToClassList("studio-detail-metrics");balance.Add(balanceRow);
+            DetailMetric(balanceRow,"Coins",user.coins.ToString("N0"),"studio-coins");DetailMetric(balanceRow,"Diamonds",user.diamonds.ToString("N0"),"studio-diamonds");
             var owned=Section(scroll,"Inventory (sample)");
             if(user.inventory.Count==0)owned.Add(Line("No owned items.","store-message"));
             foreach(string item in user.inventory)owned.Add(Line(item,"users-detail-line"));
@@ -192,6 +193,11 @@ namespace Jalsa.Family.Editor
             },"users-action",true);
             action.SetEnabled(false);reason.RegisterValueChangedCallback(e=>action.SetEnabled(!string.IsNullOrWhiteSpace(e.newValue)));footer.Add(action);
             ApplyLayout();
+        }
+        internal static void DetailMetric(VisualElement parent,string title,string value,string colorClass=null)
+        {
+            var tile=new VisualElement();tile.AddToClassList("studio-detail-metric");parent.Add(tile);
+            tile.Add(Line(title,"users-meta"));var label=Line(value,"studio-detail-value");if(colorClass!=null)label.AddToClassList(colorClass);tile.Add(label);
         }
         private static VisualElement Section(VisualElement parent,string title)
         {

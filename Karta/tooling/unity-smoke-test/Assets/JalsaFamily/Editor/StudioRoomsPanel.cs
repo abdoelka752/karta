@@ -164,22 +164,28 @@ namespace Jalsa.Family.Editor
             var summary=Section(scroll,"Room details");
             summary.Add(Line("Owner: "+OwnerName(room)+" ("+room.ownerId+")","users-detail-line"));
             summary.Add(Line("Owner "+(room.OwnerPresent?"present":"away")+" · Room level "+room.level,"users-detail-line"));
-            summary.Add(Line(room.Members+" members · "+room.Present+" present","users-detail-line"));
+            var counts=new VisualElement();counts.AddToClassList("studio-detail-metrics");summary.Add(counts);
+            StudioUsersPanel.DetailMetric(counts,"Members",room.Members.ToString());
+            StudioUsersPanel.DetailMetric(counts,"Present",room.Present.ToString());
             var seats=Section(scroll,"Microphones · "+room.Occupied+"/10 occupied");
             var grid=new VisualElement();grid.AddToClassList("rooms-mic-grid");seats.Add(grid);
             for(int i=1;i<=10;i++)
             {
                 var occupant=room.members.Find(m=>m.present&&m.mic==i);
-                var slot=Line(i.ToString(),"rooms-mic-slot");slot.pickingMode=PickingMode.Position;
+                var slot=new VisualElement();slot.AddToClassList("rooms-mic-slot");
                 slot.EnableInClassList("occupied",occupant!=null);
+                slot.Add(Line(i.ToString(),"rooms-mic-number"));
+                slot.Add(Line(occupant==null?"Empty":occupant.name,"rooms-mic-caption"));
                 slot.tooltip=occupant==null?"Empty microphone":occupant.name+" · "+occupant.role;grid.Add(slot);
             }
             var roster=Section(scroll,"Room roles & presence");
             foreach(var member in room.members)
             {
                 var row=new VisualElement();row.AddToClassList("rooms-member-row");
-                row.Add(Line(member.name,"rooms-member-name"));row.Add(Line(member.role,"rooms-member-role"));roster.Add(row);
-                roster.Add(Line(member.id+" · "+(member.present?(member.mic>0?"Mic "+member.mic:"Audience"):"Away"),"users-meta"));
+                var identity=new VisualElement();identity.AddToClassList("rooms-member-identity");row.Add(identity);
+                identity.Add(Line(member.name,"rooms-member-name"));
+                identity.Add(Line(member.id+" · "+(member.present?(member.mic>0?"Mic "+member.mic:"Audience"):"Away"),"users-meta"));
+                row.Add(Line(member.role,"rooms-member-role"));roster.Add(row);
             }
             var history=Section(scroll,"Room moderation history");
             if(room.history.Count==0)history.Add(Line("No actions in this session.","store-message"));

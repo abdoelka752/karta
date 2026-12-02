@@ -13,6 +13,10 @@ Open the existing Unity project, then **Jalsa Family > Management Dashboard** (K
 
 Overview, Artwork, Store, Users, Rooms, Games, Economy, Moderation, Localization and Settings share one navigation shell. Games previews the seven existing routes and links to shared artwork. Economy has read-only demo totals and an isolated wallet sandbox; Moderation is a separate report review queue; Localization reads actual UiCopy keys and supports session drafts and native scene preview; Settings changes compact navigation and shared preview language. No live service integration. See [full review guide](97-full-studio-dashboard.md).
 
+## Integrated polish (10.6.7)
+
+Workspace / Management / System groups organize navigation. Games use equal cards; Economy has read-only balance cards and sandbox/ledger panes; Moderation has selectable report rows and review pane; Localization has a compact searchable translation table with separate draft editor. Narrow layouts stack panes. See [review and test guide](98-studio-design-system-polish.md).
+
 ## Browse visually
 
 - Category tabs: **All, Home, Rooms, Profiles, Icons, Buttons, Cards, Other**.
