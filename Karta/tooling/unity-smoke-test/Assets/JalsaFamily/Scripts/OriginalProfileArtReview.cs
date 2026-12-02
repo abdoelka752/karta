@@ -19,7 +19,7 @@ namespace Jalsa.Family.UI
                 Check(report,UiArtwork.Catalog.Entries.Exists(e=>e.Key==resource&&!e.IsVector),"new key registered in shared editor catalog: "+key);
                 var importer=UnityEditor.AssetImporter.GetAtPath("Assets/JalsaFamily/Resources/"+resource+".png") as UnityEditor.TextureImporter;
                 int max=key.StartsWith("metric-")||key=="title-plaque"||key=="pedestal"?512:1024;
-                Check(report,importer!=null&&importer.alphaIsTransparency&&!importer.isReadable&&!importer.mipmapEnabled&&importer.npotScale==UnityEditor.TextureImporterNPOTScale.None&&importer.maxTextureSize==max&&importer.textureCompression==UnityEditor.TextureImporterCompression.Uncompressed,"mobile alpha import policy: "+key);
+                Check(report,importer!=null&&importer.textureShape==UnityEditor.TextureImporterShape.Texture2D&&importer.alphaIsTransparency&&!importer.isReadable&&!importer.mipmapEnabled&&importer.npotScale==UnityEditor.TextureImporterNPOTScale.None&&importer.maxTextureSize==max&&importer.textureCompression==UnityEditor.TextureImporterCompression.Uncompressed,"mobile alpha import policy: "+key);
             }
             var root=app.View;root.Clear();root.style.backgroundImage=StyleKeyword.None;
             var board=new VisualElement();board.style.position=Position.Absolute;board.style.left=0;board.style.top=0;board.style.width=720;board.style.height=1040;board.style.backgroundColor=Color.white;root.Add(board);
@@ -44,7 +44,7 @@ namespace Jalsa.Family.UI
             {
                 board.Add(ArtLabel(metrics[i],12,45+i*170,Color.black));board.Add(ArtImage("metric-"+metrics[i],20,72+i*170,270,90));board.Add(ArtImage("metric-"+metrics[i],320,105+i*170,72,24));
                 Color ink=i==2||i==4?(Color)new Color32(56,30,77,255):Color.white;
-                board.Add(ArtLabel("12",128,94+i*170,ink));board.Add(ArtLabel("12",340,105+i*170,ink));
+                board.Add(ArtLabel("12",128,94+i*170,ink));var smallLabel=ArtLabel("12",320,105+i*170,ink);smallLabel.style.width=72;smallLabel.style.height=24;smallLabel.style.fontSize=10;smallLabel.style.paddingTop=0;smallLabel.style.paddingBottom=0;smallLabel.style.paddingLeft=0;smallLabel.style.paddingRight=0;smallLabel.style.unityTextAlign=TextAnchor.MiddleCenter;board.Add(smallLabel);
             }
             yield return ArtBoardFrame(app,panel,report,output,"original-metrics-mobile.png",430,932,null);
         }
@@ -64,6 +64,8 @@ namespace Jalsa.Family.UI
             yield return null;yield return null;yield return new WaitForSecondsRealtime(.15f);yield return new WaitForEndOfFrame();
             var previous=RenderTexture.active;RenderTexture.active=target;var image=new Texture2D(target.width,target.height,TextureFormat.RGBA32,false);image.ReadPixels(new Rect(0,0,target.width,target.height),0,0);image.Apply();
             if(probes!=null)foreach(var point in probes){var c=image.GetPixel((int)(point.x*2),image.height-1-(int)(point.y*2));Check(report,c.g>.45f&&c.r<.4f&&c.b<.5f,"native transparent aperture shows underlying portrait color at "+point);}
+            int goldPixels=0;foreach(var pixel in image.GetPixels32())if(pixel.r>150&&pixel.g>80&&pixel.g<pixel.r*.95f&&pixel.b<pixel.g*.85f)goldPixels++;
+            Check(report,goldPixels>200,"native board contains visible gold artwork: "+name);
             System.IO.File.WriteAllBytes(System.IO.Path.Combine(output,name),image.EncodeToPNG());RenderTexture.active=previous;Destroy(image);panel.targetTexture=null;target.Release();Destroy(target);
             report.frames.Add(new FrameEvidence{route="ArtworkReview",language="English",file=name,variant="original-generated-assets",width=width,height=height});
         }

@@ -1,591 +1,592 @@
-{
-  "stage": "15-original-assets-import-candidates",
-  "assets": [
-    {
-      "name": "portrait-tier1",
-      "resourceKey": "JalsaFullProfileArtV1/portrait-tier1",
-      "master": "planning/artwork/full-profile-original-v1/masters/portrait-tier1.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier1.png",
-      "prompt": "prompts/portrait-tier1.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-dc5c0b76-e0bc-4a75-b40b-67996ca5492b.png",
-      "generator": "built-in image_gen",
-      "sha256": "eb508588af6af842aac3fe6112c604ad7c33155706dc65ddf323cd4da8e4e1bf",
-      "dimensions": [
-        1254,
-        1254
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        0,
-        0,
-        1253,
-        1254
-      ],
-      "foregroundBoundsAlpha200": [
-        136,
-        79,
-        1106,
-        1167
-      ],
-      "transparentFraction": 0.69403,
-      "partialAlphaFraction": 0.30568,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 1024,
-      "review": "candidate: native/import/visual review pending",
-      "clearAperture": {
-        "center": [
-          0.4996012759170654,
-          0.4996012759170654
-        ],
-        "safeRadiusPixels": 305,
-        "safeRadiusNormalized": 0.24322,
-        "alphaThreshold": 8
-      },
-      "recommendedPortraitDiameterRatio": 0.44,
-      "placement": "center portrait/overlay separately; fixed aspect1:1, do not nine-slice or stretch"
-    },
-    {
-      "name": "portrait-tier3",
-      "resourceKey": "JalsaFullProfileArtV1/portrait-tier3",
-      "master": "planning/artwork/full-profile-original-v1/masters/portrait-tier3.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier3.png",
-      "prompt": "prompts/portrait-tier3.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-8a5a0187-6a71-4786-9b12-05f47fed0401.png",
-      "generator": "built-in image_gen",
-      "sha256": "f266eb1166953b9151b1a3f1d199b532d0bbc01435ac3b99e4ce6911d544f1bf",
-      "dimensions": [
-        1254,
-        1254
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        0,
-        15,
-        1253,
-        1254
-      ],
-      "foregroundBoundsAlpha200": [
-        47,
-        68,
-        1207,
-        1164
-      ],
-      "transparentFraction": 0.69458,
-      "partialAlphaFraction": 0.30522,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 1024,
-      "review": "candidate: native/import/visual review pending",
-      "clearAperture": {
-        "center": [
-          0.4996012759170654,
-          0.4996012759170654
-        ],
-        "safeRadiusPixels": 309,
-        "safeRadiusNormalized": 0.24641,
-        "alphaThreshold": 8
-      },
-      "recommendedPortraitDiameterRatio": 0.44,
-      "placement": "center portrait/overlay separately; fixed aspect1:1, do not nine-slice or stretch"
-    },
-    {
-      "name": "portrait-tier4",
-      "resourceKey": "JalsaFullProfileArtV1/portrait-tier4",
-      "master": "planning/artwork/full-profile-original-v1/masters/portrait-tier4.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier4.png",
-      "prompt": "prompts/portrait-tier4.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-10dc7bd9-16f0-48c3-b1c5-8cb213af78e6.png",
-      "generator": "built-in image_gen",
-      "sha256": "3429643706754a49a8af85e304e7f27427693eb5928ba8bdc4cdf573c60ba5f5",
-      "dimensions": [
-        1254,
-        1254
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        35,
-        18,
-        1230,
-        1238
-      ],
-      "foregroundBoundsAlpha200": [
-        143,
-        22,
-        1108,
-        1233
-      ],
-      "transparentFraction": 0.7266,
-      "partialAlphaFraction": 0.2729,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 1024,
-      "review": "candidate: native/import/visual review pending",
-      "clearAperture": {
-        "center": [
-          0.4996012759170654,
-          0.4996012759170654
-        ],
-        "safeRadiusPixels": 283,
-        "safeRadiusNormalized": 0.22568,
-        "alphaThreshold": 8
-      },
-      "recommendedPortraitDiameterRatio": 0.44,
-      "placement": "center portrait/overlay separately; fixed aspect1:1, do not nine-slice or stretch"
-    },
-    {
-      "name": "portrait-tier2",
-      "resourceKey": "JalsaFullProfileArtV1/portrait-tier2",
-      "master": "planning/artwork/full-profile-original-v1/masters/portrait-tier2.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier2.png",
-      "prompt": "prompts/portrait-tier2.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-373483b5-b05c-4a14-b236-40389de903cf.png",
-      "generator": "built-in image_gen",
-      "sha256": "ef42063d57572d53b945992024fa8d8ba319e5e3fbbac7e199f12b7b416f9089",
-      "dimensions": [
-        1254,
-        1254
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        0,
-        8,
-        1240,
-        1254
-      ],
-      "foregroundBoundsAlpha200": [
-        137,
-        85,
-        1115,
-        1158
-      ],
-      "transparentFraction": 0.72726,
-      "partialAlphaFraction": 0.27251,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 1024,
-      "review": "candidate: native/import/visual review pending",
-      "clearAperture": {
-        "center": [
-          0.4996012759170654,
-          0.4996012759170654
-        ],
-        "safeRadiusPixels": 310,
-        "safeRadiusNormalized": 0.24721,
-        "alphaThreshold": 8
-      },
-      "recommendedPortraitDiameterRatio": 0.44,
-      "placement": "center portrait/overlay separately; fixed aspect1:1, do not nine-slice or stretch"
-    },
-    {
-      "name": "identity-backplate",
-      "resourceKey": "JalsaFullProfileArtV1/identity-backplate",
-      "master": "planning/artwork/full-profile-original-v1/masters/identity-backplate.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/identity-backplate.png",
-      "prompt": "prompts/identity-backplate.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-0e86b657-b188-488f-9599-4ad7cde69d5d.png",
-      "generator": "built-in image_gen",
-      "sha256": "72bf80260226109f726600131d8a5de693db675bf43cfe909c12458fbb640ca4",
-      "dimensions": [
-        2172,
-        724
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        0,
-        9,
-        2163,
-        724
-      ],
-      "foregroundBoundsAlpha200": [
-        53,
-        115,
-        2119,
-        563
-      ],
-      "transparentFraction": 0.53905,
-      "partialAlphaFraction": 0.46089,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 1024,
-      "review": "candidate: native/import/visual review pending",
-      "placement": "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
-    },
-    {
-      "name": "honor-surround-warm",
-      "resourceKey": "JalsaFullProfileArtV1/honor-surround-warm",
-      "master": "planning/artwork/full-profile-original-v1/masters/honor-surround-warm.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/honor-surround-warm.png",
-      "prompt": "prompts/honor-surround-warm.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-e2d204c0-3434-49f8-8c62-1f09c85b62f1.png",
-      "generator": "built-in image_gen",
-      "sha256": "995e14343b0527e32a03fca9cbd0823bc691299e0536137da85ffd984d853b3a",
-      "dimensions": [
-        1774,
-        887
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        0,
-        4,
-        1730,
-        842
-      ],
-      "foregroundBoundsAlpha200": [
-        55,
-        17,
-        1719,
-        838
-      ],
-      "transparentFraction": 0.3156,
-      "partialAlphaFraction": 0.6842,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 1024,
-      "review": "candidate: native/import/visual review pending",
-      "placement": "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
-    },
-    {
-      "name": "metric-relationships",
-      "resourceKey": "JalsaFullProfileArtV1/metric-relationships",
-      "master": "planning/artwork/full-profile-original-v1/masters/metric-relationships.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-relationships.png",
-      "prompt": "prompts/metric-relationships.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-b467e369-2966-419d-86e6-ffafdccd73d5.png",
-      "generator": "built-in image_gen",
-      "sha256": "f1c3e53d6a89fe8a5abdba831deb061471e03bd23659c9656d023875cd509e2f",
-      "dimensions": [
-        2172,
-        724
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        0,
-        25,
-        2152,
-        704
-      ],
-      "foregroundBoundsAlpha200": [
-        29,
-        60,
-        2134,
-        666
-      ],
-      "transparentFraction": 0.22503,
-      "partialAlphaFraction": 0.77428,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 512,
-      "review": "candidate: native/import/visual review pending",
-      "placement": "keep3:1 source aspect; native icon+value separate; dark ink on light gold, white ink on saturated backgrounds"
-    },
-    {
-      "name": "metric-gifts",
-      "resourceKey": "JalsaFullProfileArtV1/metric-gifts",
-      "master": "planning/artwork/full-profile-original-v1/masters/metric-gifts.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-gifts.png",
-      "prompt": "prompts/metric-gifts.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-d1d506d1-faa3-45f3-9c1b-d4cd89913a38.png",
-      "generator": "built-in image_gen",
-      "sha256": "e3e956ee1aa80db85ee5c95129533ab3bc49f9f7e4ec46535c3bc8fb1fa8356d",
-      "dimensions": [
-        2172,
-        724
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        14,
-        29,
-        2154,
-        708
-      ],
-      "foregroundBoundsAlpha200": [
-        19,
-        38,
-        2141,
-        682
-      ],
-      "transparentFraction": 0.16617,
-      "partialAlphaFraction": 0.83368,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 512,
-      "review": "candidate: native/import/visual review pending",
-      "placement": "keep3:1 source aspect; native icon+value separate; dark ink on light gold, white ink on saturated backgrounds"
-    },
-    {
-      "name": "metric-achievements",
-      "resourceKey": "JalsaFullProfileArtV1/metric-achievements",
-      "master": "planning/artwork/full-profile-original-v1/masters/metric-achievements.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-achievements.png",
-      "prompt": "prompts/metric-achievements.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-f752289e-a0e0-419e-835e-82c7f7d57ed3.png",
-      "generator": "built-in image_gen",
-      "sha256": "9ea97c6743690e038db981892276849ca3fee2bcdf57f5aca907e81d9d43ac93",
-      "dimensions": [
-        2172,
-        724
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        0,
-        2,
-        2148,
-        710
-      ],
-      "foregroundBoundsAlpha200": [
-        64,
-        93,
-        2102,
-        631
-      ],
-      "transparentFraction": 0.31728,
-      "partialAlphaFraction": 0.68257,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 512,
-      "review": "candidate: native/import/visual review pending",
-      "placement": "keep3:1 source aspect; native icon+value separate; dark ink on light gold, white ink on saturated backgrounds"
-    },
-    {
-      "name": "metric-level",
-      "resourceKey": "JalsaFullProfileArtV1/metric-level",
-      "master": "planning/artwork/full-profile-original-v1/masters/metric-level.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-level.png",
-      "prompt": "prompts/metric-level.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-4adb0fed-ffaa-4341-ac32-d859d6377cbc.png",
-      "generator": "built-in image_gen",
-      "sha256": "7696169cc5d0abd3c88a0d768ecd0102d8e4f981e1bc785ab68124da002a2d8c",
-      "dimensions": [
-        2172,
-        724
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        0,
-        7,
-        2150,
-        724
-      ],
-      "foregroundBoundsAlpha200": [
-        50,
-        81,
-        2114,
-        632
-      ],
-      "transparentFraction": 0.29959,
-      "partialAlphaFraction": 0.69933,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 512,
-      "review": "candidate: native/import/visual review pending",
-      "placement": "keep3:1 source aspect; native icon+value separate; dark ink on light gold, white ink on saturated backgrounds"
-    },
-    {
-      "name": "metric-vip",
-      "resourceKey": "JalsaFullProfileArtV1/metric-vip",
-      "master": "planning/artwork/full-profile-original-v1/masters/metric-vip.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-vip.png",
-      "prompt": "prompts/metric-vip.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-21f55f2c-9c4e-4bba-a7f0-397fd7f73e3f.png",
-      "generator": "built-in image_gen",
-      "sha256": "830d8da478493beb158e276d2af465d5ac1606de4c7f789b6ae41e78f816bf65",
-      "dimensions": [
-        2172,
-        724
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        45,
-        5,
-        2140,
-        700
-      ],
-      "foregroundBoundsAlpha200": [
-        53,
-        64,
-        2099,
-        679
-      ],
-      "transparentFraction": 0.23622,
-      "partialAlphaFraction": 0.76307,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 512,
-      "review": "candidate: native/import/visual review pending",
-      "placement": "keep3:1 source aspect; native icon+value separate; dark ink on light gold, white ink on saturated backgrounds"
-    },
-    {
-      "name": "honor-surround-lilac",
-      "resourceKey": "JalsaFullProfileArtV1/honor-surround-lilac",
-      "master": "planning/artwork/full-profile-original-v1/masters/honor-surround-lilac.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/honor-surround-lilac.png",
-      "prompt": "prompts/honor-surround-lilac.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-889ec1a1-7324-496a-a197-399927d13fb9.png",
-      "generator": "built-in image_gen",
-      "sha256": "fe8e5a33bfddfee787c07599a1598a12aa0228683074fb95a8881ec7bfadd661",
-      "dimensions": [
-        1774,
-        887
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        0,
-        0,
-        1743,
-        853
-      ],
-      "foregroundBoundsAlpha200": [
-        40,
-        27,
-        1731,
-        838
-      ],
-      "transparentFraction": 0.28241,
-      "partialAlphaFraction": 0.71714,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 1024,
-      "review": "candidate: native/import/visual review pending",
-      "placement": "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
-    },
-    {
-      "name": "title-plaque",
-      "resourceKey": "JalsaFullProfileArtV1/title-plaque",
-      "master": "planning/artwork/full-profile-original-v1/masters/title-plaque.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/title-plaque.png",
-      "prompt": "prompts/title-plaque.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-f7276979-abce-4e8b-a8e3-6bc106b1df52.png",
-      "generator": "built-in image_gen",
-      "sha256": "99956d025853336a3b2dc7535e65ed03882f7730867a9929c33c41637576a1aa",
-      "dimensions": [
-        2172,
-        724
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        0,
-        3,
-        2141,
-        686
-      ],
-      "foregroundBoundsAlpha200": [
-        30,
-        81,
-        2138,
-        648
-      ],
-      "transparentFraction": 0.26568,
-      "partialAlphaFraction": 0.73404,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 512,
-      "review": "candidate: native/import/visual review pending",
-      "placement": "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
-    },
-    {
-      "name": "pedestal",
-      "resourceKey": "JalsaFullProfileArtV1/pedestal",
-      "master": "planning/artwork/full-profile-original-v1/masters/pedestal.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/pedestal.png",
-      "prompt": "prompts/pedestal.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-b7a425f2-1989-4faa-87c5-bfe4e8c05157.png",
-      "generator": "built-in image_gen",
-      "sha256": "756a8adbffab02c453ea54c0cc8ba4a4ff9d685346584f454a15fd20955f02eb",
-      "dimensions": [
-        2172,
-        724
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        102,
-        9,
-        2104,
-        724
-      ],
-      "foregroundBoundsAlpha200": [
-        107,
-        170,
-        2060,
-        567
-      ],
-      "transparentFraction": 0.53872,
-      "partialAlphaFraction": 0.46101,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 512,
-      "review": "candidate: native/import/visual review pending",
-      "placement": "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
-    },
-    {
-      "name": "room-entry",
-      "resourceKey": "JalsaFullProfileArtV1/room-entry",
-      "master": "planning/artwork/full-profile-original-v1/masters/room-entry.png",
-      "runtime": "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/room-entry.png",
-      "prompt": "prompts/room-entry.txt",
-      "source": "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-88f7fafc-3b6e-477c-be34-d30d2cbbe7ef.png",
-      "generator": "built-in image_gen",
-      "sha256": "5ee91e1b2c2712f6ac055f85ebd57a502b3cd57e61c780fe230982c46f8901e9",
-      "dimensions": [
-        2172,
-        724
-      ],
-      "mode": "RGBA",
-      "alphaBounds": [
-        15,
-        5,
-        2155,
-        668
-      ],
-      "foregroundBoundsAlpha200": [
-        21,
-        65,
-        2152,
-        658
-      ],
-      "transparentFraction": 0.33749,
-      "partialAlphaFraction": 0.66185,
-      "pivot": [
-        0.5,
-        0.5
-      ],
-      "maxImportSize": 1024,
-      "review": "candidate: native/import/visual review pending",
-      "placement": "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
-    }
-  ],
-  "review": "not final visual approval; original pixels preserved; alpha/fringe review on light/dark pending native board",
-  "rejectedVariant": {
-    "source": "exec-45f9783e-1b51-429b-bab6-be8750800666.png",
-    "reason": "cloudy halo; not copied/imported"
-  },
-  "namespace": "JalsaFullProfileArtV1"
+﻿{
+    "stage":  "15-original-assets-native-review-candidates",
+    "assets":  [
+                   {
+                       "name":  "portrait-tier1",
+                       "resourceKey":  "JalsaFullProfileArtV1/portrait-tier1",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/portrait-tier1.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier1.png",
+                       "prompt":  "prompts/portrait-tier1.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-dc5c0b76-e0bc-4a75-b40b-67996ca5492b.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "eb508588af6af842aac3fe6112c604ad7c33155706dc65ddf323cd4da8e4e1bf",
+                       "dimensions":  [
+                                          1254,
+                                          1254
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           0,
+                                           0,
+                                           1253,
+                                           1254
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        136,
+                                                        79,
+                                                        1106,
+                                                        1167
+                                                    ],
+                       "transparentFraction":  0.69403,
+                       "partialAlphaFraction":  0.30568,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  1024,
+                       "review":  "candidate: native/import/visual review pending",
+                       "clearAperture":  {
+                                             "center":  [
+                                                            0.4996012759170654,
+                                                            0.4996012759170654
+                                                        ],
+                                             "safeRadiusPixels":  305,
+                                             "safeRadiusNormalized":  0.24322,
+                                             "alphaThreshold":  8
+                                         },
+                       "recommendedPortraitDiameterRatio":  0.44,
+                       "placement":  "center portrait/overlay separately; fixed aspect1:1, do not nine-slice or stretch"
+                   },
+                   {
+                       "name":  "portrait-tier3",
+                       "resourceKey":  "JalsaFullProfileArtV1/portrait-tier3",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/portrait-tier3.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier3.png",
+                       "prompt":  "prompts/portrait-tier3.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-8a5a0187-6a71-4786-9b12-05f47fed0401.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "f266eb1166953b9151b1a3f1d199b532d0bbc01435ac3b99e4ce6911d544f1bf",
+                       "dimensions":  [
+                                          1254,
+                                          1254
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           0,
+                                           15,
+                                           1253,
+                                           1254
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        47,
+                                                        68,
+                                                        1207,
+                                                        1164
+                                                    ],
+                       "transparentFraction":  0.69458,
+                       "partialAlphaFraction":  0.30522,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  1024,
+                       "review":  "candidate: native/import/visual review pending",
+                       "clearAperture":  {
+                                             "center":  [
+                                                            0.4996012759170654,
+                                                            0.4996012759170654
+                                                        ],
+                                             "safeRadiusPixels":  309,
+                                             "safeRadiusNormalized":  0.24641,
+                                             "alphaThreshold":  8
+                                         },
+                       "recommendedPortraitDiameterRatio":  0.44,
+                       "placement":  "center portrait/overlay separately; fixed aspect1:1, do not nine-slice or stretch"
+                   },
+                   {
+                       "name":  "portrait-tier4",
+                       "resourceKey":  "JalsaFullProfileArtV1/portrait-tier4",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/portrait-tier4.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier4.png",
+                       "prompt":  "prompts/portrait-tier4.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-10dc7bd9-16f0-48c3-b1c5-8cb213af78e6.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "3429643706754a49a8af85e304e7f27427693eb5928ba8bdc4cdf573c60ba5f5",
+                       "dimensions":  [
+                                          1254,
+                                          1254
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           35,
+                                           18,
+                                           1230,
+                                           1238
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        143,
+                                                        22,
+                                                        1108,
+                                                        1233
+                                                    ],
+                       "transparentFraction":  0.7266,
+                       "partialAlphaFraction":  0.2729,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  1024,
+                       "review":  "candidate: native/import/visual review pending",
+                       "clearAperture":  {
+                                             "center":  [
+                                                            0.4996012759170654,
+                                                            0.4996012759170654
+                                                        ],
+                                             "safeRadiusPixels":  283,
+                                             "safeRadiusNormalized":  0.22568,
+                                             "alphaThreshold":  8
+                                         },
+                       "recommendedPortraitDiameterRatio":  0.44,
+                       "placement":  "center portrait/overlay separately; fixed aspect1:1, do not nine-slice or stretch"
+                   },
+                   {
+                       "name":  "portrait-tier2",
+                       "resourceKey":  "JalsaFullProfileArtV1/portrait-tier2",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/portrait-tier2.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/portrait-tier2.png",
+                       "prompt":  "prompts/portrait-tier2.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-373483b5-b05c-4a14-b236-40389de903cf.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "ef42063d57572d53b945992024fa8d8ba319e5e3fbbac7e199f12b7b416f9089",
+                       "dimensions":  [
+                                          1254,
+                                          1254
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           0,
+                                           8,
+                                           1240,
+                                           1254
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        137,
+                                                        85,
+                                                        1115,
+                                                        1158
+                                                    ],
+                       "transparentFraction":  0.72726,
+                       "partialAlphaFraction":  0.27251,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  1024,
+                       "review":  "candidate: native/import/visual review pending",
+                       "clearAperture":  {
+                                             "center":  [
+                                                            0.4996012759170654,
+                                                            0.4996012759170654
+                                                        ],
+                                             "safeRadiusPixels":  310,
+                                             "safeRadiusNormalized":  0.24721,
+                                             "alphaThreshold":  8
+                                         },
+                       "recommendedPortraitDiameterRatio":  0.44,
+                       "placement":  "center portrait/overlay separately; fixed aspect1:1, do not nine-slice or stretch"
+                   },
+                   {
+                       "name":  "identity-backplate",
+                       "resourceKey":  "JalsaFullProfileArtV1/identity-backplate",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/identity-backplate.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/identity-backplate.png",
+                       "prompt":  "prompts/identity-backplate.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-0e86b657-b188-488f-9599-4ad7cde69d5d.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "72bf80260226109f726600131d8a5de693db675bf43cfe909c12458fbb640ca4",
+                       "dimensions":  [
+                                          2172,
+                                          724
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           0,
+                                           9,
+                                           2163,
+                                           724
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        53,
+                                                        115,
+                                                        2119,
+                                                        563
+                                                    ],
+                       "transparentFraction":  0.53905,
+                       "partialAlphaFraction":  0.46089,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  1024,
+                       "review":  "candidate: native/import/visual review pending",
+                       "placement":  "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
+                   },
+                   {
+                       "name":  "honor-surround-warm",
+                       "resourceKey":  "JalsaFullProfileArtV1/honor-surround-warm",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/honor-surround-warm.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/honor-surround-warm.png",
+                       "prompt":  "prompts/honor-surround-warm.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-e2d204c0-3434-49f8-8c62-1f09c85b62f1.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "995e14343b0527e32a03fca9cbd0823bc691299e0536137da85ffd984d853b3a",
+                       "dimensions":  [
+                                          1774,
+                                          887
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           0,
+                                           4,
+                                           1730,
+                                           842
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        55,
+                                                        17,
+                                                        1719,
+                                                        838
+                                                    ],
+                       "transparentFraction":  0.3156,
+                       "partialAlphaFraction":  0.6842,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  1024,
+                       "review":  "candidate: native/import/visual review pending",
+                       "placement":  "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
+                   },
+                   {
+                       "name":  "metric-relationships",
+                       "resourceKey":  "JalsaFullProfileArtV1/metric-relationships",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/metric-relationships.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-relationships.png",
+                       "prompt":  "prompts/metric-relationships.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-b467e369-2966-419d-86e6-ffafdccd73d5.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "f1c3e53d6a89fe8a5abdba831deb061471e03bd23659c9656d023875cd509e2f",
+                       "dimensions":  [
+                                          2172,
+                                          724
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           0,
+                                           25,
+                                           2152,
+                                           704
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        29,
+                                                        60,
+                                                        2134,
+                                                        666
+                                                    ],
+                       "transparentFraction":  0.22503,
+                       "partialAlphaFraction":  0.77428,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  512,
+                       "review":  "candidate: native/import/visual review pending",
+                       "placement":  "keep3:1 source aspect; native icon+value separate; dark ink on light gold, white ink on saturated backgrounds"
+                   },
+                   {
+                       "name":  "metric-gifts",
+                       "resourceKey":  "JalsaFullProfileArtV1/metric-gifts",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/metric-gifts.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-gifts.png",
+                       "prompt":  "prompts/metric-gifts.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-d1d506d1-faa3-45f3-9c1b-d4cd89913a38.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "e3e956ee1aa80db85ee5c95129533ab3bc49f9f7e4ec46535c3bc8fb1fa8356d",
+                       "dimensions":  [
+                                          2172,
+                                          724
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           14,
+                                           29,
+                                           2154,
+                                           708
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        19,
+                                                        38,
+                                                        2141,
+                                                        682
+                                                    ],
+                       "transparentFraction":  0.16617,
+                       "partialAlphaFraction":  0.83368,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  512,
+                       "review":  "candidate: native/import/visual review pending",
+                       "placement":  "keep3:1 source aspect; native icon+value separate; dark ink on light gold, white ink on saturated backgrounds"
+                   },
+                   {
+                       "name":  "metric-achievements",
+                       "resourceKey":  "JalsaFullProfileArtV1/metric-achievements",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/metric-achievements.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-achievements.png",
+                       "prompt":  "prompts/metric-achievements.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-f752289e-a0e0-419e-835e-82c7f7d57ed3.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "9ea97c6743690e038db981892276849ca3fee2bcdf57f5aca907e81d9d43ac93",
+                       "dimensions":  [
+                                          2172,
+                                          724
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           0,
+                                           2,
+                                           2148,
+                                           710
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        64,
+                                                        93,
+                                                        2102,
+                                                        631
+                                                    ],
+                       "transparentFraction":  0.31728,
+                       "partialAlphaFraction":  0.68257,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  512,
+                       "review":  "candidate: native/import/visual review pending",
+                       "placement":  "keep3:1 source aspect; native icon+value separate; dark ink on light gold, white ink on saturated backgrounds"
+                   },
+                   {
+                       "name":  "metric-level",
+                       "resourceKey":  "JalsaFullProfileArtV1/metric-level",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/metric-level.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-level.png",
+                       "prompt":  "prompts/metric-level.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-4adb0fed-ffaa-4341-ac32-d859d6377cbc.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "7696169cc5d0abd3c88a0d768ecd0102d8e4f981e1bc785ab68124da002a2d8c",
+                       "dimensions":  [
+                                          2172,
+                                          724
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           0,
+                                           7,
+                                           2150,
+                                           724
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        50,
+                                                        81,
+                                                        2114,
+                                                        632
+                                                    ],
+                       "transparentFraction":  0.29959,
+                       "partialAlphaFraction":  0.69933,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  512,
+                       "review":  "candidate: native/import/visual review pending",
+                       "placement":  "keep3:1 source aspect; native icon+value separate; dark ink on light gold, white ink on saturated backgrounds"
+                   },
+                   {
+                       "name":  "metric-vip",
+                       "resourceKey":  "JalsaFullProfileArtV1/metric-vip",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/metric-vip.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/metric-vip.png",
+                       "prompt":  "prompts/metric-vip.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-21f55f2c-9c4e-4bba-a7f0-397fd7f73e3f.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "830d8da478493beb158e276d2af465d5ac1606de4c7f789b6ae41e78f816bf65",
+                       "dimensions":  [
+                                          2172,
+                                          724
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           45,
+                                           5,
+                                           2140,
+                                           700
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        53,
+                                                        64,
+                                                        2099,
+                                                        679
+                                                    ],
+                       "transparentFraction":  0.23622,
+                       "partialAlphaFraction":  0.76307,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  512,
+                       "review":  "candidate: native/import/visual review pending",
+                       "placement":  "keep3:1 source aspect; native icon+value separate; dark ink on light gold, white ink on saturated backgrounds"
+                   },
+                   {
+                       "name":  "honor-surround-lilac",
+                       "resourceKey":  "JalsaFullProfileArtV1/honor-surround-lilac",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/honor-surround-lilac.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/honor-surround-lilac.png",
+                       "prompt":  "prompts/honor-surround-lilac.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-889ec1a1-7324-496a-a197-399927d13fb9.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "fe8e5a33bfddfee787c07599a1598a12aa0228683074fb95a8881ec7bfadd661",
+                       "dimensions":  [
+                                          1774,
+                                          887
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           0,
+                                           0,
+                                           1743,
+                                           853
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        40,
+                                                        27,
+                                                        1731,
+                                                        838
+                                                    ],
+                       "transparentFraction":  0.28241,
+                       "partialAlphaFraction":  0.71714,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  1024,
+                       "review":  "candidate: native/import/visual review pending",
+                       "placement":  "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
+                   },
+                   {
+                       "name":  "title-plaque",
+                       "resourceKey":  "JalsaFullProfileArtV1/title-plaque",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/title-plaque.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/title-plaque.png",
+                       "prompt":  "prompts/title-plaque.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-f7276979-abce-4e8b-a8e3-6bc106b1df52.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "99956d025853336a3b2dc7535e65ed03882f7730867a9929c33c41637576a1aa",
+                       "dimensions":  [
+                                          2172,
+                                          724
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           0,
+                                           3,
+                                           2141,
+                                           686
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        30,
+                                                        81,
+                                                        2138,
+                                                        648
+                                                    ],
+                       "transparentFraction":  0.26568,
+                       "partialAlphaFraction":  0.73404,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  512,
+                       "review":  "candidate: native/import/visual review pending",
+                       "placement":  "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
+                   },
+                   {
+                       "name":  "pedestal",
+                       "resourceKey":  "JalsaFullProfileArtV1/pedestal",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/pedestal.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/pedestal.png",
+                       "prompt":  "prompts/pedestal.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-b7a425f2-1989-4faa-87c5-bfe4e8c05157.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "756a8adbffab02c453ea54c0cc8ba4a4ff9d685346584f454a15fd20955f02eb",
+                       "dimensions":  [
+                                          2172,
+                                          724
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           102,
+                                           9,
+                                           2104,
+                                           724
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        107,
+                                                        170,
+                                                        2060,
+                                                        567
+                                                    ],
+                       "transparentFraction":  0.53872,
+                       "partialAlphaFraction":  0.46101,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  512,
+                       "review":  "candidate: native/import/visual review pending",
+                       "placement":  "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
+                   },
+                   {
+                       "name":  "room-entry",
+                       "resourceKey":  "JalsaFullProfileArtV1/room-entry",
+                       "master":  "planning/artwork/full-profile-original-v1/masters/room-entry.png",
+                       "runtime":  "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1/room-entry.png",
+                       "prompt":  "prompts/room-entry.txt",
+                       "source":  "C:\\Users\\TAWAB\\.codex\\generated_images\\01a227f0-309e-7050-a923-5da40f62c512\\exec-88f7fafc-3b6e-477c-be34-d30d2cbbe7ef.png",
+                       "generator":  "built-in image_gen",
+                       "sha256":  "5ee91e1b2c2712f6ac055f85ebd57a502b3cd57e61c780fe230982c46f8901e9",
+                       "dimensions":  [
+                                          2172,
+                                          724
+                                      ],
+                       "mode":  "RGBA",
+                       "alphaBounds":  [
+                                           15,
+                                           5,
+                                           2155,
+                                           668
+                                       ],
+                       "foregroundBoundsAlpha200":  [
+                                                        21,
+                                                        65,
+                                                        2152,
+                                                        658
+                                                    ],
+                       "transparentFraction":  0.33749,
+                       "partialAlphaFraction":  0.66185,
+                       "pivot":  [
+                                     0.5,
+                                     0.5
+                                 ],
+                       "maxImportSize":  1024,
+                       "review":  "candidate: native/import/visual review pending",
+                       "placement":  "preserve source aspect; keep live text/controls in central safe region; decorative border not a nine-slice guarantee"
+                   }
+               ],
+    "review":  "not final visual approval; original pixels preserved; alpha/fringe review on light/dark pending native board",
+    "rejectedVariant":  {
+                            "source":  "exec-45f9783e-1b51-429b-bab6-be8750800666.png",
+                            "reason":  "cloudy halo; not copied/imported"
+                        },
+    "namespace":  "JalsaFullProfileArtV1",
+    "importPolicy":  "Texture2D; alpha transparency; no mipmaps/readability; uncompressed; bilinear clamp; max512 metric/plaque/pedestal, otherwise1024"
 }
