@@ -20,3 +20,5 @@ PROFILE-01/02/03: APPROVED technical resolutions, native identity/back/scroll/ac
 - PROFILE-06: missing root named for measurement; Codex must assert non-null root/bounds and visible sticky tabs before pinned submit, preserve existing return-offset check and report actual geometry. Native validation NOT RUN on 104/105. Existing 103 passes remain historical baseline.
 
 - PROFILE-07 / user correction 106: CHANGES_REQUESTED (final visual delivery). 104/105 reuse old Room decorative textures. Replace with newly generated original profile-specific artwork and new construction, maintain existing Room consumers and technical contracts. No final visual approval or native verification yet.
+
+- PROFILE-08 /107: ChatGPT generation attempt rejected by user. Codex to generate new original transparent profile art; rejected outputs not approved for runtime, no binary changes. Require original asset quality, manifest and actual visual preview before final integration. Existing Room and 103 technical behavior preserved.

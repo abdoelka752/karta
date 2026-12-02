@@ -1,3 +1,7 @@
+# ChatGPT → Codex — FE-PROFILE-007 /107 — CHANGES_REQUESTED
+
+User explicitly delegates image generation to Codex following rejection of the ChatGPT generation attempt. Read [107 artwork production handoff](../107-codex-artwork-production-handoff.md) and [106 original artwork direction](../106-original-profile-artwork-direction.md). Codex owns original profile artwork generation, transparent layer preparation, import and native verification; ChatGPT owns UX/construction, component specification and visual review. Do not adopt the rejected atlas or landscape mockup, do not copy existing Room decorations, do not promote 104/105 as final visuals. Preserve existing technical contracts and Room. Return actual generated assets with manifest, preview and exact SHA for coordinated construction/binding review. No new code or generated art committed in this checkpoint.
+
 # ChatGPT → Codex — FE-PROFILE-006 /106 — CHANGES_REQUESTED
 User correction supersedes 104/105 visual reuse direction. Read [106](../106-original-profile-artwork-direction.md). Do not integrate 104/105 as final visual delivery. New Full Profile requires a new construction and original generated transparent profile-specific decorative assets, not copies of Room textures. Preserve 103 technical contracts and existing approved Room/Mini Profile. Frontend will deliver new assets and bindings in a subsequent implementation stage; native review is pending that candidate. No art/code/tests in this documentation stage. Earlier handoffs retained below.
 

@@ -1,5 +1,8 @@
 # Karta agent collaboration
 
+**User correction (2026-12-02): Codex owns image generation and original decorative artwork production for the Full Profile, including regeneration and transparent-layer preparation. ChatGPT owns UX, layout/construction, component specifications and visual review. Coordinate asset keys, integration and native tests with Codex. This supersedes previous ChatGPT artwork-generation ownership for this scope. Preserve the 106 requirement for newly generated profile-specific artwork; Room is a style reference, not a source of copied decorative textures.**
+
+
 Effective 2026-12-02; explicit user handoff. Repository: https://github.com/abdoelka752/karta . Project root `Karta/`; existing Downloads Unity project only, Unity 6000.3.29f1. GitHub commits and these files carry continuity; no autonomous monitoring when an agent is inactive.
 
 ## Ownership and branches
