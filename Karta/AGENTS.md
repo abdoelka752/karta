@@ -1,3 +1,7 @@
+# Mandatory screenshot-reference review -2026-12-03
+
+Before any UI/UX/artwork work, open the relevant originals in `planning/references/reference_screenshots/`. Use `planning/references/SCREENSHOT_REFERENCE_GUIDE.md` to locate them; record paths/findings and compare actual Unity screenshots. Preserve approved artwork and product decisions. Do not rely only on memory/old reports or copy screenshot identities/messages/values. Apply this to current work and all later UI tasks.
+
 # Single-owner workflow -2026-12-03
 
 User authorizes Codex to handle UI/UX/visual review and engineering together, without waiting for ChatGPT. This supersedes earlier split-owner waits. Preserve accepted art, use actual screenshots, document and commit each completed stage. Read current STATUS and incoming handoffs for context; no backend/Studio expansion or main promotion.

@@ -1,6 +1,6 @@
 # Jalsa Family / Karta - project memory
 
-Updated2026-12-02. This is the assistant's memory of agreements, accepted choices, standing decisions and things to remember. Read it before acting.
+Updated2026-12-03. This is the assistant's memory of agreements, accepted choices, standing decisions and things to remember. Read it before acting.
 
 Do not put task names, progress reports, test counts, pending work, roadmaps or next steps here. Those belong in `planning/STATUS.md` and the existing planning documents. This file explains what we agreed and what must carry forward, not what work to do next.
 
@@ -20,6 +20,8 @@ Do not put task names, progress reports, test counts, pending work, roadmaps or 
 - Technical integration authorization (2026-12-02): user explicitly authorizes Codex to complete frontend integration, compilation/logic/compatibility fixes, native tests/screenshots and reviewed Git integration without repeatedly requesting another approval. Preserve ChatGPT visual/artwork ownership, publish completed stages and update handoffs. This supersedes the earlier profile implementation-wait gate for supplied frontend work.
 
 - Single-owner continuation (2026-12-03): user asks Codex to perform both frontend/UI/UX visual refinement and engineering/testing independently, without waiting for ChatGPT. Preserve approved artwork, direct edits, screenshots and stage commits; this supersedes the previous split ownership/wait for frontend review. UI-first/local-only scope and main protection remain.
+
+- Mandatory screenshot-reference review (2026-12-03): before every UI/UX/artwork task, open relevant originals in `planning/references/reference_screenshots/` (the user calls it References Screenshot). Use their organization, hierarchy, proportions and interaction presentation as inspiration. Read `planning/references/SCREENSHOT_REFERENCE_GUIDE.md` for routing, then compare actual Unity output; notes alone do not replace viewing images. Preserve approved Jalsa artwork and existing decisions, and never copy reference people/messages/account data or silently add features.
 
 ## User decisions that must carry forward
 

@@ -1,3 +1,13 @@
+# REFERENCE-114 - COMPLETED - 2026-12-03
+
+User explicitly requires permanent reference-based UI work. Canonical existing library `planning/references/reference_screenshots/`,876tracked files including prepared assets, not876reviewed screens. Eight originals freshly opened and observations/hash links saved in [guide](../references/SCREENSHOT_REFERENCE_GUIDE.md) / [coverage](../references/screenshot-reference-review114.json). PROJECT_MEMORY and AGENTS now require relevant originals before every UI/UX/artwork task, concrete findings and actual Unity comparison, preserving approved art/product decisions.
+
+Compared scrolled/Honor sources to [actual113compact-Honor](../ui-evidence-runs/20261203-184902-547/Profile-English-390x844-compact-honor.png). Original material + live fields + persistent tabs retained; two-column Karta categories deliberately adapt vertical reference walls. No new screenshot/run/runtime/assets generated in this documentation task. No identities/messages/balances copied. Original reference-folder diff empty.
+
+Read-only Android readiness: existing module/build menu, external adb SDK and NDK27.1.12297006, system Java17.0.20; bundled standard tool paths absent;0ADBdevices. Unity external paths/compatibility/build not verified, so not claiming APK/device PASS or failure. [Report114](../114-reference-library-continuity.md). Next inspect configured toolchain and local build using existing tools, no installs/backend/Studio. User-requested global memory note records standing reference decision only; not a roadmap. Main protected, completed documentation delivered through reviewed engineering/develop commit.
+
+---
+
 # UI-PROFILE-113 - COMPLETED - 2026-12-03
 
 Codex single-owner UI/UX + engineering continuation; baseline9fe858e6. Fetched frontend2dbe6b07 unchanged, no new incoming runtime. Three runtime files only: JalsaFullProfileFrontend.cs, JalsaFullProfile.uss and FullProfileNativeReview.cs.

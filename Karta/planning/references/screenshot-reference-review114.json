@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-03",
+  "canonicalRoot": "planning/references/reference_screenshots",
+  "inventoryFiles": 876,
+  "freshlyViewedScreenshots": 8,
+  "coverage": "Eight source screenshots actually opened; full876file library inventoried, not fully visually reviewed. No originals modified/copied.",
+  "selected": [
+    {
+      "area": "Account / Me",
+      "file": "me/Screenshot_2026-10-28-16-11-26-148_com.voicemaker.android.jpg.jpeg",
+      "sha256": "28403003aa50c990d51a83ae1f06838e7db6fc43e8cd2bffad1f0fdba8c3f56c",
+      "observation": "Identity first, social counters, grouped wallet/membership and tools; content separated from fixed navigation."
+    },
+    {
+      "area": "Expanded profile",
+      "file": "me/Screenshot_2026-10-28-16-11-39-734_com.voicemaker.android.jpg.jpeg",
+      "sha256": "e82d849cce6aeb8b29cd376786a084da1d6a2ca944ce64b61d115f925b444ba7",
+      "observation": "Separate photo, actions, identity, small metric chips and tabs; each layer has its own role."
+    },
+    {
+      "area": "Scrolled profile",
+      "file": "me/Screenshot_2026-10-28-16-11-46-796_com.voicemaker.android.jpg.jpeg",
+      "sha256": "00cbe161dc85154b29122a5c629ba1b30afda88734ee5a2d240b53bb3bf30177",
+      "observation": "Compact identity stays above tabs; room entry, tags and information have clear section boundaries."
+    },
+    {
+      "area": "Honor",
+      "file": "me/Screenshot_2026-10-28-16-11-55-495_com.voicemaker.android.jpg.jpeg",
+      "sha256": "c87082278459a300ba2a1be1d269c2d896de27416ddc62123eb9664ad2126ff6",
+      "observation": "Independent title/count/display walls, three slots and meaningful empty placeholders; decorative material supports the data."
+    },
+    {
+      "area": "Identity / chip detail",
+      "file": "me/Screenshot_2026-10-28-21-30-27-218_com.voicemaker.android.jpg.jpeg",
+      "sha256": "9afd53333e7e5a2ce5b924fd7688db1d334a860fcca250df8eb3983b750cc3f5",
+      "observation": "Close view of independently layered compact chips, identity and selected-tab underline; orange border and zoom controls belong to the capture tooling."
+    },
+    {
+      "area": "Live Room",
+      "file": "WhatsApp Image 2026-11-30 at 00.04.07.jpeg",
+      "sha256": "864c0a1b0d55835ed21a30b07721d47305248745b358c9997a874c5ca27e1def",
+      "observation": "Compact top controls, avatar/mic grid, audience strip, free chat space and stable bottom composer/actions."
+    },
+    {
+      "area": "Keep / Exit",
+      "file": "WhatsApp Image 2026-11-30 at 00.04.07 (1).jpeg",
+      "sha256": "87a66c9055d7bbf4c1d55c606f90a8fd84cf85c2188be401a2d7452f0d74670f",
+      "observation": "One focused dimmed action layer; minimize and leave are clearly different actions."
+    },
+    {
+      "area": "Reward popup",
+      "file": "WhatsApp Image 2026-11-30 at 00.04.08 (6).jpeg",
+      "sha256": "d1f1f5183ca6dda01e61e8ae60dda7b194035af44e4e6c4cdc90d7164d87edff",
+      "observation": "One dominant reward visual, separate live title/value, two clear actions and a close affordance; reference amounts are not product data."
+    }
+  ]
+}
