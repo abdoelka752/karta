@@ -1,3 +1,7 @@
+# Single-screen UI priority -2026-12-03
+
+Latest user instruction: Android/APK/toolchain work is deferred. Complete the current screen's UI and its focused tests before another screen. Current focus Full Profile; do not run unrelated screen suites or automatically resume Android work. This supersedes114Android next-task notes. Preserve original art and inspect relevant retained references.
+
 # Mandatory screenshot-reference review -2026-12-03
 
 Before any UI/UX/artwork work, open the relevant originals in `planning/references/reference_screenshots/`. Use `planning/references/SCREENSHOT_REFERENCE_GUIDE.md` to locate them; record paths/findings and compare actual Unity screenshots. Preserve approved artwork and product decisions. Do not rely only on memory/old reports or copy screenshot identities/messages/values. Apply this to current work and all later UI tasks.

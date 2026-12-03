@@ -23,6 +23,8 @@ Do not put task names, progress reports, test counts, pending work, roadmaps or 
 
 - Mandatory screenshot-reference review (2026-12-03): before every UI/UX/artwork task, open relevant originals in `planning/references/reference_screenshots/` (the user calls it References Screenshot). Use their organization, hierarchy, proportions and interaction presentation as inspiration. Read `planning/references/SCREENSHOT_REFERENCE_GUIDE.md` for routing, then compare actual Unity output; notes alone do not replace viewing images. Preserve approved Jalsa artwork and existing decisions, and never copy reference people/messages/account data or silently add features.
 
+- Screen-by-screen UI scope (2026-12-03): user explicitly defers Android/APK verification until later. Finish the current screen and its own UI/interaction tests before moving to another screen. No cross-screen test batches, toolchain/build work or backend expansion as automatic follow-ups. Current focus is Full Profile.
+
 ## User decisions that must carry forward
 
 | Decision | Standing requirement |

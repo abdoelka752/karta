@@ -8,6 +8,39 @@ namespace Jalsa.Family.UI
     public sealed partial class UiReviewCapture
     {
 #if UNITY_EDITOR
+        private IEnumerator FullProfileMoreReview(JalsaApp app,PanelSettings panel,Report report,string output)
+        {
+            report.scope="Full Profile More drawer only; local fixtures, no Android or other screen suites";
+            foreach(var lang in new[]{UiLanguage.Darija,UiLanguage.French,UiLanguage.English})
+            foreach(var size in new[]{new Vector2Int(360,740),new Vector2Int(360,800),new Vector2Int(390,844),new Vector2Int(430,932)})
+            foreach(var state in new[]{"friend-more","blocked-more","long-name-more"})
+            {
+                app.ResetSocialPreview();app.SetLanguage(lang);
+                var person=app.Preview.People["P2"];person.Blocked=state=="blocked-more";
+                if(state=="long-name-more")person.Profile.DisplayName="Long profile name / \u0627\u0633\u0645 \u0637\u0648\u064a\u0644 1234567890";
+                app.OpenFullProfile("P2");yield return Submit(app,"fp-more");
+                yield return ProfileFrame(app,panel,report,output,lang,size.x,size.y,state);
+                var sheet=app.View.Q("active-sheet");var name=app.View.Q<Label>("fp-more-name");
+                Check(report,sheet!=null&&sheet.ClassListContains("fp-profile-sheet"),"More uses original profile presentation "+lang+size+state);
+                Check(report,person.Blocked?name==null:name!=null&&name.text==(string.IsNullOrWhiteSpace(person.Profile.DisplayName)?"P2":person.Profile.DisplayName),"More shows correct unblocked identity only "+lang+size+state);
+                if(name!=null)Check(report,!name.isElided&&name.worldBound.xMin>=sheet.worldBound.xMin&&name.worldBound.xMax<=sheet.worldBound.xMax,"full More name is readable without tooltip "+lang+size+state);
+                var close=app.View.Q<Button>("sheet-close");var action=app.View.Q<Button>("fp-block");
+                foreach(var control in new[]{close,action})Check(report,control!=null&&control.worldBound.width>=43&&control.worldBound.height>=43&&control.worldBound.xMin>=sheet.worldBound.xMin&&control.worldBound.xMax<=sheet.worldBound.xMax,"More controls have contained44unit targets "+lang+size+state);
+                Check(report,sheet.worldBound.yMin>=app.View.worldBound.yMin-1&&sheet.worldBound.yMax<=app.View.worldBound.yMax+1,"More sheet in viewport "+lang+size+state);
+                bool wasBlocked=person.Blocked;
+                yield return Submit(app,"sheet-close");
+                // Wait for the scheduled dismissal to finish, bounded for editor frame delays.
+                double closeDeadline=Time.realtimeSinceStartupAsDouble+1;
+                while(app.View.Q("active-sheet")!=null&&Time.realtimeSinceStartupAsDouble<closeDeadline)yield return null;
+                Check(report,app.CurrentRoute==UiRoute.PersonProfile&&app.View.Q("active-sheet")==null&&person.Blocked==wasBlocked,"More cancel leaves profile unchanged "+lang+size+state);
+                yield return Submit(app,"fp-more");yield return Submit(app,"fp-block");
+                Check(report,person.Blocked!=wasBlocked&&(app.View.Q("fp-gallery")!=null)==wasBlocked,"local block/unblock refreshes correct profile state "+lang+size+state);
+                if(size.x==360&&size.y==740&&state!="long-name-more")yield return ProfileFrame(app,panel,report,output,lang,size.x,size.y,person.Blocked?"blocked-after-action":"friend-after-action");
+            }
+            app.ResetSocialPreview();app.OpenFullProfile("P2");yield return Submit(app,"fp-more");
+            app.Preview.Person="P3";yield return Submit(app,"fp-block");
+            Check(report,!app.Preview.People["P2"].Blocked&&!app.Preview.People["P3"].Blocked,"stale More action cannot modify previous or new target");
+        }
         private IEnumerator FullProfileReview(JalsaApp app,PanelSettings panel,Report report,string output,bool edgesOnly=false)
         {
             report.scope="Full Profile native UI integration; local fixtures only, not Android/backend validation";

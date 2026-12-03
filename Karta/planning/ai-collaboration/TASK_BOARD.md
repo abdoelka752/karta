@@ -59,3 +59,8 @@ PASS final386captures/11723checks/0errors, source binding and seven actual scree
 
 ## REFERENCE-114 COMPLETED /2026-12-03
 Codex found canonical screenshot library, reviewed8originals and current113comparison, added source guide/coverage and standing AGENTS/PROJECT_MEMORY decision. No runtime/art changes. Read-only external Android tool/device inventory recorded, no device attached/build claim. Next configured-toolchain compatibility/local APK using existing tools only.
+
+## UI-PROFILE-115 COMPLETED /2026-12-03
+Android/APK continuation cancelled/deferred by user; current screen Full Profile only. Codex claims FullProfileIntegration.cs/JalsaFullProfile.uss plus focused review harness/hooks. No unrelated screen tests, assets/packages or backend.
+
+UI-PROFILE-115 completed: original More drawer consistency,42fresh captures/1210native checks/0errors; editor/player compile PASS. Android deferred; next stays Full Profile. See115 and CODEX_HANDOFF.

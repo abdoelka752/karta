@@ -93,3 +93,5 @@
 .app.unified-ui .full-profile .fp-honor-grid .fp-plaque-title { font-size:12px; }
 .app.unified-ui .full-profile .fp-honor-grid .fp-shelf-count { font-size:16px; margin:4px 0; }
 .app.unified-ui .full-profile .fp-honor-grid .fp-shelf-note { margin:8px 0 0; }
+
+.app.v4.unified-ui .fp-profile-sheet .fp-more-name { max-width:100%; font-size:16px; color:#48265c; white-space:normal; -unity-text-align:middle-center; background-color:transparent; margin:8px 0 16px; padding:0; }

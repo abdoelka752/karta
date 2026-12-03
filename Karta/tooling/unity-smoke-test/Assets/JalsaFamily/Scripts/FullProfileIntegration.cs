@@ -66,11 +66,17 @@ namespace Jalsa.Family.UI
         }
         private void FullProfileMore(string id)
         {
-            if(!social.People.TryGetValue(id,out var person))return;
-            var sheet=Sheet("profile");
+            if(CurrentRoute!=UiRoute.PersonProfile||social.Person!=id||!social.People.TryGetValue(id,out var person))return;
+            var sheet=Sheet("profile");sheet.AddToClassList("fp-more-sheet");
+            PresentFullProfileSheet(sheet,FpTr("More","Plus","\u0627\u0644\u0645\u0632\u064a\u062f"));
+            if(!person.Blocked)
+            {
+                var name=Label(string.IsNullOrWhiteSpace(person.Profile?.DisplayName)?id:person.Profile.DisplayName,"fp-more-name");
+                name.name="fp-more-name";sheet.Add(name);
+            }
             sheet.Add(ActionButton(person.Blocked?"unblock":"block",()=>
             {
-                if(!social.People.TryGetValue(id,out var current))return;
+                if(CurrentRoute!=UiRoute.PersonProfile||social.Person!=id||!social.People.TryGetValue(id,out var current))return;
                 current.Blocked=!current.Blocked;Show(CurrentRoute);
             },"secondary","fp-block"));
             PanelNote(sheet,"previewSession");

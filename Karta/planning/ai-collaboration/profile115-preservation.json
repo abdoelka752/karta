@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "baseline": "1f36d2c8",
+  "assets": [
+    {
+      "name": "portrait-tier1",
+      "sha256": "eb508588af6af842aac3fe6112c604ad7c33155706dc65ddf323cd4da8e4e1bf",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "portrait-tier3",
+      "sha256": "f266eb1166953b9151b1a3f1d199b532d0bbc01435ac3b99e4ce6911d544f1bf",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "portrait-tier4",
+      "sha256": "3429643706754a49a8af85e304e7f27427693eb5928ba8bdc4cdf573c60ba5f5",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "portrait-tier2",
+      "sha256": "ef42063d57572d53b945992024fa8d8ba319e5e3fbbac7e199f12b7b416f9089",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "identity-backplate",
+      "sha256": "72bf80260226109f726600131d8a5de693db675bf43cfe909c12458fbb640ca4",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "honor-surround-warm",
+      "sha256": "995e14343b0527e32a03fca9cbd0823bc691299e0536137da85ffd984d853b3a",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "metric-relationships",
+      "sha256": "f1c3e53d6a89fe8a5abdba831deb061471e03bd23659c9656d023875cd509e2f",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "metric-gifts",
+      "sha256": "e3e956ee1aa80db85ee5c95129533ab3bc49f9f7e4ec46535c3bc8fb1fa8356d",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "metric-achievements",
+      "sha256": "9ea97c6743690e038db981892276849ca3fee2bcdf57f5aca907e81d9d43ac93",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "metric-level",
+      "sha256": "7696169cc5d0abd3c88a0d768ecd0102d8e4f981e1bc785ab68124da002a2d8c",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "metric-vip",
+      "sha256": "830d8da478493beb158e276d2af465d5ac1606de4c7f789b6ae41e78f816bf65",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "honor-surround-lilac",
+      "sha256": "fe8e5a33bfddfee787c07599a1598a12aa0228683074fb95a8881ec7bfadd661",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "title-plaque",
+      "sha256": "99956d025853336a3b2dc7535e65ed03882f7730867a9929c33c41637576a1aa",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "pedestal",
+      "sha256": "756a8adbffab02c453ea54c0cc8ba4a4ff9d685346584f454a15fd20955f02eb",
+      "unchanged": true,
+      "guidPreserved": true
+    },
+    {
+      "name": "room-entry",
+      "sha256": "5ee91e1b2c2712f6ac055f85ebd57a502b3cd57e61c780fe230982c46f8901e9",
+      "unchanged": true,
+      "guidPreserved": true
+    }
+  ],
+  "userPackages": [
+    {
+      "file": "manifest.json",
+      "sha256": "895fc0837ee525b22a81d494281cdac6edc8186c1185d97767fbc7284f5bffd4",
+      "unchanged": true
+    },
+    {
+      "file": "packages-lock.json",
+      "sha256": "913491f4894915a9841adafc993a7d21feca4b7c6e28eb089ca3592d6a774aac",
+      "unchanged": true
+    }
+  ],
+  "protectedPaths": [
+    "packages/com.jalsafamily.rules",
+    "tooling/unity-smoke-test/ProjectSettings",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/UI/Room/RoomSocial.uss",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaFullProfileArtV1",
+    "planning/artwork/full-profile-original-v1",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Fonts",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/RoomSeats.cs",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts/FloatingRoom.cs"
+  ],
+  "protectedDiffBytes": 0,
+  "limits": "Native-generated metadata empty-field whitespace ignored. Source compile is not an Android build."
+}

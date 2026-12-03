@@ -1,3 +1,15 @@
+# UI-PROFILE-115 - COMPLETED - 2026-12-03
+
+Latest instruction: Android/APK/toolchain work deferred; finish one UI screen and only its tests before moving on. Current screen remains Full Profile. Original Room/profile artwork preserved, no new art/services/packages. More drawer reuses original profile presentation, displays full unblocked identity, keeps blocked identity hidden, and guards stale target callbacks.
+
+PASS installed editor/player source binding (existing warnings only); fresh native **42captures /1210checks /0errors**. Four logical sizes360x740,360x800,390x844,430x932; Darija/French/English; friend/blocked/long-name More and six after-action states. Tests cover close/state preservation, block/unblock/gallery refresh, readable names,44unit contained controls, viewport bounds and stale target. No unrelated screen suite. [Actual gallery](../ui-evidence-runs/20261203-191948-187/index.html), [native JSON](../ui-evidence-runs/20261203-191948-187/unity-ui-review.json), [preservation](profile115-preservation.json).
+
+Actual visual samples: [Darija narrow long name](../ui-evidence-runs/20261203-191948-187/Profile-Darija-360x740-long-name-more.png), [French blocked](../ui-evidence-runs/20261203-191948-187/Profile-French-360x800-blocked-more.png), [English wide](../ui-evidence-runs/20261203-191948-187/Profile-English-430x932-long-name-more.png). Narrow RTL name and French blocked samples opened from final run; original-run Darija friend and English wide also visually inspected. Title/actions readable, names not clipped, blocked identity hidden. These are native-render samples, not blanket device/accessibility approval.
+
+Initial run20261203-191458-975:42captures, one cancel assertion failed while scheduled animation had not detached. Focused test now waits for dismissal with1s deadline; same assertions retained and final full focused run passes. Production animation unchanged. No Android build/test was performed; interrupted earlier turn was read-only research. Relevant supplied profile original was freshly opened and findings recorded in [115](../115-profile-more-drawer.md). Next: finish/review Full Profile only; do not resume Android or other screens automatically. Frontend remains2dbe6b07; main protected. Unrelated user package/catalog/meta/recovery changes excluded.
+
+---
+
 # REFERENCE-114 - COMPLETED - 2026-12-03
 
 User explicitly requires permanent reference-based UI work. Canonical existing library `planning/references/reference_screenshots/`,876tracked files including prepared assets, not876reviewed screens. Eight originals freshly opened and observations/hash links saved in [guide](../references/SCREENSHOT_REFERENCE_GUIDE.md) / [coverage](../references/screenshot-reference-review114.json). PROJECT_MEMORY and AGENTS now require relevant originals before every UI/UX/artwork task, concrete findings and actual Unity comparison, preserving approved art/product decisions.

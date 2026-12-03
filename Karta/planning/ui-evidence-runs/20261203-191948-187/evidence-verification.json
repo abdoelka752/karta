@@ -1,0 +1,268 @@
+{
+  "status": "PASS",
+  "nativeChecks": 1210,
+  "reportedFrames": 42,
+  "uniqueScreenshots": 42,
+  "logicalSizes": [
+    "360x740",
+    "360x800",
+    "390x844",
+    "430x932"
+  ],
+  "rasterScale": 2,
+  "errors": [],
+  "images": [
+    {
+      "file": "Profile-Darija-360x740-friend-more.png",
+      "sha256": "abf044c13c7e68a710b535e3e18958e4c1da5a3c68b4767555aeaee2781495d8",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-Darija-360x740-blocked-after-action.png",
+      "sha256": "841795fb1157ce8ae8c95ef2b2b1d5ba32c5f06c1ae3164e678461ca673dd705",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-Darija-360x740-blocked-more.png",
+      "sha256": "ec020d7e93a5eca71d2aaf25d397e6d9e4dff3d779ca28af5036032dff5c9e71",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-Darija-360x740-friend-after-action.png",
+      "sha256": "34d2447c792541008b4c40fcc9cab15df58f9887639a73ffed385b1445079688",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-Darija-360x740-long-name-more.png",
+      "sha256": "099105e2db96f0d8c2e4ca9bafe3b50d28c8a37ffa4fc5e433fcbeb4b22b540e",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-Darija-360x800-friend-more.png",
+      "sha256": "068383567263b1a97f78e29dffce86b7698a7ae78adf070f0c2f29d861582d24",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-Darija-360x800-blocked-more.png",
+      "sha256": "3c75fa4cb0946128a89fc0dfb40116c627c9279ec3040617cbd52832ca094ebf",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-Darija-360x800-long-name-more.png",
+      "sha256": "ef64e59ed36d6fdaf2ab27822d6f8bfc05d508e493918b0876e9952adab4f6e7",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-Darija-390x844-friend-more.png",
+      "sha256": "8c708beb753d7bb9664919c64c6e7078687c44de951c465072e5623001366a74",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-Darija-390x844-blocked-more.png",
+      "sha256": "bf7b1f2026696c50e546ef0f387a4f57eb8bb7f0c62b769b99198879f66840e8",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-Darija-390x844-long-name-more.png",
+      "sha256": "a753267071ac185ce9201334055d6aee19dc4d0e116f623b4d34079d5764696a",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-Darija-430x932-friend-more.png",
+      "sha256": "4005efa98906267bab3d9b9e0c5d3fe29dd51407fc44b13c986ed8a4ca56f00f",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-Darija-430x932-blocked-more.png",
+      "sha256": "053f4307c93c7f4eb5b8e03b974f72fc5f19ef0cdcb656d8c21febd5266153fd",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-Darija-430x932-long-name-more.png",
+      "sha256": "c2a79c876a874d1aec985cc69cb7c834b738f9eeaad6efce122ee0ee46048f2b",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-French-360x740-friend-more.png",
+      "sha256": "c94731b6dfac513bd710c4ab4ba221acb90b153fac92dbd0d74134c27438f219",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-French-360x740-blocked-after-action.png",
+      "sha256": "decbaec8901891271fe21a7d85d610a4364f09240e6b2a9396c788c6720d45ba",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-French-360x740-blocked-more.png",
+      "sha256": "57eaa651036102d0e1e451ded31f1f9ae3e336091515e797e44e9f10daf34815",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-French-360x740-friend-after-action.png",
+      "sha256": "1ddc0c2c0a85796e2a8c37d46ee10f0cbb44b42bd43e6453ec3206f1d455f5c5",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-French-360x740-long-name-more.png",
+      "sha256": "21b398697a7e3b18ff1452582141422c5aa8625463831cfe7dfede6389582441",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-French-360x800-friend-more.png",
+      "sha256": "9106b82ddb6d38ae4c8d44f25c14619a314761609b6b1f263367865d0d05e906",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-French-360x800-blocked-more.png",
+      "sha256": "f9cc2a56a26c11eb621cb34137d490b3f7358f43bb904450420ab1b6104070d7",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-French-360x800-long-name-more.png",
+      "sha256": "3febf0b4a4806c2f06133c6f2686b7fd53ffa56e7566af5241e9982109ac97a0",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-French-390x844-friend-more.png",
+      "sha256": "5cf6e7b90cad0bdb682c43fb9f5131e4b385e6fda6403562c987d003f94c2b02",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-French-390x844-blocked-more.png",
+      "sha256": "8fcc54b96295d9e388fc4d1ead68aa7fef6300eea1222f1e7957ef09ecf29fdd",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-French-390x844-long-name-more.png",
+      "sha256": "1f531a483f3133643d4f4bba5105c151e9ba92ad24a92bdb0ae394dcbd644894",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-French-430x932-friend-more.png",
+      "sha256": "0fed68ddb967a69087d68e8461459ef0c551428b9a15945163e8ac297df85136",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-French-430x932-blocked-more.png",
+      "sha256": "6f49d6c85265f0f105cb52d49ee0322f1d628ad15bc18b5ea435e843493b75c6",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-French-430x932-long-name-more.png",
+      "sha256": "d326c9c83be6f107f59e6f7496e34272e15edb9f7734da172df128aa183d60f0",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-English-360x740-friend-more.png",
+      "sha256": "91371a692f9f68c08fd065fb1b1c196cb24a2fdb7c7fa4f759370b4b242bfd09",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-English-360x740-blocked-after-action.png",
+      "sha256": "bd2f4339ae885f2418c7a41e21318138774197004021d8539f710ff70ca41dd8",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-English-360x740-blocked-more.png",
+      "sha256": "f157977163bb1853689bb4d06a81c8fb0294ed3dfaa45cebc81f4842278be0f7",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-English-360x740-friend-after-action.png",
+      "sha256": "248f6cecfc327dec34a37461256e8cd29fb60a67bdff69425ac627c9b525edac",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-English-360x740-long-name-more.png",
+      "sha256": "3b9b0476b70677b2f08a42195c83e219866c3bbcbea757f1351b391def5f837b",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-English-360x800-friend-more.png",
+      "sha256": "82cf0a1832e92a915b8d2c7caa7220e36a0b297074c3b2c41dac9adaea555519",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-English-360x800-blocked-more.png",
+      "sha256": "d84c579c3ff89ba8d59fa2dcc74d53b2170c038cf1b2e5df06268c2b80dda26a",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-English-360x800-long-name-more.png",
+      "sha256": "66ef817807f58be3d82a807f0008510bc6ccffe96d3283db09dbec508734e61d",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-English-390x844-friend-more.png",
+      "sha256": "a6d9fa6ab30a97b452b8be4a35b79560beba31402b2dbda68c7c8ae6c43eeb2e",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-English-390x844-blocked-more.png",
+      "sha256": "bbfa4db937f8b93f06c18e690abfbd2b72a7f33b76c817d32495d131bb8c1414",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-English-390x844-long-name-more.png",
+      "sha256": "4996ea19be778c9d94ee239005154aa5d5e8af8704c22897d37047d1243c47db",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-English-430x932-friend-more.png",
+      "sha256": "799af0202f9ee774f27327eddbf13919025fd010629a20e987f0c2903e6524ad",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-English-430x932-blocked-more.png",
+      "sha256": "25caa164154a4db016335e11bdb533d8ecccb5be7f072bc0927f0cb7eb697d08",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-English-430x932-long-name-more.png",
+      "sha256": "683aaa701b33dd0f9aed8a8c4394f05f2bd4d7e7ec867316638186b606f51235",
+      "width": 860,
+      "height": 1864
+    }
+  ]
+}
