@@ -8,6 +8,41 @@ namespace Jalsa.Family.UI
     public sealed partial class UiReviewCapture
     {
 #if UNITY_EDITOR
+        private IEnumerator FullProfilePerformanceReview(JalsaApp app,PanelSettings panel,Report report,string output)
+        {
+            report.scope="Full Profile tab reuse and synchronous dispatch microbenchmark only; no device FPS or other screen suite";
+            foreach(var lang in new[]{UiLanguage.Darija,UiLanguage.French,UiLanguage.English})
+            foreach(var size in new[]{new Vector2Int(360,740),new Vector2Int(360,800),new Vector2Int(390,844),new Vector2Int(430,932)})
+            {
+                app.ResetSocialPreview();app.SetLanguage(lang);app.OpenFullProfile("P1");
+                yield return Submit(app,"fp-tab-honor");var honor=app.View.Q(className:"fp-honor-grid");
+                yield return Submit(app,"fp-tab-relationships");var relations=app.View.Q(className:"fp-relation-panel");
+                yield return Submit(app,"fp-tab-profile");var about=app.View.Q(className:"fp-paper");
+                var buttons=new[]{app.View.Q<Button>("fp-tab-honor"),app.View.Q<Button>("fp-tab-relationships"),app.View.Q<Button>("fp-tab-profile")};
+                // Warm event dispatch; timings exclude capture, waits, layout and rendering.
+                foreach(var b in buttons)using(var e=NavigationSubmitEvent.GetPooled()){e.target=b;b.SendEvent(e);}
+                var clock=new System.Diagnostics.Stopwatch();long allocated=System.GC.GetAllocatedBytesForCurrentThread();clock.Start();
+                for(int cycle=0;cycle<30;cycle++)foreach(var b in buttons)using(var e=NavigationSubmitEvent.GetPooled()){e.target=b;b.SendEvent(e);}
+                clock.Stop();allocated=System.GC.GetAllocatedBytesForCurrentThread()-allocated;
+                System.IO.File.AppendAllText(System.IO.Path.Combine(output,"profile-tab-cost.csv"),lang+","+size.x+"x"+size.y+",90,"+clock.Elapsed.TotalMilliseconds.ToString("F3",System.Globalization.CultureInfo.InvariantCulture)+","+allocated+System.Environment.NewLine);
+                Check(report,object.ReferenceEquals(about,app.View.Q(className:"fp-paper")),"Profile section reuses its mounted snapshot "+lang+size);
+                yield return Submit(app,"fp-tab-honor");
+                Check(report,object.ReferenceEquals(honor,app.View.Q(className:"fp-honor-grid")),"Honor section reuses its mounted snapshot "+lang+size);
+                yield return ProfileFrame(app,panel,report,output,lang,size.x,size.y,"honor-reused");
+                var current=app.View.Q(className:"fp-honor-grid");yield return Submit(app,"fp-tab-honor");
+                Check(report,object.ReferenceEquals(current,app.View.Q(className:"fp-honor-grid")),"selected tab is a no-op "+lang+size);
+                var scroll=app.View.Q<ScrollView>("fp-scroll");scroll.scrollOffset=new Vector2(0,Mathf.Min(app.View.Q("fp-tabs-inline").layout.y+20,scroll.verticalScroller.highValue));
+                yield return new WaitForSecondsRealtime(.15f);float offset=scroll.scrollOffset.y;
+                yield return Submit(app,"fp-tab-profile");yield return new WaitForSecondsRealtime(.15f);yield return Submit(app,"fp-tab-honor");yield return new WaitForSecondsRealtime(.2f);
+                Check(report,offset>0&&Mathf.Abs(scroll.scrollOffset.y-offset)<3,"Honor scroll restores after cached tab return "+lang+size);
+                yield return Submit(app,"fp-tab-relationships");
+                Check(report,object.ReferenceEquals(relations,app.View.Q(className:"fp-relation-panel")),"Relations section reuses its mounted snapshot "+lang+size);
+                yield return Submit(app,"fp-tab-profile");yield return ProfileFrame(app,panel,report,output,lang,size.x,size.y,"profile-reused");
+                var old=app.View.Q(className:"fp-paper");yield return Submit(app,"fp-edit");
+                app.View.Q<TextField>("fp-edit-name").value="Local profile";app.View.Q<TextField>("fp-edit-bio").value="Fresh local bio";yield return Submit(app,"fp-edit-save");
+                Check(report,!object.ReferenceEquals(old,app.View.Q(className:"fp-paper"))&&app.View.Query<Label>().ToList().Any(x=>x.text=="Fresh local bio"),"save rebuilds fresh snapshot instead of stale cached content "+lang+size);
+            }
+        }
         private IEnumerator FullProfileEditFeedbackReview(JalsaApp app,PanelSettings panel,Report report,string output)
         {
             report.scope="Full Profile edit feedback only; local fixtures, no Android or other screen suites";

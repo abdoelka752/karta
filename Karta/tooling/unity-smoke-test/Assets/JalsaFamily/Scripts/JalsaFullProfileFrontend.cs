@@ -89,8 +89,13 @@ namespace Jalsa.Family.UI
             var buttons=new Button[3];var pinnedButtons=new Button[3];
             bool pinned=false;
             IVisualElementScheduledItem restoreTask=null;
+            // Lifetime is this mounted profile snapshot; never share trees between people/routes.
+            var tabContents=new VisualElement[3][];
+            int mountedTab=-1;
             void Select(int index)
             {
+                if(mountedTab==index)return;
+                mountedTab=index;
                 state.SelectedTab=index;
                 for(int i=0;i<3;i++)
                 {
@@ -98,29 +103,37 @@ namespace Jalsa.Family.UI
                     pinnedButtons[i].EnableInClassList("fp-active",i==index);
                 }
                 section.Clear();
-                if(index==0)
+                if(tabContents[index]!=null)
                 {
-                    if(!string.IsNullOrWhiteSpace(actions.RoomTitle)&&actions.OpenRoom!=null)
-                    {
-                        var rail=Box("fp-content-rail");rail.Add(FpRoom(actions.RoomTitle,actions.OpenRoom));section.Add(rail);
-                    }
-                    var card=Box("fp-paper");var heading=Box("fp-section-heading");heading.Add(FpGlyph("user-round",18,new Color32(100,74,130,255)));heading.Add(Label(FpTr("About","À propos","نبذة"),"fp-heading"));card.Add(heading);
-                    card.Add(Label(string.IsNullOrWhiteSpace(details?.Bio)?FpTr("No bio provided","Aucune bio renseignée","ما كايناش نبذة"):details.Bio,"fp-body"));
-                    section.Add(card);
-                }
-                else if(index==1)
-                {
-                    var shelves=Box("fp-honor-grid");section.Add(shelves);
-                    shelves.Add(FpShelf(FpTr("Achievements","Récompenses","الإنجازات"),details?.AchievementCount,"gold","award"));
-                    shelves.Add(FpShelf(FpTr("Gifts","Cadeaux","الهدايا"),details?.GiftCount,"lilac","gift"));
+                    foreach(var element in tabContents[index])section.Add(element);
                 }
                 else
                 {
-                    var card=Box("fp-relation-panel");card.Add(FpGlyph("users",32,new Color32(100,74,130,255)));card.Add(Label(FpTr("Relationships","Relations","العلاقات"),"fp-heading"));
-                    var count=Label(MiniProfileValue(details?.RelationshipCount),"fp-count");count.languageDirection=LanguageDirection.LTR;card.Add(count);
-                    card.Add(Label(actions.IsSelf?FpTr("Relationship details unavailable","Détails indisponibles","تفاصيل العلاقات غير متاحة"):
-                        actions.IsFriend?FpTr("Mutual follow","Abonnement mutuel","متابعة متبادلة"):
-                        actions.IsFollowing?FpTr("Following","Abonné","متابَع"):FpTr("Not following","Non abonné","ما متابعوش"),"fp-body"));section.Add(card);
+                    if(index==0)
+                    {
+                        if(!string.IsNullOrWhiteSpace(actions.RoomTitle)&&actions.OpenRoom!=null)
+                        {
+                            var rail=Box("fp-content-rail");rail.Add(FpRoom(actions.RoomTitle,actions.OpenRoom));section.Add(rail);
+                        }
+                        var card=Box("fp-paper");var heading=Box("fp-section-heading");heading.Add(FpGlyph("user-round",18,new Color32(100,74,130,255)));heading.Add(Label(FpTr("About","À propos","نبذة"),"fp-heading"));card.Add(heading);
+                        card.Add(Label(string.IsNullOrWhiteSpace(details?.Bio)?FpTr("No bio provided","Aucune bio renseignée","ما كايناش نبذة"):details.Bio,"fp-body"));
+                        section.Add(card);
+                    }
+                    else if(index==1)
+                    {
+                        var shelves=Box("fp-honor-grid");section.Add(shelves);
+                        shelves.Add(FpShelf(FpTr("Achievements","Récompenses","الإنجازات"),details?.AchievementCount,"gold","award"));
+                        shelves.Add(FpShelf(FpTr("Gifts","Cadeaux","الهدايا"),details?.GiftCount,"lilac","gift"));
+                    }
+                    else
+                    {
+                        var card=Box("fp-relation-panel");card.Add(FpGlyph("users",32,new Color32(100,74,130,255)));card.Add(Label(FpTr("Relationships","Relations","العلاقات"),"fp-heading"));
+                        var count=Label(MiniProfileValue(details?.RelationshipCount),"fp-count");count.languageDirection=LanguageDirection.LTR;card.Add(count);
+                        card.Add(Label(actions.IsSelf?FpTr("Relationship details unavailable","Détails indisponibles","تفاصيل العلاقات غير متاحة"):
+                            actions.IsFriend?FpTr("Mutual follow","Abonnement mutuel","متابعة متبادلة"):
+                            actions.IsFollowing?FpTr("Following","Abonné","متابَع"):FpTr("Not following","Non abonné","ما متابعوش"),"fp-body"));section.Add(card);
+                    }
+                    tabContents[index]=new System.Collections.Generic.List<VisualElement>(section.Children()).ToArray();
                 }
                 restoring=true;restoreTask?.Pause();
                 float requestedOffset=state.Offsets[index];

@@ -1,3 +1,15 @@
+# UI-PROFILE-117 - COMPLETED - 2026-12-03
+
+User requests phase two and faster UI; retained screen-by-screen scope. Source showed every tab tap reconstructs content, including same active tab. Original Full Profile visuals unchanged: lazy per-mounted-snapshot body reuse, same-tab no-op, no global/account cache. At most three small tab bodies; fresh route/save constructs fresh tree and permissions. No art/services/packages/toolchain work.
+
+PASS final [actual24gallery](../ui-evidence-runs/20261203-200617-434/index.html),1080native checks/0errors,4sizes/3locales; source editor/player compile with existing warnings; [preservation](profile117-preservation.json). Reuse identity, same-tab no-op, scroll restore and edit-save fresh bio verified. [Darija compact Honor](../ui-evidence-runs/20261203-200617-434/Profile-Darija-360x800-honor-reused.png) and [English expanded Profile](../ui-evidence-runs/20261203-200617-434/Profile-English-430x932-profile-reused.png) actually opened. Relevant original Honor screenshot freshly inspected; organization/material preserved.
+
+[Measurements/limits](../ui-evidence-runs/20261203-200617-434/performance-comparison.json):12batches x90dispatches median90.317ms ->36.476ms (59.61%lower synchronous dispatch cost). Excludes layout/render/frame time/startup/device; not whole-app speed claim. Allocation API returns0in Mono baseline/final; unavailable, no zero-allocation claim. Bounded retention not heap-profiled. [Baseline CSV](../ui-evidence-runs/20261203-200330-898/profile-tab-cost.csv) and [final CSV](../ui-evidence-runs/20261203-200617-434/profile-tab-cost.csv). Baseline60diagnostic failures:48old-tree reuse failures +12blank-name save fixture failures corrected before final. Intermediate0frame run interrupted for scroll coverage.13/24pixel-identical RGB comparisons; other11include preserved-scroll/compact-state differences, not blanket pixel equality. See [117](../117-profile-tab-performance.md).
+
+Remaining: profile final visual acceptance, then inspect Rooms list as one next screen with its own reference/snapshot tests; later Messages/invitations and Home/account separately. Unknown collections/media remain explicit preview/unavailable states, not fabricated data. No unrelated suites run. Android/APK/device keyboard/touch/a11y/GPU/frame timings/backend/Studio deferred. Main protected; user package/catalog/meta/recovery edits excluded; frontend2dbe6b07 unchanged.
+
+---
+
 # UI-PROFILE-116 - COMPLETED - 2026-12-03
 
 Full Profile only. Added local edit feedback: name required, localized whitespace guidance and disabled Save, recovery on typing, live40/300counters. Original ART108, unclipped native fields, save trim/cancel semantics and preview-only data retained. Guard callback as well as disabled UI. No services/packages/artwork/Android or unrelated screen tests.

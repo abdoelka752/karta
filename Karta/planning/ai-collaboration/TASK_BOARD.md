@@ -67,3 +67,6 @@ UI-PROFILE-115 completed: original More drawer consistency,42fresh captures/1210
 
 ## UI-PROFILE-116 COMPLETED /2026-12-03
 Local edit validation/counters,36actual captures/1476checks PASS; editor/player compile and preservation PASS. Profile only, original art retained. Next final profile review/consolidation; Android and other screens deferred. See116/CODEX_HANDOFF.
+
+## UI-PROFILE-117 COMPLETED /2026-12-03
+Bounded profile tab reuse/no-op and focused performance review.24final actual captures/1080checks PASS; baseline diagnostics documented.90dispatch median90.317ms ->36.476ms (synchronous editor cost only). Original visuals preserved. Next Rooms list only after profile consolidation; Android/services deferred. See117/CODEX_HANDOFF.

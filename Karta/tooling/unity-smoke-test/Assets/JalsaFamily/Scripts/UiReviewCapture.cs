@@ -68,7 +68,7 @@ namespace Jalsa.Family.UI
             UnityEditor.EditorApplication.isPaused=false;
             Debug.Log("JALSA_UI_REVIEW_STARTED: background="+Application.runInBackground+", batch="+Application.isBatchMode);
             string reviewMode=System.IO.File.ReadAllText(request).Trim();
-            bool profileOnly=reviewMode=="profile"||reviewMode=="profile-edge"||reviewMode=="profile-more"||reviewMode=="profile-edit",artOnly=reviewMode=="art";
+            bool profileOnly=reviewMode=="profile"||reviewMode=="profile-edge"||reviewMode=="profile-more"||reviewMode=="profile-edit"||reviewMode=="profile-perf",artOnly=reviewMode=="art";
             System.IO.File.Delete(request);
             // Each run gets its own evidence directory; do not overwrite the historical baseline.
             string output=System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath,"../../../planning/ui-evidence-runs/"+System.DateTime.UtcNow.ToString("yyyyMMdd-HHmmss-fff")));System.IO.Directory.CreateDirectory(output);
@@ -89,6 +89,7 @@ namespace Jalsa.Family.UI
             if(profileOnly||artOnly)
             {
                 if(artOnly)yield return OriginalProfileArtReview(app,panel,report,output);
+                else if(reviewMode=="profile-perf")yield return FullProfilePerformanceReview(app,panel,report,output);
                 else if(reviewMode=="profile-edit")yield return FullProfileEditFeedbackReview(app,panel,report,output);
                 else if(reviewMode=="profile-more")yield return FullProfileMoreReview(app,panel,report,output);
                 else yield return FullProfileReview(app,panel,report,output,reviewMode=="profile-edge");

@@ -1,0 +1,188 @@
+{
+  "baseline": "20261203-200330-898",
+  "final": "20261203-200617-434",
+  "batches": 12,
+  "dispatchesPerBatch": 90,
+  "baselineMedianBatchMs": 90.31700000000001,
+  "finalMedianBatchMs": 36.476,
+  "medianBatchReductionPercent": 59.613361825569946,
+  "allocationCounter": "Unavailable: Mono returns zero before and after; zero is not a zero-allocation claim",
+  "measurementLimits": "Synchronous dispatch only; no layout/render/frame timings, device FPS or startup claim. One run per condition, descriptive matrix median, not a statistical benchmark.",
+  "visualComparison": [
+    {
+      "file": "Profile-Darija-360x740-honor-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-Darija-360x740-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-Darija-360x800-honor-reused.png",
+      "identical": false,
+      "changedBounds": [
+        0,
+        62,
+        720,
+        1118
+      ]
+    },
+    {
+      "file": "Profile-Darija-360x800-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-Darija-390x844-honor-reused.png",
+      "identical": false,
+      "changedBounds": [
+        0,
+        62,
+        780,
+        1143
+      ]
+    },
+    {
+      "file": "Profile-Darija-390x844-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-Darija-430x932-honor-reused.png",
+      "identical": false,
+      "changedBounds": [
+        0,
+        62,
+        860,
+        1176
+      ]
+    },
+    {
+      "file": "Profile-Darija-430x932-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-English-360x740-honor-reused.png",
+      "identical": false,
+      "changedBounds": [
+        0,
+        62,
+        720,
+        1179
+      ]
+    },
+    {
+      "file": "Profile-English-360x740-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-English-360x800-honor-reused.png",
+      "identical": false,
+      "changedBounds": [
+        0,
+        62,
+        720,
+        1179
+      ]
+    },
+    {
+      "file": "Profile-English-360x800-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-English-390x844-honor-reused.png",
+      "identical": false,
+      "changedBounds": [
+        0,
+        62,
+        780,
+        1204
+      ]
+    },
+    {
+      "file": "Profile-English-390x844-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-English-430x932-honor-reused.png",
+      "identical": false,
+      "changedBounds": [
+        0,
+        62,
+        860,
+        1186
+      ]
+    },
+    {
+      "file": "Profile-English-430x932-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-French-360x740-honor-reused.png",
+      "identical": false,
+      "changedBounds": [
+        0,
+        62,
+        720,
+        1128
+      ]
+    },
+    {
+      "file": "Profile-French-360x740-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-French-360x800-honor-reused.png",
+      "identical": false,
+      "changedBounds": [
+        0,
+        62,
+        720,
+        1128
+      ]
+    },
+    {
+      "file": "Profile-French-360x800-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-French-390x844-honor-reused.png",
+      "identical": false,
+      "changedBounds": [
+        0,
+        62,
+        780,
+        1153
+      ]
+    },
+    {
+      "file": "Profile-French-390x844-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    },
+    {
+      "file": "Profile-French-430x932-honor-reused.png",
+      "identical": false,
+      "changedBounds": [
+        0,
+        62,
+        860,
+        1186
+      ]
+    },
+    {
+      "file": "Profile-French-430x932-profile-reused.png",
+      "identical": true,
+      "changedBounds": null
+    }
+  ]
+}
