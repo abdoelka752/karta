@@ -127,12 +127,28 @@ namespace Jalsa.Family.UI
 
             var name=new TextField(FpTr("Display name","Nom affiché","الاسم")){name="fp-edit-name",maxLength=40,value=social.SelfProfile.DisplayName??""};
             var bio=new TextField(FpTr("Bio","Bio","نبذة")){name="fp-edit-bio",maxLength=300,multiline=true,value=social.SelfProfile.Bio??""};
-            BindInputDirection(name);BindInputDirection(bio);sheet.Add(name);sheet.Add(bio);
-            sheet.Add(ActionButton("roomSave",()=>
+            BindInputDirection(name);BindInputDirection(bio);
+            var nameHint=Label("","fp-edit-hint");nameHint.name="fp-edit-name-hint";
+            var bioHint=Label("","fp-edit-hint");bioHint.name="fp-edit-bio-hint";
+            sheet.Add(name);sheet.Add(nameHint);sheet.Add(bio);sheet.Add(bioHint);
+            var save=ActionButton("roomSave",()=>
             {
-                if(CurrentRoute!=UiRoute.FullProfile)return;
+                if(CurrentRoute!=UiRoute.FullProfile||string.IsNullOrWhiteSpace(name.value))return;
                 social.SelfProfile.DisplayName=name.value.Trim();social.SelfProfile.Bio=bio.value.Trim();Show(UiRoute.FullProfile);
-            },"primary","fp-edit-save"));
+            },"primary","fp-edit-save");
+            sheet.Add(save);
+            void RefreshEditFeedback()
+            {
+                bool valid=!string.IsNullOrWhiteSpace(name.value);
+                save.SetEnabled(valid);
+                nameHint.text=valid?(name.value??"").Length+" / 40":FpTr("Enter a display name","Saisissez un nom", "\u062f\u062e\u0644 \u0627\u0644\u0627\u0633\u0645");
+                nameHint.EnableInClassList("fp-edit-invalid",!valid);
+                nameHint.languageDirection=valid?LanguageDirection.LTR:Language==UiLanguage.Darija?LanguageDirection.RTL:LanguageDirection.LTR;
+                bioHint.text=(bio.value??"").Length+" / 300";bioHint.languageDirection=LanguageDirection.LTR;
+            }
+            name.RegisterValueChangedCallback(_=>RefreshEditFeedback());
+            bio.RegisterValueChangedCallback(_=>RefreshEditFeedback());
+            RefreshEditFeedback();
             PanelNote(sheet,"previewSession");
         }
     }

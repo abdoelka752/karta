@@ -1,3 +1,13 @@
+# UI-PROFILE-116 - COMPLETED - 2026-12-03
+
+Full Profile only. Added local edit feedback: name required, localized whitespace guidance and disabled Save, recovery on typing, live40/300counters. Original ART108, unclipped native fields, save trim/cancel semantics and preview-only data retained. Guard callback as well as disabled UI. No services/packages/artwork/Android or unrelated screen tests.
+
+PASS editor/player source compilation (existing warnings only), focused actual36captures/1476checks/0errors:4sizes360x740..430x932, Darija/French/English, empty/limit/mixed-valid states. Tests cover bounds, no elided hints, disabled-save/no mutation, recovery, exact limits, trim/save and cancel. [Gallery](../ui-evidence-runs/20261203-195050-661/index.html), [report](../116-profile-edit-feedback.md), [preservation](profile116-preservation.json). [Arabic narrow invalid](../ui-evidence-runs/20261203-195050-661/Profile-Darija-360x740-edit-empty.png), [French narrow limits](../ui-evidence-runs/20261203-195050-661/Profile-French-360x740-edit-limits.png), [English wide valid](../ui-evidence-runs/20261203-195050-661/Profile-English-430x932-edit-valid.png) all opened for actual visual review. Action remains contained; long unbroken native text scrolls horizontally rather than requiring simultaneous display. Counters count native UTF-16 field units, matching maxLength, not grapheme clusters.
+
+User package/meta/catalog/recovery edits preserved/excluded. Frontend fetched2dbe6b07 unchanged; main protected. Android/device keyboard/touch/accessibility/performance NOT TESTED. Next: final profile review/consolidation using evidence, address demonstrated remaining profile issues only, then select next screen. Do not add speculative profile features or run other screen suites. No automatic Android/backend/Studio continuation.
+
+---
+
 # UI-PROFILE-115 - COMPLETED - 2026-12-03
 
 Latest instruction: Android/APK/toolchain work deferred; finish one UI screen and only its tests before moving on. Current screen remains Full Profile. Original Room/profile artwork preserved, no new art/services/packages. More drawer reuses original profile presentation, displays full unblocked identity, keeps blocked identity hidden, and guards stale target callbacks.

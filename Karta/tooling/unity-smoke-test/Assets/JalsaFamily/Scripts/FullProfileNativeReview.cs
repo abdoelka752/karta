@@ -8,6 +8,43 @@ namespace Jalsa.Family.UI
     public sealed partial class UiReviewCapture
     {
 #if UNITY_EDITOR
+        private IEnumerator FullProfileEditFeedbackReview(JalsaApp app,PanelSettings panel,Report report,string output)
+        {
+            report.scope="Full Profile edit feedback only; local fixtures, no Android or other screen suites";
+            foreach(var lang in new[]{UiLanguage.Darija,UiLanguage.French,UiLanguage.English})
+            foreach(var size in new[]{new Vector2Int(360,740),new Vector2Int(360,800),new Vector2Int(390,844),new Vector2Int(430,932)})
+            foreach(var state in new[]{"edit-empty","edit-limits","edit-valid"})
+            {
+                app.ResetSocialPreview();app.SetLanguage(lang);app.OpenFullProfile("P1");yield return Submit(app,"fp-edit");
+                string before=app.Preview.SelfProfile.DisplayName;
+                var name=app.View.Q<TextField>("fp-edit-name");var bio=app.View.Q<TextField>("fp-edit-bio");
+                name.value=state=="edit-empty"?"   ":state=="edit-limits"?new string('N',40):"  Local \u0627\u0633\u0645 123  ";
+                bio.value=state=="edit-limits"?new string('b',300):"  Local bio 456  ";
+                yield return ProfileFrame(app,panel,report,output,lang,size.x,size.y,state);
+                var save=app.View.Q<Button>("fp-edit-save");var hint=app.View.Q<Label>("fp-edit-name-hint");var bioHint=app.View.Q<Label>("fp-edit-bio-hint");
+                Check(report,save.enabledSelf==(state!="edit-empty"),"blank name disables Save; valid input enables it "+lang+size+state);
+                Check(report,hint.ClassListContains("fp-edit-invalid")== (state=="edit-empty")&&!hint.isElided&&!bioHint.isElided,"edit feedback is visible and matches validity "+lang+size+state);
+                foreach(var element in new VisualElement[]{hint,bioHint,save})Check(report,element.worldBound.yMax<=app.View.worldBound.yMax&&element.worldBound.xMin>=0&&element.worldBound.xMax<=app.View.worldBound.xMax,"edit feedback/action within viewport "+lang+size+state);
+                if(state=="edit-empty")
+                {
+                    yield return Submit(app,"fp-edit-save");
+                    Check(report,app.View.Q("active-sheet")!=null&&app.Preview.SelfProfile.DisplayName==before,"disabled Save preserves local identity "+lang+size);
+                    name.value="Recovered";Check(report,save.enabledSelf&&!hint.ClassListContains("fp-edit-invalid"),"editing recovers valid Save state "+lang+size);
+                }
+                if(state=="edit-valid")
+                {
+                    yield return Submit(app,"fp-edit-save");
+                    Check(report,app.View.Q("active-sheet")==null&&app.Preview.SelfProfile.DisplayName=="Local \u0627\u0633\u0645 123"&&app.Preview.SelfProfile.Bio=="Local bio 456","save trims and renders local profile "+lang+size);
+                }
+                else
+                {
+                    if(state=="edit-limits")Check(report,hint.text=="40 / 40"&&bioHint.text=="300 / 300","exact field limits shown "+lang+size);
+                    yield return Submit(app,"sheet-close");double deadline=Time.realtimeSinceStartupAsDouble+1;
+                    while(app.View.Q("active-sheet")!=null&&Time.realtimeSinceStartupAsDouble<deadline)yield return null;
+                    Check(report,app.View.Q("active-sheet")==null&&app.Preview.SelfProfile.DisplayName==before,"cancel discards draft "+lang+size+state);
+                }
+            }
+        }
         private IEnumerator FullProfileMoreReview(JalsaApp app,PanelSettings panel,Report report,string output)
         {
             report.scope="Full Profile More drawer only; local fixtures, no Android or other screen suites";

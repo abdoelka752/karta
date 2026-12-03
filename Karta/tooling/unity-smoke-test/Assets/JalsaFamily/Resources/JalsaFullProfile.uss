@@ -95,3 +95,7 @@
 .app.unified-ui .full-profile .fp-honor-grid .fp-shelf-note { margin:8px 0 0; }
 
 .app.v4.unified-ui .fp-profile-sheet .fp-more-name { max-width:100%; font-size:16px; color:#48265c; white-space:normal; -unity-text-align:middle-center; background-color:transparent; margin:8px 0 16px; padding:0; }
+
+/* Local profile edit feedback, separate from the unclipped native inputs. */
+.app.v4.unified-ui .fp-edit-sheet .fp-edit-hint { font-size:12px; color:#73558a; white-space:normal; margin:-8px 0 10px; padding:0; background-color:transparent; -unity-text-align:middle-right; }
+.app.v4.unified-ui .fp-edit-sheet .fp-edit-invalid { color:#96334c; }
