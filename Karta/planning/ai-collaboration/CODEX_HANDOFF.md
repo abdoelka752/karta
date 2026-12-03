@@ -1,3 +1,26 @@
+# UI-PROFILE-113 - COMPLETED - 2026-12-03
+
+Codex single-owner UI/UX + engineering continuation; baseline9fe858e6. Fetched frontend2dbe6b07 unchanged, no new incoming runtime. Three runtime files only: JalsaFullProfileFrontend.cs, JalsaFullProfile.uss and FullProfileNativeReview.cs.
+
+## Actual screenshots
+| Result | Before112 | After113 |
+| --- | --- | --- |
+| English360x740Honor | [Before](../ui-evidence-runs/20261203-173147-564/Profile-English-360x740-honor-tier-10.png) | [Both categories visible](../ui-evidence-runs/20261203-184902-547/Profile-English-360x740-honor-tier-10.png) |
+| French430x932self | [Before](../ui-evidence-runs/20261203-173147-564/Profile-French-430x932-self-tier-3.png) | [Bounded room/About](../ui-evidence-runs/20261203-184902-547/Profile-French-430x932-self-tier-3.png) |
+
+[Darija360x740long Honor counters](../ui-evidence-runs/20261203-184902-547/Profile-Darija-360x740-honor-long.png), [French430x932zero/empty state](../ui-evidence-runs/20261203-184902-547/Profile-French-430x932-honor-zero.png), [Darija430x932tier4](../ui-evidence-runs/20261203-184902-547/Profile-Darija-430x932-honor-tier-15.png), [actual compact/pinned Honor](../ui-evidence-runs/20261203-184902-547/Profile-English-390x844-compact-honor.png), [Darija edit regression](../ui-evidence-runs/20261203-184902-547/Profile-Darija-360x740-edit.png), [all386PNGgallery](../ui-evidence-runs/20261203-184902-547/index.html).
+
+## Changes / verification
+Honor uses two mirrored columns and compact original art, preserving three unavailable slots each; title/count/notes are native. Room/About constrained to360unit content rail, About quiet lilac surface. Short profiles retain natural whitespace. No replacement art, fabricated awards/metrics, services or model changes.
+
+PASS fresh386captures/11723checks/0errors:4sizes x3locales x4tiers x6states plus96edge and2compact/pinned. New native heading/count/column-order/initial-visibility/room-width assertions and existing aspect/metric/edit/navigation tests pass. [Native report](../ui-evidence-runs/20261203-184902-547/unity-ui-review.json), [hash/matrix verification](../ui-evidence-runs/20261203-184902-547/evidence-verification.json), [report113](../113-profile-content-balance.md). Source bindings PASS installed editor/player APIs, existing3/1warnings; final native Unity recompilation PASS. Seven final screenshots above visually reviewed.
+
+Two initial findings documented, assertions retained: [missing grid construction](profile113-initial-native.json) from failed localized replacement, corrected with asserted ASCII block edit; [room aspect after max-width](profile113-aspect-diagnostic.json), corrected by parent content rail. Initial run snapshots/PNGs remain local diagnostics, not final evidence. [Preservation proof](profile113-preservation.json):15art hashes/GUIDs, master/Room/domain/fonts/settings/user packages unchanged. User packages/generated metadata/catalog/recovery scenes excluded.
+
+Completed technical/visual slice, final user acceptance separate. Android build/export, physical touch/keyboard/cutouts/a11y/performance NOT TESTED. Broad349Room evidence is historical110, not fresh113. Exact next Codex task: Android readiness/device audit with existing toolchain, actual UI proof where available; no automatic SDK/engine/package installation/backend/Studio. Preserve accepted art and current candidate. Delivery SHA is commit containing this handoff; reviewed develop promotion authorized, main protected.
+
+---
+
 # UI-PROFILE-112 - COMPLETED - 2026-12-03
 
 Single-owner Codex UI/UX + engineering continuation, baseline6bcd7b2c. Fetched origin; frontend remains2dbe6b07, no new runtime incoming. This stage fixes exact metric readability/mobile details, preserving original ART108 and111edit presentation.

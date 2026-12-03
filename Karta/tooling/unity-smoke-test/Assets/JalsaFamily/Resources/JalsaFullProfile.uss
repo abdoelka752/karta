@@ -80,3 +80,16 @@
 .app.unified-ui .fp-rtl .fp-chip-face { flex-direction:row-reverse; }
 .app.v4.unified-ui .fp-profile-sheet .fp-metric-exact { font-size:28px; color:#48265c; -unity-text-align:middle-center; margin:8px 0 16px; background-color:transparent; }
 .app.v4.unified-ui .fp-profile-sheet .fp-metric-unavailable { font-size:14px; color:#73558a; white-space:normal; -unity-text-align:middle-center; background-color:transparent; }
+
+/* Bounded original-art content rail and compact Honor overview. */
+.app.unified-ui .full-profile .fp-content-rail { width:100%; max-width:360px; align-self:center; }
+.app.unified-ui .full-profile .fp-paper { width:100%; max-width:360px; align-self:center; padding:14px 12px; margin-top:12px; background-color:#faf7fc; border-radius:12px; border-bottom-width:0; }
+.app.unified-ui .full-profile .fp-paper .fp-body { padding:0; }
+.app.unified-ui .full-profile .fp-honor-grid { flex-direction:row; align-items:stretch; }
+.app.unified-ui .fp-rtl .fp-honor-grid { flex-direction:row-reverse; }
+.app.unified-ui .full-profile .fp-honor-grid .fp-shelf { flex-basis:0; flex-grow:1; min-width:0; padding:8px; margin:0 4px; background-color:#faf7fc; border-radius:12px; }
+.app.unified-ui .full-profile .fp-honor-grid .fp-honor-heading { flex-direction:column; }
+.app.unified-ui .full-profile .fp-honor-grid .fp-plaque { width:100%; }
+.app.unified-ui .full-profile .fp-honor-grid .fp-plaque-title { font-size:12px; }
+.app.unified-ui .full-profile .fp-honor-grid .fp-shelf-count { font-size:16px; margin:4px 0; }
+.app.unified-ui .full-profile .fp-honor-grid .fp-shelf-note { margin:8px 0 0; }

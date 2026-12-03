@@ -1,0 +1,17 @@
+{
+  "run": "20261203-184303-509",
+  "status": "RUNNING",
+  "frames": 302,
+  "checks": 8093,
+  "errorCount": 136,
+  "firstErrors": [
+    "Honor columns respect locale ordering Profile-Darija-360x740-honor-tier-3.png",
+    "both Honor categories initially visible Profile-Darija-360x740-honor-tier-3.png",
+    "Honor columns respect locale ordering Profile-Darija-360x740-honor-tier-6.png",
+    "both Honor categories initially visible Profile-Darija-360x740-honor-tier-6.png",
+    "Honor columns respect locale ordering Profile-Darija-360x740-honor-tier-10.png",
+    "both Honor categories initially visible Profile-Darija-360x740-honor-tier-10.png"
+  ],
+  "sourceReportSha256": "f571fa0f7241bc7aca94cb0e9525ddcef4cba40f4119d41f0fb998ee365cc179",
+  "diagnosis": "Two-column container was not inserted: localized text replacement did not match through PowerShell stdin encoding. Native column/visibility checks caught the missing construction. Fix via ASCII-anchored block edit; full rerun required. Raw initial evidence local only."
+}

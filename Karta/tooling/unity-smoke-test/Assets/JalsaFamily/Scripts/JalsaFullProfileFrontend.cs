@@ -101,15 +101,18 @@ namespace Jalsa.Family.UI
                 if(index==0)
                 {
                     if(!string.IsNullOrWhiteSpace(actions.RoomTitle)&&actions.OpenRoom!=null)
-                        section.Add(FpRoom(actions.RoomTitle,actions.OpenRoom));
+                    {
+                        var rail=Box("fp-content-rail");rail.Add(FpRoom(actions.RoomTitle,actions.OpenRoom));section.Add(rail);
+                    }
                     var card=Box("fp-paper");var heading=Box("fp-section-heading");heading.Add(FpGlyph("user-round",18,new Color32(100,74,130,255)));heading.Add(Label(FpTr("About","À propos","نبذة"),"fp-heading"));card.Add(heading);
                     card.Add(Label(string.IsNullOrWhiteSpace(details?.Bio)?FpTr("No bio provided","Aucune bio renseignée","ما كايناش نبذة"):details.Bio,"fp-body"));
                     section.Add(card);
                 }
                 else if(index==1)
                 {
-                    section.Add(FpShelf(FpTr("Achievements","Récompenses","الإنجازات"),details?.AchievementCount,"gold","award"));
-                    section.Add(FpShelf(FpTr("Gifts","Cadeaux","الهدايا"),details?.GiftCount,"lilac","gift"));
+                    var shelves=Box("fp-honor-grid");section.Add(shelves);
+                    shelves.Add(FpShelf(FpTr("Achievements","Récompenses","الإنجازات"),details?.AchievementCount,"gold","award"));
+                    shelves.Add(FpShelf(FpTr("Gifts","Cadeaux","الهدايا"),details?.GiftCount,"lilac","gift"));
                 }
                 else
                 {
@@ -265,7 +268,7 @@ namespace Jalsa.Family.UI
             // These muted glyphs indicate unavailable/empty slots, not owned awards.
             for(int i=0;i<3;i++)
             {
-                var slot=Box("fp-slot");slot.Add(MiniSocialIcon(art,25,new Color32(104,76,127,140)));
+                var slot=Box("fp-slot");slot.Add(MiniSocialIcon(art,18,new Color32(104,76,127,140)));
                 slot.Add(FpArt("pedestal","fp-pedestal"));slots.Add(slot);
             }
             shelf.Add(display);

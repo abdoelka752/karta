@@ -1,0 +1,15 @@
+{
+  "run": "20261203-184529-004",
+  "status": "FAIL",
+  "frames": 386,
+  "checks": 11675,
+  "errorCount": 48,
+  "firstErrors": [
+    "material aspect fp-room Profile-Darija-430x932-self-tier-3.png actual=(360.00, 134.00)",
+    "material aspect fp-room Profile-Darija-430x932-friend-tier-3.png actual=(360.00, 134.00)",
+    "material aspect fp-room Profile-Darija-430x932-nonfriend-tier-3.png actual=(360.00, 134.00)",
+    "material aspect fp-room Profile-Darija-430x932-self-tier-6.png actual=(360.00, 134.00)"
+  ],
+  "snapshotSha256": "fd5007b51f6b694d6ea6a7f3c6c8aa176203f50b3412322b77365a9fd7eed496",
+  "diagnosis": "Unity aspect-ratio height used pre-max-width room width at430px. Move max-width to a parent content rail so the original room aspect resolves from its actual parent width. Initial captures are local diagnostics; full rerun follows."
+}

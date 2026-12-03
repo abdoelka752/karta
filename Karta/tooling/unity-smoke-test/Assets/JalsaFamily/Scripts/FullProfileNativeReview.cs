@@ -27,10 +27,10 @@ namespace Jalsa.Family.UI
             }
             foreach(var lang in new[]{UiLanguage.Darija,UiLanguage.French,UiLanguage.English})
             foreach(var size in new[]{new Vector2Int(360,740),new Vector2Int(360,800),new Vector2Int(390,844),new Vector2Int(430,932)})
-            foreach(var state in new[]{"edit","relationships","long-copy","long-id","metric-details","metric-unknown"})
+            foreach(var state in new[]{"edit","relationships","long-copy","long-id","metric-details","metric-unknown","honor-long","honor-zero"})
             {
                 app.ResetSocialPreview();app.Show(UiRoute.Home);app.SetLanguage(lang);
-                if(state=="long-copy"||state=="metric-details")
+                if(state=="long-copy"||state=="metric-details"||state=="honor-long")
                 {
                     app.Preview.SelfProfile.DisplayName="Long profile name / \u0627\u0633\u0645 \u0637\u0648\u064a\u0644 \u0644\u0644\u0627\u062e\u062a\u0628\u0627\u0631 1234567890";
                     app.Preview.SelfProfile.Bio="Mixed Arabic \u0627\u0644\u0639\u0631\u0628\u064a\u0629 / Fran\u00e7ais / English 1234567890. "+new string('x',220);
@@ -38,8 +38,10 @@ namespace Jalsa.Family.UI
                     app.Preview.SelfProfile.GiftCount=int.MaxValue;
                     app.Preview.SelfProfile.AchievementCount=int.MaxValue;
                 }
+                if(state=="honor-zero"){app.Preview.SelfProfile.AchievementCount=0;app.Preview.SelfProfile.GiftCount=0;}
                 app.Show(UiRoute.Profile);app.OpenFullProfile("P1");
                 yield return Submit(app,"fp-tab-profile");
+                if(state.StartsWith("honor-"))yield return Submit(app,"fp-tab-honor");
                 if(state=="long-id")
                 {
                     var old=app.View.Q("full-person-profile");var parent=old.parent;old.RemoveFromHierarchy();
@@ -174,6 +176,26 @@ namespace Jalsa.Family.UI
                 Check(report,id!=null&&id.worldBound.height>=43&&id.worldBound.xMin>=full.worldBound.xMin-1&&id.worldBound.xMax<=full.worldBound.xMax+1,"Copy ID target contained "+file);
                 if(id!=null)foreach(var child in id.Children())Check(report,child.worldBound.xMin>=id.worldBound.xMin-1&&child.worldBound.xMax<=id.worldBound.xMax+1,"Copy ID contents contained "+file+" child="+child.worldBound+" parent="+id.worldBound+" shrink="+child.resolvedStyle.flexShrink);
             }
+            if(state.StartsWith("honor"))
+            {
+                var shelves=full.Query(className:"fp-shelf").ToList();
+                Check(report,shelves.Count==2,"both Honor categories present "+file);
+                if(shelves.Count==2)
+                {
+                    var first=shelves[0].worldBound;var second=shelves[1].worldBound;
+                    Check(report,lang==UiLanguage.Darija?second.xMax<=first.xMin+1:first.xMax<=second.xMin+1,"Honor columns respect locale ordering "+file);
+                    foreach(var shelf in shelves)
+                    {
+                        Check(report,shelf.worldBound.yMax<=root.Q<ScrollView>("fp-scroll").contentViewport.worldBound.yMax+1,"both Honor categories initially visible "+file);
+                        var title=shelf.Q<Label>(className:"fp-plaque-title");var plaque=shelf.Q(className:"fp-plaque");var count=shelf.Q<Label>(className:"fp-shelf-count");
+                        Check(report,!title.isElided&&title.worldBound.height<=plaque.worldBound.height&&title.worldBound.xMin>=plaque.worldBound.xMin&&title.worldBound.xMax<=plaque.worldBound.xMax,"Honor heading fits original plaque "+file);
+                        Check(report,!count.isElided&&count.worldBound.xMin>=shelf.worldBound.xMin&&count.worldBound.xMax<=shelf.worldBound.xMax,"Honor exact count contained "+file);
+                        if(state=="honor-long"||state=="honor-zero")Check(report,count.text==(state=="honor-long"?"2147483647":"0"),"Honor exact stress count "+file);
+                    }
+                }
+            }
+            var room=full?.Q("fp-open-room");
+            if(room!=null)Check(report,room.worldBound.width<=361,"room original art has bounded content width "+file);
             if(state.StartsWith("metric-"))
             {
                 var exact=root.Q<Label>("fp-metric-exact");var sheet=root.Q("active-sheet");
