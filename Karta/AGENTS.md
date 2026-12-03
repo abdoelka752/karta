@@ -1,6 +1,6 @@
 # Single-screen UI priority -2026-12-03
 
-Latest user instruction: Android/APK/toolchain work is deferred. Complete the current screen's UI and its focused tests before another screen. Current focus Full Profile; do not run unrelated screen suites or automatically resume Android work. This supersedes114Android next-task notes. Preserve original art and inspect relevant retained references.
+Latest user instruction: Android/APK/toolchain work is deferred. Complete the current screen's UI and its focused tests before another screen. Current focus Rooms directory after completed profile slices111-117; do not run unrelated screen suites or automatically resume Android work. This supersedes114Android next-task notes. Preserve original art and inspect relevant retained references.
 
 # Mandatory screenshot-reference review -2026-12-03
 

@@ -70,3 +70,6 @@ Local edit validation/counters,36actual captures/1476checks PASS; editor/player 
 
 ## UI-PROFILE-117 COMPLETED /2026-12-03
 Bounded profile tab reuse/no-op and focused performance review.24final actual captures/1080checks PASS; baseline diagnostics documented.90dispatch median90.317ms ->36.476ms (synchronous editor cost only). Original visuals preserved. Next Rooms list only after profile consolidation; Android/services deferred. See117/CODEX_HANDOFF.
+
+## UI-ROOMS-118 COMPLETED /2026-12-03
+Directory44unit responsive actions and list-only refresh.72actual captures/2520native checks PASS, source compile/preservation PASS. Only Rooms tested; accepted art retained. Next Join-by-code drawer/local navigation within Rooms. Android and unrelated screens deferred. See118/CODEX_HANDOFF.

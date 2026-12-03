@@ -1,3 +1,15 @@
+# UI-ROOMS-118 - COMPLETED - 2026-12-03
+
+User next advances to the planned Rooms directory single-screen slice. Filters/follow now rebuild only list, keep header/own-card/people/filter controls, no-op repeated selected filter. Reads current local room state on refresh; room follow does not grant membership. Own/create gate unchanged. Scoped44unit actions, responsive equal-width filter tabs, bounded follow side column, full-title tooltip/ellipsis and Discover selected underline. Original approved artwork unchanged; no generation/services/new logic subsystem.
+
+PASS final72actual PNGs/2520checks/0errors:4sizes360x740/360x800/390x844/430x932;Darija/French/English;followed/joined/recents/discover/empty/no-own-long. [Actual gallery](../ui-evidence-runs/20261203-202619-165/index.html), [report](../118-rooms-directory-responsive.md), [preservation](rooms118-preservation.json). Tests cover ordered filter IDs, single active filter/own-create entry, empty state,44unit/horizontal bounds, retained controls/list references and follow/membership separation. Source editor/player compile PASS(existing warnings). Earlier72/2448PASS run prompted visual active-Discover correction, final rerun includes explicit active check; initial harness compile errors fixed before reviews.
+
+Opened final [Darija narrow Discover](../ui-evidence-runs/20261203-202619-165/Rooms-Darija-360x740-discover.png), [French narrow create/long-name](../ui-evidence-runs/20261203-202619-165/Rooms-French-360x740-no-own-long.png), [English wide empty](../ui-evidence-runs/20261203-202619-165/Rooms-English-430x932-empty.png). Relevant retained original room-entry card freshly reviewed plus supplied My chat room reference and historical Unity list. No media/identity copying. Gallery builder reused with optional screen title; original profile default unchanged.
+
+Profile/Room/domain/assets/fonts/settings/user package hashes preserved, unrelated catalog/meta/recovery/package edits excluded. No LiveRoom/profile/other-screen suites; no actual destination navigation proof, Android/device keyboard/touch/a11y/frame timing/backend/Studio. Main protected; frontend fetched2dbe6b07 unchanged. Next: Rooms Join-by-code drawer/local validation and navigation checks only, finish current flow before Messages. No whole-app performance claim from reducing route rebuilds.
+
+---
+
 # UI-PROFILE-117 - COMPLETED - 2026-12-03
 
 User requests phase two and faster UI; retained screen-by-screen scope. Source showed every tab tap reconstructs content, including same active tab. Original Full Profile visuals unchanged: lazy per-mounted-snapshot body reuse, same-tab no-op, no global/account cache. At most three small tab bodies; fresh route/save constructs fresh tree and permissions. No art/services/packages/toolchain work.

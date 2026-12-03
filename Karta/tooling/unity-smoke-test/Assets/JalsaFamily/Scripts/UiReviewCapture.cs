@@ -68,7 +68,7 @@ namespace Jalsa.Family.UI
             UnityEditor.EditorApplication.isPaused=false;
             Debug.Log("JALSA_UI_REVIEW_STARTED: background="+Application.runInBackground+", batch="+Application.isBatchMode);
             string reviewMode=System.IO.File.ReadAllText(request).Trim();
-            bool profileOnly=reviewMode=="profile"||reviewMode=="profile-edge"||reviewMode=="profile-more"||reviewMode=="profile-edit"||reviewMode=="profile-perf",artOnly=reviewMode=="art";
+            bool profileOnly=reviewMode=="profile"||reviewMode=="profile-edge"||reviewMode=="profile-more"||reviewMode=="profile-edit"||reviewMode=="profile-perf"||reviewMode=="rooms-list",artOnly=reviewMode=="art";
             System.IO.File.Delete(request);
             // Each run gets its own evidence directory; do not overwrite the historical baseline.
             string output=System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath,"../../../planning/ui-evidence-runs/"+System.DateTime.UtcNow.ToString("yyyyMMdd-HHmmss-fff")));System.IO.Directory.CreateDirectory(output);
@@ -89,6 +89,7 @@ namespace Jalsa.Family.UI
             if(profileOnly||artOnly)
             {
                 if(artOnly)yield return OriginalProfileArtReview(app,panel,report,output);
+                else if(reviewMode=="rooms-list")yield return RoomsDirectoryReview(app,panel,report,output);
                 else if(reviewMode=="profile-perf")yield return FullProfilePerformanceReview(app,panel,report,output);
                 else if(reviewMode=="profile-edit")yield return FullProfileEditFeedbackReview(app,panel,report,output);
                 else if(reviewMode=="profile-more")yield return FullProfileMoreReview(app,panel,report,output);
@@ -334,6 +335,49 @@ namespace Jalsa.Family.UI
             Check(report,mapped&&back!=null&&back.ClassListContains("back")&&back.Q<Image>()==null,"visible card uses mapped supplied art while face-down cards contain no face image");
         }
 
+        private System.Collections.IEnumerator RoomsDirectoryReview(JalsaApp app,PanelSettings panel,Report report,string output)
+        {
+            report.scope="Rooms directory UI only; local fixtures, no LiveRoom/profile suites or Android";
+            foreach(var lang in new[]{UiLanguage.Darija,UiLanguage.French,UiLanguage.English})
+            foreach(var size in new[]{new Vector2Int(360,740),new Vector2Int(360,800),new Vector2Int(390,844),new Vector2Int(430,932)})
+            foreach(var state in new[]{"followed","joined","recents","discover","empty","no-own-long"})
+            {
+                app.ResetSocialPreview();app.SetLanguage(lang);var social=app.Preview;
+                social.RoomTab=state=="empty"?"followed":state=="no-own-long"?"discover":state;
+                if(state=="empty")foreach(var room in social.Rooms)room.Following=false;
+                if(state=="no-own-long"){social.HasOwnRoom=false;social.Rooms[2].Name="Long room / \u0631\u0648\u0645 \u0637\u0648\u064a\u0644\u0629 12345678901234567890";}
+                app.Show(UiRoute.Rooms);
+                panel.scaleMode=PanelScaleMode.ConstantPixelSize;panel.scale=2;
+                var rt=new RenderTexture(size.x*2,size.y*2,0,RenderTextureFormat.ARGB32);rt.Create();panel.targetTexture=rt;
+                yield return null;yield return null;yield return new WaitForSecondsRealtime(.12f);yield return new WaitForEndOfFrame();
+                string file="Rooms-"+lang+"-"+size.x+"x"+size.y+"-"+state+".png";
+                var old=RenderTexture.active;RenderTexture.active=rt;var image=new Texture2D(rt.width,rt.height,TextureFormat.RGBA32,false);image.ReadPixels(new Rect(0,0,rt.width,rt.height),0,0);image.Apply();RenderTexture.active=old;
+                System.IO.File.WriteAllBytes(System.IO.Path.Combine(output,file),image.EncodeToPNG());Destroy(image);
+                var page=app.View.Q(className:"rooms-directory");var list=app.View.Q("room-list");
+                Check(report,page!=null&&list!=null,"Rooms mounted "+file);
+                Check(report,(app.View.Q("rooms-create")!=null)==!social.HasOwnRoom&&(app.View.Q("rooms-my-room")!=null)==social.HasOwnRoom,"exactly one create/own-room entry "+file);
+                var expected=(social.RoomTab=="recents"?social.RecentRooms.Select(id=>social.Rooms.Find(r=>r.Id==id)).Where(r=>r!=null):social.Rooms.AsEnumerable()).Where(r=>r.Owner!="P1"&&(social.RoomTab!="followed"||r.Following)&&(social.RoomTab!="joined"||r.Rank("P1")>=Jalsa.Rules.Sessions.RoomRank.Member)).Select(r=>"room-card-"+r.Id).ToArray();
+                Check(report,expected.SequenceEqual(list.Children().Where(x=>x.ClassListContains("ref-room-card")).Select(x=>x.name)),"filtered room identity/order "+file);
+                Check(report,(app.View.Q("rooms-empty")!=null)==(expected.Length==0),"correct empty state "+file);
+                Check(report,new[]{"joined","followed","recents","discover"}.Count(x=>page.Q<Button>("rooms-tab-"+x).ClassListContains("active"))==1&&page.Q<Button>("rooms-tab-"+social.RoomTab).ClassListContains("active"),"exactly one current filter is indicated "+file);
+                foreach(var b in page.Query<Button>().ToList())
+                {
+                    Check(report,b.worldBound.width>=43&&b.worldBound.height>=43,"44unit Rooms touch target "+b.name+" "+file);
+                    Check(report,b.worldBound.xMin>=app.View.worldBound.xMin-1&&b.worldBound.xMax<=app.View.worldBound.xMax+1,"Rooms action horizontally contained "+b.name+" "+file);
+                }
+                foreach(var row in list.Children())Check(report,row.worldBound.xMin>=page.worldBound.xMin-1&&row.worldBound.xMax<=page.worldBound.xMax+1,"Room row contained "+file);
+                var tab=app.View.Q<Button>("rooms-tab-discover");var own=page.Q<Button>(social.HasOwnRoom?"rooms-my-room":"rooms-create");
+                yield return Submit(app,"rooms-tab-discover");yield return null;
+                Check(report,object.ReferenceEquals(tab,app.View.Q("rooms-tab-discover"))&&object.ReferenceEquals(own,app.View.Q(own.name))&&object.ReferenceEquals(list,app.View.Q("room-list")),"filter updates list without rebuilding header/actions "+file);
+                bool followed=social.Rooms[1].Following;var rank=social.Rooms[1].Rank("P1");
+                yield return Submit(app,"room-follow-room-p2");
+                Check(report,social.Rooms[1].Following!=followed&&social.Rooms[1].Rank("P1")==rank&&object.ReferenceEquals(tab,app.View.Q("rooms-tab-discover")),"follow is local and separate from membership; controls retained "+file);
+                yield return Submit(app,"rooms-tab-followed");yield return null;
+                Check(report,(app.View.Q("room-card-room-p2")!=null)==social.Rooms[1].Following,"followed filter reflects toggle "+file);
+                report.frames.Add(new FrameEvidence{route=UiRoute.Rooms.ToString(),language=lang.ToString(),file=file,variant=state,width=size.x,height=size.y,contentWidth=page.worldBound.width,contentHeight=page.worldBound.height});
+                System.IO.File.WriteAllText(System.IO.Path.Combine(output,"unity-ui-review.json"),JsonUtility.ToJson(report,true));panel.targetTexture=null;rt.Release();Destroy(rt);
+            }
+        }
         private static System.Collections.IEnumerator Submit(JalsaApp app,string id)
         {
             var before=app.View.Q("active-overlay");

@@ -76,3 +76,12 @@
 .app.v4.unified-page .room-tier-frame { position: absolute; overflow: visible; background-size: contain; }
 .app.v4.unified-page .room-tier-layer { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-size: contain; }
 .app.v4.unified-page .header Button.icon-button { width: 44px; height: 44px; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; padding: 8px; }
+
+/* Rooms directory only: readable responsive touch targets; retain unified artwork. */
+.app.v4.unified-page .rooms-directory .ref-tabs { flex-wrap:wrap; }
+.app.v4.unified-page .rooms-directory Button.ref-pill { flex-grow:1; flex-basis:0; min-width:0; min-height:44px; white-space:normal; margin:0 3px 4px; padding:4px 6px; }
+.app.v4.unified-page .rooms-directory Button.ref-link { min-height:44px; padding:4px 8px; }
+.app.v4.unified-page .rooms-directory .ref-room-side { width:82px; flex-shrink:0; }
+.app.v4.unified-page .rooms-directory Button.ref-follow { min-width:76px; min-height:44px; white-space:normal; font-size:11px; }
+.app.v4.unified-page .rooms-directory Button.ref-room-entry { min-width:0; min-height:76px; }
+.app.v4.unified-page .rooms-directory Button.ref-link.active { color:#48265c; border-bottom-width:2px; border-bottom-color:#8853ba; -unity-font-style:bold; }

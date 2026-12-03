@@ -20,6 +20,7 @@ namespace Jalsa.Family.UI
 
         private void RoomsReference(VisualElement page)
         {
+            page.AddToClassList("rooms-directory");
             var mine=Button("",OpenOwnRoom,"ref-own-room",social.HasOwnRoom?"rooms-my-room":"rooms-create");
             mine.Add(ReferenceCover(social.HasOwnRoom?"P1":"+"));
             var ownCopy=Box("ref-copy");ownCopy.Add(Label(L(social.HasOwnRoom?"myRoom":"create"),"ref-title"));
@@ -34,26 +35,40 @@ namespace Jalsa.Family.UI
                 card.Add(ReferenceCover(person.Id,true));card.Add(Label(person.Id,"ref-person-name"));people.Add(card);
             }
             page.Add(people);
+            var list=Box();list.name="room-list";
             var tabs=Box("ref-tabs");
             foreach(var tab in new[]{"joined","followed","recents"})
-            {string value=tab;tabs.Add(ActionButton(tab,()=>{social.RoomTab=value;Show(UiRoute.Rooms);},social.RoomTab==tab?"ref-pill active":"ref-pill","rooms-tab-"+tab));}
+            {string value=tab;tabs.Add(ActionButton(tab,()=>{SelectRoomTab(value);},social.RoomTab==tab?"ref-pill active":"ref-pill","rooms-tab-"+tab));}
             page.Add(tabs);
-            var tools=Box("ref-tools");tools.Add(ActionButton("discover",()=>{social.RoomTab="discover";Show(UiRoute.Rooms);},social.RoomTab=="discover"?"ref-link active":"ref-link","rooms-tab-discover"));
+            var tools=Box("ref-tools");tools.Add(ActionButton("discover",()=>{SelectRoomTab("discover");},social.RoomTab=="discover"?"ref-link active":"ref-link","rooms-tab-discover"));
             tools.Add(ActionButton("joinCode",JoinByCode,"ref-link","rooms-code"));page.Add(tools);
-            var list=Box();list.name="room-list";page.Add(list);
-            var rooms=social.RoomTab=="recents"?social.RecentRooms.Select(id=>social.Rooms.Find(r=>r.Id==id)).Where(r=>r!=null):social.Rooms.AsEnumerable();
-            int count=0;
-            foreach(var room in rooms)
+            page.Add(list);
+            void SelectRoomTab(string value)
             {
-                if(room.Owner=="P1"||social.RoomTab=="followed"&&!room.Following||social.RoomTab=="joined"&&room.Rank("P1")<RoomRank.Member)continue;
-                var target=room;var card=Box("ref-room-card");card.name="room-card-"+room.Id;
-                var enter=Button("",()=>OpenPreviewRoom(target),"ref-room-entry","room-enter-"+room.Id);
-                enter.Add(ReferenceCover(room.Owner));var copy=Box("ref-copy");copy.Add(Label(PreviewRoomTitle(room),"ref-title"));
-                copy.Add(Label(L(room.Private?"roomClosed":"roomPreviewSub"),"ref-sub"));copy.Add(Label(L(GameKey(room.Game)),"ref-tag"));enter.Add(copy);card.Add(enter);
-                var side=Box("ref-room-side");side.Add(ActionButton(room.Following?"unfollow":"follow",()=>{target.Following=!target.Following;Show(UiRoute.Rooms);},"ref-follow","room-follow-"+room.Id));
-                side.Add(Label(L("sample"),"ref-time"));card.Add(side);list.Add(card);count++;
+                if(social.RoomTab==value)return;
+                social.RoomTab=value;RenderRooms();
             }
-            if(count==0)list.Add(Label(L("emptyRoomList"),"social-empty"));
+            void RenderRooms()
+            {
+                foreach(var value in new[]{"joined","followed","recents","discover"})
+                    page.Q<Button>("rooms-tab-"+value)?.EnableInClassList("active",social.RoomTab==value);
+                list.Clear();
+                var rooms=social.RoomTab=="recents"?social.RecentRooms.Select(id=>social.Rooms.Find(r=>r.Id==id)).Where(r=>r!=null):social.Rooms.AsEnumerable();
+                int count=0;
+                foreach(var room in rooms)
+                {
+                    if(room.Owner=="P1"||social.RoomTab=="followed"&&!room.Following||social.RoomTab=="joined"&&room.Rank("P1")<RoomRank.Member)continue;
+                    var target=room;var card=Box("ref-room-card");card.name="room-card-"+room.Id;
+                    var enter=Button("",()=>OpenPreviewRoom(target),"ref-room-entry","room-enter-"+room.Id);
+                    enter.tooltip=PreviewRoomTitle(room);
+                    enter.Add(ReferenceCover(room.Owner));var copy=Box("ref-copy");copy.Add(Label(PreviewRoomTitle(room),"ref-title"));
+                    copy.Add(Label(L(room.Private?"roomClosed":"roomPreviewSub"),"ref-sub"));copy.Add(Label(L(GameKey(room.Game)),"ref-tag"));enter.Add(copy);card.Add(enter);
+                    var side=Box("ref-room-side");side.Add(ActionButton(room.Following?"unfollow":"follow",()=>{target.Following=!target.Following;RenderRooms();},"ref-follow","room-follow-"+room.Id));
+                    side.Add(Label(L("sample"),"ref-time"));card.Add(side);list.Add(card);count++;
+                }
+                if(count==0){var empty=Label(L("emptyRoomList"),"social-empty");empty.name="rooms-empty";list.Add(empty);}
+            }
+            RenderRooms();
             page.Add(Label(L("previewShort"),"ref-footnote"));
         }
 
