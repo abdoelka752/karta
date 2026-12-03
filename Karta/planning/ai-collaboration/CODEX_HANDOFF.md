@@ -1,3 +1,26 @@
+# UI-PROFILE-112 - COMPLETED - 2026-12-03
+
+Single-owner Codex UI/UX + engineering continuation, baseline6bcd7b2c. Fetched origin; frontend remains2dbe6b07, no new runtime incoming. This stage fixes exact metric readability/mobile details, preserving original ART108 and111edit presentation.
+
+## Actual screenshots
+- [Before: French360x740truncated counts](../ui-evidence-runs/20261203-170908-391/Profile-French-360x740-long-copy.png) / [After: exact digits and wrapped badges](../ui-evidence-runs/20261203-173147-564/Profile-French-360x740-long-copy.png).
+- [Darija360x740exact digits](../ui-evidence-runs/20261203-173147-564/Profile-Darija-360x740-long-copy.png).
+- [English430x932read-only details](../ui-evidence-runs/20261203-173147-564/Profile-English-430x932-metric-details.png).
+- [French360x740unavailable value](../ui-evidence-runs/20261203-173147-564/Profile-French-360x740-metric-unknown.png).
+- [Darija360x740edit regression](../ui-evidence-runs/20261203-173147-564/Profile-Darija-360x740-edit.png).
+- [All362actual PNGs / filterable gallery](../ui-evidence-runs/20261203-173147-564/index.html).
+
+## Changes and verification
+Badge faces expand60..100units, preserve3:1original texture aspect and wrap;44x44minimum transparent button targets. Full numeric values remain exact, unknown stays unavailable. Details show localized title/exact value; execution rechecks identity/route/block/missing state. Reuses111sheet helper without changing edit input/save behavior. No generated art or domain/economy/services.
+
+PASS fresh362captures/9899checks/0errors: full4sizes x3locales x4tiers x6states,72edge captures including details/unknown plus2compact/pinned. [Native report](../ui-evidence-runs/20261203-173147-564/unity-ui-review.json), [PNG/hash/matrix proof](../ui-evidence-runs/20261203-173147-564/evidence-verification.json), [report112](../112-profile-metric-readability.md). Installed editor/player source API bindings PASS (existing3/1warnings). Native exact-digit/target/aspect/bounds checks and prior glyph/save/navigation guards pass. Actual final PNGs inspected for AR/FRnarrow exact digits, ENwide details, FRunavailable, ARedit, FRtier4 and ARHonor-tier3.
+
+Initial362/9898run had1test-fixture failure: nullable P2level wrongly expected empty string. Fixture now uses known distinct level9; full final rerun PASS, runtime unknown semantics preserved. [Diagnostic](profile112-initial-native.json). Final report parsed/verified only after complete write. [Preservation proof](profile112-preservation.json):15art hashes/GUIDs, real Room/fonts/domain/settings/master paths and user package hashes unchanged. User packages/generated metadata/catalog/recovery scenes excluded.
+
+Technical slice completed; user visual approval/device validation separate. Android export/device touch/keyboard/safe areas/a11y/performance NOT TESTED. Broad349Room regression is historical110, not fresh112. Next Codex bounded UI task: wide-screen profile density/ornament balance from actual screenshots, retaining original art and unknown data. No ChatGPT wait, backend/Studio or main promotion. Delivery SHA is commit containing this handoff; reviewed develop promotion authorized.
+
+---
+
 # UI-PROFILE-111 - COMPLETED - 2026-12-03
 
 Current user instruction: Codex handles frontend/UI/UX/visual review and engineering independently; previous ChatGPT waiting/ownership notes below are historical. Review incoming handoff at task start, then execute authorized work without waiting. Fetched2dbe6b07 (documentation-only110A) and merged as3c7ccba1 retaining completed110evidence.

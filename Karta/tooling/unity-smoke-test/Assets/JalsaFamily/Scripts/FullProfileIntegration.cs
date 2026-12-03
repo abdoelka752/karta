@@ -42,6 +42,7 @@ namespace Jalsa.Family.UI
                 IsSelf=self,IsBlocked=contact?.Blocked==true,IsFriend=contact?.Friend==true,
                 IsFollowing=contact?.Following==true,CanMessage=contact?.CanMessage==true,
                 Back=()=>Show(fullProfileReturn),
+                Metric=kind=>OpenFullProfileMetric(id,kind),
                 Edit=self?(System.Action)EditLocalFullProfile:null,
                 More=self?null:(System.Action)(()=>FullProfileMore(id)),
                 RoomTitle=room==null?null:PreviewRoomTitle(room),
@@ -74,19 +75,49 @@ namespace Jalsa.Family.UI
             },"secondary","fp-block"));
             PanelNote(sheet,"previewSession");
         }
-        private void EditLocalFullProfile()
+        private void PresentFullProfileSheet(VisualElement sheet,string heading)
         {
-            if(CurrentRoute!=UiRoute.FullProfile)return;
-            var sheet=Sheet("profile");sheet.AddToClassList("fp-edit-sheet");
+            sheet.AddToClassList("fp-profile-sheet");
             var profileStyle=Resources.Load<StyleSheet>("JalsaFullProfile");if(profileStyle!=null)sheet.styleSheets.Add(profileStyle);
             sheet.EnableInClassList("fp-edit-rtl",Language==UiLanguage.Darija);
             var grip=sheet.Q("app-drawer-grip");
             if(grip!=null){grip.Clear();grip.Add(Box("fp-edit-grip-bar"));}
             sheet.Q<Label>(className:"heading")?.RemoveFromHierarchy();
             var title=Box("fp-edit-title");title.Add(FpArt("title-plaque","fp-art-fill"));
-            title.Add(Label(FpTr("Edit profile","Modifier le profil","\u062a\u0639\u062f\u064a\u0644 \u0627\u0644\u0628\u0631\u0648\u0641\u0627\u064a\u0644"),"fp-edit-heading"));sheet.Add(title);
+            title.Add(Label(heading,"fp-edit-heading"));sheet.Add(title);
             var close=sheet.Q<Button>("sheet-close");
             if(close!=null){close.text="";close.tooltip=L("close");close.Add(FpGlyph("x",20,new Color32(72,38,92,255)));}
+
+        }
+        private void OpenFullProfileMetric(string id,string kind)
+        {
+            if(CurrentRoute!=UiRoute.FullProfile&&CurrentRoute!=UiRoute.PersonProfile)return;
+            string current=CurrentRoute==UiRoute.FullProfile?"P1":social.Person;
+            if(current!=id)return;
+            social.People.TryGetValue(id??"",out var person);
+            if(id!="P1"&&(person==null||person.Blocked))return;
+            var details=id=="P1"?social.SelfProfile:person.Profile;
+            if(details==null)return;
+            int? value;string title;
+            switch(kind)
+            {
+                case "relationships":value=details.RelationshipCount;title=L("miniProfileRelationships");break;
+                case "gifts":value=details.GiftCount;title=L("miniProfileGifts");break;
+                case "achievements":value=details.AchievementCount;title=L("miniProfileAchievements");break;
+                case "level":value=details.Level;title=L("level");break;
+                case "vip":value=details.VipTier;title=L("vipTitle");break;
+                default:return;
+            }
+            var sheet=Sheet("profile");sheet.AddToClassList("fp-metric-sheet");PresentFullProfileSheet(sheet,title);
+            var number=Label(MiniProfileValue(value),"fp-metric-exact");number.name="fp-metric-exact";number.languageDirection=LanguageDirection.LTR;sheet.Add(number);
+            if(!value.HasValue||value.Value<0)sheet.Add(Label(FpTr("Not available yet","Pas encore disponible","\u0645\u0627\u0632\u0627\u0644 \u0645\u0627 \u0645\u062a\u0648\u0641\u0631\u0634"),"fp-metric-unavailable"));
+            PanelNote(sheet,"previewSession");
+        }
+        private void EditLocalFullProfile()
+        {
+            if(CurrentRoute!=UiRoute.FullProfile)return;
+            var sheet=Sheet("profile");sheet.AddToClassList("fp-edit-sheet");
+            PresentFullProfileSheet(sheet,FpTr("Edit profile","Modifier le profil","\u062a\u0639\u062f\u064a\u0644 \u0627\u0644\u0628\u0631\u0648\u0641\u0627\u064a\u0644"));
 
             var name=new TextField(FpTr("Display name","Nom affiché","الاسم")){name="fp-edit-name",maxLength=40,value=social.SelfProfile.DisplayName??""};
             var bio=new TextField(FpTr("Bio","Bio","نبذة")){name="fp-edit-bio",maxLength=300,multiline=true,value=social.SelfProfile.Bio??""};

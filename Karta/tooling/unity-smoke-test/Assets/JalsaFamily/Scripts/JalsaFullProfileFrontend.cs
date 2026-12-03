@@ -15,6 +15,7 @@ namespace Jalsa.Family.UI
     {
         public bool IsSelf, IsBlocked, IsFriend, IsFollowing, CanMessage;
         public string RoomTitle;
+        public Action<string> Metric;
         public Action Back, Edit, More, Follow, Message, Invite, OpenRoom, AddPhoto;
     }
 
@@ -75,11 +76,11 @@ namespace Jalsa.Family.UI
             if(actions.IsSelf&&actions.AddPhoto!=null)
                 copy.Add(FpAction(FpTr("Add photo","Ajouter une photo","زيد صورة"),actions.AddPhoto,"fp-add","fp-add-photo"));
             var chips=Box("fp-chips");identity.Add(chips);
-            chips.Add(FpMetric("heart",details?.RelationshipCount,"relationships",L("miniProfileRelationships")));
-            chips.Add(FpMetric("gift",details?.GiftCount,"gifts",L("miniProfileGifts")));
-            chips.Add(FpMetric("award",details?.AchievementCount,"achievements",L("miniProfileAchievements")));
-            chips.Add(FpMetric("level",details?.Level,"level",L("level")));
-            chips.Add(FpMetric("crown",details?.VipTier,"vip",L("vipTitle")));
+            chips.Add(FpMetric("heart",details?.RelationshipCount,"relationships",L("miniProfileRelationships"),actions.Metric));
+            chips.Add(FpMetric("gift",details?.GiftCount,"gifts",L("miniProfileGifts"),actions.Metric));
+            chips.Add(FpMetric("award",details?.AchievementCount,"achievements",L("miniProfileAchievements"),actions.Metric));
+            chips.Add(FpMetric("level",details?.Level,"level",L("level"),actions.Metric));
+            chips.Add(FpMetric("crown",details?.VipTier,"vip",L("vipTitle"),actions.Metric));
             var inline=Box("fp-tabs");inline.name="fp-tabs-inline";scroll.Add(inline);
             var sticky=Box("fp-tabs fp-sticky");sticky.name="fp-tabs-sticky";sticky.style.display=DisplayStyle.None;
             var section=Box("fp-section");scroll.Add(section);
@@ -214,14 +215,18 @@ namespace Jalsa.Family.UI
             }
             return b;
         }
-        private VisualElement FpMetric(string art,int? value,string kind,string title)
+        private VisualElement FpMetric(string art,int? value,string kind,string title,Action<string> action)
         {
-            var chip=Box("fp-chip");chip.name="fp-metric-"+kind;chip.tooltip=title;
-            chip.Add(FpArt("metric-"+kind,"fp-art-fill"));
+            string valueText=MiniProfileValue(value);
+            float width=Mathf.Clamp(valueText.Length*7+30,60,100);
+            var chip=Button("",()=>action?.Invoke(kind),"fp-chip","fp-metric-"+kind);chip.tooltip=title+": "+valueText;
+            chip.style.width=width;
+            var face=Box("fp-chip-face");face.style.width=width;face.style.height=width/3f;face.pickingMode=PickingMode.Ignore;chip.Add(face);
+            face.Add(FpArt("metric-"+kind,"fp-art-fill"));
             Color ink=kind=="achievements"||kind=="vip"?(Color)new Color32(56,30,77,255):Color.white;
-            chip.Add(MiniSocialIcon(art,12,ink));
-            var number=Label(MiniProfileValue(value),"fp-chip-value");number.languageDirection=LanguageDirection.LTR;
-            number.style.color=ink;number.tooltip=MiniProfileValue(value);chip.Add(number);return chip;
+            face.Add(MiniSocialIcon(art,12,ink));
+            var number=Label(valueText,"fp-chip-value");number.languageDirection=LanguageDirection.LTR;
+            number.style.color=ink;number.tooltip=valueText;face.Add(number);return chip;
         }
         private static Image FpArt(string key,string cls)
         {

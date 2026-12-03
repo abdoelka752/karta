@@ -1,0 +1,11 @@
+{
+  "run": "20261203-172632-379",
+  "status": "FAIL",
+  "frames": 362,
+  "checks": 9898,
+  "errors": [
+    "other profile metric uses its own identity"
+  ],
+  "sourceReportSha256": "afa6cc88150620120ca779be1f7d41a91149c8ef7f1c45fa973b0d7c56fa6cb9",
+  "diagnosis": "Identity assertion expected nullable default P2 Level.ToString() to match the unavailable em dash. Set a known distinct fixture level9 to test identity correctly; runtime/data semantics unchanged. Full native rerun follows. Raw initial PNG/report remain local, not final evidence."
+}

@@ -33,3 +33,6 @@ PROFILE-09 technical verification PASS: exact tier art, native aspects/apertures
 
 ## UI-PROFILE-111 resolution /2026-12-03
 VIS-P109-03 edit masthead/cream labels/RTL ordering resolved using original title art, transparent stacked labels and locale-specific alignment; fresh50/833native PASS and six actual edit PNGs inspected. Square native outlines retained for ATG text compatibility; device keyboard/caret/touch untested. Other VIS-P109 visual work remains open. User assigns Codex frontend and engineering, no ChatGPT waiting dependency. ENV-01 package bytes unchanged; Unity AI account-access/entitlement warnings observed during startup, no package edits or service integration.
+
+## UI-PROFILE-112 /2026-12-03
+VIS-P109-02 metric truncation/mobile full-value access resolved: exact numbers expand/wrap within original art,44unit buttons open localized read-only details; unknown remains unavailable. PASS362/9899final, full sizes/locales/tiers/states and new details edges. Initial failure was test-fixture null-level expectation, corrected with explicit distinct level9; source data semantics retained. Wide density/portrait/Honor visual refinement and Android/device gates remain open. No new artwork/services.

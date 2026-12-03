@@ -27,10 +27,10 @@ namespace Jalsa.Family.UI
             }
             foreach(var lang in new[]{UiLanguage.Darija,UiLanguage.French,UiLanguage.English})
             foreach(var size in new[]{new Vector2Int(360,740),new Vector2Int(360,800),new Vector2Int(390,844),new Vector2Int(430,932)})
-            foreach(var state in new[]{"edit","relationships","long-copy","long-id"})
+            foreach(var state in new[]{"edit","relationships","long-copy","long-id","metric-details","metric-unknown"})
             {
                 app.ResetSocialPreview();app.Show(UiRoute.Home);app.SetLanguage(lang);
-                if(state=="long-copy")
+                if(state=="long-copy"||state=="metric-details")
                 {
                     app.Preview.SelfProfile.DisplayName="Long profile name / \u0627\u0633\u0645 \u0637\u0648\u064a\u0644 \u0644\u0644\u0627\u062e\u062a\u0628\u0627\u0631 1234567890";
                     app.Preview.SelfProfile.Bio="Mixed Arabic \u0627\u0644\u0639\u0631\u0628\u064a\u0629 / Fran\u00e7ais / English 1234567890. "+new string('x',220);
@@ -53,7 +53,21 @@ namespace Jalsa.Family.UI
                     Check(report,app.View.Q<Button>("fp-edit-save").text!="save","edit Save is localized "+lang);
                 }
                 if(state=="relationships")yield return Submit(app,"fp-tab-relationships");
+                if(state=="metric-details")yield return Submit(app,"fp-metric-relationships");
+                if(state=="metric-unknown")
+                {
+                    app.Preview.SelfProfile.GiftCount=null;app.Show(UiRoute.FullProfile);
+                    yield return Submit(app,"fp-metric-gifts");
+                }
                 yield return ProfileFrame(app,panel,report,output,lang,size.x,size.y,state);
+                if(state.StartsWith("metric-"))
+                {
+                    var exact=app.View.Q<Label>("fp-metric-exact");
+                    Check(report,exact!=null&&exact.text==(state=="metric-details"?"2147483647":"—"),"metric details retain exact or unknown value "+lang+"/"+size);
+                    Check(report,(app.View.Q(className:"fp-metric-unavailable")!=null)==(state=="metric-unknown"),"unknown metric has explicit localized unavailable state "+lang+"/"+size);
+                    yield return Submit(app,"sheet-close");
+                    Check(report,app.CurrentRoute==UiRoute.FullProfile&&app.View.Q("active-sheet")==null,"metric close preserves profile route "+lang+"/"+size);
+                }
                 if(state=="edit")
                 {
                     Check(report,app.View.Q<TextField>("fp-edit-name")!=null&&app.View.Q<TextField>("fp-edit-bio")!=null,"localized local edit fields present "+lang+"/"+size);
@@ -97,6 +111,13 @@ namespace Jalsa.Family.UI
             Check(report,app.View.Q("confirm-game-invite")==null,"stale invite cannot bypass lost mutual follow");
             app.Show(UiRoute.LiveRoom);app.OpenFullProfile("P1");yield return Submit(app,"fp-back");
             Check(report,app.CurrentRoute==UiRoute.LiveRoom,"self profile Back restores room route");
+            app.Show(UiRoute.Friends);app.OpenFullProfile("P2");
+            app.Preview.People["P2"].Blocked=true;yield return Submit(app,"fp-metric-gifts");
+            Check(report,app.View.Q("fp-metric-exact")==null,"stale metric callback rechecks blocked target");
+            app.Preview.People["P2"].Blocked=false;app.Preview.People["P2"].Profile.Level=9;app.Show(UiRoute.PersonProfile);
+            yield return Submit(app,"fp-metric-level");
+            Check(report,app.View.Q<Label>("fp-metric-exact")?.text==app.Preview.People["P2"].Profile.Level.ToString(),"other profile metric uses its own identity");
+            yield return Submit(app,"sheet-close");
             app.Show(UiRoute.Friends);app.OpenFullProfile("unknown");yield return Submit(app,"fp-back");
             Check(report,app.CurrentRoute==UiRoute.Friends,"unknown profile resolves unavailable and returns safely");
             foreach(var key in new[]{"portrait-tier1","portrait-tier2","portrait-tier3","portrait-tier4","identity-backplate","metric-relationships","metric-gifts","metric-achievements","metric-level","metric-vip","honor-surround-warm","honor-surround-lilac","title-plaque","pedestal","room-entry"})
@@ -141,10 +162,23 @@ namespace Jalsa.Family.UI
                     Check(report,element.layout.height>0&&Mathf.Abs(element.layout.width/element.layout.height-ratio)<.12f,"material aspect "+cls+" "+file+" actual="+element.layout.size);
                 }
                 foreach(var chip in full.Query(className:"fp-chip").ToList())
+                {
                     Check(report,chip.Q<Image>()?.image!=null,"metric art bound "+chip.name+" "+file);
+                    var face=chip.Q(className:"fp-chip-face");var number=chip.Q<Label>(className:"fp-chip-value");
+                    Check(report,chip is Button&&chip.worldBound.height>=43&&chip.worldBound.width>=43,"metric has 44-unit touch target "+chip.name+" "+file);
+                    Check(report,face!=null&&Mathf.Abs(face.worldBound.width/face.worldBound.height-3)<.12f,"metric original material aspect "+chip.name+" "+file);
+                    Check(report,number!=null&&!number.isElided&&number.worldBound.xMin>=face.worldBound.xMin&&number.worldBound.xMax<=face.worldBound.xMax,"metric exact digits are not clipped "+chip.name+" "+file);
+                    Check(report,chip.worldBound.xMin>=full.worldBound.xMin&&chip.worldBound.xMax<=full.worldBound.xMax,"metric contained in viewport "+chip.name+" "+file);
+                }
                 var id=full.Q("fp-copy-id");
                 Check(report,id!=null&&id.worldBound.height>=43&&id.worldBound.xMin>=full.worldBound.xMin-1&&id.worldBound.xMax<=full.worldBound.xMax+1,"Copy ID target contained "+file);
                 if(id!=null)foreach(var child in id.Children())Check(report,child.worldBound.xMin>=id.worldBound.xMin-1&&child.worldBound.xMax<=id.worldBound.xMax+1,"Copy ID contents contained "+file+" child="+child.worldBound+" parent="+id.worldBound+" shrink="+child.resolvedStyle.flexShrink);
+            }
+            if(state.StartsWith("metric-"))
+            {
+                var exact=root.Q<Label>("fp-metric-exact");var sheet=root.Q("active-sheet");
+                Check(report,exact!=null&&!exact.isElided&&exact.worldBound.xMin>=sheet.worldBound.xMin&&exact.worldBound.xMax<=sheet.worldBound.xMax,"metric detail full value visible "+file);
+                Check(report,sheet!=null&&sheet.worldBound.yMin>=root.worldBound.yMin-1&&sheet.worldBound.yMax<=root.worldBound.yMax+1,"metric detail sheet contained "+file);
             }
             if(state=="edit")foreach(var field in root.Query<TextField>().ToList())
             {
