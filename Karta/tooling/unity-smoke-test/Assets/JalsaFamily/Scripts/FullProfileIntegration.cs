@@ -79,6 +79,15 @@ namespace Jalsa.Family.UI
             if(CurrentRoute!=UiRoute.FullProfile)return;
             var sheet=Sheet("profile");sheet.AddToClassList("fp-edit-sheet");
             var profileStyle=Resources.Load<StyleSheet>("JalsaFullProfile");if(profileStyle!=null)sheet.styleSheets.Add(profileStyle);
+            sheet.EnableInClassList("fp-edit-rtl",Language==UiLanguage.Darija);
+            var grip=sheet.Q("app-drawer-grip");
+            if(grip!=null){grip.Clear();grip.Add(Box("fp-edit-grip-bar"));}
+            sheet.Q<Label>(className:"heading")?.RemoveFromHierarchy();
+            var title=Box("fp-edit-title");title.Add(FpArt("title-plaque","fp-art-fill"));
+            title.Add(Label(FpTr("Edit profile","Modifier le profil","\u062a\u0639\u062f\u064a\u0644 \u0627\u0644\u0628\u0631\u0648\u0641\u0627\u064a\u0644"),"fp-edit-heading"));sheet.Add(title);
+            var close=sheet.Q<Button>("sheet-close");
+            if(close!=null){close.text="";close.tooltip=L("close");close.Add(FpGlyph("x",20,new Color32(72,38,92,255)));}
+
             var name=new TextField(FpTr("Display name","Nom affiché","الاسم")){name="fp-edit-name",maxLength=40,value=social.SelfProfile.DisplayName??""};
             var bio=new TextField(FpTr("Bio","Bio","نبذة")){name="fp-edit-bio",maxLength=300,multiline=true,value=social.SelfProfile.Bio??""};
             BindInputDirection(name);BindInputDirection(bio);sheet.Add(name);sheet.Add(bio);

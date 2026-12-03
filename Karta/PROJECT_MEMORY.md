@@ -19,6 +19,8 @@ Do not put task names, progress reports, test counts, pending work, roadmaps or 
 
 - Technical integration authorization (2026-12-02): user explicitly authorizes Codex to complete frontend integration, compilation/logic/compatibility fixes, native tests/screenshots and reviewed Git integration without repeatedly requesting another approval. Preserve ChatGPT visual/artwork ownership, publish completed stages and update handoffs. This supersedes the earlier profile implementation-wait gate for supplied frontend work.
 
+- Single-owner continuation (2026-12-03): user asks Codex to perform both frontend/UI/UX visual refinement and engineering/testing independently, without waiting for ChatGPT. Preserve approved artwork, direct edits, screenshots and stage commits; this supersedes the previous split ownership/wait for frontend review. UI-first/local-only scope and main protection remain.
+
 ## User decisions that must carry forward
 
 | Decision | Standing requirement |

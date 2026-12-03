@@ -1,3 +1,7 @@
+# Single-owner workflow -2026-12-03
+
+User authorizes Codex to handle UI/UX/visual review and engineering together, without waiting for ChatGPT. This supersedes earlier split-owner waits. Preserve accepted art, use actual screenshots, document and commit each completed stage. Read current STATUS and incoming handoffs for context; no backend/Studio expansion or main promotion.
+
 # Current engineering result110 -2026-12-02
 
 Checkpoint109 integrated and technically reviewed: native338profile/4049checks plus349broad/325checks PASS. Read planning/110-full-profile-native-review.md and latest CODEX_HANDOFF for actual screenshots and frontend visual requests. Preserve109original construction/artwork and scoped long-ID/input clipping/localization fixes. ChatGPT visual review next; no final user approval or Android/device claim. Historical next-task pointers below are superseded.

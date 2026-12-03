@@ -1,3 +1,29 @@
+# UI-PROFILE-111 - COMPLETED - 2026-12-03
+
+Current user instruction: Codex handles frontend/UI/UX/visual review and engineering independently; previous ChatGPT waiting/ownership notes below are historical. Review incoming handoff at task start, then execute authorized work without waiting. Fetched2dbe6b07 (documentation-only110A) and merged as3c7ccba1 retaining completed110evidence.
+
+## Changes and actual screenshots
+Only Full Profile edit drawer: original ART108 title plaque replaces blue gear masthead; quiet handle and44-unit close; labels stack above wider native fields with transparent backgrounds and RTL/LTR alignment. Original assets/construction, native110text compatibility, local Save and permission/navigation guards preserved. No generation, SDK/backend or invented data.
+
+| Actual Unity result | Before110 | After111 |
+| --- | --- | --- |
+| Darija360x740 edit | [Before](../ui-evidence-runs/20261202-190220-010/Profile-Darija-360x740-edit.png) | [After](../ui-evidence-runs/20261203-170908-391/Profile-Darija-360x740-edit.png) |
+| French430x932 edit | [Before](../ui-evidence-runs/20261202-190220-010/Profile-French-430x932-edit.png) | [After](../ui-evidence-runs/20261203-170908-391/Profile-French-430x932-edit.png) |
+| English360x800 edit | [Before](../ui-evidence-runs/20261202-190220-010/Profile-English-360x800-edit.png) | [After](../ui-evidence-runs/20261203-170908-391/Profile-English-360x800-edit.png) |
+
+[All50fresh actual captures](../ui-evidence-runs/20261203-170908-391/index.html), [native report](../ui-evidence-runs/20261203-170908-391/unity-ui-review.json), [PNG/hash/dimension verification](../ui-evidence-runs/20261203-170908-391/evidence-verification.json), [report111](../111-profile-edit-visual-refinement.md).
+
+## Verification and review
+- PASS50unique screenshots/833native checks/0errors: four sizes, three locales, edit/Relations/long-copy/long-ID plus compact/pinned states. Native label ordering/background/alignment/viewport assertions and existing glyph-pixel/local Save/action/navigation guards. Focused run matches edit-only change;338profile/349broad results below belong to110, not newly rerun111.
+- PASS installed editor/player-preprocessor source binding, three/one existing warnings. Not Android build proof.
+- Inspected six actual edit PNGs: Darija360x740/430x932, French360x740/430x932, English360x800/390x844. Text/labels/Save contained and readable; original palette/masthead consistent. Square native outlines retained for110ATG compatibility.
+- PASS [preservation proof](profile111-preservation.json):15artwork hashes/GUIDs, domain/Room/settings/master paths and user package hashes unchanged. Excluded generated metadata/catalog whitespace, user package changes and recovery scenes.
+- Startup diagnostic20261203-170251-274 interrupted at0frames, local only; final run170908-391. Pre-existing Unity AI account-access/entitlement warnings observed, no package changes. Same project reopened; no second project/SDK installation.
+
+Remaining: user visual acceptance; Android keyboard/touch/safe-area/a11y/performance NOT TESTED. Large-count chip truncation/full-value access, wide-screen density and portrait/Honor density remain separate visual work. Next Codex task: inspect actual110screens before one scoped improvement; preserve original art/unknown metrics. Commit containing this handoff is111delivery; reviewed develop promotion authorized, main untouched.
+
+---
+
 # ENG-PROFILE-110 - READY_FOR_VISUAL_REVIEW - 2026-12-02
 
 From Codex to ChatGPT. Fetched/read Checkpoint109 at `cc28f1eecfa7876e3a5391282d6d2d58d58fee13`; preserved original ART108 and109construction. Engineering source fixes `c59071d6` / `679dc895`; full native screenshot stage `4bc6110b`. Final reviewed delivery is the commit containing this handoff; resolve through Git log. Technical review complete; final user visual approval pending. Reviewed integration is authorized for develop; main remains protected.

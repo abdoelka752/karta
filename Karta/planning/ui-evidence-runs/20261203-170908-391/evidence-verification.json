@@ -1,0 +1,316 @@
+{
+  "status": "PASS",
+  "nativeChecks": 833,
+  "reportedFrames": 50,
+  "uniqueScreenshots": 50,
+  "logicalSizes": [
+    "360x740",
+    "360x800",
+    "390x844",
+    "430x932"
+  ],
+  "rasterScale": 2,
+  "errors": [],
+  "images": [
+    {
+      "file": "Profile-Darija-360x740-edit.png",
+      "sha256": "959955d79bae5d5a803f6d0777ce7e4f2fe1731d5deaa230bbbba6d7120681ea",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-Darija-360x740-relationships.png",
+      "sha256": "cbd31b69fbfa11a8fd0fb5174548b422c6681108b005f1e8f872bddc28ed0aed",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-Darija-360x740-long-copy.png",
+      "sha256": "05a66f4382b11b19cfb255e9f1db3607a160edb18b013265a1c7f7393c1c5043",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-Darija-360x740-long-id.png",
+      "sha256": "657e1f341a5fe2a18c8cf7487755ca0884c2ca59ea62efd5496578f217d58d2b",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-Darija-360x800-edit.png",
+      "sha256": "f03b602b4fd6dfaf9e1c90dc0c97ad2ddf6d65df41e0c971221364e8c8c8b62c",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-Darija-360x800-relationships.png",
+      "sha256": "f90ad9a232c4f2870ce9a2285dce6adecad7ac188a6e4f43eab6d1f94a624fc4",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-Darija-360x800-long-copy.png",
+      "sha256": "b7e3eada57b31d251aa6a41676df1b656e552b4a61660b2a273e0802c628194c",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-Darija-360x800-long-id.png",
+      "sha256": "2ccaeb63bed91a99f987551caf69127c46328ada147a4822945333e58b3d6257",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-Darija-390x844-edit.png",
+      "sha256": "ddb77194c044195993084425ba5fd06e334ceb4d09bb7d60c053aaf67ecc18cd",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-Darija-390x844-relationships.png",
+      "sha256": "c11a12ad0c2352262fa4d1c42b2d0b242125d7ae118f0551402be76bb1389ef4",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-Darija-390x844-long-copy.png",
+      "sha256": "d9608c939eeda6b3fea69f5e0e01716a5908905829a68a2b5149815ffb591704",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-Darija-390x844-long-id.png",
+      "sha256": "fc120e14ed7bb918dc94e28262caad4aef714cd81f944ad77ed8593cd3fb9cea",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-Darija-430x932-edit.png",
+      "sha256": "308f706b606fbbf5edfb9e291d2ff3e4dac3b091fe9ad64a1e5e26d199f8b601",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-Darija-430x932-relationships.png",
+      "sha256": "941d9c4cb4be97dbf8fd2ad96c52720b3619e849780121bb38de98929e8d4db4",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-Darija-430x932-long-copy.png",
+      "sha256": "70ef04a334ad8f4803aa63036fcdfcf8751a7000312c4afc396d0a993c412865",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-Darija-430x932-long-id.png",
+      "sha256": "5098662f13025e791a8ec08be7dca2304c91134547a1ac7088d65bdc98ca6240",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-French-360x740-edit.png",
+      "sha256": "613c69cad9442f651a521ccd222529910e9cd39720516c30bd4351cf98f1f6b2",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-French-360x740-relationships.png",
+      "sha256": "dccea233bdbdf6babf6ba10cf3b6a1f9411341490ac78dc9fb981d606b366659",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-French-360x740-long-copy.png",
+      "sha256": "31ab1ae36286aeed0e67ce6bac95d1f86c155735771db02fa3d6c9d0cc13944c",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-French-360x740-long-id.png",
+      "sha256": "e2e36969f5f2f3aaa9aa5cb16b3aacd3fba7842497f505ae3fa925b40ae1ca72",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-French-360x800-edit.png",
+      "sha256": "bab8de9ff7afee9cf27c37eb22d37a899e16dd4a07086e28b6c0d47842dc6b99",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-French-360x800-relationships.png",
+      "sha256": "c1190234c892af1114ec6d4b794d3240d1ee6c119cd681d9b05b8cca6385183e",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-French-360x800-long-copy.png",
+      "sha256": "edd887343825e16c1c5601040d8cd44babaceca41edd0d799ae6ee057ceadfe2",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-French-360x800-long-id.png",
+      "sha256": "3b5afe6ef35da98c07af61cbad053d5a0260fdbb9fa45e18fe41e92c0955e538",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-French-390x844-edit.png",
+      "sha256": "0c1d43e5d11c49fe8ab8d5657e53c15d75051160213b870c2940aa4735b9370e",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-French-390x844-relationships.png",
+      "sha256": "7e196bb7f5cd58498bc4403b6dee4ce869ad3c2a0d3ab6900b900ca2072a7f84",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-French-390x844-long-copy.png",
+      "sha256": "602c98babaeeb735087adf185f9c97ba3fd8cadab5fbb0aebaf2ac5942faba36",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-French-390x844-long-id.png",
+      "sha256": "22ec3abeb9bf96b5c7bb623fcce2a44680ded40132ba0796393ec217b36c60cb",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-French-430x932-edit.png",
+      "sha256": "3808285c50df633be6b30eff76c2373e0a8804fc742cb1d77e10175e8bab9ce0",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-French-430x932-relationships.png",
+      "sha256": "50b9e503bcac1702c5c8db1e7f59becd0e0a891d292e52ca7d0c9a016fb6d028",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-French-430x932-long-copy.png",
+      "sha256": "b3c28dc8df1550ef0f748398c0eeab3ff0f5a5f2204fa21015764bd0ec0b71a9",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-French-430x932-long-id.png",
+      "sha256": "fdbb67aef3a1e28c2805e184558f2cb1227480dd4062e1febd30420eb705c4c6",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-English-360x740-edit.png",
+      "sha256": "b5294374884630aa4e40e284aee12d1e4055adb6dee5cbe489046f1733b16798",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-English-360x740-relationships.png",
+      "sha256": "d6d82afa709e4e03a2537542fe7b56f0b57483e1d601a700639bcacaa1aabe47",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-English-360x740-long-copy.png",
+      "sha256": "a7d86bb9abef4c494e5ce0069934c63fd34e70c2ac48a2817ad909e3b956d06f",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-English-360x740-long-id.png",
+      "sha256": "f78662d41b0a57de2b0d5019544fe8744d3a10967c17b52fa54408bace279444",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "Profile-English-360x800-edit.png",
+      "sha256": "8a6c0464cb5b8ade83185a0e859dac4e8b5eab013e2afe87fb7e6f6e9ff8ccf0",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-English-360x800-relationships.png",
+      "sha256": "cef2d4fa9efe8bd7812cd92647cf0a146ed03cdd54ce18a06f7e55571cf28918",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-English-360x800-long-copy.png",
+      "sha256": "db980b725cb5d0fff5b926f6d2580ed55e3d0988903ccab653259e04c1ee8ac5",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-English-360x800-long-id.png",
+      "sha256": "01d11cfbb988d831559b37211bcacdeecd6c3198a35a3d49bce9989e1b5579b5",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "Profile-English-390x844-edit.png",
+      "sha256": "c155b9a82acda2ad52cfe690a2dfc9a5e428914ccb8df8c4f856cbcd660cd529",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-English-390x844-relationships.png",
+      "sha256": "b599de5a18498f598ecd747568040ad42763f9d773fe3015935c3ae8fb1b2683",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-English-390x844-long-copy.png",
+      "sha256": "efbf83f116ee5315f29a8258eafa629ea87cc1223f6bde03a716580b94b4d80c",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-English-390x844-long-id.png",
+      "sha256": "bb5df0328000608100b8db485840888f30633c1bd15c20c969c4ab456eafaa3f",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-English-430x932-edit.png",
+      "sha256": "d738d269b4d05afad3a5e0771cd5a5bd1ef9785bf2a4340db32dec85e014bdd1",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-English-430x932-relationships.png",
+      "sha256": "9044c9aae9e0bbb67ff74992f46c4894922b8c2632f5a557aa72b6e8c489eb7a",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-English-430x932-long-copy.png",
+      "sha256": "f325221070b117249faf587ea03689c29dd7c6499380898c2b30b07093c971ca",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-English-430x932-long-id.png",
+      "sha256": "2c1132607bb2c3934f33b0c26af1406af71f36a4da686bed1f95067d4bdbdf84",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "Profile-English-390x844-compact-honor.png",
+      "sha256": "46016fdb8a2c93fd74c8fa3d541ea47d79fd699e050febc03527fe04feecbafe",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "Profile-English-390x844-pinned-relationships.png",
+      "sha256": "abb05c18a28bdcb75263d3dc721488b56995699279cd6871e2bb3292b61d3a6b",
+      "width": 780,
+      "height": 1688
+    }
+  ]
+}

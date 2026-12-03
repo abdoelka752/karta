@@ -148,6 +148,12 @@ namespace Jalsa.Family.UI
             }
             if(state=="edit")foreach(var field in root.Query<TextField>().ToList())
             {
+                var sheet=root.Q("active-sheet");
+                var input=field.Q(className:"unity-text-field__input");
+                Check(report,input!=null&&input.worldBound.yMin>=field.labelElement.worldBound.yMax-1,"edit input follows its label "+field.name+" "+file);
+                Check(report,field.labelElement.resolvedStyle.backgroundColor.a<.01f,"edit label has no inherited cream paint "+field.name+" "+file);
+                Check(report,field.labelElement.resolvedStyle.unityTextAlign==(lang==UiLanguage.Darija?TextAnchor.MiddleRight:TextAnchor.MiddleLeft),"localized edit label alignment "+field.name+" "+file);
+                Check(report,sheet!=null&&sheet.worldBound.yMin>=root.worldBound.yMin-1&&sheet.worldBound.yMax<=root.worldBound.yMax+1,"edit sheet stays in viewport "+file);
                 var text=field.Query<TextElement>().ToList().FirstOrDefault(e=>e.text==field.value&&!string.IsNullOrEmpty(field.value));
                 Check(report,text!=null,"edit value has native text element "+field.name+" "+file);
                 if(text!=null)
