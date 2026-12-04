@@ -1,3 +1,7 @@
+## Loopback HTTP evidence -2026-12-04
+
+124verifies22actual local Kestrel/CLI+SQLite integration groups: private views, strict malformed/oversize body rejection, version/retry/conflict/restart semantics, bounded errors and synthetic session/rate/revocation behavior. This is NOT production auth/TLS/WAN, Unity/AOT, public hosting or load proof. Domain/SQLite source unchanged;123evidence remains historical. See ../124-local-http-api.md; next typed client retry/reconnect boundary.
+
 ## Local persistence evidence -2026-12-04
 
 123verifies a local SQLite provider: actual disk reopen, independent process/connection races, killed writer rollback/commit recovery, SQL uniqueness/outbox rollback and integrity.20groups PASS alongside39application/68rules. This advances S02/S03/S04/S11locally only; production DB/Postgres, power-loss/backup/restore, identity/authorization-revision atomicity, relay, hosting and network gates remain open. See ../123-local-sqlite-persistence.md.

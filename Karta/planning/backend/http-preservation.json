@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "reportedOn": "2026-12-04",
+  "httpGroups": 22,
+  "scope": "Real local Kestrel/CLI+SQLite with synthetic sessions; no production auth/TLS/WAN/Unity/Android proof",
+  "unchanged": "Rules/application/SQLite libraries and existing tests; Unity scripts and user package hashes retained",
+  "existingPackageGraphUnchanged": true,
+  "unityPackageHashes": [
+    "895fc0837ee525b22a81d494281cdac6edc8186c1185d97767fbc7284f5bffd4",
+    "913491f4894915a9841adafc993a7d21feca4b7c6e28eb089ca3592d6a774aac"
+  ],
+  "sources": [
+    {
+      "path": "backend/Jalsa.LocalApi/LocalApiHost.cs",
+      "sha256": "d7c81980a0aae69ef6690948c4698152dcec3cce1e229462c7f8df4860cf71dd"
+    },
+    {
+      "path": "backend/Jalsa.LocalApi/LocalDemoFixture.cs",
+      "sha256": "7e25b6f15a051949b70aaaface04d7a1b488a1b992ca53cd45bac0a56bdef04b"
+    },
+    {
+      "path": "backend/Jalsa.LocalApi/Program.cs",
+      "sha256": "f121881f52a36e6596109d1391d6fc6b2c2e06075a55a7a7332375ecdd16f538"
+    },
+    {
+      "path": "backend/Jalsa.LocalApi/packages.lock.json",
+      "sha256": "6b070d260593acdea9577d78e40067be2a6161869b9e259251779d00cd0ad061"
+    },
+    {
+      "path": "tests/Jalsa.Http.Tests/Program.cs",
+      "sha256": "ceebbe1401664634cd028fe203f663d0e9e3725229bc20feb131cf67b5bbf2cb"
+    },
+    {
+      "path": "tests/Jalsa.Http.Tests/packages.lock.json",
+      "sha256": "8d79fe30ceebe654fca0c6eee5f75f4bf3faec4cd854e2808ebc918845044193"
+    },
+    {
+      "path": "tooling/test-http.ps1",
+      "sha256": "b1c9e1bd9f7f869f48b1488a47110cb6b5a3fc429e513de33d4bcc19ced405b9"
+    },
+    {
+      "path": "tooling/run-local-api.ps1",
+      "sha256": "4ad4e38239a6adc9362c9b90fe67bbea6445012b671cfa5174cd646fb61251fa"
+    }
+  ]
+}

@@ -1,3 +1,7 @@
+# Backend loopback API -2026-12-04
+
+124adds Jalsa.LocalApi and tooling/run-local-api.ps1/test-http.ps1. Explicit local-test mode,127.0.0.1only, synthetic session selectors NOT authentication; never expose it publicly or wire real users.4096application body budget/8192transport backstop, strict six-field play commands and explicit private/public projections. Existing domain/SQLite/UI source untouched.22actual HTTP tests PASS. Next typed client and pending-command/reconnect contracts before UI integration; do not imply production identity/TLS/Android proof.
+
 # Backend local persistence -2026-12-04
 
 123adds server-only Jalsa.Infrastructure.Sqlite with Microsoft.Data.Sqlite10.0.15 and lock files. Use tooling/test-sqlite.ps1 plus test-backend-sdk.ps1. SQLite/native libs/private DBs never enter Unity or Git; generated test DBs stay under ignored .tools. Actual disk/reopen/process-kill tests now available, not power-loss/production/Postgres proof. Preserve private persistence versus public DTO boundaries. Next loopback HTTP/test-identity slice, no public/auth-service activation.

@@ -36,3 +36,8 @@ The conformance store exists only in tests and stays in memory. Coordinator repl
 ## Local durable adapter (123)
 
 Jalsa.Infrastructure.Sqlite now implements the atomic store contract on real local SQLite files. See its README and `planning/123-local-sqlite-persistence.md`; run `powershell -ExecutionPolicy Bypass -File tooling/test-sqlite.ps1`. This server-only native dependency stays outside Unity. Actual reopen/independent-process/abrupt-writer tests now pass; power-loss/production/PostgreSQL/network/auth/outbox delivery remain unverified. Next: loopback HTTP adapter with explicit trusted test identity, input/privacy/error contracts and integration tests; no public/auth-service claim.
+
+
+## Loopback HTTP (124)
+
+Jalsa.LocalApi now exposes strict local command/query contracts over the existing SQLite store. Run `powershell -ExecutionPolicy Bypass -File tooling/run-local-api.ps1 -SeedDemo`; test with `powershell -ExecutionPolicy Bypass -File tooling/test-http.ps1`. See its README for demo selectors/routes and124for actual evidence. Explicit synthetic sessions are not real authentication; host is127.0.0.1only, no public mode. Unity UI/transport remain unchanged. Next typed client and safe pending-command/reconnect handling.

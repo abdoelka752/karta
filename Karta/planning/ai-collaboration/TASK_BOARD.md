@@ -88,3 +88,6 @@ Recovery coordinator/atomic-store contract;39application+68rules groups PASS, Ro
 
 ## BACKEND-123 COMPLETED /2026-12-04
 Real local SQLite atomic store;20disk/process/crash/integrity groups+39application+68rules PASS. Locks/audit/license inventory retained, no UI/domain/Unity package change. Next loopback HTTP/test identity integration. See123.
+
+## BACKEND-124 COMPLETED /2026-12-04
+Loopback HTTP prototype with synthetic identity;22actual Kestrel/CLI+SQLite tests PASS, locked builds clean. Domain/SQLite/UI preserved. Next typed client/pending-command/reconnect handling before UI integration. See124.

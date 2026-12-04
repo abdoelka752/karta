@@ -1,0 +1,32 @@
+﻿{
+    "status":  "FAIL",
+    "sdk":  "10.0.404",
+    "scope":  "Actual loopback Kestrel HTTP with SQLite and explicit synthetic test sessions; no production auth/TLS/WAN/Unity/Android proof",
+    "results":  [
+                    "PASS HTTP host requires explicit local-test mode",
+                    "PASS HTTP explicit loopback overrides inherited public URL configuration",
+                    "PASS HTTP executable refuses implicit mode and serves explicit local demo",
+                    "PASS HTTP missing and unknown sessions rejected without private details",
+                    "PASS HTTP player and observer snapshots use an explicit privacy allowlist",
+                    "PASS HTTP unknown and denied matches share a generic response",
+                    "PASS HTTP accepted command survives host restart and identical retry",
+                    "PASS HTTP same command after later move returns original revision",
+                    "PASS HTTP conflicting and stale requests return stable409codes",
+                    "PASS HTTP turn ownership and observer commands remain server governed",
+                    "PASS HTTP client actor header cannot change resolved synthetic identity",
+                    "PASS HTTP authority fields and duplicate JSON properties rejected",
+                    "PASS HTTP required fields types bounds and protocol are explicit",
+                    "PASS HTTP malformed deep and invalid UTF8JSON reject safely",
+                    "PASS HTTP content type charset and compression require plain UTF8JSON",
+                    "FAIL HTTP content-length and chunked oversized bodies are bounded: HttpRequestException An error occurred while sending the request.",
+                    "PASS HTTP browser origins and untrusted Host are rejected",
+                    "PASS HTTP rate budget is per actor with no queued work",
+                    "PASS HTTP concurrent duplicate commands commit one result",
+                    "PASS HTTP current revocation blocks reads and accepted-command retries",
+                    "PASS HTTP storage exceptions hide details and same-command retry is safe",
+                    "PASS HTTP unknown routes and wrong methods return bounded errors",
+                    "RESULT {\"status\":\"FAIL\",\"passed\":21,\"failed\":1,\"scope\":\"Actual loopback Kestrel HTTP\\u002BSQLite synthetic sessions only; no production auth/TLS/WAN/Android proof\"}"
+                ],
+    "passed":  21,
+    "error":  "HTTP executable specifications failed"
+}

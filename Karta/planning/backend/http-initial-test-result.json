@@ -1,0 +1,32 @@
+﻿{
+    "status":  "FAIL",
+    "sdk":  "10.0.404",
+    "scope":  "Actual loopback Kestrel HTTP with SQLite and explicit synthetic test sessions; no production auth/TLS/WAN/Unity/Android proof",
+    "results":  [
+                    "PASS HTTP host requires explicit local-test mode",
+                    "FAIL HTTP explicit loopback overrides inherited public URL configuration: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP executable refuses implicit mode and serves explicit local demo: NullReferenceException Object reference not set to an instance of an object.",
+                    "FAIL HTTP missing and unknown sessions rejected without private details: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP player and observer snapshots use an explicit privacy allowlist: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP unknown and denied matches share a generic response: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP accepted command survives host restart and identical retry: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP same command after later move returns original revision: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP conflicting and stale requests return stable409codes: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP turn ownership and observer commands remain server governed: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP client actor header cannot change resolved synthetic identity: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP authority fields and duplicate JSON properties rejected: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP required fields types bounds and protocol are explicit: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP malformed deep and invalid UTF8JSON reject safely: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP content type charset and compression require plain UTF8JSON: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP content-length and chunked oversized bodies are bounded: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP browser origins and untrusted Host are rejected: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP rate budget is per actor with no queued work: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP concurrent duplicate commands commit one result: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP current revocation blocks reads and accepted-command retries: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP storage exceptions hide details and same-command retry is safe: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "FAIL HTTP unknown routes and wrong methods return bounded errors: InvalidOperationException A configuration source is not registered. Please register one before setting a value.",
+                    "RESULT {\"status\":\"FAIL\",\"passed\":1,\"failed\":21,\"scope\":\"Actual loopback Kestrel HTTP\\u002BSQLite synthetic sessions only; no production auth/TLS/WAN/Android proof\"}"
+                ],
+    "passed":  1,
+    "error":  "HTTP executable specifications failed"
+}
