@@ -1,10 +1,12 @@
 # Jalsa Family / Karta - project memory
 
-Updated2026-12-03. This is the assistant's memory of agreements, accepted choices, standing decisions and things to remember. Read it before acting.
+Updated2026-12-04. This is the assistant's memory of agreements, accepted choices, standing decisions and things to remember. Read it before acting.
 
 Do not put task names, progress reports, test counts, pending work, roadmaps or next steps here. Those belong in `planning/STATUS.md` and the existing planning documents. This file explains what we agreed and what must carry forward, not what work to do next.
 
 ## Working project and scope
+
+- Backend SDK authorization (2026-12-04): user explicitly requests installing the missing SDK for actual backend builds/tests. Keep the pinned Microsoft .NET 10 LTS SDK project-local and separate from Unity; no engine/system PATH change or Android work is implied.
 
 - Backend/logic resumption (2026-12-04): user explicitly moves development to backend and logic. Preserve approved UI/artwork and existing domain rules; backend application code is now authorized, superseding UI-only deferral for this scope. Paid service activation, public deployment, engine upgrades and Android/APK work are not implied. Keep verified actor identity outside client command payloads and private hands outside public snapshots.
 

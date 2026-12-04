@@ -1,3 +1,8 @@
+## Backend SDK setup -2026-12-04
+
+User authorizes actual SDK installation. Official metadata https://builds.dotnet.microsoft.com/dotnet/release-metadata/10.0/releases.json confirms .NET10LTS SDK10.0.404/runtime10.0.15; support through2028-11-14. Package SHA512 verified; isolated .tools installation, exact global.json pin. Microsoft https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-build documents --artifacts-path for output/intermediates; use it to keep generated files out of Unity's local UPM package. https://learn.microsoft.com/en-us/dotnet/core/tools/global-json documents exact SDK selection with rollForward=disable. No engine upgrade/system PATH/service activation. See121and SDK test evidence for actual results; prior missing-SDK statements describe120before installation.
+## Application boundary refresh -2026-12-04
+
 ## Application boundary refresh -2026-12-04
 
 Official support policy checked again: https://dotnet.microsoft.com/en-us/platform/support/policy . .NET10 LTS remains supported through2028-11-14; retain proposed net10 host, not the old local8.0.10 test runtime as a production choice. Local `dotnet --list-sdks` returned none; no SDK install/restore/build claim. The existing Unity Roslyn source runner is a bounded verification fallback, not proof of netstandard2.1 SDK or ASP.NET compatibility.

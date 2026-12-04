@@ -1,3 +1,7 @@
+# Backend SDK setup -2026-12-04
+
+User explicitly authorizes installing the missing backend SDK. Use pinned local .NET10.0.404 via tooling/dotnet.ps1; setup/test commands in backend/README.md and121. Keep SDK/cache/builds ignored and outside Unity package source; preserve the existing rules output override. SDK verification now available; prior no-SDK notes describe historical evidence. No engine/Android/service activation implied.
+
 # Backend/logic priority -2026-12-04
 
 Latest explicit user instruction switches development to backend and logic. This supersedes the earlier UI-only backend deferral for authorized backend/application implementation. Preserve accepted UI/artwork and existing domain systems. Start from backend/Jalsa.Application and current STATUS/120; backend transport/identity/durability are separate boundaries, never trust client seats/outcomes. Do not activate paid services, deploy publicly, install SDKs just for research or resume APK testing. Keep local test/runtime evidence distinct from an SDK/HTTP/database/production claim. Historical single-screen UI rule still applies when UI work resumes.

@@ -79,3 +79,6 @@ Directory44unit responsive actions and list-only refresh.72actual captures/2520n
 
 ## BACKEND-120 COMPLETED /2026-12-04
 User changes priority to backend/logic. Pure Ronda application boundary +23application specs PASS;68existing groups/500rounds/18000replays PASS. UI/rules source preserved. No HTTP/auth/DB/durable/server SDK claim. Next host/persistence command contracts then local transport verification. See120/CODEX_HANDOFF.
+
+## SDK-121 COMPLETED /2026-12-04
+Project-local SDK10.0.404 installed and usable; real Release builds/23application+68rules groups PASS,500rounds/18000replays. See121/sdk-test-result. UI/domain preserved. Next host/persistence contracts then local transport.

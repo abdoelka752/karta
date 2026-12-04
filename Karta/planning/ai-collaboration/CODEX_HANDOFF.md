@@ -1,3 +1,7 @@
+# SDK-121 - COMPLETED -2026-12-04
+
+User explicitly authorizes actual SDK installation. Pinned project-local .NET10.0.404 from official checksum-verified Microsoft ZIP; .NET/ASP.NET10.0.15 available. Added setup/CLI/test scripts; no system PATH or Unity package changes. PASS real Release builds0warnings/errors,23application groups +68existing groups/500rounds/18000replays. Repeat setup/--info PASS after fixing argument forwarding, final full rerun PASS. [Report121](../121-local-dotnet-sdk.md), [evidence](../backend/sdk-test-result.json). Build/cache/download binaries ignored. Existing rules output override remains outside package source. First SDK launch created an untrusted local development certificate, no trust/service action. No visual changes/screenshots required; HTTP/auth/DB/device/Android NOT TESTED. Next host/persistence contracts then local API transport; no public/paid deployment.
+
 # BACKEND-120 - COMPLETED FIRST APPLICATION SLICE -2026-12-04
 
 User explicitly moves to backend/logic. UI119 closed and pushed00c6e804; backend stage preserves all UI/art and existing rules source. Added `backend/Jalsa.Application/Matches/InMemoryRondaMatch.cs`, SDK project/README and standalone application specs/runner. No transport/auth/db/provider/package install.
