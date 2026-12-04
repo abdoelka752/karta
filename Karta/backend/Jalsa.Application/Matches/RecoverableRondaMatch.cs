@@ -55,6 +55,11 @@ namespace Jalsa.Application.Matches
             new StoredRondaMatch(MatchId,RulesetVersion,DealerSeat,PreparedDeck,Actors,
                 Plays.Concat(new[]{new RecordedPlay(actor,request,revision)}));
 
+        // Validate private persistence input without exposing any round or granting live access.
+        public void ValidateForStorage(){Restore(new DenyLiveAccess());}
+        private sealed class DenyLiveAccess:IMatchAccessPolicy
+        {public bool CanAccess(string match,string actor)=>false;}
+
         internal InMemoryRondaMatch Restore(IMatchAccessPolicy access)
         {
             if(FormatVersion!=SchemaVersion)throw new InvalidOperationException("Stored schema unsupported.");

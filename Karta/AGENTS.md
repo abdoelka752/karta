@@ -1,3 +1,7 @@
+# Backend local persistence -2026-12-04
+
+123adds server-only Jalsa.Infrastructure.Sqlite with Microsoft.Data.Sqlite10.0.15 and lock files. Use tooling/test-sqlite.ps1 plus test-backend-sdk.ps1. SQLite/native libs/private DBs never enter Unity or Git; generated test DBs stay under ignored .tools. Actual disk/reopen/process-kill tests now available, not power-loss/production/Postgres proof. Preserve private persistence versus public DTO boundaries. Next loopback HTTP/test-identity slice, no public/auth-service activation.
+
 # Backend recovery contract -2026-12-04
 
 Current backend slice122 adds RecoverableRondaMatch/IRondaMatchStore; storage records are server-private, never client DTOs. Store adapter must atomically CAS state/history/result/outbox, preserve immutable definition and never reuse match IDs. Tests use an in-memory double, not disk/process durability. Next actual local persistence adapter/conformance before HTTP; do not confuse current SDK/fault-injection tests with real DB/production proof.

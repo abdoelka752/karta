@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "reportedOn": "2026-12-04",
+  "sqliteGroups": 20,
+  "applicationGroups": 39,
+  "rulesGroups": 68,
+  "nativeSqlite": "3.53.3",
+  "scope": "Local Windows SQLite files, process termination and independent writer tests; not power-loss/production proof",
+  "unchanged": "Rules package, original match owner and Unity scripts; existing user package hashes retained",
+  "unityPackageHashes": [
+    "895fc0837ee525b22a81d494281cdac6edc8186c1185d97767fbc7284f5bffd4",
+    "913491f4894915a9841adafc993a7d21feca4b7c6e28eb089ca3592d6a774aac"
+  ],
+  "sources": [
+    {
+      "path": "backend/Jalsa.Infrastructure.Sqlite/SqliteRondaMatchStore.cs",
+      "sha256": "15c10606b18ae3158a7737e7e022c25b94ac9984ed86b867873212847675189c"
+    },
+    {
+      "path": "backend/Jalsa.Infrastructure.Sqlite/packages.lock.json",
+      "sha256": "93c56bb1d5d06432e7632d185000a987ac723cd02c8a292e8795b34be4e0d145"
+    },
+    {
+      "path": "backend/Jalsa.Application/Matches/RecoverableRondaMatch.cs",
+      "sha256": "0a9b1bddd7c309f00cd482f9a8a2ad40783681a6898c7906aa404dae617654b6"
+    },
+    {
+      "path": "tests/Jalsa.Infrastructure.Tests/Program.cs",
+      "sha256": "f1ff874ee834f643ab66e0ff93b1e5a334d23c253ebc16fedfa49ee16bdc67d2"
+    },
+    {
+      "path": "tests/Jalsa.Infrastructure.Tests/packages.lock.json",
+      "sha256": "6b070d260593acdea9577d78e40067be2a6161869b9e259251779d00cd0ad061"
+    },
+    {
+      "path": "tooling/test-sqlite.ps1",
+      "sha256": "41868c48cf4309096f27d681d7546ae65f72f0ead6101c2720095dedc931ae95"
+    }
+  ]
+}

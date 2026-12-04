@@ -31,3 +31,8 @@ Inspect with `powershell -File tooling/dotnet.ps1 --info`. Use this wrapper inst
 The stored definition/deck/actors/history are private server persistence records, not transport DTOs or log content. Only `MatchChanged` (match ID, revision, stable event ID) may be delivered as invalidation; recipients must fetch a newly authorized filtered snapshot. Match IDs must never be reused. Outbox relay/ack retention, provider transactions/constraints, authorization-revision races and restart recovery on real storage remain unimplemented.
 
 The conformance store exists only in tests and stays in memory. Coordinator replacement/fault injection tests demonstrate the contract, not process-crash/disk durability or multi-host database correctness. One round has at most36 accepted plays; replay is bounded, not a throughput benchmark. There is no external service, wallet, HTTP endpoint or new package in this stage.
+
+
+## Local durable adapter (123)
+
+Jalsa.Infrastructure.Sqlite now implements the atomic store contract on real local SQLite files. See its README and `planning/123-local-sqlite-persistence.md`; run `powershell -ExecutionPolicy Bypass -File tooling/test-sqlite.ps1`. This server-only native dependency stays outside Unity. Actual reopen/independent-process/abrupt-writer tests now pass; power-loss/production/PostgreSQL/network/auth/outbox delivery remain unverified. Next: loopback HTTP adapter with explicit trusted test identity, input/privacy/error contracts and integration tests; no public/auth-service claim.

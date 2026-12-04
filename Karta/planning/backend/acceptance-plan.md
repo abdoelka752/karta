@@ -1,3 +1,7 @@
+## Local persistence evidence -2026-12-04
+
+123verifies a local SQLite provider: actual disk reopen, independent process/connection races, killed writer rollback/commit recovery, SQL uniqueness/outbox rollback and integrity.20groups PASS alongside39application/68rules. This advances S02/S03/S04/S11locally only; production DB/Postgres, power-loss/backup/restore, identity/authorization-revision atomicity, relay, hosting and network gates remain open. See ../123-local-sqlite-persistence.md.
+
 ## Implemented evidence refresh -2026-12-04
 
 121 verifies real SDK builds;122 adds tested recovery/store contracts (39application groups,68rules groups), with a memory-only conformance adapter. Historical SDK/L01 gaps below are not current. S02/S03/S04/S11 have bounded in-memory/coordinator-replacement evidence only; real provider transactions, process restart, outbox delivery and hosting gates remain open. See ../122-recoverable-command-contract.md; no production durability claim.

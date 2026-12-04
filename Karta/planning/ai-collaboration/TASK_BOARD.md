@@ -85,3 +85,6 @@ Project-local SDK10.0.404 installed and usable; real Release builds/23applicatio
 
 ## BACKEND-122 COMPLETED /2026-12-04
 Recovery coordinator/atomic-store contract;39application+68rules groups PASS, Roslyn39PASS. Test-double faults/CAS/response-loss/privacy verified; actual durable adapter and HTTP remain next. See122. No UI/domain change.
+
+## BACKEND-123 COMPLETED /2026-12-04
+Real local SQLite atomic store;20disk/process/crash/integrity groups+39application+68rules PASS. Locks/audit/license inventory retained, no UI/domain/Unity package change. Next loopback HTTP/test identity integration. See123.

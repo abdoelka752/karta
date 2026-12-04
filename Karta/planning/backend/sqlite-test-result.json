@@ -1,0 +1,31 @@
+﻿{
+    "status":  "PASS",
+    "sdk":  "10.0.404",
+    "provider":  "Microsoft.Data.Sqlite10.0.15",
+    "scope":  "SQLite local disk, connection/process races and abrupt writer termination; no power-loss/HTTP/production proof",
+    "results":  [
+                    "PASS SQLite create persists a private initial round and refuses replacement",
+                    "PASS SQLite committed move reopens with original private projections",
+                    "PASS SQLite retry after reopen preserves original result after later moves",
+                    "PASS SQLite conflict cannot overwrite an accepted command",
+                    "PASS SQLite rejected command leaves all persisted records untouched",
+                    "PASS SQLite independent connections deduplicate concurrent same command",
+                    "PASS SQLite independent connections serialize competing moves",
+                    "PASS SQLite separate processes deduplicate one command",
+                    "PASS SQLite killed writer rolls back AfterCommand",
+                    "PASS SQLite killed writer rolls back BeforeCommit",
+                    "PASS SQLite killed process after commit recovers and deduplicates",
+                    "PASS SQLite failing outbox insert rolls back command and snapshot",
+                    "PASS SQLite unique actor command and revision constraints are real",
+                    "PASS SQLite immutable definition and accepted prefix cannot be replaced",
+                    "PASS SQLite stale direct CAS returns false without new rows",
+                    "PASS SQLite unsupported database version and corrupt snapshot fail closed",
+                    "PASS SQLite missing outbox or result index fails closed",
+                    "PASS SQLite current revocation and four-seat hand privacy survive reopen",
+                    "PASS SQLite full round reopens after each of36 moves",
+                    "DETAIL sqlite=3.53.3; disk/crash specs use separate local files",
+                    "PASS SQLite native integrity remains valid after crash and race scenarios",
+                    "RESULT {\"status\":\"PASS\",\"passed\":20,\"failed\":0,\"scope\":\"Local SQLite disk/reopen, independent connections/processes and abrupt writer termination; no power-loss/production/HTTP proof\"}"
+                ],
+    "passed":  20
+}
