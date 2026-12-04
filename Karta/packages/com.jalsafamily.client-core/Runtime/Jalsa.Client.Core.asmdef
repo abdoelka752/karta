@@ -1,0 +1,7 @@
+{
+  "name": "Jalsa.Client.Core",
+  "rootNamespace": "Jalsa.Client",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": true
+}

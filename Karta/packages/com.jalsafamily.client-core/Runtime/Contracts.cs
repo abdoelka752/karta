@@ -16,7 +16,7 @@ namespace Jalsa.Client
             if(!ValidId(matchId)||!ValidId(commandId)||string.IsNullOrWhiteSpace(rulesetVersion)||rulesetVersion.Length>64||revision<0||revision>36||card<0||card>=40)throw new ArgumentException("Invalid play intent.");
             MatchId=matchId;CommandId=commandId;RulesetVersion=rulesetVersion;ExpectedRevision=revision;CardId=card;
         }
-        internal static bool ValidId(string id)=>!string.IsNullOrEmpty(id)&&id.Length<=64&&id.All(c=>char.IsAsciiLetterOrDigit(c)||c=='-'||c=='_');
+        internal static bool ValidId(string id)=>!string.IsNullOrEmpty(id)&&id.Length<=64&&id.All(c=>(c>='A'&&c<='Z'||c>='a'&&c<='z'||c>='0'&&c<='9')||c=='-'||c=='_');
     }
     public sealed class RondaSnapshot
     {

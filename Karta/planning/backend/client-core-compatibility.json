@@ -1,0 +1,26 @@
+﻿{
+    "status":  "PASS",
+    "scope":  "C#9 source binding to installed Unity 6000.3.29f1 netstandard2.1 reference assemblies only; not editor/player execution or AOT proof",
+    "compilerExit":  0,
+    "sourceFiles":  4,
+    "referenceSet":  "Unity 6000.3.29f1 NetStandard/ref/2.1.0",
+    "referenceCount":  1,
+    "sources":  [
+                    {
+                        "name":  "AssemblyInfo.cs",
+                        "sha256":  "18627c6382fc0876452fae6fa4994fc3745d64b29ebe83c5b67d7f4daa07e6b1"
+                    },
+                    {
+                        "name":  "ClientClock.cs",
+                        "sha256":  "0c6f225a62d9287bfe90e3c365a5d6bcc6da499140f1033517e59aa3e43ed05d"
+                    },
+                    {
+                        "name":  "Contracts.cs",
+                        "sha256":  "d8dbdfa1687f2e10a5ed61c19011ab687e98fea81a055064055451f52f3dcafd"
+                    },
+                    {
+                        "name":  "RondaClientSession.cs",
+                        "sha256":  "cec93f9a55f96036fe104bc9101161285e19709afc42a84939ddb392d99008b3"
+                    }
+                ]
+}

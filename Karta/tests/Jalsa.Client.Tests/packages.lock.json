@@ -54,6 +54,12 @@
         }
       },
       "jalsa.client": {
+        "type": "Project",
+        "dependencies": {
+          "Jalsa.Client.Core": "[1.0.0, )"
+        }
+      },
+      "jalsa.client.core": {
         "type": "Project"
       },
       "jalsa.infrastructure.sqlite": {

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "scope": "Byte-for-byte preservation of pre-existing backend, rules, Unity UI/assets and user-modified package files during stage126",
+  "filesChecked": 957,
+  "changed": [],
+  "manifestSha256": "895fc0837ee525b22a81d494281cdac6edc8186c1185d97767fbc7284f5bffd4",
+  "lockSha256": "913491f4894915a9841adafc993a7d21feca4b7c6e28eb089ca3592d6a774aac",
+  "baselineDigestSha256": "225967054012364b257664e3a0a0fd118658e9ed374a12d848ff057a2101b1bf"
+}

@@ -6,3 +6,4 @@ unity-smoke-test/obj/
 unity-smoke-test/Builds/
 ui-compile-check/
 rules-build/
+client-core-build/

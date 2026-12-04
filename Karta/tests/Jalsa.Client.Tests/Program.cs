@@ -58,9 +58,10 @@ internal static class Program
         public Func<HttpRequestMessage,HttpResponseMessage> Reply;public int Calls;
         protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request,CancellationToken cancellation){Calls++;return Task.FromResult(Reply(request));}
     }
-    private sealed class Clock:TimeProvider
+    private sealed class Clock:IClientClock
     {
-        private long ticks;public override long TimestampFrequency=>TimeSpan.TicksPerSecond;public override long GetTimestamp()=>ticks;public override DateTimeOffset GetUtcNow()=>new DateTimeOffset(2030,1,1,0,0,0,TimeSpan.Zero)+TimeSpan.FromTicks(ticks);
+        private long ticks;public TimeSpan WallOffset;public long GetTimestamp()=>ticks;public DateTimeOffset GetUtcNow()=>new DateTimeOffset(2030,1,1,0,0,0,TimeSpan.Zero)+TimeSpan.FromTicks(ticks)+WallOffset;
+        public TimeSpan GetElapsedTime(long startTimestamp)=>TimeSpan.FromTicks(ticks-startTimestamp);
         public void Advance(TimeSpan time){ticks+=time.Ticks;}
     }
     private sealed class ScriptTransport:IRondaTransport
@@ -70,7 +71,7 @@ internal static class Program
         public Task<TransportReply> PlayAsync(PlayIntent intent,CancellationToken token=default){Sends++;Last=intent;return Task.FromResult(Play(intent));}
     }
     private static HttpResponseMessage Json(string text)=>new(HttpStatusCode.OK){Content=new StringContent(text,Encoding.UTF8,"application/json")};
-    private static RondaClientSession Session(IRondaTransport transport,TimeProvider clock=null)=>new("local-B","demo-match",RondaRules.Version,transport,clock);
+    private static RondaClientSession Session(IRondaTransport transport,IClientClock clock=null)=>new("local-B","demo-match",RondaRules.Version,transport,clock);
     private static void Check(bool value){if(!value)throw new Exception("assertion failed");}
     private static void Throws<T>(Action body)where T:Exception{try{body();}catch(T){return;}throw new Exception("Expected "+typeof(T).Name);}
     private static async Task Test(string name,Func<Task> body){try{await body();passed++;Console.WriteLine("PASS "+name);}catch(Exception e){failed++;Console.WriteLine("FAIL "+name+": "+e.GetType().Name+" "+e.Message);}}
@@ -78,6 +79,26 @@ internal static class Program
     private static async Task<int> Main()
     {
         directory=System.IO.Path.Combine(Environment.GetEnvironmentVariable("DOTNET_CLI_HOME")??throw new Exception("Use tooling/dotnet.ps1"),"client-specs",Guid.NewGuid().ToString("N"));Directory.CreateDirectory(directory);
+        await Test("portable core targets netstandard2.1 without Unity server or serializer references",()=>{
+            var core=typeof(RondaClientSession).Assembly;
+            Check(core.GetName().Name=="Jalsa.Client.Core");
+            var target=core.GetCustomAttributes(typeof(System.Runtime.Versioning.TargetFrameworkAttribute),false).Cast<System.Runtime.Versioning.TargetFrameworkAttribute>().Single();
+            Check(target.FrameworkName==".NETStandard,Version=v2.1"&&core.GetReferencedAssemblies().All(a=>a.Name=="netstandard"));
+            Throws<ArgumentException>(()=>new PlayIntent("?","id","v1",0,0));
+            Throws<ArgumentException>(()=>new PlayIntent("room","??","v1",0,0));
+            var clock=MonotonicClientClock.Instance;var stamp=clock.GetTimestamp();
+            Check(clock.GetElapsedTime(stamp)>=TimeSpan.Zero&&clock.GetUtcNow().Offset==TimeSpan.Zero);
+            return Task.CompletedTask;
+        });
+        await Test("portable cooldown ignores forward and backward wall clock jumps",async()=>{
+            await using var server=await Start();using var http=new LoopbackRondaTransport(server.Address,"demo-b");
+            var source=(await http.ReadAsync("demo-match")).Snapshot;
+            var clock=new Clock();var transport=new ScriptTransport{Snapshot=source,Play=_=>new TransportReply(TransportKind.Retryable,error:"rate_limited",retry:TimeSpan.FromSeconds(10))};
+            var session=Session(transport,clock);await session.RefreshAsync();await session.PlayAsync(Card(session));var pending=session.State.Pending;
+            clock.WallOffset=TimeSpan.FromDays(300);Check((await session.RetryPendingAsync()).Result==ClientResult.RetryDeferred&&transport.Sends==1);
+            clock.WallOffset=-TimeSpan.FromDays(300);clock.Advance(TimeSpan.FromSeconds(10));
+            await session.RetryPendingAsync();Check(transport.Sends==2&&ReferenceEquals(pending,session.State.Pending)&&ReferenceEquals(pending,transport.Last));
+        });
         await Test("client is transport-only and rejects public endpoint/invalid intents",()=>{Throws<ArgumentException>(()=>new LoopbackRondaTransport(new Uri("http://example.invalid/"),"demo-b"));Throws<ArgumentException>(()=>new PlayIntent("x","bad id",RondaRules.Version,0,0));Throws<ArgumentException>(()=>new PlayIntent("x","id",RondaRules.Version,0,40));return Task.CompletedTask;});
         await Test("client reads immutable typed own-hand snapshot over real HTTP",async()=>{await using var s=await Start();using var t=new LoopbackRondaTransport(s.Address,"demo-b");var c=Session(t);Check((await c.RefreshAsync()).Result==ClientResult.Refreshed&&c.State.Phase==ClientPhase.Ready&&c.State.Snapshot.OwnHand.Count==3);Throws<NotSupportedException>(()=>((IList<int>)c.State.Snapshot.OwnHand)[0]=39);});
         await Test("client requires current snapshot and own card before creating intent",async()=>{await using var s=await Start();using var t=new LoopbackRondaTransport(s.Address,"demo-b");var c=Session(t);Check((await c.PlayAsync(0)).Result==ClientResult.SnapshotRequired);await c.RefreshAsync();Check((await c.PlayAsync(39)).Result==ClientResult.InvalidCard&&c.State.Pending==null&&s.Store.Load("demo-match").Generation==0);});
@@ -101,6 +122,6 @@ internal static class Program
         await Test("client snapshot revision never moves backwards and unknown rules stay disabled",async()=>{await using var s=await Start();using var t=new LoopbackRondaTransport(s.Address,"demo-b");var initial=(await t.ReadAsync("demo-match")).Snapshot;var fake=new ScriptTransport{Snapshot=initial,Play=q=>new TransportReply(TransportKind.Applied,revision:1)};var c=Session(fake);await c.RefreshAsync();await c.PlayAsync(Card(c));Check((await c.RefreshAsync()).Result==ClientResult.InvalidResponse&&c.State.Snapshot==null);var unsupported=new RondaClientSession("scope","demo-match","unsupported",fake);Check((await unsupported.RefreshAsync()).Result==ClientResult.InvalidResponse&&unsupported.State.Snapshot==null);});
         await Test("client rejects redirects without following or forwarding synthetic selector",async()=>{var h=new ReplyHandler{Reply=_=>{var r=new HttpResponseMessage(HttpStatusCode.Redirect){Content=new StringContent("")};r.Headers.Location=new Uri("http://example.invalid/");return r;}};using var t=new LoopbackRondaTransport(new Uri("http://127.0.0.1:1/"),"demo-b",h,TimeSpan.FromSeconds(2));Check((await t.ReadAsync("demo-match")).Kind==TransportKind.InvalidResponse&&h.Calls==1);});
         await Test("client typed snapshots support a complete two-actor round",async()=>{await using var s=await Start();using var a=new LoopbackRondaTransport(s.Address,"demo-a");using var b=new LoopbackRondaTransport(s.Address,"demo-b");using var o=new LoopbackRondaTransport(s.Address,"demo-observer");var clients=new[]{new RondaClientSession("A","demo-match",RondaRules.Version,a),Session(b)};int moves=0;while(true){var publicView=await o.ReadAsync("demo-match");Check(publicView.Kind==TransportKind.Snapshot&&publicView.Snapshot.OwnHand.Count==0);if(publicView.Snapshot.RoundComplete||publicView.Snapshot.WinnerTeam>=0)break;var c=clients[publicView.Snapshot.TurnSeat];Check((await c.RefreshAsync()).Result==ClientResult.Refreshed);Check((await c.PlayAsync(Card(c))).Result==ClientResult.Applied&&++moves<=36);}Check(moves==36&&s.Store.Load("demo-match").Generation==36);});
-        Console.WriteLine("RESULT "+JsonSerializer.Serialize(new{status=failed==0?"PASS":"FAIL",passed,failed,scope="Typed .NET10client over actual loopback Kestrel/SQLite plus explicit injected response/clock faults; not Unity/AOT/auth/WAN/client-process persistence proof"}));return failed==0?0:1;
+        Console.WriteLine("RESULT "+JsonSerializer.Serialize(new{status=failed==0?"PASS":"FAIL",passed,failed,scope="Portable netstandard2.1 core with .NET10transport over actual loopback Kestrel/SQLite plus explicit injected response/clock faults; not Unity/AOT/auth/WAN/client-process persistence proof"}));return failed==0?0:1;
     }
 }

@@ -19,13 +19,13 @@ namespace Jalsa.Client
     public sealed class RondaClientSession
     {
         private enum Operation { Refresh, Play, Retry }
-        private readonly object gate=new();private readonly IRondaTransport transport;private readonly string match,rules;private readonly TimeProvider clock;
+        private readonly object gate=new();private readonly IRondaTransport transport;private readonly string match,rules;private readonly IClientClock clock;
         private RondaSnapshot snapshot;private PlayIntent pending;private bool busy,closed,accessLost;private long epoch,lastRevision;private DateTimeOffset? retryAt;private TimeSpan? retryDelay;private long retryStarted;
         public string ScopeId {get;} // Non-secret context label, never a bearer selector.
-        public RondaClientSession(string scopeId,string matchId,string supportedRuleset,IRondaTransport transport,TimeProvider clock=null)
+        public RondaClientSession(string scopeId,string matchId,string supportedRuleset,IRondaTransport transport,IClientClock clock=null)
         {
             if(string.IsNullOrWhiteSpace(scopeId)||scopeId.Length>128||!PlayIntent.ValidId(matchId)||string.IsNullOrWhiteSpace(supportedRuleset)||supportedRuleset.Length>64)throw new ArgumentException("Invalid client context.");
-            ScopeId=scopeId;match=matchId;rules=supportedRuleset;this.transport=transport??throw new ArgumentNullException(nameof(transport));this.clock=clock??TimeProvider.System;
+            ScopeId=scopeId;match=matchId;rules=supportedRuleset;this.transport=transport??throw new ArgumentNullException(nameof(transport));this.clock=clock??MonotonicClientClock.Instance;
         }
         public ClientState State {get{lock(gate)return new(closed?ClientPhase.Closed:accessLost?ClientPhase.AccessLost:pending!=null?ClientPhase.Pending:snapshot!=null?ClientPhase.Ready:ClientPhase.NeedsSnapshot,busy,snapshot,pending,retryAt);}}
         public Task<ClientStep> RefreshAsync(CancellationToken cancellation=default)=>Run(Operation.Refresh,0,cancellation);

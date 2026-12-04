@@ -1,12 +1,8 @@
-# Typed local Ronda client boundary
+# Desktop loopback adapter and portable client core
 
-A standalone .NET10client prototype for the124loopback contract. It references only framework libraries: no Unity, rule engine, server application, database, native SQLite or added NuGet package. This assembly is NOT Unity/IL2CPP compatible by assertion; portable contracts/controller and a Unity transport need separate version-matched work before editor/client wiring. No UI/artwork changes here.
+The public contracts, immutable snapshots and session controller now live in `packages/com.jalsafamily.client-core` (netstandard2.1, C#9). This net10 project references that single source assembly and retains only the desktop HttpClient/System.Text.Json adapter. Do not import its net10 DLL or server libraries into Unity. The local UPM core package is prepared but not registered in the Unity manifest yet; native transport/lifecycle composition is the next slice.
 
-- Contracts.cs: immutable six-field PlayIntent, explicit public RondaSnapshot and transport/result types.
-- LoopbackRondaTransport.cs: pooled per-instance HttpClient, fixed127.0.0.1origin and explicit synthetic selector. No proxy/redirect following, per-request Authorization, no generic POST retry policy.16KiBresponse cap/depth8, exact/duplicate-checked schemas and validated arrays/versions/identity. Eight-second header/request timeout plus a separate eight-second body deadline; connect timeout3seconds. Limits are local safeguards, not measured performance guarantees.
-- RondaClientSession.cs: one fixed non-secret scope label +match+supported ruleset. One immediate operation at a time; duplicate input returns Busy, never queued. Pending intent is created before send and remains unchanged until a definite result, access loss or context Close. Monotonic Retry-After gate; no timer or background/autonomous retry loop.
-
-Usage against the explicitly started demo API:
+`IClientClock` supplies monotonic elapsed time plus a UTC display hint. The default uses Stopwatch; testing clocks must preserve monotonic elapsed time independently of wall-clock adjustments. This replaces the .NET10-only TimeProvider constructor parameter.
 
 ```csharp
 using var transport = new LoopbackRondaTransport(new Uri("http://127.0.0.1:5088/"), "demo-b");

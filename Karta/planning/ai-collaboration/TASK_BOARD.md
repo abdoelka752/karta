@@ -94,3 +94,6 @@ Loopback HTTP prototype with synthetic identity;22actual Kestrel/CLI+SQLite test
 
 ## BACKEND-125 COMPLETED /2026-12-04
 Typed local client/pending lifecycle;23real-loopback+injected-fault groups PASS, locked clean build. UI/backend/domain/native dependencies unchanged. Next portable Unity boundary/native transport/editor-local checks. See125.
+
+## BACKEND-126 COMPLETED /2026-12-04
+Portable core/single source;25client groups and installed Unity source binding PASS. No Unity transport/runtime integration claim. Next native local adapter plus focused actual editor probe; preserve current practice/UI. See126.

@@ -1,0 +1,4 @@
+<Project><PropertyGroup>
+  <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)../../tooling/client-core-build/obj/</BaseIntermediateOutputPath>
+  <OutputPath>$(MSBuildThisFileDirectory)../../tooling/client-core-build/bin/</OutputPath>
+</PropertyGroup></Project>

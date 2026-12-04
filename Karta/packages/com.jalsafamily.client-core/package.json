@@ -1,0 +1,7 @@
+{
+  "name": "com.jalsafamily.client-core",
+  "version": "0.1.0",
+  "displayName": "Jalsa Family Client Core",
+  "description": "Portable public contracts and explicit pending-command lifecycle. No transport or server-private state.",
+  "unity": "6000.3"
+}

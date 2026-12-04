@@ -1,3 +1,7 @@
+# Portable client core -2026-12-04
+
+126splits contracts/controller into packages/com.jalsafamily.client-core (netstandard2.1/C#9/noEngineReferences), desktop adapter references it. IClientClock replaces TimeProvider; monotonic Stopwatch controls retries independently of UTC display.25desktop-loopback groups and installed Unity API source binding PASS; not Unity runtime/transport/AOT proof. Core UPM package prepared but NOT registered; no Unity manifest/UI/backend changes. Next Unity-native local transport plus opt-in editor lifecycle probe, preserving local practice; no Android/public/auth. See planning/126-portable-client-core.md.
+
 # Typed client boundary -2026-12-04
 
 125adds framework-only net10client/Jalsa.Client plus tooling/test-client.ps1. One immutable pending play/context, no auto retry/flush, Close suppresses late private results, fresh snapshot after ACK/rejection.23actual-loopback+injected-fault tests PASS. NOT Unity-compatible by assertion: do not import net10or server/SQLite libraries into Assets. Next portable contracts/controller and Unity-native transport/editor-local validation, preserving UI; no Android/public/auth activation.
