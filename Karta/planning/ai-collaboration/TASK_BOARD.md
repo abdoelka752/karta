@@ -73,3 +73,6 @@ Bounded profile tab reuse/no-op and focused performance review.24final actual ca
 
 ## UI-ROOMS-118 COMPLETED /2026-12-03
 Directory44unit responsive actions and list-only refresh.72actual captures/2520native checks PASS, source compile/preservation PASS. Only Rooms tested; accepted art retained. Next Join-by-code drawer/local navigation within Rooms. Android and unrelated screens deferred. See118/CODEX_HANDOFF.
+
+## UI-ROOMS-119 COMPLETED / backend transition2026-12-04
+84actual captures/816checks PASS. User switches to backend/logic; next application boundary, UI preserved. See119/CODEX_HANDOFF.

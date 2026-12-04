@@ -25,6 +25,8 @@ namespace Jalsa.Family.UI
     public sealed class PreviewRoom
     {
         public string Id, Owner;
+        // Explicit local fixture code, never a production admission credential.
+        public string PreviewJoinCode="";
         public string Name="", Bio="", Welcome="";
         public int Cover;
         // Local preview only: independent of profile level and VIP.
@@ -105,7 +107,7 @@ namespace Jalsa.Family.UI
                 Rooms[0].AudienceIds.Add(id);
                 Rooms[0].DemoViewers.Add(id,new PreviewProfileDetails {DisplayName=demoNames[i]+" · Demo",Level=demoLevels[i],PreviewAvatarAsset="demo-avatar-"+(i+1)});
             }
-            Rooms.Add(new PreviewRoom {Id="room-p2",Owner="P2",Game=UiRoute.Ronda,InvitePending=true});
+            Rooms.Add(new PreviewRoom {Id="room-p2",Owner="P2",PreviewJoinCode="123456",Game=UiRoute.Ronda,InvitePending=true});
             Rooms.Add(new PreviewRoom {Id="room-p3",Owner="P3",Game=UiRoute.Chess,Following=true,Invitation="declined"});
             Rooms.Add(new PreviewRoom {Id="room-p5",Owner="P5",Game=UiRoute.Touti,Joined=true,Following=true});
             Rooms.Add(new PreviewRoom {Id="room-p4",Owner="P4",Game=UiRoute.Draughts,Invitation="expired"});

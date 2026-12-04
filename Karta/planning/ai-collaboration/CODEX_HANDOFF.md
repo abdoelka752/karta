@@ -1,3 +1,11 @@
+# UI-ROOMS-119 - COMPLETED / BACKEND TRANSITION -2026-12-04
+
+Final existing-editor [84actual drawer gallery](../ui-evidence-runs/20261203-204516-309/index.html),816checks/0errors,4sizes/3languages/7states. Source editor/player compile PASS. Explicit separate local PreviewJoinCode fixture123456 maps room-p2, unknown no arbitrary game-room fallback; existing closed-room check retained. Arabic/Eastern digits normalize, error clears on genuine edit, cancel retains directory,44unit close/controls, unclipped native input. [Report119](../119-rooms-code-drawer.md), [preservation](rooms119-preservation.json). Initial40assertion failures and Unicode issue fixed/documented. Actually opened final Darija narrow unknown sample; no destination-screen/Android/backend claims.
+
+Latest user2026-12-04: move to backend and logic. UI remains preserved; no more drawer scope. New backend slice starts from actual existing rules, no rewrites, APK/cloud/paid deployment. Main protected; user package/catalog/meta/recovery changes excluded.
+
+---
+
 # UI-ROOMS-118 - COMPLETED - 2026-12-03
 
 User next advances to the planned Rooms directory single-screen slice. Filters/follow now rebuild only list, keep header/own-card/people/filter controls, no-op repeated selected filter. Reads current local room state on refresh; room follow does not grant membership. Own/create gate unchanged. Scoped44unit actions, responsive equal-width filter tabs, bounded follow side column, full-title tooltip/ellipsis and Discover selected underline. Original approved artwork unchanged; no generation/services/new logic subsystem.

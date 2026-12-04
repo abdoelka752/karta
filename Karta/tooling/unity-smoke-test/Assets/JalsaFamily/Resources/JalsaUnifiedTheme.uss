@@ -85,3 +85,12 @@
 .app.v4.unified-page .rooms-directory Button.ref-follow { min-width:76px; min-height:44px; white-space:normal; font-size:11px; }
 .app.v4.unified-page .rooms-directory Button.ref-room-entry { min-width:0; min-height:76px; }
 .app.v4.unified-page .rooms-directory Button.ref-link.active { color:#48265c; border-bottom-width:2px; border-bottom-color:#8853ba; -unity-font-style:bold; }
+
+/* Rooms code drawer: native digits must remain readable with ATG. */
+.app.v4.unified-ui .rooms-code-sheet #join-code { min-height:52px; flex-shrink:0; margin:4px 0; }
+.app.v4.unified-ui .rooms-code-sheet #join-code TextElement { color:#382145; background-color:transparent; background-image:none; border-width:0; border-radius:0; font-size:24px; }
+.app.v4.unified-ui .rooms-code-sheet #join-code .unity-text-field__input { min-height:48px; border-radius:0; overflow:visible; color:#382145; background-image:none; }
+.app.v4.unified-ui .rooms-code-sheet .rooms-code-hint { color:#73558a; font-size:12px; white-space:normal; margin:8px 0; }
+.app.v4.unified-ui .rooms-code-sheet .rooms-code-error { color:#96334c; min-height:28px; font-size:13px; white-space:normal; margin:4px 0 10px; }
+.app.v4.unified-ui .rooms-code-sheet #confirm-code { min-height:44px; white-space:normal; }
+.app.v4.unified-ui .rooms-code-sheet #sheet-close { min-width:44px; min-height:44px; }

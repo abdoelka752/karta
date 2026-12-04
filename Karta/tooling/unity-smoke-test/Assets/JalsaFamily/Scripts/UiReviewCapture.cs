@@ -68,7 +68,7 @@ namespace Jalsa.Family.UI
             UnityEditor.EditorApplication.isPaused=false;
             Debug.Log("JALSA_UI_REVIEW_STARTED: background="+Application.runInBackground+", batch="+Application.isBatchMode);
             string reviewMode=System.IO.File.ReadAllText(request).Trim();
-            bool profileOnly=reviewMode=="profile"||reviewMode=="profile-edge"||reviewMode=="profile-more"||reviewMode=="profile-edit"||reviewMode=="profile-perf"||reviewMode=="rooms-list",artOnly=reviewMode=="art";
+            bool profileOnly=reviewMode=="profile"||reviewMode=="profile-edge"||reviewMode=="profile-more"||reviewMode=="profile-edit"||reviewMode=="profile-perf"||reviewMode=="rooms-list"||reviewMode=="rooms-code",artOnly=reviewMode=="art";
             System.IO.File.Delete(request);
             // Each run gets its own evidence directory; do not overwrite the historical baseline.
             string output=System.IO.Path.GetFullPath(System.IO.Path.Combine(Application.dataPath,"../../../planning/ui-evidence-runs/"+System.DateTime.UtcNow.ToString("yyyyMMdd-HHmmss-fff")));System.IO.Directory.CreateDirectory(output);
@@ -89,6 +89,7 @@ namespace Jalsa.Family.UI
             if(profileOnly||artOnly)
             {
                 if(artOnly)yield return OriginalProfileArtReview(app,panel,report,output);
+                else if(reviewMode=="rooms-code")yield return RoomsCodeReview(app,panel,report,output);
                 else if(reviewMode=="rooms-list")yield return RoomsDirectoryReview(app,panel,report,output);
                 else if(reviewMode=="profile-perf")yield return FullProfilePerformanceReview(app,panel,report,output);
                 else if(reviewMode=="profile-edit")yield return FullProfileEditFeedbackReview(app,panel,report,output);
@@ -335,6 +336,47 @@ namespace Jalsa.Family.UI
             Check(report,mapped&&back!=null&&back.ClassListContains("back")&&back.Q<Image>()==null,"visible card uses mapped supplied art while face-down cards contain no face image");
         }
 
+        private System.Collections.IEnumerator RoomsCodeReview(JalsaApp app,PanelSettings panel,Report report,string output)
+        {
+            report.scope="Rooms code-entry drawer only; local validation/navigation, no LiveRoom screen suite or Android";
+            foreach(var lang in new[]{UiLanguage.Darija,UiLanguage.French,UiLanguage.English})
+            foreach(var size in new[]{new Vector2Int(360,740),new Vector2Int(360,800),new Vector2Int(390,844),new Vector2Int(430,932)})
+            foreach(var state in new[]{"empty","short","letters","unknown","closed","ready","arabic-ready"})
+            {
+                app.ResetSocialPreview();app.SetLanguage(lang);app.Preview.RoomTab="recents";if(state=="closed")app.Preview.Rooms[1].TrySetClosed("P2",true,System.DateTimeOffset.UtcNow.ToUnixTimeSeconds());app.Show(UiRoute.Rooms);var list=app.View.Q("room-list");
+                yield return Submit(app,"rooms-code");var field=app.View.Q<TextField>("join-code");
+                field.value=state=="empty"?"":state=="short"?"12":state=="letters"?"abc123":state=="unknown"?"999999":state=="arabic-ready"?(lang==UiLanguage.French?"\u06f1\u06f2\u06f3\u06f4\u06f5\u06f6":"\u0661\u0662\u0663\u0664\u0665\u0666"):"123456";
+                bool ready=state=="ready"||state=="arabic-ready";
+                if(!ready)yield return Submit(app,"confirm-code");
+                panel.scaleMode=PanelScaleMode.ConstantPixelSize;panel.scale=2;
+                var rt=new RenderTexture(size.x*2,size.y*2,0,RenderTextureFormat.ARGB32);rt.Create();panel.targetTexture=rt;
+                yield return null;yield return null;yield return new WaitForSecondsRealtime(.12f);yield return new WaitForEndOfFrame();
+                string file="RoomsCode-"+lang+"-"+size.x+"x"+size.y+"-"+state+".png";
+                var old=RenderTexture.active;RenderTexture.active=rt;var image=new Texture2D(rt.width,rt.height,TextureFormat.RGBA32,false);image.ReadPixels(new Rect(0,0,rt.width,rt.height),0,0);image.Apply();RenderTexture.active=old;
+                System.IO.File.WriteAllBytes(System.IO.Path.Combine(output,file),image.EncodeToPNG());Destroy(image);
+                var sheet=app.View.Q("active-sheet");var error=app.View.Q<Label>("code-error");
+                Check(report,sheet!=null&&sheet.ClassListContains("rooms-code-sheet")&&sheet.worldBound.yMin>=app.View.worldBound.yMin-1&&sheet.worldBound.yMax<=app.View.worldBound.yMax+1,"code drawer fits viewport "+file);
+                Check(report,ready?string.IsNullOrEmpty(error.text):error.text==UiCopy.Get(state=="closed"?"roomEntryClosed":state=="unknown"?"unknownPreviewCode":"invalidCode",lang),"localized error state matches code "+file);
+                Check(report,!error.text.Contains("?")&&!app.View.Q<Label>(className:"rooms-code-hint").text.Contains("?"),"localized code copy is not encoding replacement text "+file);
+                Check(report,app.CurrentRoute==UiRoute.Rooms&&app.Preview.ListeningRoom==""&&app.Preview.RoomTab=="recents","invalid code never changes room/session/filter "+file);
+                foreach(var control in new VisualElement[]{field,app.View.Q("confirm-code"),app.View.Q("sheet-close")})Check(report,control.worldBound.width>=43&&control.worldBound.height>=43&&control.worldBound.xMin>=sheet.worldBound.xMin-1&&control.worldBound.xMax<=sheet.worldBound.xMax+1,"code target44units and contained "+control.name+" "+file);
+                Check(report,!error.isElided&&error.worldBound.xMax<=sheet.worldBound.xMax&&field.languageDirection==LanguageDirection.LTR,"code error readable and digits LTR "+file);
+                if(ready)
+                {
+                    yield return Submit(app,"confirm-code");
+                    Check(report,app.Preview.ActiveRoom=="room-p2"&&app.Preview.ListeningRoom=="room-p2"&&app.View.Q("join-code")==null,"known preview code opens its exact target "+file);
+                }
+                else
+                {
+                    field.value="12345";field.value="123456";Check(report,string.IsNullOrEmpty(error.text),"editing clears stale validation "+file);
+                    yield return Submit(app,"sheet-close");double deadline=Time.realtimeSinceStartupAsDouble+1;
+                    while(app.View.Q("active-sheet")!=null&&Time.realtimeSinceStartupAsDouble<deadline)yield return null;
+                    Check(report,app.CurrentRoute==UiRoute.Rooms&&app.View.Q("active-sheet")==null&&object.ReferenceEquals(list,app.View.Q("room-list")),"cancel returns to unchanged directory "+file);
+                }
+                report.frames.Add(new FrameEvidence{route=UiRoute.Rooms.ToString(),language=lang.ToString(),file=file,variant=state,width=size.x,height=size.y});System.IO.File.WriteAllText(System.IO.Path.Combine(output,"unity-ui-review.json"),JsonUtility.ToJson(report,true));
+                panel.targetTexture=null;rt.Release();Destroy(rt);
+            }
+        }
         private System.Collections.IEnumerator RoomsDirectoryReview(JalsaApp app,PanelSettings panel,Report report,string output)
         {
             report.scope="Rooms directory UI only; local fixtures, no LiveRoom/profile suites or Android";

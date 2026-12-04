@@ -325,13 +325,31 @@ namespace Jalsa.Family.UI
 
         private void JoinByCode()
         {
-            var sheet=Sheet("joinCode");var input=Field(sheet,"joinCode","","join-code");input.maxLength=6;
-            var error=Label("","hint");error.name="code-error";sheet.Add(error);
+            var sheet=Sheet("joinCode");sheet.AddToClassList("rooms-code-sheet");
+            var input=Field(sheet,"roomCodeLabel","","join-code");input.maxLength=6;
+            var sample=social.Rooms.Find(r=>!string.IsNullOrEmpty(r.PreviewJoinCode));
+            if(sample!=null)sheet.Add(Label(L("previewCodeHint")+" "+sample.PreviewJoinCode,"rooms-code-hint"));
+            var error=Label("","rooms-code-error");error.name="code-error";sheet.Add(error);
+            void ShowCodeError(string key){error.text=L(key);ApplyTextFont(error,error.text);}
+            input.RegisterValueChangedCallback(_=>error.text="");
             sheet.Add(ActionButton("joinCode",()=>
             {
-                if(!Regex.IsMatch(input.value??"",@"^[0-9]{6}$")) {error.text=L("invalidCode");return;}
-                EnterRoom(SelectedGame,false);
+                if(sheet.parent!=overlay)return;
+                // Accept the two Arabic decimal forms as well as ASCII; display stays LTR.
+                var digits=(input.value??"").Trim().ToCharArray();
+                for(int i=0;i<digits.Length;i++)
+                {
+                    if(digits[i]>='\u0660'&&digits[i]<='\u0669')digits[i]=(char)('0'+digits[i]-'\u0660');
+                    else if(digits[i]>='\u06f0'&&digits[i]<='\u06f9')digits[i]=(char)('0'+digits[i]-'\u06f0');
+                }
+                string code=new string(digits);
+                if(!Regex.IsMatch(code,@"^[0-9]{6}$")){ShowCodeError("invalidCode");return;}
+                var room=social.Rooms.Find(r=>r.PreviewJoinCode==code);
+                if(room==null){ShowCodeError("unknownPreviewCode");return;}
+                if(!CanEnterRoomSession(room)){ShowCodeError(RoomEntryFailure(room));return;}
+                OpenPreviewRoom(room);
             },"primary","confirm-code"));
+            PanelNote(sheet,"previewSession");
         }
 
         private void CreateRoom(VisualElement page)

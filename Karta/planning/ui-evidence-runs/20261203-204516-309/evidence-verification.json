@@ -1,0 +1,520 @@
+{
+  "status": "PASS",
+  "nativeChecks": 816,
+  "reportedFrames": 84,
+  "uniqueScreenshots": 84,
+  "logicalSizes": [
+    "360x740",
+    "360x800",
+    "390x844",
+    "430x932"
+  ],
+  "rasterScale": 2,
+  "errors": [],
+  "images": [
+    {
+      "file": "RoomsCode-Darija-360x740-empty.png",
+      "sha256": "36e71dc0ec1904fc4f35af5cc25257e8ab9d6f3014e9a9e064219ecf64f6cf4d",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-Darija-360x740-short.png",
+      "sha256": "18121f313b590e19b60558e91247214944384c08d61476dae0913f70390fd7e3",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-Darija-360x740-letters.png",
+      "sha256": "fd20f5421903f267144db50e71c02bcc26a4d5f6e3c9ee9970f2a8ad72ee735a",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-Darija-360x740-unknown.png",
+      "sha256": "8c1678bbec43936bf0724c422f34285af36309044cf9b4e29472dc750b58af51",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-Darija-360x740-closed.png",
+      "sha256": "7dd6ae7e4bcb9a287dcc698c6ba958a677cb207a04d06223830fe2f2b8991ab0",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-Darija-360x740-ready.png",
+      "sha256": "516d588ff3775798cec3daa6afb6ad6051b3a4403c6017efe3f000b06936d831",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-Darija-360x740-arabic-ready.png",
+      "sha256": "c74c1834043d83635461bbabedbd7ad2559fe6bd83d1359bb71ffa6ddd5c1ab4",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-Darija-360x800-empty.png",
+      "sha256": "d0b25f93a4bb63aa86dbd2c136327d7c2493e713ca06ee6e4099a0fa402c0219",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-Darija-360x800-short.png",
+      "sha256": "98d78f2c3616040063fdf135d5549e421acf6f211feae6675d00c664a56c86fd",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-Darija-360x800-letters.png",
+      "sha256": "bf0057684b8e1cb85f42932aa42946d1d0d1f610e97f01af55cc8ad69201f527",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-Darija-360x800-unknown.png",
+      "sha256": "1e7fccd93c98e73fe0c1e387a6e1b84234360edb0f9092d34a3668444476a81e",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-Darija-360x800-closed.png",
+      "sha256": "360476920bc970a63093178ecfdf6cc8c964dcc9e6c8999557d180c899f81ce7",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-Darija-360x800-ready.png",
+      "sha256": "029784a9f669cfa2ad51ad97e1d84706480e904f808baf3c5bcbefe48970f85f",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-Darija-360x800-arabic-ready.png",
+      "sha256": "3d1e611bab23647fa42528bcca2195c4441322313644af4b192cfae054bb2b1b",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-Darija-390x844-empty.png",
+      "sha256": "af46eee4f15222ab01bc29afa22df1826abec081b78efcdb1297ccb36a8f6ba4",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-Darija-390x844-short.png",
+      "sha256": "ddfd1a5eb46b5ab344aca6a3add58384e8cbd74836cc111b10fb5e390008ced5",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-Darija-390x844-letters.png",
+      "sha256": "b24f4b25956120c37f9844c0dead691412f174ff7b161401c9d6ff9fa1895ed4",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-Darija-390x844-unknown.png",
+      "sha256": "7fc5b37d1c847a1ad01b55837131cee548d6aab1441a3a82ca2416c114261df3",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-Darija-390x844-closed.png",
+      "sha256": "998f3aa74015a00d8343c7c6d610b6b9a0d6cf4dfaa8a5c65bee76323befdb50",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-Darija-390x844-ready.png",
+      "sha256": "1d40fed5f0a71a149d18af924f60d21fa8face3c8558ceb6a5dbe0114886165a",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-Darija-390x844-arabic-ready.png",
+      "sha256": "7b739c9b37c4026e486902895be31ded457e6f2614314e4db195160fadfc3fbe",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-Darija-430x932-empty.png",
+      "sha256": "9673aee3ff22293cd75fe208aa19dda6d0416cd0757734b050f011799d6eac10",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-Darija-430x932-short.png",
+      "sha256": "8997a11eee872ddc9824f4d99733c4ae98a1f30b2d7e4fc53e1bc5f0131119f6",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-Darija-430x932-letters.png",
+      "sha256": "fd5c4ab52722dd11e77769835525fd1a6d40571b0222cf4baec9e5520bac0d90",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-Darija-430x932-unknown.png",
+      "sha256": "be49642ff4438e43792b5c0c700f84a880326c7681d1c150c46302a398dca04d",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-Darija-430x932-closed.png",
+      "sha256": "a4d59baab2d42e75e341f9233c8543087e975d6f2f9ec3d9311056b5a69c01cb",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-Darija-430x932-ready.png",
+      "sha256": "15ff400129205903c26e84967549b087edd770c2f09b1deb76126b73113c6988",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-Darija-430x932-arabic-ready.png",
+      "sha256": "125e51f9a25d1eec7ca99f370530c06a35ec4193303e8a7c7228ce618932bb8a",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-French-360x740-empty.png",
+      "sha256": "7cff0cbfa6aafce06217845815d0fd75ce5edbbbffeea0fc16ae10b74a3b5312",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-French-360x740-short.png",
+      "sha256": "512f743f252f72a6f7f1e9533d8ce8dce2869cc23d910643ad6fc29d465fd682",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-French-360x740-letters.png",
+      "sha256": "316b901470f5fc31b73659a82c1a46730cc32833915c21cf431e5a6d51753964",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-French-360x740-unknown.png",
+      "sha256": "5641aff433019b83e1bc58ac8114e2339f844b3bf94792f5656ea96c2b60e5f1",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-French-360x740-closed.png",
+      "sha256": "0587585b21e5bf84b44513dbe31b2d899c071ce24a54cd755bf2820a70af1d13",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-French-360x740-ready.png",
+      "sha256": "ef9e3e684299cc234df9e4bc1c4fac1bb31cea7ac5f02355b3edc1eec9348c93",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-French-360x740-arabic-ready.png",
+      "sha256": "c975d5601e080d3ed09bc963e64a6a47534c260519b05a8ce75c52e5b0639133",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-French-360x800-empty.png",
+      "sha256": "15e73755e7cdef0cc828babe21289ca9a14e002559041cb60c2fe51ee3c0e2be",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-French-360x800-short.png",
+      "sha256": "8bad76701344f2101275b5bec0c7d30753e6617148a783f96f1917f74b96308b",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-French-360x800-letters.png",
+      "sha256": "fd5fd2f6997dd8dc7b6bd3eb3df1de98ab65cb6870de7021a7c1f629b0989982",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-French-360x800-unknown.png",
+      "sha256": "d2bf0f895de824f8692da512eb7887f1e3e9fac94e4c008d197be076ccb6fbf7",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-French-360x800-closed.png",
+      "sha256": "15b92b6aad6228c8111ab75276ed24d2e230fe2ddaf9de48a0545d48798e8bba",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-French-360x800-ready.png",
+      "sha256": "32a50f3b6250d4267bd0ac0e511789a81498a70db6e48676de8cd3ff4cf980cd",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-French-360x800-arabic-ready.png",
+      "sha256": "93b1969669bfcd19c2376b8059d23b1e8a81ff828f1624c418f113adbec3a5e9",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-French-390x844-empty.png",
+      "sha256": "d819d339cb7a965117d8ede7b5f472975252a0756c98e469a045baa00ca8dba5",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-French-390x844-short.png",
+      "sha256": "30b43830f5b99329f112e971e856b1419900f79734f2c981466ade32c6554d5b",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-French-390x844-letters.png",
+      "sha256": "e55fea748444bf3493b6a0581bf1826178607bbaeddc0299a3a523f4256b297e",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-French-390x844-unknown.png",
+      "sha256": "66fb5b61dc622298a32cc244e814fdedcdcde04b5d526aac541420532a747ae9",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-French-390x844-closed.png",
+      "sha256": "172bf76509a342752fdf2ee7a081f8c137ae9dc7571411d4c87039234e70662b",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-French-390x844-ready.png",
+      "sha256": "4c50831144c5abaf54bd083910ee6732cdd84814836c0e76da156077041878f4",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-French-390x844-arabic-ready.png",
+      "sha256": "b6604597dbb5f0b69751e798d17db28ebcf3f5ed5f074c8da4ab69507fd1d4a5",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-French-430x932-empty.png",
+      "sha256": "ffff9fa32d808cdbbc399f4cc03358687c153746bd9ef8c1f0a55b2d763591f4",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-French-430x932-short.png",
+      "sha256": "e7c0c673b9cd341bb7337ba19c861b11ccdfa60924c0c70a90b3abae589b5ede",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-French-430x932-letters.png",
+      "sha256": "cfe94572162634334ffae976c5c1879a5c2a25c1bae8cdc11fdbdad313c164e3",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-French-430x932-unknown.png",
+      "sha256": "a75a0c8e722bb7ca879f95217b80adfa3ca79d8999c956b4cc52fc8caa299eca",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-French-430x932-closed.png",
+      "sha256": "46ccbab68480ef2cd1650ca74ef632d863a2d4901b37ad7778cc52f38cf02100",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-French-430x932-ready.png",
+      "sha256": "6cddb42dde83eaa0598271dafbf5f99e4812fef557c30d34116d30d542c59c77",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-French-430x932-arabic-ready.png",
+      "sha256": "bb4405eb4a74676129fd14eb94fc754c3574d1c3e08f443917d8a26f42b0a959",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-English-360x740-empty.png",
+      "sha256": "33053408f5c423dad111fe5897b00dd147f562649fbfb59985687eb9a2e9c406",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-English-360x740-short.png",
+      "sha256": "a6a56097244f0a0ba53d2b9a7af3fddccd55af4d20d4bb8a37c33c292d4f661d",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-English-360x740-letters.png",
+      "sha256": "5f5d847eadf47006c1670291b202962f1ea9136601b1ca7916efdca4b7f8bcf0",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-English-360x740-unknown.png",
+      "sha256": "46123e3b0345b1515cbd30f044cded940c667e250600b0465660207e3c17b70f",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-English-360x740-closed.png",
+      "sha256": "508a83eda212d14107df01654219692144bbacbe64637e850fbec886ea6b03cc",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-English-360x740-ready.png",
+      "sha256": "34b321f2bdd2f35ef86b77eb6d78da3aa87b85e76cfb8724b9931dbf740bc8e2",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-English-360x740-arabic-ready.png",
+      "sha256": "f4e90830590b71dbf564dc44b7713c0a4f36ae4b908413096818bbcc8e925b24",
+      "width": 720,
+      "height": 1480
+    },
+    {
+      "file": "RoomsCode-English-360x800-empty.png",
+      "sha256": "268b1650d4d61f4d9b712f9ffa0eda5482458ee63e1bf355488782f90d1e3bfd",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-English-360x800-short.png",
+      "sha256": "6b23cfdde95f47e96d314f1d6374ebd1881a37bb409ee29e81e565034116d0d3",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-English-360x800-letters.png",
+      "sha256": "cdc2fffe9b859557569b403f68266cdbf5c5b93aca1cb8cabe8a59fcf2712341",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-English-360x800-unknown.png",
+      "sha256": "b3c292dcc9f3d0a40fb8a48490d3bd800ca0b6881363ec66018cf84dcc865757",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-English-360x800-closed.png",
+      "sha256": "9a41a2d09a4f0dfdab111c7023b1a423024a897ba396e1f4b269d417b0cabd1e",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-English-360x800-ready.png",
+      "sha256": "a1788dac781c05f42ccb95abc19af3d3d3907acd3bdf66e2083ca69e78cfa60e",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-English-360x800-arabic-ready.png",
+      "sha256": "1a156ff8afd5ea61fff98c531afdab29052c8ffa624a0a48a0ce2470c142d141",
+      "width": 720,
+      "height": 1600
+    },
+    {
+      "file": "RoomsCode-English-390x844-empty.png",
+      "sha256": "9b2853d32cb1afbb0e613f258b6a1bd44f18898302dc23ae996c8b0fe0239ac8",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-English-390x844-short.png",
+      "sha256": "86e7a8f2cc5bcaf7cde3524aa563921314ddad69c708ce57b80f853ea74e3f37",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-English-390x844-letters.png",
+      "sha256": "d0ee7b5c06b69a5333a74b219d9a00998e0780e573c4042197bc6ce5678fd737",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-English-390x844-unknown.png",
+      "sha256": "f78e333d9a4df1ff1cd8eb7d11cdc0cdb1205786feb57354f317ce4b51b6e3ac",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-English-390x844-closed.png",
+      "sha256": "e38ede569b5911223ef99ced4524d5fd5ab3f56cb8a5589e0d2563fb1fd01233",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-English-390x844-ready.png",
+      "sha256": "607e2006e64e9b9d0f22bd4e3c73c9cad841388f965595d944814c2552701d2e",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-English-390x844-arabic-ready.png",
+      "sha256": "fb8a0dadf63739f2a1f59f7fa48f495a570f9bc50f79086f920c9a16145ca731",
+      "width": 780,
+      "height": 1688
+    },
+    {
+      "file": "RoomsCode-English-430x932-empty.png",
+      "sha256": "dbfe093d63b00172cc5fcec8c9959533434fa181dfd13cc4d642dfc785954d12",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-English-430x932-short.png",
+      "sha256": "00965fedd277f058dba9b0bd95627bee7c99ad00bbf0629a759eff7b75641a99",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-English-430x932-letters.png",
+      "sha256": "d9f230fe8c792574f0dcb9e65db386fc3a14e75d957397acff99ec479147a46f",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-English-430x932-unknown.png",
+      "sha256": "0f15c6ad0f486509963198467d729b00374c0f044039fd72d0e9ba7644d97f90",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-English-430x932-closed.png",
+      "sha256": "5376b8de7bd44e31710aeb4c8ee54205b3d4840ad685dc3b5b362e3db5582db4",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-English-430x932-ready.png",
+      "sha256": "9dc5a7ced4fe72cc8c0b629a1afb0af97a5f8b312ce044b99c7e43b6ef26ba32",
+      "width": 860,
+      "height": 1864
+    },
+    {
+      "file": "RoomsCode-English-430x932-arabic-ready.png",
+      "sha256": "76e9c5d9c2d759db4a84b5e570b0c57f51b49ed96c5de03fbde570460f1f9e52",
+      "width": 860,
+      "height": 1864
+    }
+  ]
+}
