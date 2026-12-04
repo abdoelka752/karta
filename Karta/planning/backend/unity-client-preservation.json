@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "Pre-existing backend, rules, approved Unity UI/art byte hashes and existing package dependency entries; settings compared with HEAD",
+  "filesChecked": 955,
+  "changed": [],
+  "existingPackageEntriesPreserved": {
+    "manifest.json": true,
+    "packages-lock.json": true
+  },
+  "trackedProjectSettingsUnchanged": true,
+  "sourceHashes": {
+    "packages/com.jalsafamily.client-unity/Editor/LocalTransportProbe.cs": "c7a283cc100e1320b8ba6db41e927b02c76096a66a87a60bebc89c1d05ceb53b",
+    "packages/com.jalsafamily.client-unity/Runtime/AssemblyInfo.cs": "6ddfa9ef70b55feca94ac98bac6dcab1b571f35ca53a685e60c7d89905425297",
+    "packages/com.jalsafamily.client-unity/Runtime/LocalProtocol.cs": "2ce1f0429a6601b90ccccdf6357f559165204f69ab049625902e074258436567",
+    "packages/com.jalsafamily.client-unity/Runtime/LocalRondaConnection.cs": "58970224b3506cfee2e81c4c7f4c546f379be4bd004a0bb91b9cd0123d8c9743",
+    "packages/com.jalsafamily.client-unity/Runtime/UnityLoopbackRondaTransport.cs": "d8500f11aa30c0f17e6b49cedcb98bd6536c491111dc02131cf631f3a0ba1e21"
+  },
+  "settingsCleanup": "Removed only the verified automatic Android APP_UI_EDITOR_ONLY define added by installed App UI initialization during editor startup; no Android work/settings change retained."
+}

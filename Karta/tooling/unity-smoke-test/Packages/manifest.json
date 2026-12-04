@@ -1,5 +1,7 @@
 {
   "dependencies": {
+    "com.jalsafamily.client-core": "file:../../../packages/com.jalsafamily.client-core",
+    "com.jalsafamily.client-unity": "file:../../../packages/com.jalsafamily.client-unity",
     "com.jalsafamily.rules": "file:../../../packages/com.jalsafamily.rules",
     "com.unity.inputsystem": "1.20.1",
     "com.unity.modules.accessibility": "1.0.0",

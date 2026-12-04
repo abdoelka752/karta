@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><AssemblyName>Jalsa.Client.Unity</AssemblyName></PropertyGroup>
+<ItemGroup>
+<ProjectReference Include="../../packages/com.jalsafamily.client-core/Jalsa.Client.Core.csproj" />
+<Compile Include="../../packages/com.jalsafamily.client-unity/Runtime/LocalProtocol.cs" Link="LocalProtocol.cs" />
+<Reference Include="Newtonsoft.Json"><HintPath>$(UnityNewtonsoftPath)</HintPath><Private>true</Private></Reference>
+</ItemGroup>
+</Project>

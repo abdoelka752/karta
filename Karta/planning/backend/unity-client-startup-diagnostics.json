@@ -1,0 +1,7 @@
+{
+  "scope": "Initial runner setup diagnostics, not native test assertion results",
+  "sourceChecker": "Overlapping UnityEditor facade/CoreModule references corrected before final PASS",
+  "firstBatch": "Six-minute timeout during first script/asset import before native fixture calls; runner allowance now twelve minutes",
+  "secondBatch": "Unity cleared Temp config before executeMethod; request now persists in ignored project .tools",
+  "initialNative": "8 PASS /9 FAIL; missing initial snapshot caused dependent failures. Initial transport reason unrecorded; underlying cause not claimed. Owned-server match readiness/startup settle/diagnostics added before final17PASS."
+}

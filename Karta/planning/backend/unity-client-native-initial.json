@@ -1,0 +1,25 @@
+{
+    "status": "FAIL",
+    "scope": "Actual Unity editor requests to loopback API and named synthetic fault fixture; no player/AOT/device/auth claim",
+    "passed": 8,
+    "failed": 9,
+    "checks": [
+        "PASS loopback-only endpoint and bounded synthetic selector",
+        "FAIL real API player and observer private-hand isolation (InvalidOperationException)",
+        "FAIL real commit lost response retains pending and exact retry acknowledges once (NullReferenceException)",
+        "FAIL native worker enqueue is pumped on Unity thread (InvalidOperationException)",
+        "FAIL actual out-of-turn rejection stays definitive (InvalidOperationException)",
+        "PASS second actor native play and fresh revision",
+        "FAIL Close suppresses late native private snapshot (NullReferenceException)",
+        "PASS cancellation before pump has no private view",
+        "PASS streamed body cap rejects oversized response",
+        "PASS total deadline covers delayed response body",
+        "PASS cancellation during body consumption",
+        "FAIL dispose aborts queued and active work without stale publication (NullReferenceException)",
+        "PASS native redirect refuses credential forwarding",
+        "PASS Retry-After retained without automatic resend",
+        "FAIL unknown session clears access (NullReferenceException)",
+        "FAIL strict JSON rejects extensions duplicate fields and unknown schema (NullReferenceException)",
+        "FAIL codec rejects coercion malformed UTF8 and invalid cooldown (NullReferenceException)"
+    ]
+}

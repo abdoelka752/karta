@@ -1,0 +1,12 @@
+{
+  "name": "com.jalsafamily.client-unity",
+  "version": "0.1.0",
+  "displayName": "Jalsa Family Local Unity Client",
+  "unity": "6000.3",
+  "description": "Opt-in loopback test transport. No production identity or automatic gameplay integration.",
+  "dependencies": {
+    "com.jalsafamily.client-core": "0.1.0",
+    "com.unity.nuget.newtonsoft-json": "3.2.2",
+    "com.unity.modules.unitywebrequest": "1.0.0"
+  }
+}

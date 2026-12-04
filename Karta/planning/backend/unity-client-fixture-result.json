@@ -1,0 +1,7 @@
+﻿{
+    "status":  "PASS",
+    "proxyPosts":  2,
+    "identicalPostBodies":  true,
+    "redirectTargetHits":  0,
+    "scope":  "Synthetic local fixture forwarded first POST to real API then dropped its reply; no raw bodies retained"
+}

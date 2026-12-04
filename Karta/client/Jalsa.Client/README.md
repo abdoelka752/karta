@@ -1,6 +1,6 @@
 # Desktop loopback adapter and portable client core
 
-The public contracts, immutable snapshots and session controller now live in `packages/com.jalsafamily.client-core` (netstandard2.1, C#9). This net10 project references that single source assembly and retains only the desktop HttpClient/System.Text.Json adapter. Do not import its net10 DLL or server libraries into Unity. The local UPM core package is prepared but not registered in the Unity manifest yet; native transport/lifecycle composition is the next slice.
+The public contracts, immutable snapshots and session controller now live in `packages/com.jalsafamily.client-core` (netstandard2.1, C#9). This net10 project references that single source assembly and retains only the desktop HttpClient/System.Text.Json adapter. Do not import its net10 DLL or server libraries into Unity. The local UPM core package is registered alongside the separate Unity-native loopback transport in com.jalsafamily.client-unity; existing gameplay remains on local practice.
 
 `IClientClock` supplies monotonic elapsed time plus a UTC display hint. The default uses Stopwatch; testing clocks must preserve monotonic elapsed time independently of wall-clock adjustments. This replaces the .NET10-only TimeProvider constructor parameter.
 

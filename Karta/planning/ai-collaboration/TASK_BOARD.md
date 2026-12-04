@@ -97,3 +97,6 @@ Typed local client/pending lifecycle;23real-loopback+injected-fault groups PASS,
 
 ## BACKEND-126 COMPLETED /2026-12-04
 Portable core/single source;25client groups and installed Unity source binding PASS. No Unity transport/runtime integration claim. Next native local adapter plus focused actual editor probe; preserve current practice/UI. See126.
+
+## BACKEND-127 COMPLETED /2026-12-04
+Codex: new client-unity runtime/editor package, core adapter friend, explicit local package dependencies, focused protocol/native tooling/evidence.17actual editor +5desktop groups PASS. Existing UI/backend/rules/user package additions preserved. Next opt-in Ronda presentation/command bridge; no scene/player/AOT/Android proof yet. See127.

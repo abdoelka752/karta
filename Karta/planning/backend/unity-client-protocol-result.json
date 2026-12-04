@@ -1,0 +1,13 @@
+﻿{
+    "status":  "PASS",
+    "passed":  5,
+    "results":  [
+                    "PASS strict syntax gate matches standard parser for10000deterministic mutations",
+                    "PASS native wire codec preserves deterministic six-field command body",
+                    "PASS native snapshot rejects hidden extra fields scope drift coercion and duplicate escaped keys",
+                    "PASS native codec rejects malformed Unicode excessive nesting and size",
+                    "PASS native accepted acknowledgement requires exact integer revision and shape",
+                    "RESULT {\"status\":\"PASS\",\"passed\":5,\"failed\":0,\"scope\":\"Shared native codec on desktop .NET with installed Unity Newtonsoft; not Unity transport execution\"}"
+                ],
+    "scope":  "Shared native codec on .NET10 with installed Unity Newtonsoft3.2.2; actual Unity request probe reported separately"
+}

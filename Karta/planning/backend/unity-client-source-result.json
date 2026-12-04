@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "scope": "Core, Unity native and Editor assemblies bound with installed C#9 compiler/APIs; actual final registered package execution verified separately",
+  "unity": "6000.3.29f1",
+  "initialDiagnostic": "Standalone source checker initially supplied overlapping UnityEditor facade/CoreModule definitions. Reference set corrected; final checker passed. Actual Editor compilation also succeeded.",
+  "existingEditorWarnings": [
+    "CS0108 StudioUsersPanel.visible",
+    "CS0108 StudioRoomsPanel.visible"
+  ],
+  "newSourceCompilerErrors": 0
+}

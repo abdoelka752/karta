@@ -1,0 +1,25 @@
+﻿{
+    "status":  "PASS",
+    "scope":  "Actual Unity editor requests to loopback API and named synthetic fault fixture; no player/AOT/device/auth claim",
+    "passed":  17,
+    "failed":  0,
+    "checks":  [
+                   "PASS loopback-only endpoint and bounded synthetic selector",
+                   "PASS real API player and observer private-hand isolation",
+                   "PASS real commit lost response retains pending and exact retry acknowledges once",
+                   "PASS native worker enqueue is pumped on Unity thread",
+                   "PASS actual out-of-turn rejection stays definitive",
+                   "PASS second actor native play and fresh revision",
+                   "PASS Close suppresses late native private snapshot",
+                   "PASS cancellation before pump has no private view",
+                   "PASS streamed body cap rejects oversized response",
+                   "PASS total deadline covers delayed response body",
+                   "PASS cancellation during body consumption",
+                   "PASS dispose aborts queued and active work without stale publication",
+                   "PASS native redirect refuses credential forwarding",
+                   "PASS Retry-After retained without automatic resend",
+                   "PASS unknown session clears access",
+                   "PASS strict JSON rejects extensions duplicate fields and unknown schema",
+                   "PASS codec rejects coercion malformed UTF8 and invalid cooldown"
+               ]
+}

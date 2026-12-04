@@ -1,0 +1,11 @@
+{
+  "name": "Jalsa.Client.Unity.Editor",
+  "references": [
+    "Jalsa.Client.Core",
+    "Jalsa.Client.Unity"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

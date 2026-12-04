@@ -1,3 +1,7 @@
+# Native Unity loopback boundary -2026-12-04
+
+127registers com.jalsafamily.client-core/client-unity with already-installed Newtonsoft3.2.2. Native loopback-only main-thread pump,16KiB stream cap/8s total deadline, strict typed JSON/Unicode and opt-in lifecycle component; no scene/gameplay replacement. PASS17actual editor request groups and5desktop protocol groups/10000syntax mutations; source binding and preserved955files/package entries. Probe runs in edit mode, not component Update/OnDisable scene proof. Diagnostics retained; see planning/127-unity-native-local-client.md. Next opt-in existing Ronda presentation/command bridge; no Android/public/auth/art changes.
+
 # Portable client core -2026-12-04
 
 126splits contracts/controller into packages/com.jalsafamily.client-core (netstandard2.1/C#9/noEngineReferences), desktop adapter references it. IClientClock replaces TimeProvider; monotonic Stopwatch controls retries independently of UTC display.25desktop-loopback groups and installed Unity API source binding PASS; not Unity runtime/transport/AOT proof. Core UPM package prepared but NOT registered; no Unity manifest/UI/backend changes. Next Unity-native local transport plus opt-in editor lifecycle probe, preserving local practice; no Android/public/auth. See planning/126-portable-client-core.md.

@@ -2,7 +2,7 @@
 
 Single source for `Jalsa.Client` immutable public snapshots, play intent, transport boundary and one-pending-command session controller. Targets netstandard2.1/C#9 with no dependencies on UnityEngine, HTTP, serialization, server rules, storage or authentication. Desktop `client/Jalsa.Client` references this assembly; its concrete wire decoder remains internal to the trusted adapter/test assemblies.
 
-This is a prepared local UPM package, not yet referenced in the Unity manifest. No installed Unity packages, approved UI or gameplay have been changed. Register and compose it with a Unity-native local transport in the next bounded stage; never copy the sources into Assets or load the net10 desktop adapter there.
+This local UPM package is referenced in the existing Unity manifest alongside the separate com.jalsafamily.client-unity loopback adapter. Existing approved UI and gameplay remain unchanged. Never copy these sources into Assets or load the net10 desktop adapter there.
 
 Clock boundary: `IClientClock.GetElapsedTime` must be monotonic; UTC only produces the RetryNotBefore display hint. `MonotonicClientClock` uses Stopwatch and DateTimeOffset.UtcNow, both available in the installed Unity netstandard2.1 reference set.
 

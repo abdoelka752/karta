@@ -1,0 +1,12 @@
+{
+  "name": "Jalsa.Client.Unity",
+  "rootNamespace": "Jalsa.Client.Unity",
+  "references": [
+    "Jalsa.Client.Core"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Newtonsoft.Json.dll"
+  ],
+  "autoReferenced": true
+}
