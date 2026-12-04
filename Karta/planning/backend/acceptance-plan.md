@@ -1,3 +1,7 @@
+## Typed client evidence -2026-12-04
+
+125verifies23focused client groups against real loopback API/SQLite plus explicit injected faults: unknown-outcome same-ID/body resolution, same-origin host restart, late-result/session isolation, bounded decoding/deadlines, rate hint, readonly view and36move typed round. No Unity/AOT/mobile/client-process persistence, production identity/TLS/WAN, background/realtime or performance gate passed. See ../125-typed-client-and-pending-commands.md; existing server suites are unchanged-source historical evidence.
+
 ## Loopback HTTP evidence -2026-12-04
 
 124verifies22actual local Kestrel/CLI+SQLite integration groups: private views, strict malformed/oversize body rejection, version/retry/conflict/restart semantics, bounded errors and synthetic session/rate/revocation behavior. This is NOT production auth/TLS/WAN, Unity/AOT, public hosting or load proof. Domain/SQLite source unchanged;123evidence remains historical. See ../124-local-http-api.md; next typed client retry/reconnect boundary.

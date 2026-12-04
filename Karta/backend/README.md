@@ -41,3 +41,8 @@ Jalsa.Infrastructure.Sqlite now implements the atomic store contract on real loc
 ## Loopback HTTP (124)
 
 Jalsa.LocalApi now exposes strict local command/query contracts over the existing SQLite store. Run `powershell -ExecutionPolicy Bypass -File tooling/run-local-api.ps1 -SeedDemo`; test with `powershell -ExecutionPolicy Bypass -File tooling/test-http.ps1`. See its README for demo selectors/routes and124for actual evidence. Explicit synthetic sessions are not real authentication; host is127.0.0.1only, no public mode. Unity UI/transport remain unchanged. Next typed client and safe pending-command/reconnect handling.
+
+
+## Typed client prototype (125)
+
+Standalone `client/Jalsa.Client` consumes this local API with immutable public DTOs and explicit pending-command/session handling. Run `powershell -ExecutionPolicy Bypass -File tooling/test-client.ps1`. See its README/125report. net10proof only: not loaded into Unity; no client-process durable queue/real auth/public endpoint. API/domain/SQLite source stays unchanged.

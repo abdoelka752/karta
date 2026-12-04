@@ -1,3 +1,7 @@
+# Typed client boundary -2026-12-04
+
+125adds framework-only net10client/Jalsa.Client plus tooling/test-client.ps1. One immutable pending play/context, no auto retry/flush, Close suppresses late private results, fresh snapshot after ACK/rejection.23actual-loopback+injected-fault tests PASS. NOT Unity-compatible by assertion: do not import net10or server/SQLite libraries into Assets. Next portable contracts/controller and Unity-native transport/editor-local validation, preserving UI; no Android/public/auth activation.
+
 # Backend loopback API -2026-12-04
 
 124adds Jalsa.LocalApi and tooling/run-local-api.ps1/test-http.ps1. Explicit local-test mode,127.0.0.1only, synthetic session selectors NOT authentication; never expose it publicly or wire real users.4096application body budget/8192transport backstop, strict six-field play commands and explicit private/public projections. Existing domain/SQLite/UI source untouched.22actual HTTP tests PASS. Next typed client and pending-command/reconnect contracts before UI integration; do not imply production identity/TLS/Android proof.

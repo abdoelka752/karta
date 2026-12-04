@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "reportedOn": "2026-12-04",
+  "clientGroups": 23,
+  "scope": "Typed net10loopback client+injected boundary faults; not Unity/AOT/auth/WAN/client-process persistence proof",
+  "unchanged": "Rules/application/SQLite/API source and prior tests; Unity scripts/user package hashes retained",
+  "clientProjectReferences": [],
+  "clientNugetPackages": [],
+  "existingTestDependencyGraphUnchanged": true,
+  "unityPackageHashes": [
+    "895fc0837ee525b22a81d494281cdac6edc8186c1185d97767fbc7284f5bffd4",
+    "913491f4894915a9841adafc993a7d21feca4b7c6e28eb089ca3592d6a774aac"
+  ],
+  "sources": [
+    {
+      "path": "client/Jalsa.Client/Jalsa.Client.csproj",
+      "sha256": "f5fec380b88824a8c90623dfbb2cc0cca66280b943026c00ad66272cb600f434"
+    },
+    {
+      "path": "client/Jalsa.Client/Contracts.cs",
+      "sha256": "735fee6023713255a1d266b7635adc51a0af115842361016b8e525deb9625595"
+    },
+    {
+      "path": "client/Jalsa.Client/LoopbackRondaTransport.cs",
+      "sha256": "83ff549cebf0317c8184f0d1636391b155712835948987effd019b4dd6ff3748"
+    },
+    {
+      "path": "client/Jalsa.Client/RondaClientSession.cs",
+      "sha256": "7a2d54737c75e8138c65b79ac5d9ff6c3bc274a95f74bc52e0d7ec1340833aa5"
+    },
+    {
+      "path": "tests/Jalsa.Client.Tests/Program.cs",
+      "sha256": "4ce8f2f1c3961c60d6e1ef7c1cafffbe1ae5575e2c710d6d8899dc56e1a36e1a"
+    },
+    {
+      "path": "tests/Jalsa.Client.Tests/packages.lock.json",
+      "sha256": "b4b3068c6a61487b3846ea52a633ce29a3f255c4e8b73e1b5a54152574e21dd4"
+    },
+    {
+      "path": "tooling/test-client.ps1",
+      "sha256": "d7b390a870a43a469580582adbee9ec3df538c313fa205fad4e2b4a0d9f16041"
+    }
+  ]
+}

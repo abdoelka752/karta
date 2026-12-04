@@ -1,0 +1,32 @@
+﻿{
+    "status":  "PASS",
+    "sdk":  "10.0.404",
+    "scope":  "Typed .NET10 client, real loopback Kestrel/SQLite plus explicit injected reply/clock faults; no Unity/AOT/auth/WAN/client-process persistence proof",
+    "results":  [
+                    "PASS client is transport-only and rejects public endpoint/invalid intents",
+                    "PASS client reads immutable typed own-hand snapshot over real HTTP",
+                    "PASS client requires current snapshot and own card before creating intent",
+                    "PASS client accepted command clears intent and requires fresh server view",
+                    "PASS client lost committed response retains exact payload with no automatic retry",
+                    "PASS client reconnect snapshot never infers which command committed",
+                    "PASS client pending request survives server host restart without changing ID",
+                    "PASS client cancellation before send creates no pending command",
+                    "PASS client cancellation after commit remains unknown until identical retry",
+                    "PASS client double input is not queued or assigned another ID",
+                    "PASS client close during POST discards late completion without undoing server move",
+                    "PASS client close suppresses late private snapshot on account/room switch",
+                    "PASS client malformed success after real commit keeps pending instead of acknowledging",
+                    "PASS client body timeout includes post-header response consumption",
+                    "PASS client actual429keeps pending and honors RetryAfter without another request",
+                    "PASS client monotonic cooldown expires with exact pending intent",
+                    "PASS client definitive rule rejection clears intent and requires refresh",
+                    "PASS client access loss clears private state and disables later operations",
+                    "PASS client unknown session never obtains a snapshot",
+                    "PASS client rejects wrong scope/protocol/schema/duplicate/oversized snapshots",
+                    "PASS client snapshot revision never moves backwards and unknown rules stay disabled",
+                    "PASS client rejects redirects without following or forwarding synthetic selector",
+                    "PASS client typed snapshots support a complete two-actor round",
+                    "RESULT {\"status\":\"PASS\",\"passed\":23,\"failed\":0,\"scope\":\"Typed .NET10client over actual loopback Kestrel/SQLite plus explicit injected response/clock faults; not Unity/AOT/auth/WAN/client-process persistence proof\"}"
+                ],
+    "passed":  23
+}

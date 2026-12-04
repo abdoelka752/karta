@@ -91,3 +91,6 @@ Real local SQLite atomic store;20disk/process/crash/integrity groups+39applicati
 
 ## BACKEND-124 COMPLETED /2026-12-04
 Loopback HTTP prototype with synthetic identity;22actual Kestrel/CLI+SQLite tests PASS, locked builds clean. Domain/SQLite/UI preserved. Next typed client/pending-command/reconnect handling before UI integration. See124.
+
+## BACKEND-125 COMPLETED /2026-12-04
+Typed local client/pending lifecycle;23real-loopback+injected-fault groups PASS, locked clean build. UI/backend/domain/native dependencies unchanged. Next portable Unity boundary/native transport/editor-local checks. See125.
