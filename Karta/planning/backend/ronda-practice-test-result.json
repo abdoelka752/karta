@@ -1,6 +1,6 @@
 ﻿{
     "status":  "PASS",
-    "date":  "2026-12-02",
+    "date":  "2026-12-04",
     "scope":  "Local Ronda rules, opening replacement and practice; no server/device/SDK/NUnit claim",
     "compiler":  "Installed Unity 6000.3.29f1 Roslyn, C#9, no Unity engine references",
     "runtime":  "Microsoft.NETCore.App 8.0.10",

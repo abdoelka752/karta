@@ -6,6 +6,8 @@ Do not put task names, progress reports, test counts, pending work, roadmaps or 
 
 ## Working project and scope
 
+- Backend/logic resumption (2026-12-04): user explicitly moves development to backend and logic. Preserve approved UI/artwork and existing domain rules; backend application code is now authorized, superseding UI-only deferral for this scope. Paid service activation, public deployment, engine upgrades and Android/APK work are not implied. Keep verified actor identity outside client command payloads and private hands outside public snapshots.
+
 - GitHub account preference (2026-12-02): user selects Abdo / `abdoelka752` for this project and `abdoelka752/karta`. Reuse that account and existing credentials; do not repeatedly ask which account to use. Repository-local credential username hint may select it; never store tokens in memory or bypass a required GitHub/credential-manager authentication prompt. Ask only if access fails or an actual account ambiguity remains.
 
 - Active project: `C:/Users/TAWAB/Downloads/Karta-Unity-test-candidate/Karta`.

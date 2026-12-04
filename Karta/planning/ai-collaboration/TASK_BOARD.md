@@ -76,3 +76,6 @@ Directory44unit responsive actions and list-only refresh.72actual captures/2520n
 
 ## UI-ROOMS-119 COMPLETED / backend transition2026-12-04
 84actual captures/816checks PASS. User switches to backend/logic; next application boundary, UI preserved. See119/CODEX_HANDOFF.
+
+## BACKEND-120 COMPLETED /2026-12-04
+User changes priority to backend/logic. Pure Ronda application boundary +23application specs PASS;68existing groups/500rounds/18000replays PASS. UI/rules source preserved. No HTTP/auth/DB/durable/server SDK claim. Next host/persistence command contracts then local transport verification. See120/CODEX_HANDOFF.

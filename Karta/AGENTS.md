@@ -1,3 +1,7 @@
+# Backend/logic priority -2026-12-04
+
+Latest explicit user instruction switches development to backend and logic. This supersedes the earlier UI-only backend deferral for authorized backend/application implementation. Preserve accepted UI/artwork and existing domain systems. Start from backend/Jalsa.Application and current STATUS/120; backend transport/identity/durability are separate boundaries, never trust client seats/outcomes. Do not activate paid services, deploy publicly, install SDKs just for research or resume APK testing. Keep local test/runtime evidence distinct from an SDK/HTTP/database/production claim. Historical single-screen UI rule still applies when UI work resumes.
+
 # Single-screen UI priority -2026-12-03
 
 Latest user instruction: Android/APK/toolchain work is deferred. Complete the current screen's UI and its focused tests before another screen. Current focus Rooms directory after completed profile slices111-117; do not run unrelated screen suites or automatically resume Android work. This supersedes114Android next-task notes. Preserve original art and inspect relevant retained references.

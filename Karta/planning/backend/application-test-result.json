@@ -1,0 +1,94 @@
+﻿{
+    "status":  "PASS",
+    "scope":  "Pure application/rules executable source specs; no authentication/HTTP/database/durability/device proof",
+    "compiler":  "Installed Unity6000.3.29f1 Roslyn C#9",
+    "runtime":  "Existing .NET8.0.10 test runtime only, not production target",
+    "sdkBuildTested":  false,
+    "httpTested":  false,
+    "passed":  23,
+    "results":  [
+                    "PASS private player projections and public observer",
+                    "PASS unknown actor gets neither snapshot nor revision",
+                    "PASS authorized observer cannot play",
+                    "PASS trusted actor map governs turn",
+                    "PASS mapped actor plays exactly one owned card",
+                    "PASS cannot play another player\u0027s card",
+                    "PASS stale revision cannot mutate state",
+                    "PASS retry after later move returns original revision",
+                    "PASS same command ID different payload conflicts",
+                    "PASS same command ID scoped to distinct actors",
+                    "PASS protocol and match mismatch rejected before mutation",
+                    "PASS ruleset mismatch remains explicit",
+                    "PASS malformed bounded request rejected",
+                    "PASS revocation checked before retry/read",
+                    "PASS four-seat identity mapping and observer privacy",
+                    "PASS input roster copy cannot change seat mapping",
+                    "PASS invalid trusted construction rejected",
+                    "PASS immutable snapshots do not change after move",
+                    "PASS concurrent duplicate commands apply once",
+                    "PASS concurrent competing commands share one revision",
+                    "PASS command IDs are isolated across distinct matches",
+                    "DETAIL application-round moves=36",
+                    "PASS complete finite round through application boundary",
+                    "PASS transport DTO excludes client authority fields",
+                    "RESULT passed=23 failed=0"
+                ],
+    "sources":  [
+                    {
+                        "sha256":  "fe2882afa5849d09187896e7c670b5c99e9f27711697ffa354a784e7bf09d02d",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/AssemblyInfo.cs"
+                    },
+                    {
+                        "sha256":  "d28dc34dd621d84cb34ee000ec827a0a5b6f347c28a06576357e417e05102716",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Cards/SpanishCard.cs"
+                    },
+                    {
+                        "sha256":  "3b5120d0e06dfc5bea890a89cdf6e73c6957fd281899c401de651cf9449f4822",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Practice/RondaPracticeSession.cs"
+                    },
+                    {
+                        "sha256":  "32ab0be332db73b2549638aad1cc18dcfb3f20dd4b4e0301852163e41ac28837",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaOpening.cs"
+                    },
+                    {
+                        "sha256":  "d86a228ee8159ed9187cc630b30a2b5ac8298d3510fc9326151e1d214937f989",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaRound.cs"
+                    },
+                    {
+                        "sha256":  "fe02f7f3b800d401ae13bdc29a8c03b01cfab6d1bf78578c9e846239ab1b8167",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaRules.cs"
+                    },
+                    {
+                        "sha256":  "ea13ce0fd2224152f8d962bc69e74c3e79d3adf6026eac6bc23bfc9ab7f702b7",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaState.cs"
+                    },
+                    {
+                        "sha256":  "1a7391b66a069187df64aec2242ce5f6f1f821d6b6f22f14a68c44788889ee20",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Ronda/RondaView.cs"
+                    },
+                    {
+                        "sha256":  "7e5a2bbeda70d27048b5f35127c723b6d18ecd235e8c10d9c849dacb69e2a288",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Sessions/RoomAuthority.cs"
+                    },
+                    {
+                        "sha256":  "de7ed79065e639cc669cadeb9f27053a67ac36375895a52358addc193776263b",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Sessions/RoomChatLog.cs"
+                    },
+                    {
+                        "sha256":  "57f9bec1233345396f1efbf7f8743bf0a6af81f23a1f0183657db166cff387b6",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Sessions/SeatRoster.cs"
+                    },
+                    {
+                        "sha256":  "a7ea0e782bbbc7bda09e8e71c83a8c5bdee1cf9359a14eafd47b15740e7ea59b",
+                        "path":  "packages/com.jalsafamily.rules/Runtime/Sessions/TableLobby.cs"
+                    },
+                    {
+                        "sha256":  "f07a938ea0818a375520f3ce34902f3ec36af2825f146f439c1e0cfc355b3a53",
+                        "path":  "backend/Jalsa.Application/Matches/InMemoryRondaMatch.cs"
+                    },
+                    {
+                        "sha256":  "94b06db20231f0bd881da33da50fa3ed6585c943ce8f50a2518398455f99cdb9",
+                        "path":  "tests/Jalsa.Application.Tests/Program.cs"
+                    }
+                ]
+}

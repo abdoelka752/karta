@@ -1,3 +1,17 @@
+# BACKEND-120 - COMPLETED FIRST APPLICATION SLICE -2026-12-04
+
+User explicitly moves to backend/logic. UI119 closed and pushed00c6e804; backend stage preserves all UI/art and existing rules source. Added `backend/Jalsa.Application/Matches/InMemoryRondaMatch.cs`, SDK project/README and standalone application specs/runner. No transport/auth/db/provider/package install.
+
+Immutable host roster maps verified actor to seat; actor identity is separate from untrusted request DTO. IMatchAccessPolicy is a trusted host boundary, not authentication. Lock serializes one in-process round; existing engine enforces rules, revision and actor-scoped retry/conflict before stale rejection. Access rechecked before retries. Filtered immutable private/public snapshots, no raw state/deck or client seat/outcome. Bounded accepted-command journal already exists in finite domain round; no duplicate cache. Future host must provide verified identity/current access/server-prepared deck.
+
+PASS23application executable groups including32parallel duplicates/32competing commands, privacy/revocation/seat/turn/card/version/match checks, retry/conflict/isolation, complete36moves and closed-round rejection. PASS68unchanged rules/practice/room groups plus500deterministic rounds/18000replay commands. [Results](../backend/application-test-result.json), [existing regression](../backend/ronda-practice-test-result.json), [preservation](../backend/application-preservation.json), [120](../120-backend-application-boundary.md). No runtime/performance benchmark. Initial runner native-DLL references and script-signing execution corrected and documented. No machine execution-policy change.
+
+No .NET SDK installed; local source tests use existing Unity Roslyn/.NET8.0.10 only. netstandard2.1/net10 SDK build/restore, HTTP/auth/db/serialization/durable restart/multi-host/entropy/rate-limit/backpressure/device proof remain NOT TESTED/unimplemented. Official .NET10LTS and ASP.NET10 rate-limit/auth ordering refreshed in backend research. No public deployment/SDK install/paid service activated. Main protected and user package/catalog/meta/recovery changes excluded.
+
+Next backend slice: host/persistence contracts for verified actor, durable command results, atomic state+idempotency commit and authorized projections; then local ASP.NET transport/supportable SDK verification. Do not present an in-memory lock as distributed authority. No further UI edits requested.
+
+---
+
 # UI-ROOMS-119 - COMPLETED / BACKEND TRANSITION -2026-12-04
 
 Final existing-editor [84actual drawer gallery](../ui-evidence-runs/20261203-204516-309/index.html),816checks/0errors,4sizes/3languages/7states. Source editor/player compile PASS. Explicit separate local PreviewJoinCode fixture123456 maps room-p2, unknown no arbitrary game-room fallback; existing closed-room check retained. Arabic/Eastern digits normalize, error clears on genuine edit, cancel retains directory,44unit close/controls, unclipped native input. [Report119](../119-rooms-code-drawer.md), [preservation](rooms119-preservation.json). Initial40assertion failures and Unicode issue fixed/documented. Actually opened final Darija narrow unknown sample; no destination-screen/Android/backend claims.

@@ -1,0 +1,11 @@
+# Backend application foundation
+
+First implemented slice: `Jalsa.Application/Matches/InMemoryRondaMatch.cs`. Pure application boundary around the existing shared Ronda rules; no Unity reference, transport, database or new dependency. SDK project targets netstandard2.1; proposed production host remains .NET10 LTS, separately built later. Unity source/compiler and an installed .NET8 runtime provide local executable verification only, not a supported production hosting choice.
+
+A future host must authenticate callers and pass its verified actor ID separately from PlayCardRequest. Implement IMatchAccessPolicy against current authorized match/room access. Never bind the actor parameter or seat roster directly from request JSON. IDs and rosters are trusted server configuration; prepared deck/dealer come from future server-owned opening/entropy, never the client. No authentication is implemented here. CanAccess must be fast, thread-safe and side-effect-free; do not call a network/database while the match lock is held.
+
+The session owns one finite round and immutable seat mapping. A per-instance lock serializes reads/commands in one process. Actor-scoped in-round retry/conflict/revision handling reuses the existing engine; duplicate replies retain original committed revision. Fetch a separate authorized snapshot for current state. Revocation is checked before duplicate execution. Players receive only their own hand; authorized observers receive no hand. No raw round/state/deck object is exposed.
+
+This does not implement durable idempotency, multi-host coordination, restart/reconnect recovery, a bounded server request mailbox, rate limiting, auth tokens, authoritative shuffle, match rotation, database transactions/outbox, wallets, voice, deployment or HTTP endpoints. Do not wire it as a production service. Next slice: explicit host/durable command-store contracts and local API transport with verified actor adapter, followed by supported SDK/runtime build when available.
+
+Run `powershell -File tooling/test-application.ps1` for executable application tests and `powershell -File tooling/test-rules.ps1` for existing rules regression. No package restore or install is performed.

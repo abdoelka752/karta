@@ -1,0 +1,3 @@
+bin/
+obj/
+!Jalsa.Application.Tests.csproj

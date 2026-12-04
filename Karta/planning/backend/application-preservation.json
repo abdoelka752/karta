@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "baseline": "00c6e804",
+  "scope": "Backend stage only; completed UI119 is the preserved baseline",
+  "protectedPaths": [
+    "packages/com.jalsafamily.rules",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Scripts",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Resources/JalsaUnifiedTheme.uss",
+    "tooling/unity-smoke-test/ProjectSettings",
+    "planning/artwork",
+    "tooling/unity-smoke-test/Assets/JalsaFamily/Fonts"
+  ],
+  "protectedDiffBytes": 0,
+  "userPackages": [
+    {
+      "file": "manifest.json",
+      "sha256": "895fc0837ee525b22a81d494281cdac6edc8186c1185d97767fbc7284f5bffd4",
+      "unchanged": true
+    },
+    {
+      "file": "packages-lock.json",
+      "sha256": "913491f4894915a9841adafc993a7d21feca4b7c6e28eb089ca3592d6a774aac",
+      "unchanged": true
+    }
+  ],
+  "limits": "Existing generated meta/catalog whitespace and user package edits preserved, excluded from stage."
+}

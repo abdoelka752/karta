@@ -1,3 +1,9 @@
+## Application boundary refresh -2026-12-04
+
+Official support policy checked again: https://dotnet.microsoft.com/en-us/platform/support/policy . .NET10 LTS remains supported through2028-11-14; retain proposed net10 host, not the old local8.0.10 test runtime as a production choice. Local `dotnet --list-sdks` returned none; no SDK install/restore/build claim. The existing Unity Roslyn source runner is a bounded verification fallback, not proof of netstandard2.1 SDK or ASP.NET compatibility.
+
+Official ASP.NET10 rate-limit guidance: https://learn.microsoft.com/en-us/aspnet/core/performance/rate-limit?view=aspnetcore-10.0 and https://learn.microsoft.com/en-us/aspnet/core/performance/rate-limit-samples?view=aspnetcore-10.0 . Auth-dependent partitions must run after verified authentication; concurrency limits alone are not per-time rate limits. Not implemented in this application-only slice. A per-match lock provides only in-process serialization, not durable/multi-host authority. Follow existing acceptance-plan transaction/outbox/idempotency requirements when persistence is implemented.
+
 # Backend technology register
 
 Checked2026-11-30. Primary sources only. Facts below are separated from project recommendations. Nothing listed here was installed, activated or benchmarked. This register supersedes the old Godot-oriented backend suggestions in05/10/11 for the current Unity project.
