@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "reportedOn": "2026-12-04",
+  "scope": "122 source review and SDK/fallback evidence; memory-only store, no process/disk durability",
+  "sdk": "PASS",
+  "fallback": 39,
+  "unchanged": "rules package, existing match owner and Unity UI scripts; existing user package hashes retained",
+  "packageHashes": [
+    "895fc0837ee525b22a81d494281cdac6edc8186c1185d97767fbc7284f5bffd4",
+    "913491f4894915a9841adafc993a7d21feca4b7c6e28eb089ca3592d6a774aac"
+  ],
+  "sources": [
+    {
+      "path": "backend/Jalsa.Application/Matches/RecoverableRondaMatch.cs",
+      "sha256": "086fe735159f4fb08b57100474f44315c1e5c90a2fc0c32f128c01e5a087cf1e"
+    },
+    {
+      "path": "tests/Jalsa.Application.Tests/RecoveryTests.cs",
+      "sha256": "c05013ff8a2fa2d2cd898010f165ea2d3a299e5e169dac6223cbfb59b7183c9b"
+    },
+    {
+      "path": "tests/Jalsa.Application.Tests/Program.cs",
+      "sha256": "ffb1478d6f58a2eab3d57a2a2dcd075196814d6e36ed780e84e02f20402659ac"
+    },
+    {
+      "path": "tooling/test-application.ps1",
+      "sha256": "6329f13b0362c85a88f3cfa8aee5ed2c21ee7a0a22e6859ccdda7a92884b095a"
+    }
+  ]
+}

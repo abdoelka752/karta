@@ -1,3 +1,7 @@
+## Implemented evidence refresh -2026-12-04
+
+121 verifies real SDK builds;122 adds tested recovery/store contracts (39application groups,68rules groups), with a memory-only conformance adapter. Historical SDK/L01 gaps below are not current. S02/S03/S04/S11 have bounded in-memory/coordinator-replacement evidence only; real provider transactions, process restart, outbox delivery and hosting gates remain open. See ../122-recoverable-command-contract.md; no production durability claim.
+
 # Logic/backend acceptance and measurement plan
 
 2026-11-30. Proposed checks, not executed tests. Related [architecture](../33-backend-and-logic.md), [primary-source register](research.md), [rule coverage and gaps](../rules/batch-review.md). Existing UI88captures/66checks do not validate any server behavior below.

@@ -5,7 +5,7 @@
     "runtime":  "Existing .NET8.0.10 test runtime only, not production target",
     "sdkBuildTested":  false,
     "httpTested":  false,
-    "passed":  23,
+    "passed":  39,
     "results":  [
                     "PASS private player projections and public observer",
                     "PASS unknown actor gets neither snapshot nor revision",
@@ -31,7 +31,23 @@
                     "DETAIL application-round moves=36",
                     "PASS complete finite round through application boundary",
                     "PASS transport DTO excludes client authority fields",
-                    "RESULT passed=23 failed=0"
+                    "PASS recovery accepted move and outbox commit together",
+                    "PASS recovery response loss retry returns original committed result",
+                    "PASS recovery failure before commit exposes no speculative move",
+                    "PASS recovery conflicting retry cannot replace committed payload",
+                    "PASS recovery parallel coordinators deduplicate one command",
+                    "PASS recovery parallel distinct commands preserve one revision",
+                    "PASS recovery retry budget is bounded without speculative success",
+                    "PASS recovery revoked actor denied before storage or retry",
+                    "PASS recovery current observer projection never includes a hand",
+                    "PASS recovery corrupt revision and repeated history fail closed",
+                    "PASS recovery unknown ruleset and wrong stored request identity fail closed",
+                    "PASS recovery unknown schema is rejected before projection",
+                    "PASS recovery immutable storage copies and finite history bound",
+                    "PASS recovery public outbox contains only invalidation identity",
+                    "PASS recovery full round survives coordinator replacement every move",
+                    "PASS recovery denied and missing matches do not expose identity",
+                    "RESULT passed=39 failed=0"
                 ],
     "sources":  [
                     {
@@ -87,8 +103,16 @@
                         "path":  "backend/Jalsa.Application/Matches/InMemoryRondaMatch.cs"
                     },
                     {
-                        "sha256":  "94b06db20231f0bd881da33da50fa3ed6585c943ce8f50a2518398455f99cdb9",
+                        "sha256":  "086fe735159f4fb08b57100474f44315c1e5c90a2fc0c32f128c01e5a087cf1e",
+                        "path":  "backend/Jalsa.Application/Matches/RecoverableRondaMatch.cs"
+                    },
+                    {
+                        "sha256":  "ffb1478d6f58a2eab3d57a2a2dcd075196814d6e36ed780e84e02f20402659ac",
                         "path":  "tests/Jalsa.Application.Tests/Program.cs"
+                    },
+                    {
+                        "sha256":  "c05013ff8a2fa2d2cd898010f165ea2d3a299e5e169dac6223cbfb59b7183c9b",
+                        "path":  "tests/Jalsa.Application.Tests/RecoveryTests.cs"
                     }
                 ]
 }

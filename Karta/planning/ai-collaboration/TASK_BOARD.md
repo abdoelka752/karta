@@ -82,3 +82,6 @@ User changes priority to backend/logic. Pure Ronda application boundary +23appli
 
 ## SDK-121 COMPLETED /2026-12-04
 Project-local SDK10.0.404 installed and usable; real Release builds/23application+68rules groups PASS,500rounds/18000replays. See121/sdk-test-result. UI/domain preserved. Next host/persistence contracts then local transport.
+
+## BACKEND-122 COMPLETED /2026-12-04
+Recovery coordinator/atomic-store contract;39application+68rules groups PASS, Roslyn39PASS. Test-double faults/CAS/response-loss/privacy verified; actual durable adapter and HTTP remain next. See122. No UI/domain change.

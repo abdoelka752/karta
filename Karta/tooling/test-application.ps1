@@ -11,7 +11,7 @@ if(!(Test-Path -LiteralPath $runtime)){throw 'Existing local test runtime missin
 $hostCompiler=Join-Path $UnityData 'NetCoreRuntime/dotnet.exe'
 $compiler=Join-Path $UnityData 'DotNetSdkRoslyn/csc.dll'
 $rules=@(Get-ChildItem (Join-Path $workspace 'packages/com.jalsafamily.rules/Runtime') -Recurse -Filter '*.cs')
-$app=@(Get-ChildItem (Join-Path $workspace 'backend/Jalsa.Application') -Recurse -Filter '*.cs')
+$app=@(Get-ChildItem (Join-Path $workspace 'backend/Jalsa.Application') -Recurse -Filter '*.cs' | Where-Object { $_.FullName -notmatch '[\\/](bin|obj)[\\/]' })
 if(@($rules+$app) | Select-String -Pattern '\bUnityEngine\b|\bUnityEditor\b'){throw 'Application/rules must remain engine independent'}
 $refs=@(Get-ChildItem (Join-Path $UnityData 'UnityReferenceAssemblies/unity-4.8-api') -Filter '*.dll')+@(Get-ChildItem (Join-Path $UnityData 'UnityReferenceAssemblies/unity-4.8-api/Facades') -Filter '*.dll')
 function Compile([string]$name,[string]$target,$references,$files){
@@ -26,7 +26,7 @@ function Compile([string]$name,[string]$target,$references,$files){
 Compile 'Jalsa.Rules' 'library' $refs $rules
 $rulesDll=Get-Item (Join-Path $output 'Jalsa.Rules.dll')
 Compile 'Jalsa.Application' 'library' ($refs+@($rulesDll)) $app
-$tests=Get-Item (Join-Path $workspace 'tests/Jalsa.Application.Tests/Program.cs')
+$tests=@(Get-ChildItem (Join-Path $workspace 'tests/Jalsa.Application.Tests') -Filter '*.cs')
 $testRefs=@('System.Private.CoreLib.dll','System.Runtime.dll','System.Console.dll','System.Collections.dll','System.Linq.dll','System.ObjectModel.dll','System.Runtime.Extensions.dll','System.Threading.dll','System.Threading.Tasks.dll','System.Threading.Tasks.Parallel.dll','netstandard.dll','mscorlib.dll' | ForEach-Object {Get-Item -LiteralPath (Join-Path $runtime $_)})+@($rulesDll,(Get-Item (Join-Path $output 'Jalsa.Application.dll')))
 Compile 'Jalsa.Application.Tests' 'exe' $testRefs @($tests)
 [IO.File]::WriteAllText((Join-Path $output 'Jalsa.Application.Tests.runtimeconfig.json'),'{"runtimeOptions":{"tfm":"net8.0","framework":{"name":"Microsoft.NETCore.App","version":"8.0.10"}}}')

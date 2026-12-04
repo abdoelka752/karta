@@ -6,7 +6,7 @@ A future host must authenticate callers and pass its verified actor ID separatel
 
 The session owns one finite round and immutable seat mapping. A per-instance lock serializes reads/commands in one process. Actor-scoped in-round retry/conflict/revision handling reuses the existing engine; duplicate replies retain original committed revision. Fetch a separate authorized snapshot for current state. Revocation is checked before duplicate execution. Players receive only their own hand; authorized observers receive no hand. No raw round/state/deck object is exposed.
 
-This does not implement durable idempotency, multi-host coordination, restart/reconnect recovery, a bounded server request mailbox, rate limiting, auth tokens, authoritative shuffle, match rotation, database transactions/outbox, wallets, voice, deployment or HTTP endpoints. Do not wire it as a production service. Next slice: explicit host/durable command-store contracts and local API transport with verified actor adapter, using the supported local SDK.
+This does not implement durable idempotency, multi-host coordination, restart/reconnect recovery, a bounded server request mailbox, rate limiting, auth tokens, authoritative shuffle, match rotation, database transactions/outbox, wallets, voice, deployment or HTTP endpoints. Do not wire it as a production service. The recovery seam below is now implemented; a durable provider and verified local API adapter remain next.
 
 Run `powershell -File tooling/test-application.ps1` for executable application tests and `powershell -File tooling/test-rules.ps1` for existing rules regression. No package restore or install is performed.
 
@@ -21,3 +21,13 @@ powershell -ExecutionPolicy Bypass -File tooling/test-backend-sdk.ps1
 ```
 
 Inspect with `powershell -File tooling/dotnet.ps1 --info`. Use this wrapper instead of system dotnet. For manual builds pass `--artifacts-path .tools/artifacts` to keep generated C#/DLLs outside Unity's local rules package. Process environment variables are restored afterwards. Evidence: planning/backend/sdk-test-result.json. These are console specifications, not test-adapter discovery. Older Roslyn runners remain fallback checks.
+
+## Recoverable command boundary (122)
+
+`RecoverableRondaMatch` loads a consistent server-only `StoredRondaMatch`, validates its schema/ruleset and accepted history, then rehydrates the existing rule engine. Current authorization governs new commands and filtered reads; historical accepted plays can be replayed even if an old actor is now revoked. No recovery access escapes the reconstructed owner.
+
+`IRondaMatchStore.TryCommit` must compare the expected generation and atomically persist the immutable definition/history, accepted result and corresponding outbox invalidation. A failed comparison writes nothing; coordinator reload/re-evaluation is bounded to three attempts. Existing retries return the original accepted revision before stale checks. Exceptions around commit have an unknown outcome: query/retry the same command ID, never invent a new one.
+
+The stored definition/deck/actors/history are private server persistence records, not transport DTOs or log content. Only `MatchChanged` (match ID, revision, stable event ID) may be delivered as invalidation; recipients must fetch a newly authorized filtered snapshot. Match IDs must never be reused. Outbox relay/ack retention, provider transactions/constraints, authorization-revision races and restart recovery on real storage remain unimplemented.
+
+The conformance store exists only in tests and stays in memory. Coordinator replacement/fault injection tests demonstrate the contract, not process-crash/disk durability or multi-host database correctness. One round has at most36 accepted plays; replay is bounded, not a throughput benchmark. There is no external service, wallet, HTTP endpoint or new package in this stage.

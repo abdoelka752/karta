@@ -6,7 +6,7 @@ using Jalsa.Application.Matches;
 using Jalsa.Rules.Cards;
 using Jalsa.Rules.Ronda;
 
-internal static class Program
+internal static partial class Program
 {
     private sealed class Access : IMatchAccessPolicy
     {
@@ -53,6 +53,7 @@ internal static class Program
         Test("command IDs are isolated across distinct matches",()=>{var one=Match();var two=new InMemoryRondaMatch("match-2",Deck(),new[]{"A","B"},0,new Access());Check(one.Play("B",Request(one)).Revision==1&&two.Play("B",Request(two)).Revision==1);});
         Test("complete finite round through application boundary",()=>{var m=Match();int n=0;while(!View(m).RoundComplete&&View(m).WinnerTeam<0){var v=View(m);var actor=v.TurnSeat==0?"A":"B";Check(m.Play(actor,Request(m,actor,"turn-"+n)).Status==CommandStatus.Applied);Check(++n<=36);}Check(n>0&&View(m,"observer").OwnHand.Count==0);var end=View(m);var rejected=m.Play("B",new PlayCardRequest(1,m.MatchId,"after-close",RondaRules.Version,end.Revision,0));Check(rejected.RuleRejection==PlayRejection.RoundClosed&&View(m).Revision==end.Revision);Console.WriteLine("DETAIL application-round moves="+n);});
         Test("transport DTO excludes client authority fields",()=>{var fields=typeof(PlayCardRequest).GetProperties().Select(p=>p.Name).ToArray();Check(!fields.Any(p=>new[]{"ActorId","Seat","Deck","Score","Winner"}.Contains(p))&&fields.Length==6);});
+        RecoveryTests();
         Console.WriteLine("RESULT passed="+passed+" failed="+failed);return failed==0?0:1;
     }
 }

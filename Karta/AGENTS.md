@@ -1,3 +1,7 @@
+# Backend recovery contract -2026-12-04
+
+Current backend slice122 adds RecoverableRondaMatch/IRondaMatchStore; storage records are server-private, never client DTOs. Store adapter must atomically CAS state/history/result/outbox, preserve immutable definition and never reuse match IDs. Tests use an in-memory double, not disk/process durability. Next actual local persistence adapter/conformance before HTTP; do not confuse current SDK/fault-injection tests with real DB/production proof.
+
 # Backend SDK setup -2026-12-04
 
 User explicitly authorizes installing the missing backend SDK. Use pinned local .NET10.0.404 via tooling/dotnet.ps1; setup/test commands in backend/README.md and121. Keep SDK/cache/builds ignored and outside Unity package source; preserve the existing rules output override. SDK verification now available; prior no-SDK notes describe historical evidence. No engine/Android/service activation implied.

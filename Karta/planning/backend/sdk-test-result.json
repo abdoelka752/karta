@@ -32,9 +32,25 @@
                                        "DETAIL application-round moves=36",
                                        "PASS complete finite round through application boundary",
                                        "PASS transport DTO excludes client authority fields",
-                                       "RESULT passed=23 failed=0"
+                                       "PASS recovery accepted move and outbox commit together",
+                                       "PASS recovery response loss retry returns original committed result",
+                                       "PASS recovery failure before commit exposes no speculative move",
+                                       "PASS recovery conflicting retry cannot replace committed payload",
+                                       "PASS recovery parallel coordinators deduplicate one command",
+                                       "PASS recovery parallel distinct commands preserve one revision",
+                                       "PASS recovery retry budget is bounded without speculative success",
+                                       "PASS recovery revoked actor denied before storage or retry",
+                                       "PASS recovery current observer projection never includes a hand",
+                                       "PASS recovery corrupt revision and repeated history fail closed",
+                                       "PASS recovery unknown ruleset and wrong stored request identity fail closed",
+                                       "PASS recovery unknown schema is rejected before projection",
+                                       "PASS recovery immutable storage copies and finite history bound",
+                                       "PASS recovery public outbox contains only invalidation identity",
+                                       "PASS recovery full round survives coordinator replacement every move",
+                                       "PASS recovery denied and missing matches do not expose identity",
+                                       "RESULT passed=39 failed=0"
                                    ],
-                       "passed":  23
+                       "passed":  39
                    },
                    {
                        "exitCode":  0,
